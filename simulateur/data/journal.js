@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-11-28T20:57:41+00:00",
- "credits_odds_api": 35,
+ "maj": "2026-11-29T02:08:17+00:00",
+ "credits_odds_api": 31,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -288,16 +288,16 @@ window.JOURNAL = {
    "matchs": 13
   },
   "soccer_england_league2": {
-   "le": "2026-11-24T21:16:17+00:00",
+   "le": "2026-11-29T02:08:17+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 14
+   "matchs": 12
   },
   "soccer_epl": {
-   "le": "2026-11-24T21:16:17+00:00",
+   "le": "2026-11-29T02:08:17+00:00",
    "sport": "Football",
    "competition": "EPL",
-   "matchs": 20
+   "matchs": 16
   },
   "soccer_finland_veikkausliiga": {
    "le": "2026-11-07T10:18:13+00:00",
@@ -306,10 +306,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-11-24T21:16:17+00:00",
+   "le": "2026-11-29T02:08:17+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
-   "matchs": 18
+   "matchs": 12
   },
   "soccer_france_ligue_two": {
    "le": "2026-11-27T02:53:03+00:00",
@@ -528,7 +528,7 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_fa_cup": {
-   "le": "2026-11-24T21:16:17+00:00",
+   "le": "2026-11-29T02:08:17+00:00",
    "sport": "Football",
    "competition": "FA Cup",
    "matchs": 20
@@ -638,6 +638,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-11-29T02:08:17+00:00",
+   "competitions_ouvertes": 64,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 31,
+   "capital": 10005.6
+  },
   {
    "date": "2026-11-28T20:57:41+00:00",
    "competitions_ouvertes": 66,
@@ -4822,20 +4836,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 310,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-12T15:37:27+00:00",
-   "competitions_ouvertes": 67,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 311,
    "capital": 10000
   }
  ],
