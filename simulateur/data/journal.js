@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-11-29T10:29:23+00:00",
- "credits_odds_api": 25,
+ "maj": "2026-11-29T19:18:58+00:00",
+ "credits_odds_api": 19,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -61,6 +61,60 @@ window.JOURNAL = {
    "gain": 2.6,
    "regle_par": "scores",
    "regle_le": "2026-11-08T07:25:52+00:00"
+  },
+  {
+   "favori": "Oregon St Beavers",
+   "adversaire": "Milwaukee Panthers",
+   "proba_marche": 0.9738,
+   "cote": 1.019,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.03,
+   "meilleur_bookmaker": "Unibet (NL)",
+   "nb_bookmakers": 9,
+   "id": "6328f213a97d19b577596b19340bad9b",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-11-29T19:30:00Z",
+   "domicile": "Oregon St Beavers",
+   "exterieur": "Milwaukee Panthers",
+   "repere_le": "2026-11-29T10:29:23+00:00",
+   "cotes_le": "2026-11-29T10:29:23+00:00",
+   "proba_ia": null,
+   "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
+   "decide_par": "regle",
+   "date_decision": "2026-11-29T19:18:58+00:00",
+   "statut": "en_cours",
+   "score": null,
+   "mise": 200.11,
+   "gain": null
+  },
+  {
+   "favori": "Oklahoma St Cowboys",
+   "adversaire": "Tennessee St Tigers",
+   "proba_marche": 0.9856,
+   "cote": 1.01,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.01,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 3,
+   "id": "db282dec3fa2f7783383e3624eae2b79",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-11-29T20:00:00Z",
+   "domicile": "Oklahoma St Cowboys",
+   "exterieur": "Tennessee St Tigers",
+   "repere_le": "2026-11-29T10:29:23+00:00",
+   "cotes_le": "2026-11-29T10:29:23+00:00",
+   "proba_ia": null,
+   "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
+   "decide_par": "regle",
+   "date_decision": "2026-11-29T19:18:58+00:00",
+   "statut": "en_cours",
+   "score": null,
+   "mise": 200.11,
+   "gain": null
   }
  ],
  "refus": [],
@@ -336,28 +390,28 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_germany_liga3": {
-   "le": "2026-11-25T15:40:04+00:00",
+   "le": "2026-11-29T19:18:58+00:00",
    "sport": "Football",
    "competition": "3. Liga - Germany",
-   "matchs": 20
+   "matchs": 11
   },
   "soccer_greece_super_league": {
-   "le": "2026-11-25T15:40:04+00:00",
+   "le": "2026-11-29T19:18:58+00:00",
    "sport": "Football",
    "competition": "Super League - Greece",
-   "matchs": 7
+   "matchs": 8
   },
   "soccer_italy_serie_a": {
-   "le": "2026-11-25T15:40:04+00:00",
+   "le": "2026-11-29T19:18:58+00:00",
    "sport": "Football",
    "competition": "Serie A - Italy",
-   "matchs": 20
+   "matchs": 13
   },
   "soccer_italy_serie_b": {
-   "le": "2026-11-25T15:40:04+00:00",
+   "le": "2026-11-29T19:18:58+00:00",
    "sport": "Football",
    "competition": "Serie B - Italy",
-   "matchs": 14
+   "matchs": 12
   },
   "soccer_japan_j_league": {
    "le": "2026-11-26T19:39:17+00:00",
@@ -378,10 +432,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_mexico_ligamx": {
-   "le": "2026-11-25T15:40:04+00:00",
+   "le": "2026-11-29T19:18:58+00:00",
    "sport": "Football",
    "competition": "Liga MX",
-   "matchs": 5
+   "matchs": 2
   },
   "soccer_netherlands_eredivisie": {
    "le": "2026-11-25T15:40:04+00:00",
@@ -570,10 +624,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_spain_copa_del_rey": {
-   "le": "2026-11-16T22:09:49+00:00",
+   "le": "2026-11-29T19:18:58+00:00",
    "sport": "Football",
    "competition": "Copa del Rey",
-   "matchs": 6
+   "matchs": 20
   },
   "aussierules_afl": {
    "le": "2026-11-27T21:59:41+00:00",
@@ -638,6 +692,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-11-29T19:18:58+00:00",
+   "competitions_ouvertes": 65,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 2,
+   "paris_places": 2,
+   "manques": 1,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 6,
+   "credits_restants": 19,
+   "capital": 10005.6
+  },
   {
    "date": "2026-11-29T10:29:23+00:00",
    "competitions_ouvertes": 64,
@@ -4823,81 +4891,9 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 308,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-12T18:39:12+00:00",
-   "competitions_ouvertes": 69,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 309,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "UIC Flames",
-   "adversaire": "Canisius Golden Griffins",
-   "proba_marche": 0.9855,
-   "cote": 1.01,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.01,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 4,
-   "id": "4569596013a2a881d7eea9f7fc92783c",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-11-29T18:30:00Z",
-   "domicile": "UIC Flames",
-   "exterieur": "Canisius Golden Griffins",
-   "repere_le": "2026-11-29T10:29:23+00:00",
-   "cotes_le": "2026-11-29T10:29:23+00:00"
-  },
-  {
-   "favori": "Oregon St Beavers",
-   "adversaire": "Milwaukee Panthers",
-   "proba_marche": 0.9738,
-   "cote": 1.019,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.03,
-   "meilleur_bookmaker": "Unibet (NL)",
-   "nb_bookmakers": 9,
-   "id": "6328f213a97d19b577596b19340bad9b",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-11-29T19:30:00Z",
-   "domicile": "Oregon St Beavers",
-   "exterieur": "Milwaukee Panthers",
-   "repere_le": "2026-11-29T10:29:23+00:00",
-   "cotes_le": "2026-11-29T10:29:23+00:00"
-  },
-  {
-   "favori": "Oklahoma St Cowboys",
-   "adversaire": "Tennessee St Tigers",
-   "proba_marche": 0.9856,
-   "cote": 1.01,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.01,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 3,
-   "id": "db282dec3fa2f7783383e3624eae2b79",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-11-29T20:00:00Z",
-   "domicile": "Oklahoma St Cowboys",
-   "exterieur": "Tennessee St Tigers",
-   "repere_le": "2026-11-29T10:29:23+00:00",
-   "cotes_le": "2026-11-29T10:29:23+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
   "basketball_ncaab": "2026-11-08T07:25:52+00:00"
  },
