@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-11-29T19:18:58+00:00",
- "credits_odds_api": 19,
+ "maj": "2026-11-30T01:56:46+00:00",
+ "credits_odds_api": 14,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -84,10 +84,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-11-29T19:18:58+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "85-76",
    "mise": 200.11,
-   "gain": null
+   "gain": 3.8,
+   "regle_par": "scores",
+   "regle_le": "2026-11-30T01:56:46+00:00"
   },
   {
    "favori": "Oklahoma St Cowboys",
@@ -111,10 +113,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-11-29T19:18:58+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "85-71",
    "mise": 200.11,
-   "gain": null
+   "gain": 2.0,
+   "regle_par": "scores",
+   "regle_le": "2026-11-30T01:56:46+00:00"
   }
  ],
  "refus": [],
@@ -438,19 +442,19 @@ window.JOURNAL = {
    "matchs": 2
   },
   "soccer_netherlands_eredivisie": {
-   "le": "2026-11-25T15:40:04+00:00",
+   "le": "2026-11-30T01:56:46+00:00",
    "sport": "Football",
    "competition": "Dutch Eredivisie",
-   "matchs": 10
+   "matchs": 9
   },
   "soccer_norway_eliteserien": {
-   "le": "2026-11-26T00:25:15+00:00",
+   "le": "2026-11-30T01:56:46+00:00",
    "sport": "Football",
    "competition": "Eliteserien - Norway",
-   "matchs": 8
+   "matchs": 9
   },
   "soccer_poland_ekstraklasa": {
-   "le": "2026-11-26T00:25:15+00:00",
+   "le": "2026-11-30T01:56:46+00:00",
    "sport": "Football",
    "competition": "Ekstraklasa - Poland",
    "matchs": 9
@@ -692,6 +696,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-11-30T01:56:46+00:00",
+   "competitions_ouvertes": 65,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 2,
+   "ecartes_verifies": 0,
+   "credits_utilises": 5,
+   "credits_restants": 14,
+   "capital": 10011.4
+  },
   {
    "date": "2026-11-29T19:18:58+00:00",
    "competitions_ouvertes": 65,
@@ -4877,25 +4895,11 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 307,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-12T20:35:50+00:00",
-   "competitions_ouvertes": 68,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 308,
-   "capital": 10000
   }
  ],
  "surveillance": [],
  "scores_le": {
-  "basketball_ncaab": "2026-11-08T07:25:52+00:00"
+  "basketball_ncaab": "2026-11-30T01:56:46+00:00"
  },
  "ia_active": false,
  "resultats_par_discipline": {
