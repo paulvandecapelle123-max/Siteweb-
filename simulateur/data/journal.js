@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-11-30T01:56:46+00:00",
- "credits_odds_api": 14,
+ "maj": "2026-11-30T11:42:04+00:00",
+ "credits_odds_api": 10,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -184,10 +184,10 @@ window.JOURNAL = {
    "matchs": 12
   },
   "basketball_nbl": {
-   "le": "2026-11-18T21:59:41+00:00",
+   "le": "2026-11-30T11:42:04+00:00",
    "sport": "Basket",
    "competition": "NBL",
-   "matchs": 3
+   "matchs": 4
   },
   "basketball_wnba": {
    "le": "2026-10-30T23:50:54+00:00",
@@ -460,10 +460,10 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_portugal_primeira_liga": {
-   "le": "2026-11-26T00:25:15+00:00",
+   "le": "2026-11-30T11:42:04+00:00",
    "sport": "Football",
    "competition": "Primeira Liga - Portugal",
-   "matchs": 9
+   "matchs": 10
   },
   "soccer_russia_premier_league": {
    "le": "2026-11-26T19:39:17+00:00",
@@ -692,10 +692,30 @@ window.JOURNAL = {
    "sport": "Football",
    "competition": "Coppa Italia",
    "matchs": 3
+  },
+  "rugbyunion_six_nations": {
+   "le": "2026-11-30T11:42:04+00:00",
+   "sport": "Rugby à XV",
+   "competition": "Six Nations",
+   "matchs": 3
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-11-30T11:42:04+00:00",
+   "competitions_ouvertes": 65,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 10,
+   "capital": 10011.4
+  },
   {
    "date": "2026-11-30T01:56:46+00:00",
    "competitions_ouvertes": 65,
@@ -4881,20 +4901,6 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 306,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-12T21:32:43+00:00",
-   "competitions_ouvertes": 68,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 307,
-   "capital": 10000
   }
  ],
  "surveillance": [],
@@ -4950,6 +4956,10 @@ window.JOURNAL = {
   "Rugby League": {
    "ok": 1,
    "ko": 0
+  },
+  "Rugby Union": {
+   "ok": 1,
+   "ko": 0
   }
  },
  "scores_testes": [
@@ -4964,7 +4974,8 @@ window.JOURNAL = {
   "mma_mixed_martial_arts",
   "soccer_argentina_primera_division",
   "tennis_atp_shanghai_masters",
-  "rugbyleague_nrl"
+  "rugbyleague_nrl",
+  "rugbyunion_six_nations"
  ],
  "disciplines_ignorees": [],
  "fenetre_decision_heures": 1.5
