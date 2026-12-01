@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-11-30T11:42:04+00:00",
- "credits_odds_api": 10,
+ "maj": "2026-12-01T02:16:50+00:00",
+ "credits_odds_api": 498,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -478,7 +478,7 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_spain_segunda_division": {
-   "le": "2026-11-26T00:25:15+00:00",
+   "le": "2026-12-01T02:16:50+00:00",
    "sport": "Football",
    "competition": "La Liga 2 - Spain",
    "matchs": 11
@@ -532,7 +532,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_spain_la_liga": {
-   "le": "2026-11-26T00:25:15+00:00",
+   "le": "2026-12-01T02:16:50+00:00",
    "sport": "Football",
    "competition": "La Liga - Spain",
    "matchs": 22
@@ -702,6 +702,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-01T02:16:50+00:00",
+   "competitions_ouvertes": 67,
+   "competitions_scannees": 2,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 2,
+   "credits_restants": 498,
+   "capital": 10011.4
+  },
   {
    "date": "2026-11-30T11:42:04+00:00",
    "competitions_ouvertes": 65,
@@ -4886,20 +4900,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 305,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-12T23:32:58+00:00",
-   "competitions_ouvertes": 69,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 306,
    "capital": 10000
   }
  ],
