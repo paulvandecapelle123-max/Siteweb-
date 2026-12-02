@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-01T19:34:07+00:00",
- "credits_odds_api": 486,
+ "maj": "2026-12-02T16:12:53+00:00",
+ "credits_odds_api": 472,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -136,10 +136,10 @@ window.JOURNAL = {
    "matchs": 11
   },
   "americanfootball_ncaaf_fcs": {
-   "le": "2026-11-27T02:53:03+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Football américain",
    "competition": "NCAAF FCS",
-   "matchs": 8
+   "matchs": 9
   },
   "americanfootball_nfl": {
    "le": "2026-12-01T19:34:07+00:00",
@@ -214,7 +214,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_test_match": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Cricket",
    "competition": "Test Matches",
    "matchs": 1
@@ -226,28 +226,28 @@ window.JOURNAL = {
    "matchs": 5
   },
   "icehockey_liiga": {
-   "le": "2026-11-27T02:53:03+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Hockey sur glace",
    "competition": "Liiga",
-   "matchs": 6
+   "matchs": 7
   },
   "icehockey_mestis": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Hockey sur glace",
    "competition": "Mestis",
    "matchs": 4
   },
   "icehockey_nhl": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Hockey sur glace",
    "competition": "NHL",
-   "matchs": 15
+   "matchs": 3
   },
   "icehockey_sweden_allsvenskan": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Hockey sur glace",
    "competition": "HockeyAllsvenskan",
-   "matchs": 7
+   "matchs": 6
   },
   "icehockey_sweden_hockey_league": {
    "le": "2026-11-28T13:05:07+00:00",
@@ -256,10 +256,10 @@ window.JOURNAL = {
    "matchs": 7
   },
   "mma_mixed_martial_arts": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "MMA",
    "competition": "MMA",
-   "matchs": 69
+   "matchs": 57
   },
   "soccer_argentina_primera_division": {
    "le": "2026-11-28T03:55:56+00:00",
@@ -370,10 +370,10 @@ window.JOURNAL = {
    "matchs": 12
   },
   "soccer_france_ligue_two": {
-   "le": "2026-11-27T02:53:03+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Football",
    "competition": "Ligue 2 - France",
-   "matchs": 5
+   "matchs": 9
   },
   "soccer_germany_bundesliga": {
    "le": "2026-11-29T10:29:23+00:00",
@@ -508,7 +508,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_turkey_super_league": {
-   "le": "2026-11-26T19:39:17+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Football",
    "competition": "Turkey Super League",
    "matchs": 9
@@ -544,10 +544,10 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_usa_mls": {
-   "le": "2026-11-27T02:53:03+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Football",
    "competition": "MLS",
-   "matchs": 8
+   "matchs": 4
   },
   "tennis_atp_shanghai_masters": {
    "le": "2026-10-16T08:50:31+00:00",
@@ -568,10 +568,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "icehockey_ahl": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Hockey sur glace",
    "competition": "AHL",
-   "matchs": 20
+   "matchs": 12
   },
   "tennis_wta_wuhan_open": {
    "le": "2026-10-18T06:54:44+00:00",
@@ -634,16 +634,16 @@ window.JOURNAL = {
    "matchs": 20
   },
   "aussierules_afl": {
-   "le": "2026-11-27T21:59:41+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Football australien",
    "competition": "AFL",
    "matchs": 18
   },
   "basketball_wncaab": {
-   "le": "2026-11-27T02:53:03+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Basket",
    "competition": "WNCAAB",
-   "matchs": 2
+   "matchs": 13
   },
   "tennis_atp_paris_masters": {
    "le": "2026-11-08T07:25:52+00:00",
@@ -688,10 +688,10 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_italy_coppa_italia": {
-   "le": "2026-11-27T12:30:38+00:00",
+   "le": "2026-12-02T16:12:53+00:00",
    "sport": "Football",
    "competition": "Coppa Italia",
-   "matchs": 3
+   "matchs": 2
   },
   "rugbyunion_six_nations": {
    "le": "2026-11-30T11:42:04+00:00",
@@ -702,6 +702,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-02T16:12:53+00:00",
+   "competitions_ouvertes": 67,
+   "competitions_scannees": 14,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 14,
+   "credits_restants": 472,
+   "capital": 10011.4
+  },
   {
    "date": "2026-12-01T19:34:07+00:00",
    "competitions_ouvertes": 68,
@@ -4886,20 +4900,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 303,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-13T02:36:25+00:00",
-   "competitions_ouvertes": 69,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 304,
    "capital": 10000
   }
  ],
