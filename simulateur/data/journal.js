@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-05T01:51:19+00:00",
- "credits_odds_api": 433,
+ "maj": "2026-12-05T10:47:55+00:00",
+ "credits_odds_api": 427,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -130,10 +130,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_ncaaf": {
-   "le": "2026-12-01T19:34:07+00:00",
+   "le": "2026-12-05T10:47:55+00:00",
    "sport": "Football américain",
    "competition": "NCAAF",
-   "matchs": 11
+   "matchs": 7
   },
   "americanfootball_ncaaf_fcs": {
    "le": "2026-12-02T16:12:53+00:00",
@@ -142,10 +142,10 @@ window.JOURNAL = {
    "matchs": 9
   },
   "americanfootball_nfl": {
-   "le": "2026-12-01T19:34:07+00:00",
+   "le": "2026-12-05T10:47:55+00:00",
    "sport": "Football américain",
    "competition": "NFL",
-   "matchs": 14
+   "matchs": 27
   },
   "aussierules_aflw": {
    "le": "2026-11-26T09:35:09+00:00",
@@ -172,10 +172,10 @@ window.JOURNAL = {
    "matchs": 10
   },
   "basketball_nba": {
-   "le": "2026-12-01T19:34:07+00:00",
+   "le": "2026-12-05T10:47:55+00:00",
    "sport": "Basket",
    "competition": "NBA",
-   "matchs": 12
+   "matchs": 9
   },
   "basketball_nba_preseason": {
    "le": "2026-10-16T14:49:38+00:00",
@@ -196,10 +196,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "boxing_boxing": {
-   "le": "2026-12-01T19:34:07+00:00",
+   "le": "2026-12-05T10:47:55+00:00",
    "sport": "Boxe",
    "competition": "Boxing",
-   "matchs": 38
+   "matchs": 60
   },
   "cricket_international_t20": {
    "le": "2026-12-01T19:34:07+00:00",
@@ -478,10 +478,10 @@ window.JOURNAL = {
    "matchs": 10
   },
   "soccer_spain_segunda_division": {
-   "le": "2026-12-01T02:16:50+00:00",
+   "le": "2026-12-05T10:47:55+00:00",
    "sport": "Football",
    "competition": "La Liga 2 - Spain",
-   "matchs": 11
+   "matchs": 12
   },
   "soccer_spl": {
    "le": "2026-12-01T19:34:07+00:00",
@@ -698,10 +698,30 @@ window.JOURNAL = {
    "sport": "Rugby à XV",
    "competition": "Six Nations",
    "matchs": 3
+  },
+  "icehockey_pwhl": {
+   "le": "2026-12-05T10:47:55+00:00",
+   "sport": "Hockey sur glace",
+   "competition": "PWHL",
+   "matchs": 6
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-05T10:47:55+00:00",
+   "competitions_ouvertes": 63,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 6,
+   "credits_restants": 427,
+   "capital": 10011.4
+  },
   {
    "date": "2026-12-05T01:51:19+00:00",
    "competitions_ouvertes": 63,
@@ -4886,20 +4906,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 298,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-13T09:37:16+00:00",
-   "competitions_ouvertes": 69,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 299,
    "capital": 10000
   }
  ],
