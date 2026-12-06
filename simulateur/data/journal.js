@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-06T01:44:02+00:00",
- "credits_odds_api": 417,
+ "maj": "2026-12-06T10:27:44+00:00",
+ "credits_odds_api": 411,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -214,10 +214,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_test_match": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-06T10:27:44+00:00",
    "sport": "Cricket",
    "competition": "Test Matches",
-   "matchs": 1
+   "matchs": 2
   },
   "handball_germany_bundesliga": {
    "le": "2026-12-03T18:15:10+00:00",
@@ -226,10 +226,10 @@ window.JOURNAL = {
    "matchs": 8
   },
   "icehockey_liiga": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-06T10:27:44+00:00",
    "sport": "Hockey sur glace",
    "competition": "Liiga",
-   "matchs": 7
+   "matchs": 4
   },
   "icehockey_mestis": {
    "le": "2026-12-02T16:12:53+00:00",
@@ -238,16 +238,16 @@ window.JOURNAL = {
    "matchs": 4
   },
   "icehockey_nhl": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-06T10:27:44+00:00",
    "sport": "Hockey sur glace",
    "competition": "NHL",
-   "matchs": 3
+   "matchs": 6
   },
   "icehockey_sweden_allsvenskan": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-06T10:27:44+00:00",
    "sport": "Hockey sur glace",
    "competition": "HockeyAllsvenskan",
-   "matchs": 6
+   "matchs": 5
   },
   "icehockey_sweden_hockey_league": {
    "le": "2026-12-03T18:15:10+00:00",
@@ -256,10 +256,10 @@ window.JOURNAL = {
    "matchs": 7
   },
   "mma_mixed_martial_arts": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-06T10:27:44+00:00",
    "sport": "MMA",
    "competition": "MMA",
-   "matchs": 57
+   "matchs": 40
   },
   "soccer_argentina_primera_division": {
    "le": "2026-12-03T18:15:10+00:00",
@@ -568,10 +568,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "icehockey_ahl": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-06T10:27:44+00:00",
    "sport": "Hockey sur glace",
    "competition": "AHL",
-   "matchs": 12
+   "matchs": 9
   },
   "tennis_wta_wuhan_open": {
    "le": "2026-10-18T06:54:44+00:00",
@@ -708,6 +708,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-06T10:27:44+00:00",
+   "competitions_ouvertes": 60,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 6,
+   "credits_restants": 411,
+   "capital": 10011.4
+  },
   {
    "date": "2026-12-06T01:44:02+00:00",
    "competitions_ouvertes": 64,
@@ -4892,20 +4906,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 295,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-13T13:42:42+00:00",
-   "competitions_ouvertes": 71,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 296,
    "capital": 10000
   }
  ],
