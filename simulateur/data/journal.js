@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-08T02:07:26+00:00",
- "credits_odds_api": 385,
+ "maj": "2026-12-08T13:18:47+00:00",
+ "credits_odds_api": 377,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -202,7 +202,7 @@ window.JOURNAL = {
    "matchs": 60
   },
   "cricket_international_t20": {
-   "le": "2026-12-01T19:34:07+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Cricket",
    "competition": "International Twenty20",
    "matchs": 1
@@ -400,19 +400,19 @@ window.JOURNAL = {
    "matchs": 20
   },
   "soccer_greece_super_league": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "Super League - Greece",
    "matchs": 7
   },
   "soccer_italy_serie_a": {
-   "le": "2026-12-04T19:09:40+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "Serie A - Italy",
    "matchs": 20
   },
   "soccer_italy_serie_b": {
-   "le": "2026-12-04T19:09:40+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "Serie B - Italy",
    "matchs": 20
@@ -424,10 +424,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_korea_kleague1": {
-   "le": "2026-12-03T18:15:10+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "K League 1",
-   "matchs": 6
+   "matchs": 1
   },
   "soccer_league_of_ireland": {
    "le": "2026-11-03T21:03:53+00:00",
@@ -436,7 +436,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_mexico_ligamx": {
-   "le": "2026-12-04T19:09:40+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "Liga MX",
    "matchs": 2
@@ -472,10 +472,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_saudi_arabia_pro_league": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "Saudi Pro League",
-   "matchs": 10
+   "matchs": 9
   },
   "soccer_spain_segunda_division": {
    "le": "2026-12-05T10:47:55+00:00",
@@ -538,7 +538,7 @@ window.JOURNAL = {
    "matchs": 19
   },
   "soccer_uefa_nations_league": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T13:18:47+00:00",
    "sport": "Football",
    "competition": "UEFA Nations League",
    "matchs": 8
@@ -708,6 +708,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-08T13:18:47+00:00",
+   "competitions_ouvertes": 59,
+   "competitions_scannees": 8,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 8,
+   "credits_restants": 377,
+   "capital": 10011.4
+  },
   {
    "date": "2026-12-08T02:07:26+00:00",
    "competitions_ouvertes": 58,
@@ -4892,20 +4906,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 290,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-13T21:45:09+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 291,
    "capital": 10000
   }
  ],
