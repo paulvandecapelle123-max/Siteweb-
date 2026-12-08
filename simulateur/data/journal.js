@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-07T11:38:55+00:00",
- "credits_odds_api": 395,
+ "maj": "2026-12-08T02:07:26+00:00",
+ "credits_odds_api": 385,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -220,7 +220,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "handball_germany_bundesliga": {
-   "le": "2026-12-03T18:15:10+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Handball",
    "competition": "Handball-Bundesliga",
    "matchs": 8
@@ -232,10 +232,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "icehockey_mestis": {
-   "le": "2026-12-02T16:12:53+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Hockey sur glace",
    "competition": "Mestis",
-   "matchs": 4
+   "matchs": 1
   },
   "icehockey_nhl": {
    "le": "2026-12-06T10:27:44+00:00",
@@ -328,7 +328,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_efl_champ": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "Championship",
    "matchs": 24
@@ -346,13 +346,13 @@ window.JOURNAL = {
    "matchs": 12
   },
   "soccer_england_league2": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 10
+   "matchs": 12
   },
   "soccer_epl": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "EPL",
    "matchs": 20
@@ -364,10 +364,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
-   "matchs": 18
+   "matchs": 9
   },
   "soccer_france_ligue_two": {
    "le": "2026-12-06T19:18:55+00:00",
@@ -376,13 +376,13 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_germany_bundesliga": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "Bundesliga - Germany",
    "matchs": 18
   },
   "soccer_germany_bundesliga2": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "Bundesliga 2 - Germany",
    "matchs": 9
@@ -394,7 +394,7 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_germany_liga3": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Football",
    "competition": "3. Liga - Germany",
    "matchs": 20
@@ -598,10 +598,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "basketball_ncaab": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-08T02:07:26+00:00",
    "sport": "Basket",
    "competition": "NCAAB",
-   "matchs": 23
+   "matchs": 54
   },
   "soccer_uefa_champs_league_women": {
    "le": "2026-11-16T11:29:30+00:00",
@@ -708,6 +708,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-08T02:07:26+00:00",
+   "competitions_ouvertes": 58,
+   "competitions_scannees": 10,
+   "nouveaux_surveilles": 5,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 10,
+   "credits_restants": 385,
+   "capital": 10011.4
+  },
   {
    "date": "2026-12-07T11:38:55+00:00",
    "competitions_ouvertes": 57,
@@ -4893,23 +4907,105 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 291,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-13T19:47:32+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 292,
-   "capital": 10000
   }
  ],
- "surveillance": [],
+ "surveillance": [
+  {
+   "favori": "Providence Friars",
+   "adversaire": "Fairfield Stags",
+   "proba_marche": 0.9823,
+   "cote": 1.013,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "GTbets",
+   "nb_bookmakers": 3,
+   "id": "994a3e7cf4c791cfa319005e511c0b37",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-09T00:00:00Z",
+   "domicile": "Providence Friars",
+   "exterieur": "Fairfield Stags",
+   "repere_le": "2026-12-08T02:07:26+00:00",
+   "cotes_le": "2026-12-08T02:07:26+00:00"
+  },
+  {
+   "favori": "SMU Mustangs",
+   "adversaire": "UTSA Roadrunners",
+   "proba_marche": 0.9721,
+   "cote": 1.021,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.03,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 8,
+   "id": "7fcd8aff11e3000fb28c948e020126a6",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-09T01:00:00Z",
+   "domicile": "SMU Mustangs",
+   "exterieur": "UTSA Roadrunners",
+   "repere_le": "2026-12-08T02:07:26+00:00",
+   "cotes_le": "2026-12-08T02:07:26+00:00"
+  },
+  {
+   "favori": "Arkansas Razorbacks",
+   "adversaire": "Oakland Golden Grizzlies",
+   "proba_marche": 0.9852,
+   "cote": 1.01,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.01,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 3,
+   "id": "eea7f175ff19b619f1268c1882632783",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-09T02:00:00Z",
+   "domicile": "Arkansas Razorbacks",
+   "exterieur": "Oakland Golden Grizzlies",
+   "repere_le": "2026-12-08T02:07:26+00:00",
+   "cotes_le": "2026-12-08T02:07:26+00:00"
+  },
+  {
+   "favori": "Arizona St Sun Devils",
+   "adversaire": "Mercer Bears",
+   "proba_marche": 0.9784,
+   "cote": 1.016,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 5,
+   "id": "13306752cf3e8ac8b496a5f3618e9989",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-09T03:00:00Z",
+   "domicile": "Arizona St Sun Devils",
+   "exterieur": "Mercer Bears",
+   "repere_le": "2026-12-08T02:07:26+00:00",
+   "cotes_le": "2026-12-08T02:07:26+00:00"
+  },
+  {
+   "favori": "Washington Huskies",
+   "adversaire": "Southern Utah Thunderbirds",
+   "proba_marche": 0.9784,
+   "cote": 1.016,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 5,
+   "id": "4b9f5b7cc82fd684388cb33862e4d86d",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-09T03:00:00Z",
+   "domicile": "Washington Huskies",
+   "exterieur": "Southern Utah Thunderbirds",
+   "repere_le": "2026-12-08T02:07:26+00:00",
+   "cotes_le": "2026-12-08T02:07:26+00:00"
+  }
+ ],
  "scores_le": {
   "basketball_ncaab": "2026-11-30T01:56:46+00:00"
  },
