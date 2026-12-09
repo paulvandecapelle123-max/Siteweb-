@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-09T00:46:16+00:00",
- "credits_odds_api": 370,
+ "maj": "2026-12-09T12:50:51+00:00",
+ "credits_odds_api": 361,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -142,10 +142,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-12-09T00:46:16+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "103-46",
    "mise": 200.23,
-   "gain": null
+   "gain": 4.2,
+   "regle_par": "scores",
+   "regle_le": "2026-12-09T12:50:51+00:00"
   },
   {
    "favori": "Arkansas Razorbacks",
@@ -169,10 +171,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-12-09T00:46:16+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "91-64",
    "mise": 200.23,
-   "gain": null
+   "gain": 2.0,
+   "regle_par": "scores",
+   "regle_le": "2026-12-09T12:50:51+00:00"
   }
  ],
  "refus": [],
@@ -184,10 +188,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_ncaaf": {
-   "le": "2026-12-05T10:47:55+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Football américain",
    "competition": "NCAAF",
-   "matchs": 7
+   "matchs": 49
   },
   "americanfootball_ncaaf_fcs": {
    "le": "2026-12-06T01:44:02+00:00",
@@ -196,10 +200,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_nfl": {
-   "le": "2026-12-05T10:47:55+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Football américain",
    "competition": "NFL",
-   "matchs": 27
+   "matchs": 31
   },
   "aussierules_aflw": {
    "le": "2026-11-26T09:35:09+00:00",
@@ -226,10 +230,10 @@ window.JOURNAL = {
    "matchs": 10
   },
   "basketball_nba": {
-   "le": "2026-12-05T10:47:55+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Basket",
    "competition": "NBA",
-   "matchs": 9
+   "matchs": 6
   },
   "basketball_nba_preseason": {
    "le": "2026-10-16T14:49:38+00:00",
@@ -250,10 +254,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "boxing_boxing": {
-   "le": "2026-12-05T10:47:55+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Boxe",
    "competition": "Boxing",
-   "matchs": 60
+   "matchs": 47
   },
   "cricket_international_t20": {
    "le": "2026-12-08T13:18:47+00:00",
@@ -514,7 +518,7 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_portugal_primeira_liga": {
-   "le": "2026-12-05T01:51:19+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Football",
    "competition": "Primeira Liga - Portugal",
    "matchs": 9
@@ -586,10 +590,10 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_spain_la_liga": {
-   "le": "2026-12-05T01:51:19+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Football",
    "competition": "La Liga - Spain",
-   "matchs": 19
+   "matchs": 20
   },
   "soccer_uefa_nations_league": {
    "le": "2026-12-08T13:18:47+00:00",
@@ -724,10 +728,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_france_coupe_de_france": {
-   "le": "2026-12-05T01:51:19+00:00",
+   "le": "2026-12-09T12:50:51+00:00",
    "sport": "Football",
    "competition": "Coupe de France",
-   "matchs": 3
+   "matchs": 22
   },
   "tennis_atp_finals": {
    "le": "2026-11-20T21:10:06+00:00",
@@ -762,6 +766,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-09T12:50:51+00:00",
+   "competitions_ouvertes": 61,
+   "competitions_scannees": 7,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 2,
+   "paris_regles": 2,
+   "ecartes_verifies": 0,
+   "credits_utilises": 9,
+   "credits_restants": 361,
+   "capital": 10017.6
+  },
   {
    "date": "2026-12-09T00:46:16+00:00",
    "competitions_ouvertes": 62,
@@ -4947,64 +4965,11 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 288,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-14T00:59:06+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 289,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "Arizona St Sun Devils",
-   "adversaire": "Mercer Bears",
-   "proba_marche": 0.9784,
-   "cote": 1.016,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 5,
-   "id": "13306752cf3e8ac8b496a5f3618e9989",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-09T03:00:00Z",
-   "domicile": "Arizona St Sun Devils",
-   "exterieur": "Mercer Bears",
-   "repere_le": "2026-12-08T02:07:26+00:00",
-   "cotes_le": "2026-12-08T02:07:26+00:00"
-  },
-  {
-   "favori": "Washington Huskies",
-   "adversaire": "Southern Utah Thunderbirds",
-   "proba_marche": 0.9784,
-   "cote": 1.016,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 5,
-   "id": "4b9f5b7cc82fd684388cb33862e4d86d",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-09T03:00:00Z",
-   "domicile": "Washington Huskies",
-   "exterieur": "Southern Utah Thunderbirds",
-   "repere_le": "2026-12-08T02:07:26+00:00",
-   "cotes_le": "2026-12-08T02:07:26+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
-  "basketball_ncaab": "2026-11-30T01:56:46+00:00"
+  "basketball_ncaab": "2026-12-09T12:50:51+00:00"
  },
  "ia_active": false,
  "resultats_par_discipline": {
