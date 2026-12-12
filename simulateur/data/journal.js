@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-11T10:18:34+00:00",
- "credits_odds_api": 331,
+ "maj": "2026-12-12T04:15:15+00:00",
+ "credits_odds_api": 319,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -278,10 +278,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "handball_germany_bundesliga": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Handball",
    "competition": "Handball-Bundesliga",
-   "matchs": 8
+   "matchs": 6
   },
   "icehockey_liiga": {
    "le": "2026-12-10T19:46:04+00:00",
@@ -290,10 +290,10 @@ window.JOURNAL = {
    "matchs": 8
   },
   "icehockey_mestis": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Hockey sur glace",
    "competition": "Mestis",
-   "matchs": 1
+   "matchs": 4
   },
   "icehockey_nhl": {
    "le": "2026-12-10T19:46:04+00:00",
@@ -356,10 +356,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_chile_campeonato": {
-   "le": "2026-12-03T18:15:10+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "Primera División - Chile",
-   "matchs": 8
+   "matchs": 1
   },
   "soccer_china_superleague": {
    "le": "2026-11-06T23:12:41+00:00",
@@ -386,10 +386,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_efl_champ": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "Championship",
-   "matchs": 24
+   "matchs": 12
   },
   "soccer_england_efl_cup": {
    "le": "2026-12-11T10:18:34+00:00",
@@ -404,13 +404,13 @@ window.JOURNAL = {
    "matchs": 14
   },
   "soccer_england_league2": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 12
+   "matchs": 13
   },
   "soccer_epl": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "EPL",
    "matchs": 20
@@ -422,10 +422,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
-   "matchs": 9
+   "matchs": 17
   },
   "soccer_france_ligue_two": {
    "le": "2026-12-10T19:46:04+00:00",
@@ -434,13 +434,13 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_germany_bundesliga": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "Bundesliga - Germany",
-   "matchs": 18
+   "matchs": 17
   },
   "soccer_germany_bundesliga2": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "Bundesliga 2 - Germany",
    "matchs": 9
@@ -578,7 +578,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_conference_league": {
-   "le": "2026-12-07T11:38:55+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "UEFA Europa Conference League",
    "matchs": 18
@@ -656,10 +656,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "basketball_ncaab": {
-   "le": "2026-12-08T02:07:26+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Basket",
    "competition": "NCAAB",
-   "matchs": 54
+   "matchs": 95
   },
   "soccer_uefa_champs_league_women": {
    "le": "2026-11-16T11:29:30+00:00",
@@ -686,10 +686,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_spain_copa_del_rey": {
-   "le": "2026-11-29T19:18:58+00:00",
+   "le": "2026-12-12T04:15:15+00:00",
    "sport": "Football",
    "competition": "Copa del Rey",
-   "matchs": 20
+   "matchs": 1
   },
   "aussierules_afl": {
    "le": "2026-12-10T04:12:35+00:00",
@@ -766,6 +766,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-12T04:15:15+00:00",
+   "competitions_ouvertes": 65,
+   "competitions_scannees": 12,
+   "nouveaux_surveilles": 4,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 12,
+   "credits_restants": 319,
+   "capital": 10017.6
+  },
   {
    "date": "2026-12-11T10:18:34+00:00",
    "competitions_ouvertes": 62,
@@ -4951,23 +4965,86 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 284,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-14T07:00:22+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 285,
-   "capital": 10000
   }
  ],
- "surveillance": [],
+ "surveillance": [
+  {
+   "favori": "Arizona Wildcats",
+   "adversaire": "Tennessee Tech Golden Eagles",
+   "proba_marche": 0.9831,
+   "cote": 1.013,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "Betfair",
+   "nb_bookmakers": 3,
+   "id": "56659e0113e2dd0deee33de081d41d47",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-12T19:30:00Z",
+   "domicile": "Arizona Wildcats",
+   "exterieur": "Tennessee Tech Golden Eagles",
+   "repere_le": "2026-12-12T04:15:15+00:00",
+   "cotes_le": "2026-12-12T04:15:15+00:00"
+  },
+  {
+   "favori": "Oregon Ducks",
+   "adversaire": "Indiana St Sycamores",
+   "proba_marche": 0.9794,
+   "cote": 1.015,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 4,
+   "id": "dcd136f39d976edf372e20694af3416a",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-12T21:00:00Z",
+   "domicile": "Oregon Ducks",
+   "exterieur": "Indiana St Sycamores",
+   "repere_le": "2026-12-12T04:15:15+00:00",
+   "cotes_le": "2026-12-12T04:15:15+00:00"
+  },
+  {
+   "favori": "South Carolina Gamecocks",
+   "adversaire": "Youngstown St Penguins",
+   "proba_marche": 0.9713,
+   "cote": 1.022,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.04,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 5,
+   "id": "21c2ff85ac217590e98720f2296a76f9",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-12T21:00:00Z",
+   "domicile": "South Carolina Gamecocks",
+   "exterieur": "Youngstown St Penguins",
+   "repere_le": "2026-12-12T04:15:15+00:00",
+   "cotes_le": "2026-12-12T04:15:15+00:00"
+  },
+  {
+   "favori": "BYU Cougars",
+   "adversaire": "CSU Fullerton Titans",
+   "proba_marche": 0.9823,
+   "cote": 1.013,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "Betfair",
+   "nb_bookmakers": 3,
+   "id": "3580b7506739f358a1b0220d5882f15e",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-12T21:30:00Z",
+   "domicile": "BYU Cougars",
+   "exterieur": "CSU Fullerton Titans",
+   "repere_le": "2026-12-12T04:15:15+00:00",
+   "cotes_le": "2026-12-12T04:15:15+00:00"
+  }
+ ],
  "scores_le": {
   "basketball_ncaab": "2026-12-09T12:50:51+00:00"
  },
