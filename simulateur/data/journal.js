@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-12T19:48:20+00:00",
- "credits_odds_api": 308,
+ "maj": "2026-12-13T08:38:43+00:00",
+ "credits_odds_api": 300,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -200,10 +200,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-12-12T19:48:20+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "79-65",
    "mise": 200.35,
-   "gain": null
+   "gain": 3.01,
+   "regle_par": "scores",
+   "regle_le": "2026-12-13T08:38:43+00:00"
   },
   {
    "favori": "South Carolina Gamecocks",
@@ -227,10 +229,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-12-12T19:48:20+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "76-67",
    "mise": 200.35,
-   "gain": null
+   "gain": 4.41,
+   "regle_par": "scores",
+   "regle_le": "2026-12-13T08:38:43+00:00"
   }
  ],
  "refus": [],
@@ -242,10 +246,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_ncaaf": {
-   "le": "2026-12-09T12:50:51+00:00",
+   "le": "2026-12-13T08:38:43+00:00",
    "sport": "Football américain",
    "competition": "NCAAF",
-   "matchs": 49
+   "matchs": 48
   },
   "americanfootball_ncaaf_fcs": {
    "le": "2026-12-10T04:12:35+00:00",
@@ -254,10 +258,10 @@ window.JOURNAL = {
    "matchs": 5
   },
   "americanfootball_nfl": {
-   "le": "2026-12-09T12:50:51+00:00",
+   "le": "2026-12-13T08:38:43+00:00",
    "sport": "Football américain",
    "competition": "NFL",
-   "matchs": 31
+   "matchs": 30
   },
   "aussierules_aflw": {
    "le": "2026-11-26T09:35:09+00:00",
@@ -554,22 +558,22 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_netherlands_eredivisie": {
-   "le": "2026-12-09T00:46:16+00:00",
+   "le": "2026-12-13T08:38:43+00:00",
    "sport": "Football",
    "competition": "Dutch Eredivisie",
-   "matchs": 9
+   "matchs": 14
   },
   "soccer_norway_eliteserien": {
-   "le": "2026-12-09T00:46:16+00:00",
+   "le": "2026-12-13T08:38:43+00:00",
    "sport": "Football",
    "competition": "Eliteserien - Norway",
    "matchs": 8
   },
   "soccer_poland_ekstraklasa": {
-   "le": "2026-12-09T00:46:16+00:00",
+   "le": "2026-12-13T08:38:43+00:00",
    "sport": "Football",
    "competition": "Ekstraklasa - Poland",
-   "matchs": 9
+   "matchs": 6
   },
   "soccer_portugal_primeira_liga": {
    "le": "2026-12-09T12:50:51+00:00",
@@ -800,7 +804,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_italy_coppa_italia": {
-   "le": "2026-12-09T00:46:16+00:00",
+   "le": "2026-12-13T08:38:43+00:00",
    "sport": "Football",
    "competition": "Coppa Italia",
    "matchs": 2
@@ -820,6 +824,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-13T08:38:43+00:00",
+   "competitions_ouvertes": 58,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 1,
+   "paris_regles": 2,
+   "ecartes_verifies": 0,
+   "credits_utilises": 8,
+   "credits_restants": 300,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-12T19:48:20+00:00",
    "competitions_ouvertes": 62,
@@ -5005,45 +5023,11 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 282,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-14T09:48:08+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 283,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "BYU Cougars",
-   "adversaire": "CSU Fullerton Titans",
-   "proba_marche": 0.9823,
-   "cote": 1.013,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "Betfair",
-   "nb_bookmakers": 3,
-   "id": "3580b7506739f358a1b0220d5882f15e",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-12T21:30:00Z",
-   "domicile": "BYU Cougars",
-   "exterieur": "CSU Fullerton Titans",
-   "repere_le": "2026-12-12T04:15:15+00:00",
-   "cotes_le": "2026-12-12T04:15:15+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
-  "basketball_ncaab": "2026-12-09T12:50:51+00:00"
+  "basketball_ncaab": "2026-12-13T08:38:43+00:00"
  },
  "ia_active": false,
  "resultats_par_discipline": {
