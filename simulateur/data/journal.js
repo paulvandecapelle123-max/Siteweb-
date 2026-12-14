@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-14T00:59:55+00:00",
- "credits_odds_api": 289,
+ "maj": "2026-12-14T15:43:11+00:00",
+ "credits_odds_api": 279,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -282,10 +282,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "basketball_euroleague": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Basket",
    "competition": "Basketball Euroleague",
-   "matchs": 12
+   "matchs": 17
   },
   "basketball_nba": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -330,7 +330,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_test_match": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Cricket",
    "competition": "Test Matches",
    "matchs": 2
@@ -342,10 +342,10 @@ window.JOURNAL = {
    "matchs": 6
   },
   "icehockey_liiga": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Hockey sur glace",
    "competition": "Liiga",
-   "matchs": 8
+   "matchs": 6
   },
   "icehockey_mestis": {
    "le": "2026-12-12T04:15:15+00:00",
@@ -354,10 +354,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "icehockey_nhl": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Hockey sur glace",
    "competition": "NHL",
-   "matchs": 15
+   "matchs": 5
   },
   "icehockey_sweden_allsvenskan": {
    "le": "2026-12-10T19:46:04+00:00",
@@ -594,16 +594,16 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_spain_segunda_division": {
-   "le": "2026-12-10T04:12:35+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Football",
    "competition": "La Liga 2 - Spain",
-   "matchs": 11
+   "matchs": 12
   },
   "soccer_spl": {
-   "le": "2026-12-10T04:12:35+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Football",
    "competition": "Premiership - Scotland",
-   "matchs": 4
+   "matchs": 6
   },
   "soccer_sweden_allsvenskan": {
    "le": "2026-12-06T01:44:02+00:00",
@@ -618,7 +618,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_switzerland_superleague": {
-   "le": "2026-12-10T04:12:35+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Football",
    "competition": "Swiss Superleague",
    "matchs": 6
@@ -642,7 +642,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_league": {
-   "le": "2026-12-10T04:12:35+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Football",
    "competition": "UEFA Europa League",
    "matchs": 18
@@ -684,10 +684,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "icehockey_ahl": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Hockey sur glace",
    "competition": "AHL",
-   "matchs": 14
+   "matchs": 5
   },
   "tennis_wta_wuhan_open": {
    "le": "2026-10-18T06:54:44+00:00",
@@ -756,10 +756,10 @@ window.JOURNAL = {
    "matchs": 18
   },
   "basketball_wncaab": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-14T15:43:11+00:00",
    "sport": "Basket",
    "competition": "WNCAAB",
-   "matchs": 8
+   "matchs": 3
   },
   "tennis_atp_paris_masters": {
    "le": "2026-11-08T07:25:52+00:00",
@@ -824,6 +824,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-14T15:43:11+00:00",
+   "competitions_ouvertes": 57,
+   "competitions_scannees": 10,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 10,
+   "credits_restants": 279,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-14T00:59:55+00:00",
    "competitions_ouvertes": 58,
@@ -5008,20 +5022,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 280,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-14T12:58:07+00:00",
-   "competitions_ouvertes": 71,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 281,
    "capital": 10000
   }
  ],
