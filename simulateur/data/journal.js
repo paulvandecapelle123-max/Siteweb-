@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-14T15:43:11+00:00",
- "credits_odds_api": 279,
+ "maj": "2026-12-15T12:43:10+00:00",
+ "credits_odds_api": 265,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -324,7 +324,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_odi": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Cricket",
    "competition": "One Day Internationals",
    "matchs": 1
@@ -336,10 +336,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "handball_germany_bundesliga": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Handball",
    "competition": "Handball-Bundesliga",
-   "matchs": 6
+   "matchs": 9
   },
   "icehockey_liiga": {
    "le": "2026-12-14T15:43:11+00:00",
@@ -360,7 +360,7 @@ window.JOURNAL = {
    "matchs": 5
   },
   "icehockey_sweden_allsvenskan": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Hockey sur glace",
    "competition": "HockeyAllsvenskan",
    "matchs": 7
@@ -372,10 +372,10 @@ window.JOURNAL = {
    "matchs": 7
   },
   "mma_mixed_martial_arts": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "MMA",
    "competition": "MMA",
-   "matchs": 48
+   "matchs": 57
   },
   "soccer_argentina_primera_division": {
    "le": "2026-12-11T10:18:34+00:00",
@@ -384,10 +384,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_australia_aleague": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "A-League",
-   "matchs": 8
+   "matchs": 6
   },
   "soccer_austria_bundesliga": {
    "le": "2026-12-11T10:18:34+00:00",
@@ -396,7 +396,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_belgium_first_div": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "Belgium First Div",
    "matchs": 9
@@ -450,16 +450,16 @@ window.JOURNAL = {
    "matchs": 12
   },
   "soccer_england_efl_cup": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "EFL Cup",
    "matchs": 4
   },
   "soccer_england_league1": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "League 1",
-   "matchs": 14
+   "matchs": 15
   },
   "soccer_england_league2": {
    "le": "2026-12-12T04:15:15+00:00",
@@ -624,13 +624,13 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_turkey_super_league": {
-   "le": "2026-12-10T19:46:04+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "Turkey Super League",
    "matchs": 9
   },
   "soccer_uefa_champs_league": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "UEFA Champions League",
    "matchs": 18
@@ -660,10 +660,10 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_usa_mls": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Football",
    "competition": "MLS",
-   "matchs": 2
+   "matchs": 1
   },
   "tennis_atp_shanghai_masters": {
    "le": "2026-10-16T08:50:31+00:00",
@@ -714,10 +714,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "basketball_ncaab": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Basket",
    "competition": "NCAAB",
-   "matchs": 95
+   "matchs": 35
   },
   "soccer_uefa_champs_league_women": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -798,7 +798,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "rugbyleague_nrl": {
-   "le": "2026-12-11T10:18:34+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Rugby à XIII",
    "competition": "NRL",
    "matchs": 18
@@ -816,14 +816,28 @@ window.JOURNAL = {
    "matchs": 3
   },
   "icehockey_pwhl": {
-   "le": "2026-12-10T04:12:35+00:00",
+   "le": "2026-12-15T12:43:10+00:00",
    "sport": "Hockey sur glace",
    "competition": "PWHL",
-   "matchs": 4
+   "matchs": 1
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-15T12:43:10+00:00",
+   "competitions_ouvertes": 57,
+   "competitions_scannees": 14,
+   "nouveaux_surveilles": 5,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 14,
+   "credits_restants": 265,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-14T15:43:11+00:00",
    "competitions_ouvertes": 57,
@@ -5009,23 +5023,105 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 279,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-14T13:50:35+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 280,
-   "capital": 10000
   }
  ],
- "surveillance": [],
+ "surveillance": [
+  {
+   "favori": "Ohio State Buckeyes",
+   "adversaire": "Stony Brook Seawolves",
+   "proba_marche": 0.979,
+   "cote": 1.015,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 8,
+   "id": "8a40d0329e1294fd429bb8fb430c9979",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-15T23:00:00Z",
+   "domicile": "Ohio State Buckeyes",
+   "exterieur": "Stony Brook Seawolves",
+   "repere_le": "2026-12-15T12:43:10+00:00",
+   "cotes_le": "2026-12-15T12:43:10+00:00"
+  },
+  {
+   "favori": "Pittsburgh Panthers",
+   "adversaire": "Drexel Dragons",
+   "proba_marche": 0.9783,
+   "cote": 1.016,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 8,
+   "id": "21eb32d28c8d9e6bbad3e98111e823dc",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-16T00:00:00Z",
+   "domicile": "Pittsburgh Panthers",
+   "exterieur": "Drexel Dragons",
+   "repere_le": "2026-12-15T12:43:10+00:00",
+   "cotes_le": "2026-12-15T12:43:10+00:00"
+  },
+  {
+   "favori": "Seton Hall Pirates",
+   "adversaire": "UNC Greensboro Spartans",
+   "proba_marche": 0.9814,
+   "cote": 1.013,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 6,
+   "id": "9cf58a40e1dd3e408d93d17139bf7388",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-16T00:00:00Z",
+   "domicile": "Seton Hall Pirates",
+   "exterieur": "UNC Greensboro Spartans",
+   "repere_le": "2026-12-15T12:43:10+00:00",
+   "cotes_le": "2026-12-15T12:43:10+00:00"
+  },
+  {
+   "favori": "Auburn Tigers",
+   "adversaire": "Middle Tennessee Blue Raiders",
+   "proba_marche": 0.9823,
+   "cote": 1.013,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "GTbets",
+   "nb_bookmakers": 3,
+   "id": "5e1f69c5214d96dcf3082fb4cec7653b",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-16T01:00:00Z",
+   "domicile": "Auburn Tigers",
+   "exterieur": "Middle Tennessee Blue Raiders",
+   "repere_le": "2026-12-15T12:43:10+00:00",
+   "cotes_le": "2026-12-15T12:43:10+00:00"
+  },
+  {
+   "favori": "New Mexico Lobos",
+   "adversaire": "Mercer Bears",
+   "proba_marche": 0.9785,
+   "cote": 1.017,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 3,
+   "id": "9ef939efe3d8e3a1a3737a40f4c353de",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-16T02:00:00Z",
+   "domicile": "New Mexico Lobos",
+   "exterieur": "Mercer Bears",
+   "repere_le": "2026-12-15T12:43:10+00:00",
+   "cotes_le": "2026-12-15T12:43:10+00:00"
+  }
+ ],
  "scores_le": {
   "basketball_ncaab": "2026-12-13T08:38:43+00:00"
  },
