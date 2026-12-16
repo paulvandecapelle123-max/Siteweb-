@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-15T12:43:10+00:00",
- "credits_odds_api": 265,
+ "maj": "2026-12-16T06:36:05+00:00",
+ "credits_odds_api": 253,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -252,10 +252,10 @@ window.JOURNAL = {
    "matchs": 48
   },
   "americanfootball_ncaaf_fcs": {
-   "le": "2026-12-10T04:12:35+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football américain",
    "competition": "NCAAF FCS",
-   "matchs": 5
+   "matchs": 2
   },
   "americanfootball_nfl": {
    "le": "2026-12-13T08:38:43+00:00",
@@ -300,10 +300,10 @@ window.JOURNAL = {
    "matchs": 12
   },
   "basketball_nbl": {
-   "le": "2026-12-12T19:48:20+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Basket",
    "competition": "NBL",
-   "matchs": 2
+   "matchs": 4
   },
   "basketball_wnba": {
    "le": "2026-10-30T23:50:54+00:00",
@@ -348,7 +348,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "icehockey_mestis": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Hockey sur glace",
    "competition": "Mestis",
    "matchs": 4
@@ -444,7 +444,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_efl_champ": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "Championship",
    "matchs": 12
@@ -462,13 +462,13 @@ window.JOURNAL = {
    "matchs": 15
   },
   "soccer_england_league2": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 13
+   "matchs": 12
   },
   "soccer_epl": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "EPL",
    "matchs": 20
@@ -480,10 +480,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
-   "matchs": 17
+   "matchs": 9
   },
   "soccer_france_ligue_two": {
    "le": "2026-12-10T19:46:04+00:00",
@@ -492,13 +492,13 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_germany_bundesliga": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "Bundesliga - Germany",
-   "matchs": 17
+   "matchs": 18
   },
   "soccer_germany_bundesliga2": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "Bundesliga 2 - Germany",
    "matchs": 9
@@ -636,7 +636,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_conference_league": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "UEFA Europa Conference League",
    "matchs": 18
@@ -744,10 +744,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_spain_copa_del_rey": {
-   "le": "2026-12-12T04:15:15+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Football",
    "competition": "Copa del Rey",
-   "matchs": 1
+   "matchs": 7
   },
   "aussierules_afl": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -810,7 +810,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "rugbyunion_six_nations": {
-   "le": "2026-12-12T19:48:20+00:00",
+   "le": "2026-12-16T06:36:05+00:00",
    "sport": "Rugby à XV",
    "competition": "Six Nations",
    "matchs": 3
@@ -824,6 +824,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-16T06:36:05+00:00",
+   "competitions_ouvertes": 59,
+   "competitions_scannees": 12,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 5,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 12,
+   "credits_restants": 253,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-15T12:43:10+00:00",
    "competitions_ouvertes": 57,
@@ -5009,119 +5023,9 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 278,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-14T15:52:53+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 279,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "Ohio State Buckeyes",
-   "adversaire": "Stony Brook Seawolves",
-   "proba_marche": 0.979,
-   "cote": 1.015,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 8,
-   "id": "8a40d0329e1294fd429bb8fb430c9979",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-15T23:00:00Z",
-   "domicile": "Ohio State Buckeyes",
-   "exterieur": "Stony Brook Seawolves",
-   "repere_le": "2026-12-15T12:43:10+00:00",
-   "cotes_le": "2026-12-15T12:43:10+00:00"
-  },
-  {
-   "favori": "Pittsburgh Panthers",
-   "adversaire": "Drexel Dragons",
-   "proba_marche": 0.9783,
-   "cote": 1.016,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 8,
-   "id": "21eb32d28c8d9e6bbad3e98111e823dc",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-16T00:00:00Z",
-   "domicile": "Pittsburgh Panthers",
-   "exterieur": "Drexel Dragons",
-   "repere_le": "2026-12-15T12:43:10+00:00",
-   "cotes_le": "2026-12-15T12:43:10+00:00"
-  },
-  {
-   "favori": "Seton Hall Pirates",
-   "adversaire": "UNC Greensboro Spartans",
-   "proba_marche": 0.9814,
-   "cote": 1.013,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 6,
-   "id": "9cf58a40e1dd3e408d93d17139bf7388",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-16T00:00:00Z",
-   "domicile": "Seton Hall Pirates",
-   "exterieur": "UNC Greensboro Spartans",
-   "repere_le": "2026-12-15T12:43:10+00:00",
-   "cotes_le": "2026-12-15T12:43:10+00:00"
-  },
-  {
-   "favori": "Auburn Tigers",
-   "adversaire": "Middle Tennessee Blue Raiders",
-   "proba_marche": 0.9823,
-   "cote": 1.013,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "GTbets",
-   "nb_bookmakers": 3,
-   "id": "5e1f69c5214d96dcf3082fb4cec7653b",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-16T01:00:00Z",
-   "domicile": "Auburn Tigers",
-   "exterieur": "Middle Tennessee Blue Raiders",
-   "repere_le": "2026-12-15T12:43:10+00:00",
-   "cotes_le": "2026-12-15T12:43:10+00:00"
-  },
-  {
-   "favori": "New Mexico Lobos",
-   "adversaire": "Mercer Bears",
-   "proba_marche": 0.9785,
-   "cote": 1.017,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 3,
-   "id": "9ef939efe3d8e3a1a3737a40f4c353de",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-16T02:00:00Z",
-   "domicile": "New Mexico Lobos",
-   "exterieur": "Mercer Bears",
-   "repere_le": "2026-12-15T12:43:10+00:00",
-   "cotes_le": "2026-12-15T12:43:10+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
   "basketball_ncaab": "2026-12-13T08:38:43+00:00"
  },
