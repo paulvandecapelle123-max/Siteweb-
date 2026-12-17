@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-17T18:29:07+00:00",
- "credits_odds_api": 229,
+ "maj": "2026-12-17T22:50:11+00:00",
+ "credits_odds_api": 226,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -330,7 +330,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_test_match": {
-   "le": "2026-12-14T15:43:11+00:00",
+   "le": "2026-12-17T22:50:11+00:00",
    "sport": "Cricket",
    "competition": "Test Matches",
    "matchs": 2
@@ -342,10 +342,10 @@ window.JOURNAL = {
    "matchs": 9
   },
   "icehockey_liiga": {
-   "le": "2026-12-14T15:43:11+00:00",
+   "le": "2026-12-17T22:50:11+00:00",
    "sport": "Hockey sur glace",
    "competition": "Liiga",
-   "matchs": 6
+   "matchs": 7
   },
   "icehockey_mestis": {
    "le": "2026-12-16T06:36:05+00:00",
@@ -684,10 +684,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "icehockey_ahl": {
-   "le": "2026-12-14T15:43:11+00:00",
+   "le": "2026-12-17T22:50:11+00:00",
    "sport": "Hockey sur glace",
    "competition": "AHL",
-   "matchs": 5
+   "matchs": 15
   },
   "tennis_wta_wuhan_open": {
    "le": "2026-10-18T06:54:44+00:00",
@@ -824,6 +824,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-17T22:50:11+00:00",
+   "competitions_ouvertes": 53,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 226,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-17T18:29:07+00:00",
    "competitions_ouvertes": 58,
@@ -5008,20 +5022,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 272,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-15T00:56:42+00:00",
-   "competitions_ouvertes": 73,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 273,
    "capital": 10000
   }
  ],
