@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-16T17:59:25+00:00",
- "credits_odds_api": 245,
+ "maj": "2026-12-17T00:10:17+00:00",
+ "credits_odds_api": 241,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -258,10 +258,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "americanfootball_nfl": {
-   "le": "2026-12-13T08:38:43+00:00",
+   "le": "2026-12-17T00:10:17+00:00",
    "sport": "Football américain",
    "competition": "NFL",
-   "matchs": 30
+   "matchs": 32
   },
   "aussierules_aflw": {
    "le": "2026-11-26T09:35:09+00:00",
@@ -558,10 +558,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_netherlands_eredivisie": {
-   "le": "2026-12-13T08:38:43+00:00",
+   "le": "2026-12-17T00:10:17+00:00",
    "sport": "Football",
    "competition": "Dutch Eredivisie",
-   "matchs": 14
+   "matchs": 9
   },
   "soccer_norway_eliteserien": {
    "le": "2026-12-13T08:38:43+00:00",
@@ -570,10 +570,10 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_poland_ekstraklasa": {
-   "le": "2026-12-13T08:38:43+00:00",
+   "le": "2026-12-17T00:10:17+00:00",
    "sport": "Football",
    "competition": "Ekstraklasa - Poland",
-   "matchs": 6
+   "matchs": 1
   },
   "soccer_portugal_primeira_liga": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -750,7 +750,7 @@ window.JOURNAL = {
    "matchs": 7
   },
   "aussierules_afl": {
-   "le": "2026-12-14T00:59:55+00:00",
+   "le": "2026-12-17T00:10:17+00:00",
    "sport": "Football australien",
    "competition": "AFL",
    "matchs": 18
@@ -824,6 +824,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-17T00:10:17+00:00",
+   "competitions_ouvertes": 57,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 241,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-16T17:59:25+00:00",
    "competitions_ouvertes": 59,
@@ -5008,20 +5022,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 276,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-14T18:57:02+00:00",
-   "competitions_ouvertes": 73,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 277,
    "capital": 10000
   }
  ],
