@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-18T02:23:36+00:00",
- "credits_odds_api": 223,
+ "maj": "2026-12-18T09:42:15+00:00",
+ "credits_odds_api": 218,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -324,7 +324,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_odi": {
-   "le": "2026-12-15T12:43:10+00:00",
+   "le": "2026-12-18T09:42:15+00:00",
    "sport": "Cricket",
    "competition": "One Day Internationals",
    "matchs": 1
@@ -336,7 +336,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "handball_germany_bundesliga": {
-   "le": "2026-12-15T12:43:10+00:00",
+   "le": "2026-12-18T09:42:15+00:00",
    "sport": "Handball",
    "competition": "Handball-Bundesliga",
    "matchs": 9
@@ -618,7 +618,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_switzerland_superleague": {
-   "le": "2026-12-14T15:43:11+00:00",
+   "le": "2026-12-18T09:42:15+00:00",
    "sport": "Football",
    "competition": "Swiss Superleague",
    "matchs": 6
@@ -642,7 +642,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_league": {
-   "le": "2026-12-14T15:43:11+00:00",
+   "le": "2026-12-18T09:42:15+00:00",
    "sport": "Football",
    "competition": "UEFA Europa League",
    "matchs": 18
@@ -714,10 +714,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "basketball_ncaab": {
-   "le": "2026-12-15T12:43:10+00:00",
+   "le": "2026-12-18T09:42:15+00:00",
    "sport": "Basket",
    "competition": "NCAAB",
-   "matchs": 35
+   "matchs": 32
   },
   "soccer_uefa_champs_league_women": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -824,6 +824,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-18T09:42:15+00:00",
+   "competitions_ouvertes": 53,
+   "competitions_scannees": 5,
+   "nouveaux_surveilles": 2,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 5,
+   "credits_restants": 218,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-18T02:23:36+00:00",
    "competitions_ouvertes": 54,
@@ -5009,23 +5023,48 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 270,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-15T02:48:00+00:00",
-   "competitions_ouvertes": 73,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 271,
-   "capital": 10000
   }
  ],
- "surveillance": [],
+ "surveillance": [
+  {
+   "favori": "Pittsburgh Panthers",
+   "adversaire": "Georgia St Panthers",
+   "proba_marche": 0.9719,
+   "cote": 1.021,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.03,
+   "meilleur_bookmaker": "BetOnline.ag",
+   "nb_bookmakers": 9,
+   "id": "569694346a6a1329417d03c44b96b167",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-19T00:00:00Z",
+   "domicile": "Pittsburgh Panthers",
+   "exterieur": "Georgia St Panthers",
+   "repere_le": "2026-12-18T09:42:15+00:00",
+   "cotes_le": "2026-12-18T09:42:15+00:00"
+  },
+  {
+   "favori": "UC Santa Barbara Gauchos",
+   "adversaire": "Weber State Wildcats",
+   "proba_marche": 0.9718,
+   "cote": 1.022,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.03,
+   "meilleur_bookmaker": "GTbets",
+   "nb_bookmakers": 5,
+   "id": "238b57beee0bf01dbdb5f084320d68df",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-19T02:00:00Z",
+   "domicile": "UC Santa Barbara Gauchos",
+   "exterieur": "Weber State Wildcats",
+   "repere_le": "2026-12-18T09:42:15+00:00",
+   "cotes_le": "2026-12-18T09:42:15+00:00"
+  }
+ ],
  "scores_le": {
   "basketball_ncaab": "2026-12-13T08:38:43+00:00"
  },
