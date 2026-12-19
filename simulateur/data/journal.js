@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-18T20:38:06+00:00",
- "credits_odds_api": 211,
+ "maj": "2026-12-19T00:33:52+00:00",
+ "credits_odds_api": 208,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -235,6 +235,33 @@ window.JOURNAL = {
    "gain": 4.41,
    "regle_par": "scores",
    "regle_le": "2026-12-13T08:38:43+00:00"
+  },
+  {
+   "favori": "UC Santa Barbara Gauchos",
+   "adversaire": "Weber State Wildcats",
+   "proba_marche": 0.9718,
+   "cote": 1.022,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.03,
+   "meilleur_bookmaker": "GTbets",
+   "nb_bookmakers": 5,
+   "id": "238b57beee0bf01dbdb5f084320d68df",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-19T02:00:00Z",
+   "domicile": "UC Santa Barbara Gauchos",
+   "exterieur": "Weber State Wildcats",
+   "repere_le": "2026-12-18T09:42:15+00:00",
+   "cotes_le": "2026-12-18T09:42:15+00:00",
+   "proba_ia": null,
+   "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
+   "decide_par": "regle",
+   "date_decision": "2026-12-19T00:33:52+00:00",
+   "statut": "en_cours",
+   "score": null,
+   "mise": 200.5,
+   "gain": null
   }
  ],
  "refus": [],
@@ -456,10 +483,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_england_league1": {
-   "le": "2026-12-15T12:43:10+00:00",
+   "le": "2026-12-19T00:33:52+00:00",
    "sport": "Football",
    "competition": "League 1",
-   "matchs": 15
+   "matchs": 12
   },
   "soccer_england_league2": {
    "le": "2026-12-16T06:36:05+00:00",
@@ -624,13 +651,13 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_turkey_super_league": {
-   "le": "2026-12-15T12:43:10+00:00",
+   "le": "2026-12-19T00:33:52+00:00",
    "sport": "Football",
    "competition": "Turkey Super League",
-   "matchs": 9
+   "matchs": 7
   },
   "soccer_uefa_champs_league": {
-   "le": "2026-12-15T12:43:10+00:00",
+   "le": "2026-12-19T00:33:52+00:00",
    "sport": "Football",
    "competition": "UEFA Champions League",
    "matchs": 18
@@ -824,6 +851,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-19T00:33:52+00:00",
+   "competitions_ouvertes": 54,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 1,
+   "paris_places": 1,
+   "manques": 1,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 208,
+   "capital": 10025.02
+  },
   {
    "date": "2026-12-18T20:38:06+00:00",
    "competitions_ouvertes": 54,
@@ -5009,62 +5050,9 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 267,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-15T07:52:29+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 268,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "Pittsburgh Panthers",
-   "adversaire": "Georgia St Panthers",
-   "proba_marche": 0.9719,
-   "cote": 1.021,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.03,
-   "meilleur_bookmaker": "BetOnline.ag",
-   "nb_bookmakers": 9,
-   "id": "569694346a6a1329417d03c44b96b167",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-19T00:00:00Z",
-   "domicile": "Pittsburgh Panthers",
-   "exterieur": "Georgia St Panthers",
-   "repere_le": "2026-12-18T09:42:15+00:00",
-   "cotes_le": "2026-12-18T09:42:15+00:00"
-  },
-  {
-   "favori": "UC Santa Barbara Gauchos",
-   "adversaire": "Weber State Wildcats",
-   "proba_marche": 0.9718,
-   "cote": 1.022,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.03,
-   "meilleur_bookmaker": "GTbets",
-   "nb_bookmakers": 5,
-   "id": "238b57beee0bf01dbdb5f084320d68df",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-19T02:00:00Z",
-   "domicile": "UC Santa Barbara Gauchos",
-   "exterieur": "Weber State Wildcats",
-   "repere_le": "2026-12-18T09:42:15+00:00",
-   "cotes_le": "2026-12-18T09:42:15+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
   "basketball_ncaab": "2026-12-13T08:38:43+00:00"
  },
