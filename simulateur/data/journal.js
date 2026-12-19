@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-19T00:33:52+00:00",
- "credits_odds_api": 208,
+ "maj": "2026-12-19T06:18:05+00:00",
+ "credits_odds_api": 205,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -258,10 +258,12 @@ window.JOURNAL = {
    "raison_ia": "IA non utilisée : pari placé d'après les cotes seulement.",
    "decide_par": "regle",
    "date_decision": "2026-12-19T00:33:52+00:00",
-   "statut": "en_cours",
-   "score": null,
+   "statut": "gagne",
+   "score": "103-79",
    "mise": 200.5,
-   "gain": null
+   "gain": 4.41,
+   "regle_par": "scores",
+   "regle_le": "2026-12-19T06:18:05+00:00"
   }
  ],
  "refus": [],
@@ -279,7 +281,7 @@ window.JOURNAL = {
    "matchs": 45
   },
   "americanfootball_ncaaf_fcs": {
-   "le": "2026-12-16T06:36:05+00:00",
+   "le": "2026-12-19T06:18:05+00:00",
    "sport": "Football américain",
    "competition": "NCAAF FCS",
    "matchs": 2
@@ -851,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-19T06:18:05+00:00",
+   "competitions_ouvertes": 53,
+   "competitions_scannees": 1,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 1,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 205,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-19T00:33:52+00:00",
    "competitions_ouvertes": 54,
@@ -5036,25 +5052,11 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 266,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-15T08:51:46+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 267,
-   "capital": 10000
   }
  ],
  "surveillance": [],
  "scores_le": {
-  "basketball_ncaab": "2026-12-13T08:38:43+00:00"
+  "basketball_ncaab": "2026-12-19T06:18:05+00:00"
  },
  "ia_active": false,
  "resultats_par_discipline": {
