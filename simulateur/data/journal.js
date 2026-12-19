@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-19T13:17:10+00:00",
- "credits_odds_api": 200,
+ "maj": "2026-12-19T17:42:34+00:00",
+ "credits_odds_api": 197,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -497,10 +497,10 @@ window.JOURNAL = {
    "matchs": 11
   },
   "soccer_epl": {
-   "le": "2026-12-16T06:36:05+00:00",
+   "le": "2026-12-19T17:42:34+00:00",
    "sport": "Football",
    "competition": "EPL",
-   "matchs": 20
+   "matchs": 16
   },
   "soccer_finland_veikkausliiga": {
    "le": "2026-11-07T10:18:13+00:00",
@@ -509,7 +509,7 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-12-16T06:36:05+00:00",
+   "le": "2026-12-19T17:42:34+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
    "matchs": 9
@@ -803,10 +803,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_england_efl_trophy": {
-   "le": "2026-12-05T19:18:38+00:00",
+   "le": "2026-12-19T17:42:34+00:00",
    "sport": "Football",
    "competition": "EFL Trophy",
-   "matchs": 9
+   "matchs": 2
   },
   "tennis_wta_finals": {
    "le": "2026-11-15T11:00:04+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-19T17:42:34+00:00",
+   "competitions_ouvertes": 52,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 197,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-19T13:17:10+00:00",
    "competitions_ouvertes": 52,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 264,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-15T11:47:58+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 265,
    "capital": 10000
   }
  ],
