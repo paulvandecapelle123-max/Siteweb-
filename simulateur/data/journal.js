@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-20T13:26:14+00:00",
- "credits_odds_api": 184,
+ "maj": "2026-12-20T18:28:09+00:00",
+ "credits_odds_api": 180,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -317,10 +317,10 @@ window.JOURNAL = {
    "matchs": 10
   },
   "basketball_nba": {
-   "le": "2026-12-17T05:57:42+00:00",
+   "le": "2026-12-20T18:28:09+00:00",
    "sport": "Basket",
    "competition": "NBA",
-   "matchs": 3
+   "matchs": 10
   },
   "basketball_nba_preseason": {
    "le": "2026-10-16T14:49:38+00:00",
@@ -341,10 +341,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "boxing_boxing": {
-   "le": "2026-12-17T05:57:42+00:00",
+   "le": "2026-12-20T18:28:09+00:00",
    "sport": "Boxe",
    "competition": "Boxing",
-   "matchs": 25
+   "matchs": 17
   },
   "cricket_international_t20": {
    "le": "2026-12-12T19:48:20+00:00",
@@ -731,10 +731,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_fa_cup": {
-   "le": "2026-12-04T09:44:24+00:00",
+   "le": "2026-12-20T18:28:09+00:00",
    "sport": "Football",
    "competition": "FA Cup",
-   "matchs": 20
+   "matchs": 30
   },
   "tennis_wta_ningbo_open": {
    "le": "2026-10-23T10:08:26+00:00",
@@ -797,7 +797,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_big_bash": {
-   "le": "2026-12-17T05:57:42+00:00",
+   "le": "2026-12-20T18:28:09+00:00",
    "sport": "Cricket",
    "competition": "Big Bash",
    "matchs": 3
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-20T18:28:09+00:00",
+   "competitions_ouvertes": 49,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 1,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 180,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-20T13:26:14+00:00",
    "competitions_ouvertes": 50,
@@ -5038,43 +5052,9 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 259,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-15T19:44:19+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 260,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "Bayern Munich",
-   "adversaire": "Hamburger SV",
-   "proba_marche": 0.9709,
-   "cote": 1.02,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.03,
-   "meilleur_bookmaker": "1xBet",
-   "nb_bookmakers": 7,
-   "id": "977a03b76fb05cc664f4d9f1f54831ff",
-   "sport_key": "soccer_germany_bundesliga_women",
-   "sport": "Football",
-   "competition": "Frauen-Bundesliga",
-   "debut": "2026-12-20T15:00:00Z",
-   "domicile": "Hamburger SV",
-   "exterieur": "Bayern Munich",
-   "repere_le": "2026-12-20T01:01:36+00:00",
-   "cotes_le": "2026-12-20T01:01:36+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
   "basketball_ncaab": "2026-12-19T06:18:05+00:00"
  },
