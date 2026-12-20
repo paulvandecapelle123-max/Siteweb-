@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-20T01:01:36+00:00",
- "credits_odds_api": 192,
+ "maj": "2026-12-20T06:26:21+00:00",
+ "credits_odds_api": 188,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -545,22 +545,22 @@ window.JOURNAL = {
    "matchs": 13
   },
   "soccer_greece_super_league": {
-   "le": "2026-12-16T17:59:25+00:00",
+   "le": "2026-12-20T06:26:21+00:00",
    "sport": "Football",
    "competition": "Super League - Greece",
-   "matchs": 8
+   "matchs": 5
   },
   "soccer_italy_serie_a": {
-   "le": "2026-12-16T17:59:25+00:00",
+   "le": "2026-12-20T06:26:21+00:00",
    "sport": "Football",
    "competition": "Serie A - Italy",
-   "matchs": 20
+   "matchs": 15
   },
   "soccer_italy_serie_b": {
-   "le": "2026-12-16T17:59:25+00:00",
+   "le": "2026-12-20T06:26:21+00:00",
    "sport": "Football",
    "competition": "Serie B - Italy",
-   "matchs": 10
+   "matchs": 3
   },
   "soccer_japan_j_league": {
    "le": "2026-12-17T13:13:45+00:00",
@@ -617,10 +617,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_saudi_arabia_pro_league": {
-   "le": "2026-12-16T17:59:25+00:00",
+   "le": "2026-12-20T06:26:21+00:00",
    "sport": "Football",
    "competition": "Saudi Pro League",
-   "matchs": 6
+   "matchs": 2
   },
   "soccer_spain_segunda_division": {
    "le": "2026-12-18T02:23:36+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-20T06:26:21+00:00",
+   "competitions_ouvertes": 50,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 188,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-20T01:01:36+00:00",
    "competitions_ouvertes": 50,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 261,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-15T16:49:58+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 262,
    "capital": 10000
   }
  ],
