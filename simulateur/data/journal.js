@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-20T18:28:09+00:00",
- "credits_odds_api": 180,
+ "maj": "2026-12-20T22:27:53+00:00",
+ "credits_odds_api": 178,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -347,7 +347,7 @@ window.JOURNAL = {
    "matchs": 17
   },
   "cricket_international_t20": {
-   "le": "2026-12-12T19:48:20+00:00",
+   "le": "2026-12-20T22:27:53+00:00",
    "sport": "Cricket",
    "competition": "International Twenty20",
    "matchs": 1
@@ -593,7 +593,7 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_norway_eliteserien": {
-   "le": "2026-12-17T05:57:42+00:00",
+   "le": "2026-12-20T22:27:53+00:00",
    "sport": "Football",
    "competition": "Eliteserien - Norway",
    "matchs": 1
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-20T22:27:53+00:00",
+   "competitions_ouvertes": 48,
+   "competitions_scannees": 2,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 2,
+   "credits_restants": 178,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-20T18:28:09+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 258,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-15T20:47:59+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 259,
    "capital": 10000
   }
  ],
