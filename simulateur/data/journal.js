@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-19T21:23:57+00:00",
- "credits_odds_api": 194,
+ "maj": "2026-12-20T01:01:36+00:00",
+ "credits_odds_api": 192,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -539,10 +539,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_germany_liga3": {
-   "le": "2026-12-16T17:59:25+00:00",
+   "le": "2026-12-20T01:01:36+00:00",
    "sport": "Football",
    "competition": "3. Liga - Germany",
-   "matchs": 20
+   "matchs": 13
   },
   "soccer_greece_super_league": {
    "le": "2026-12-16T17:59:25+00:00",
@@ -725,10 +725,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_germany_bundesliga_women": {
-   "le": "2026-12-16T17:59:25+00:00",
+   "le": "2026-12-20T01:01:36+00:00",
    "sport": "Football",
    "competition": "Frauen-Bundesliga",
-   "matchs": 3
+   "matchs": 4
   },
   "soccer_fa_cup": {
    "le": "2026-12-04T09:44:24+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-20T01:01:36+00:00",
+   "competitions_ouvertes": 50,
+   "competitions_scannees": 2,
+   "nouveaux_surveilles": 1,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 2,
+   "credits_restants": 192,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-19T21:23:57+00:00",
    "competitions_ouvertes": 50,
@@ -5038,23 +5052,29 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 262,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-15T14:49:15+00:00",
-   "competitions_ouvertes": 74,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 263,
-   "capital": 10000
   }
  ],
- "surveillance": [],
+ "surveillance": [
+  {
+   "favori": "Bayern Munich",
+   "adversaire": "Hamburger SV",
+   "proba_marche": 0.9709,
+   "cote": 1.02,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.03,
+   "meilleur_bookmaker": "1xBet",
+   "nb_bookmakers": 7,
+   "id": "977a03b76fb05cc664f4d9f1f54831ff",
+   "sport_key": "soccer_germany_bundesliga_women",
+   "sport": "Football",
+   "competition": "Frauen-Bundesliga",
+   "debut": "2026-12-20T15:00:00Z",
+   "domicile": "Hamburger SV",
+   "exterieur": "Bayern Munich",
+   "repere_le": "2026-12-20T01:01:36+00:00",
+   "cotes_le": "2026-12-20T01:01:36+00:00"
+  }
+ ],
  "scores_le": {
   "basketball_ncaab": "2026-12-19T06:18:05+00:00"
  },
