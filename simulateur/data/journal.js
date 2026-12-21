@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-20T22:27:53+00:00",
- "credits_odds_api": 178,
+ "maj": "2026-12-21T02:12:02+00:00",
+ "credits_odds_api": 175,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -311,7 +311,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "basketball_euroleague": {
-   "le": "2026-12-17T18:29:07+00:00",
+   "le": "2026-12-21T02:12:02+00:00",
    "sport": "Basket",
    "competition": "Basketball Euroleague",
    "matchs": 10
@@ -533,7 +533,7 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_germany_dfb_pokal": {
-   "le": "2026-12-17T13:13:45+00:00",
+   "le": "2026-12-21T02:12:02+00:00",
    "sport": "Football",
    "competition": "DFB-Pokal",
    "matchs": 4
@@ -605,10 +605,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_portugal_primeira_liga": {
-   "le": "2026-12-17T13:13:45+00:00",
+   "le": "2026-12-21T02:12:02+00:00",
    "sport": "Football",
    "competition": "Primeira Liga - Portugal",
-   "matchs": 9
+   "matchs": 5
   },
   "soccer_russia_premier_league": {
    "le": "2026-12-05T19:18:38+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-21T02:12:02+00:00",
+   "competitions_ouvertes": 48,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 175,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-20T22:27:53+00:00",
    "competitions_ouvertes": 48,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 257,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-15T22:44:43+00:00",
-   "competitions_ouvertes": 74,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 258,
    "capital": 10000
   }
  ],
