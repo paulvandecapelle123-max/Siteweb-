@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-22T16:51:39+00:00",
- "credits_odds_api": 149,
+ "maj": "2026-12-22T22:01:34+00:00",
+ "credits_odds_api": 146,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -491,16 +491,16 @@ window.JOURNAL = {
    "matchs": 13
   },
   "soccer_england_league2": {
-   "le": "2026-12-19T13:17:10+00:00",
+   "le": "2026-12-22T22:01:34+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 11
+   "matchs": 12
   },
   "soccer_epl": {
-   "le": "2026-12-19T17:42:34+00:00",
+   "le": "2026-12-22T22:01:34+00:00",
    "sport": "Football",
    "competition": "EPL",
-   "matchs": 16
+   "matchs": 21
   },
   "soccer_finland_veikkausliiga": {
    "le": "2026-11-07T10:18:13+00:00",
@@ -509,10 +509,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-12-19T17:42:34+00:00",
+   "le": "2026-12-22T22:01:34+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
-   "matchs": 9
+   "matchs": 18
   },
   "soccer_france_ligue_two": {
    "le": "2026-12-21T19:03:10+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-22T22:01:34+00:00",
+   "competitions_ouvertes": 46,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 1,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 146,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-22T16:51:39+00:00",
    "competitions_ouvertes": 47,
@@ -5038,43 +5052,9 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 251,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-16T07:50:38+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 252,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "Colorado Buffaloes",
-   "adversaire": "North Dakota Fighting Hawks",
-   "proba_marche": 0.9781,
-   "cote": 1.015,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "888sport",
-   "nb_bookmakers": 4,
-   "id": "5ecc19f68f8a4c792b1c7f18d5228aaa",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-22T20:00:00Z",
-   "domicile": "Colorado Buffaloes",
-   "exterieur": "North Dakota Fighting Hawks",
-   "repere_le": "2026-12-22T01:29:24+00:00",
-   "cotes_le": "2026-12-22T01:29:24+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
   "basketball_ncaab": "2026-12-19T06:18:05+00:00"
  },
