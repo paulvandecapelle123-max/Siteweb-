@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-21T19:03:10+00:00",
- "credits_odds_api": 164,
+ "maj": "2026-12-22T01:29:24+00:00",
+ "credits_odds_api": 159,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -365,7 +365,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "handball_germany_bundesliga": {
-   "le": "2026-12-18T09:42:15+00:00",
+   "le": "2026-12-22T01:29:24+00:00",
    "sport": "Handball",
    "competition": "Handball-Bundesliga",
    "matchs": 9
@@ -401,10 +401,10 @@ window.JOURNAL = {
    "matchs": 6
   },
   "mma_mixed_martial_arts": {
-   "le": "2026-12-18T16:17:12+00:00",
+   "le": "2026-12-22T01:29:24+00:00",
    "sport": "MMA",
    "competition": "MMA",
-   "matchs": 65
+   "matchs": 36
   },
   "soccer_argentina_primera_division": {
    "le": "2026-12-11T10:18:34+00:00",
@@ -671,7 +671,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_league": {
-   "le": "2026-12-18T09:42:15+00:00",
+   "le": "2026-12-22T01:29:24+00:00",
    "sport": "Football",
    "competition": "UEFA Europa League",
    "matchs": 18
@@ -743,10 +743,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "basketball_ncaab": {
-   "le": "2026-12-18T09:42:15+00:00",
+   "le": "2026-12-22T01:29:24+00:00",
    "sport": "Basket",
    "competition": "NCAAB",
-   "matchs": 32
+   "matchs": 81
   },
   "soccer_uefa_champs_league_women": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -845,14 +845,28 @@ window.JOURNAL = {
    "matchs": 3
   },
   "icehockey_pwhl": {
-   "le": "2026-12-18T16:17:12+00:00",
+   "le": "2026-12-22T01:29:24+00:00",
    "sport": "Hockey sur glace",
    "competition": "PWHL",
-   "matchs": 5
+   "matchs": 4
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-22T01:29:24+00:00",
+   "competitions_ouvertes": 48,
+   "competitions_scannees": 5,
+   "nouveaux_surveilles": 1,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 5,
+   "credits_restants": 159,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-21T19:03:10+00:00",
    "competitions_ouvertes": 52,
@@ -5038,23 +5052,29 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 254,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-16T02:47:36+00:00",
-   "competitions_ouvertes": 74,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 255,
-   "capital": 10000
   }
  ],
- "surveillance": [],
+ "surveillance": [
+  {
+   "favori": "Colorado Buffaloes",
+   "adversaire": "North Dakota Fighting Hawks",
+   "proba_marche": 0.9781,
+   "cote": 1.015,
+   "cote_ou": "moyenne des bookmakers",
+   "meilleure_cote": 1.02,
+   "meilleur_bookmaker": "888sport",
+   "nb_bookmakers": 4,
+   "id": "5ecc19f68f8a4c792b1c7f18d5228aaa",
+   "sport_key": "basketball_ncaab",
+   "sport": "Basket",
+   "competition": "NCAAB",
+   "debut": "2026-12-22T20:00:00Z",
+   "domicile": "Colorado Buffaloes",
+   "exterieur": "North Dakota Fighting Hawks",
+   "repere_le": "2026-12-22T01:29:24+00:00",
+   "cotes_le": "2026-12-22T01:29:24+00:00"
+  }
+ ],
  "scores_le": {
   "basketball_ncaab": "2026-12-19T06:18:05+00:00"
  },
