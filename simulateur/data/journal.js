@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-23T02:26:55+00:00",
- "credits_odds_api": 143,
+ "maj": "2026-12-23T10:12:25+00:00",
+ "credits_odds_api": 137,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -287,10 +287,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_nfl": {
-   "le": "2026-12-20T13:26:14+00:00",
+   "le": "2026-12-23T10:12:25+00:00",
    "sport": "Football américain",
    "competition": "NFL",
-   "matchs": 29
+   "matchs": 32
   },
   "aussierules_aflw": {
    "le": "2026-11-26T09:35:09+00:00",
@@ -545,22 +545,22 @@ window.JOURNAL = {
    "matchs": 20
   },
   "soccer_greece_super_league": {
-   "le": "2026-12-20T06:26:21+00:00",
+   "le": "2026-12-23T10:12:25+00:00",
    "sport": "Football",
    "competition": "Super League - Greece",
-   "matchs": 5
+   "matchs": 1
   },
   "soccer_italy_serie_a": {
-   "le": "2026-12-20T06:26:21+00:00",
+   "le": "2026-12-23T10:12:25+00:00",
    "sport": "Football",
    "competition": "Serie A - Italy",
-   "matchs": 15
+   "matchs": 20
   },
   "soccer_italy_serie_b": {
-   "le": "2026-12-20T06:26:21+00:00",
+   "le": "2026-12-23T10:12:25+00:00",
    "sport": "Football",
    "competition": "Serie B - Italy",
-   "matchs": 3
+   "matchs": 10
   },
   "soccer_japan_j_league": {
    "le": "2026-12-17T13:13:45+00:00",
@@ -653,10 +653,10 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_turkey_super_league": {
-   "le": "2026-12-19T00:33:52+00:00",
+   "le": "2026-12-23T10:12:25+00:00",
    "sport": "Football",
    "competition": "Turkey Super League",
-   "matchs": 7
+   "matchs": 9
   },
   "soccer_uefa_champs_league": {
    "le": "2026-12-22T16:51:39+00:00",
@@ -779,7 +779,7 @@ window.JOURNAL = {
    "matchs": 7
   },
   "aussierules_afl": {
-   "le": "2026-12-20T13:26:14+00:00",
+   "le": "2026-12-23T10:12:25+00:00",
    "sport": "Football australien",
    "competition": "AFL",
    "matchs": 18
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-23T10:12:25+00:00",
+   "competitions_ouvertes": 46,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 6,
+   "credits_restants": 137,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-23T02:26:55+00:00",
    "competitions_ouvertes": 46,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 249,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T10:48:30+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 250,
    "capital": 10000
   }
  ],
