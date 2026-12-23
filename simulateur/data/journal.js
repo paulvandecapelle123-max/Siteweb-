@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-23T17:23:38+00:00",
- "credits_odds_api": 133,
+ "maj": "2026-12-23T23:02:37+00:00",
+ "credits_odds_api": 129,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -317,10 +317,10 @@ window.JOURNAL = {
    "matchs": 10
   },
   "basketball_nba": {
-   "le": "2026-12-20T18:28:09+00:00",
+   "le": "2026-12-23T23:02:37+00:00",
    "sport": "Basket",
    "competition": "NBA",
-   "matchs": 10
+   "matchs": 20
   },
   "basketball_nba_preseason": {
    "le": "2026-10-16T14:49:38+00:00",
@@ -341,10 +341,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "boxing_boxing": {
-   "le": "2026-12-20T18:28:09+00:00",
+   "le": "2026-12-23T23:02:37+00:00",
    "sport": "Boxe",
    "competition": "Boxing",
-   "matchs": 17
+   "matchs": 15
   },
   "cricket_international_t20": {
    "le": "2026-12-20T22:27:53+00:00",
@@ -389,7 +389,7 @@ window.JOURNAL = {
    "matchs": 16
   },
   "icehockey_sweden_allsvenskan": {
-   "le": "2026-12-18T16:17:12+00:00",
+   "le": "2026-12-23T23:02:37+00:00",
    "sport": "Hockey sur glace",
    "competition": "HockeyAllsvenskan",
    "matchs": 7
@@ -797,7 +797,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_big_bash": {
-   "le": "2026-12-20T18:28:09+00:00",
+   "le": "2026-12-23T23:02:37+00:00",
    "sport": "Cricket",
    "competition": "Big Bash",
    "matchs": 3
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-23T23:02:37+00:00",
+   "competitions_ouvertes": 47,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 129,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-23T17:23:38+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 247,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T12:59:55+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 248,
    "capital": 10000
   }
  ],
