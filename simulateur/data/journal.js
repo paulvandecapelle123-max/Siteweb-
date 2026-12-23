@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-22T22:01:34+00:00",
- "credits_odds_api": 146,
+ "maj": "2026-12-23T02:26:55+00:00",
+ "credits_odds_api": 143,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -275,10 +275,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_ncaaf": {
-   "le": "2026-12-19T21:23:57+00:00",
+   "le": "2026-12-23T02:26:55+00:00",
    "sport": "Football américain",
    "competition": "NCAAF",
-   "matchs": 37
+   "matchs": 39
   },
   "americanfootball_ncaaf_fcs": {
    "le": "2026-12-22T16:51:39+00:00",
@@ -521,10 +521,10 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_germany_bundesliga": {
-   "le": "2026-12-19T21:23:57+00:00",
+   "le": "2026-12-23T02:26:55+00:00",
    "sport": "Football",
    "competition": "Bundesliga - Germany",
-   "matchs": 12
+   "matchs": 18
   },
   "soccer_germany_bundesliga2": {
    "le": "2026-12-19T21:23:57+00:00",
@@ -539,10 +539,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_germany_liga3": {
-   "le": "2026-12-20T01:01:36+00:00",
+   "le": "2026-12-23T02:26:55+00:00",
    "sport": "Football",
    "competition": "3. Liga - Germany",
-   "matchs": 13
+   "matchs": 20
   },
   "soccer_greece_super_league": {
    "le": "2026-12-20T06:26:21+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-23T02:26:55+00:00",
+   "competitions_ouvertes": 46,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 143,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-22T22:01:34+00:00",
    "competitions_ouvertes": 46,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 250,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T08:50:31+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 251,
    "capital": 10000
   }
  ],
