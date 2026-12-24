@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-24T03:20:14+00:00",
- "credits_odds_api": 126,
+ "maj": "2026-12-24T11:33:52+00:00",
+ "credits_odds_api": 120,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -359,10 +359,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "cricket_test_match": {
-   "le": "2026-12-21T09:00:00+00:00",
+   "le": "2026-12-24T11:33:52+00:00",
    "sport": "Cricket",
    "competition": "Test Matches",
-   "matchs": 1
+   "matchs": 2
   },
   "handball_germany_bundesliga": {
    "le": "2026-12-22T01:29:24+00:00",
@@ -371,10 +371,10 @@ window.JOURNAL = {
    "matchs": 9
   },
   "icehockey_liiga": {
-   "le": "2026-12-21T09:00:00+00:00",
+   "le": "2026-12-24T11:33:52+00:00",
    "sport": "Hockey sur glace",
    "competition": "Liiga",
-   "matchs": 2
+   "matchs": 8
   },
   "icehockey_mestis": {
    "le": "2026-12-24T03:20:14+00:00",
@@ -533,7 +533,7 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_germany_dfb_pokal": {
-   "le": "2026-12-21T02:12:02+00:00",
+   "le": "2026-12-24T11:33:52+00:00",
    "sport": "Football",
    "competition": "DFB-Pokal",
    "matchs": 4
@@ -605,10 +605,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_portugal_primeira_liga": {
-   "le": "2026-12-21T02:12:02+00:00",
+   "le": "2026-12-24T11:33:52+00:00",
    "sport": "Football",
    "competition": "Primeira Liga - Portugal",
-   "matchs": 5
+   "matchs": 7
   },
   "soccer_russia_premier_league": {
    "le": "2026-12-05T19:18:38+00:00",
@@ -677,10 +677,10 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_spain_la_liga": {
-   "le": "2026-12-21T09:00:00+00:00",
+   "le": "2026-12-24T11:33:52+00:00",
    "sport": "Football",
    "competition": "La Liga - Spain",
-   "matchs": 11
+   "matchs": 20
   },
   "soccer_uefa_nations_league": {
    "le": "2026-12-23T17:23:38+00:00",
@@ -713,10 +713,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "icehockey_ahl": {
-   "le": "2026-12-21T09:00:00+00:00",
+   "le": "2026-12-24T11:33:52+00:00",
    "sport": "Hockey sur glace",
    "competition": "AHL",
-   "matchs": 1
+   "matchs": 11
   },
   "tennis_wta_wuhan_open": {
    "le": "2026-10-18T06:54:44+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-24T11:33:52+00:00",
+   "competitions_ouvertes": 47,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 6,
+   "credits_restants": 120,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-24T03:20:14+00:00",
    "competitions_ouvertes": 48,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 245,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T16:48:24+00:00",
-   "competitions_ouvertes": 76,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 246,
    "capital": 10000
   }
  ],
