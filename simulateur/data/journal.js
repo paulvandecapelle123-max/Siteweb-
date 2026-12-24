@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-23T23:02:37+00:00",
- "credits_odds_api": 129,
+ "maj": "2026-12-24T03:20:14+00:00",
+ "credits_odds_api": 126,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -347,7 +347,7 @@ window.JOURNAL = {
    "matchs": 15
   },
   "cricket_international_t20": {
-   "le": "2026-12-20T22:27:53+00:00",
+   "le": "2026-12-24T03:20:14+00:00",
    "sport": "Cricket",
    "competition": "International Twenty20",
    "matchs": 1
@@ -377,7 +377,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "icehockey_mestis": {
-   "le": "2026-12-19T13:17:10+00:00",
+   "le": "2026-12-24T03:20:14+00:00",
    "sport": "Hockey sur glace",
    "competition": "Mestis",
    "matchs": 4
@@ -731,10 +731,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "soccer_fa_cup": {
-   "le": "2026-12-20T18:28:09+00:00",
+   "le": "2026-12-24T03:20:14+00:00",
    "sport": "Football",
    "competition": "FA Cup",
-   "matchs": 30
+   "matchs": 31
   },
   "tennis_wta_ningbo_open": {
    "le": "2026-10-23T10:08:26+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-24T03:20:14+00:00",
+   "competitions_ouvertes": 48,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 126,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-23T23:02:37+00:00",
    "competitions_ouvertes": 47,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 246,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T14:49:38+00:00",
-   "competitions_ouvertes": 76,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 247,
    "capital": 10000
   }
  ],
