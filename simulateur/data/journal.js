@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-24T18:48:51+00:00",
- "credits_odds_api": 116,
+ "maj": "2026-12-24T23:29:39+00:00",
+ "credits_odds_api": 112,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -419,7 +419,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_austria_bundesliga": {
-   "le": "2026-12-21T19:03:10+00:00",
+   "le": "2026-12-24T23:29:39+00:00",
    "sport": "Football",
    "competition": "Austrian Football Bundesliga",
    "matchs": 6
@@ -515,7 +515,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_france_ligue_two": {
-   "le": "2026-12-21T19:03:10+00:00",
+   "le": "2026-12-24T23:29:39+00:00",
    "sport": "Football",
    "competition": "Ligue 2 - France",
    "matchs": 9
@@ -623,16 +623,16 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_spain_segunda_division": {
-   "le": "2026-12-21T19:03:10+00:00",
+   "le": "2026-12-24T23:29:39+00:00",
    "sport": "Football",
    "competition": "La Liga 2 - Spain",
-   "matchs": 10
+   "matchs": 11
   },
   "soccer_spl": {
-   "le": "2026-12-21T19:03:10+00:00",
+   "le": "2026-12-24T23:29:39+00:00",
    "sport": "Football",
    "competition": "Premiership - Scotland",
-   "matchs": 6
+   "matchs": 12
   },
   "soccer_sweden_allsvenskan": {
    "le": "2026-12-06T01:44:02+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-24T23:29:39+00:00",
+   "competitions_ouvertes": 49,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 112,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-24T18:48:51+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 243,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T19:43:38+00:00",
-   "competitions_ouvertes": 76,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 244,
    "capital": 10000
   }
  ],
