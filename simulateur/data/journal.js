@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-24T11:33:52+00:00",
- "credits_odds_api": 120,
+ "maj": "2026-12-24T18:48:51+00:00",
+ "credits_odds_api": 116,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -311,10 +311,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "basketball_euroleague": {
-   "le": "2026-12-21T02:12:02+00:00",
+   "le": "2026-12-24T18:48:51+00:00",
    "sport": "Basket",
    "competition": "Basketball Euroleague",
-   "matchs": 10
+   "matchs": 5
   },
   "basketball_nba": {
    "le": "2026-12-23T23:02:37+00:00",
@@ -383,10 +383,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "icehockey_nhl": {
-   "le": "2026-12-21T19:03:10+00:00",
+   "le": "2026-12-24T18:48:51+00:00",
    "sport": "Hockey sur glace",
    "competition": "NHL",
-   "matchs": 16
+   "matchs": 11
   },
   "icehockey_sweden_allsvenskan": {
    "le": "2026-12-23T23:02:37+00:00",
@@ -395,7 +395,7 @@ window.JOURNAL = {
    "matchs": 7
   },
   "icehockey_sweden_hockey_league": {
-   "le": "2026-12-21T19:03:10+00:00",
+   "le": "2026-12-24T18:48:51+00:00",
    "sport": "Hockey sur glace",
    "competition": "SHL",
    "matchs": 6
@@ -617,10 +617,10 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_saudi_arabia_pro_league": {
-   "le": "2026-12-20T06:26:21+00:00",
+   "le": "2026-12-24T18:48:51+00:00",
    "sport": "Football",
    "competition": "Saudi Pro League",
-   "matchs": 2
+   "matchs": 3
   },
   "soccer_spain_segunda_division": {
    "le": "2026-12-21T19:03:10+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-24T18:48:51+00:00",
+   "competitions_ouvertes": 49,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 116,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-24T11:33:52+00:00",
    "competitions_ouvertes": 47,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 244,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T17:44:58+00:00",
-   "competitions_ouvertes": 76,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 245,
    "capital": 10000
   }
  ],
