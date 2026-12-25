@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-25T06:10:49+00:00",
- "credits_odds_api": 108,
+ "maj": "2026-12-25T13:55:15+00:00",
+ "credits_odds_api": 103,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -281,7 +281,7 @@ window.JOURNAL = {
    "matchs": 39
   },
   "americanfootball_ncaaf_fcs": {
-   "le": "2026-12-22T16:51:39+00:00",
+   "le": "2026-12-25T13:55:15+00:00",
    "sport": "Football américain",
    "competition": "NCAAF FCS",
    "matchs": 1
@@ -413,10 +413,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_australia_aleague": {
-   "le": "2026-12-22T08:59:07+00:00",
+   "le": "2026-12-25T13:55:15+00:00",
    "sport": "Football",
    "competition": "A-League",
-   "matchs": 6
+   "matchs": 11
   },
   "soccer_austria_bundesliga": {
    "le": "2026-12-24T23:29:39+00:00",
@@ -425,7 +425,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_belgium_first_div": {
-   "le": "2026-12-22T08:59:07+00:00",
+   "le": "2026-12-25T13:55:15+00:00",
    "sport": "Football",
    "competition": "Belgium First Div",
    "matchs": 9
@@ -479,16 +479,16 @@ window.JOURNAL = {
    "matchs": 12
   },
   "soccer_england_efl_cup": {
-   "le": "2026-12-22T08:59:07+00:00",
+   "le": "2026-12-25T13:55:15+00:00",
    "sport": "Football",
    "competition": "EFL Cup",
-   "matchs": 4
+   "matchs": 3
   },
   "soccer_england_league1": {
-   "le": "2026-12-22T08:59:07+00:00",
+   "le": "2026-12-25T13:55:15+00:00",
    "sport": "Football",
    "competition": "League 1",
-   "matchs": 13
+   "matchs": 24
   },
   "soccer_england_league2": {
    "le": "2026-12-22T22:01:34+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-25T13:55:15+00:00",
+   "competitions_ouvertes": 49,
+   "competitions_scannees": 5,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 5,
+   "credits_restants": 103,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-25T06:10:49+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 241,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T22:45:59+00:00",
-   "competitions_ouvertes": 77,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 242,
    "capital": 10000
   }
  ],
