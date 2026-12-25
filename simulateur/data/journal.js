@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-24T23:29:39+00:00",
- "credits_odds_api": 112,
+ "maj": "2026-12-25T06:10:49+00:00",
+ "credits_odds_api": 108,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -401,7 +401,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "mma_mixed_martial_arts": {
-   "le": "2026-12-22T01:29:24+00:00",
+   "le": "2026-12-25T06:10:49+00:00",
    "sport": "MMA",
    "competition": "MMA",
    "matchs": 36
@@ -671,7 +671,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_league": {
-   "le": "2026-12-22T01:29:24+00:00",
+   "le": "2026-12-25T06:10:49+00:00",
    "sport": "Football",
    "competition": "UEFA Europa League",
    "matchs": 18
@@ -743,10 +743,10 @@ window.JOURNAL = {
    "matchs": 2
   },
   "basketball_ncaab": {
-   "le": "2026-12-22T01:29:24+00:00",
+   "le": "2026-12-25T06:10:49+00:00",
    "sport": "Basket",
    "competition": "NCAAB",
-   "matchs": 81
+   "matchs": 5
   },
   "soccer_uefa_champs_league_women": {
    "le": "2026-12-14T00:59:55+00:00",
@@ -827,7 +827,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "rugbyleague_nrl": {
-   "le": "2026-12-22T08:59:07+00:00",
+   "le": "2026-12-25T06:10:49+00:00",
    "sport": "Rugby à XIII",
    "competition": "NRL",
    "matchs": 18
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-25T06:10:49+00:00",
+   "competitions_ouvertes": 49,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 108,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-24T23:29:39+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 242,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-16T20:47:04+00:00",
-   "competitions_ouvertes": 77,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 243,
    "capital": 10000
   }
  ],
