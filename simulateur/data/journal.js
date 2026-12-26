@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-26T13:14:10+00:00",
- "credits_odds_api": 87,
+ "maj": "2026-12-26T18:10:57+00:00",
+ "credits_odds_api": 84,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -527,7 +527,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_germany_bundesliga2": {
-   "le": "2026-12-23T17:23:38+00:00",
+   "le": "2026-12-26T18:10:57+00:00",
    "sport": "Football",
    "competition": "Bundesliga 2 - Germany",
    "matchs": 8
@@ -587,7 +587,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_netherlands_eredivisie": {
-   "le": "2026-12-23T17:23:38+00:00",
+   "le": "2026-12-26T18:10:57+00:00",
    "sport": "Football",
    "competition": "Dutch Eredivisie",
    "matchs": 9
@@ -647,7 +647,7 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_switzerland_superleague": {
-   "le": "2026-12-23T17:23:38+00:00",
+   "le": "2026-12-26T18:10:57+00:00",
    "sport": "Football",
    "competition": "Swiss Superleague",
    "matchs": 6
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-26T18:10:57+00:00",
+   "competitions_ouvertes": 50,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 84,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-26T13:14:10+00:00",
    "competitions_ouvertes": 50,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 236,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-17T05:44:05+00:00",
-   "competitions_ouvertes": 76,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 237,
    "capital": 10000
   }
  ],
