@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-25T19:53:15+00:00",
- "credits_odds_api": 99,
+ "maj": "2026-12-26T00:05:12+00:00",
+ "credits_odds_api": 96,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -491,13 +491,13 @@ window.JOURNAL = {
    "matchs": 24
   },
   "soccer_england_league2": {
-   "le": "2026-12-22T22:01:34+00:00",
+   "le": "2026-12-26T00:05:12+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 12
+   "matchs": 24
   },
   "soccer_epl": {
-   "le": "2026-12-22T22:01:34+00:00",
+   "le": "2026-12-26T00:05:12+00:00",
    "sport": "Football",
    "competition": "EPL",
    "matchs": 21
@@ -845,14 +845,28 @@ window.JOURNAL = {
    "matchs": 3
   },
   "icehockey_pwhl": {
-   "le": "2026-12-22T01:29:24+00:00",
+   "le": "2026-12-26T00:05:12+00:00",
    "sport": "Hockey sur glace",
    "competition": "PWHL",
-   "matchs": 4
+   "matchs": 5
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-26T00:05:12+00:00",
+   "competitions_ouvertes": 50,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 96,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-25T19:53:15+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 239,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-17T00:58:10+00:00",
-   "competitions_ouvertes": 77,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 240,
    "capital": 10000
   }
  ],
