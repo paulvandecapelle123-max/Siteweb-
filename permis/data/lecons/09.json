@@ -207,7 +207,17 @@
      "09-045"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "autoroute"
+    ],
+    "alt": "Photo : une autoroute belge vue d'un pont."
+   },
+   "legende": "Une autoroute belge vue d'un pont."
+  }
  },
  {
   "id": "9-2",
@@ -350,7 +360,17 @@
      "09-046"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "bouchon"
+    ],
+    "alt": "Photo : un bouchon sur une autoroute belge."
+   },
+   "legende": "Le trafic ralentit : pensez au couloir de secours."
+  }
  },
  {
   "id": "9-3",
@@ -467,7 +487,17 @@
      "09-041"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "tunnel"
+    ],
+    "alt": "Photo : l'entrée du tunnel de Cointe, à Liège."
+   },
+   "legende": "L'entrée du tunnel de Cointe, à Liège."
+  }
  },
  {
   "id": "9-4",
@@ -544,6 +574,16 @@
      "09-029"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "passage-niveau"
+    ],
+    "alt": "Photo : un passage à niveau belge avec des barrières."
+   },
+   "legende": "Un passage à niveau belge avec barrières."
+  }
  }
 ]

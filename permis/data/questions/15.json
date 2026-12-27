@@ -207,11 +207,11 @@
  "lecon": "15-2",
  "difficulte": 1,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "tel:SOS"
+   "ambulance2"
   ],
-  "alt": "Un bouton d'appel d'urgence."
+  "alt": "Photo : une ambulance belge dans la rue."
  },
  "enonce": "Il y a un blessé après un accident. Quel numéro appelez-vous pour une ambulance ?",
  "propositions": [
@@ -242,11 +242,11 @@
  "lecon": "15-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "tel:SOS"
+   "ambulance"
   ],
-  "alt": "Un bouton d'appel d'urgence."
+  "alt": "Photo : une ambulance belge."
  },
  "enonce": "Vous avez l'opérateur du 112 en ligne. Que donnez-vous d'abord ?",
  "propositions": [
@@ -276,7 +276,13 @@
  "chapitre": 15,
  "lecon": "15-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "accident"
+  ],
+  "alt": "Photo : un accident entre une voiture et un vélo."
+ },
  "enonce": "Vous êtes impliqué dans un accident avec un blessé. Pouvez-vous partir après avoir laissé votre numéro ?",
  "propositions": [
   "Oui, si une ambulance arrive.",
@@ -359,7 +365,13 @@
  "chapitre": 15,
  "lecon": "15-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rue-stationnement"
+  ],
+  "alt": "Photo : une rue belge avec des voitures garées."
+ },
  "enonce": "Vous griffez une voiture garée et le propriétaire n'est pas là. Que faites-vous ?",
  "propositions": [
   "Je pars, ce n'est qu'une griffe.",
@@ -388,7 +400,13 @@
  "chapitre": 15,
  "lecon": "15-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "accident"
+  ],
+  "alt": "Photo : un accident entre une voiture et un vélo."
+ },
  "enonce": "Vous causez un accident et vous fuyez pour ne pas être contrôlé. L'autre était en tort. Est-ce puni ?",
  "propositions": [
   "Non, puisque je ne suis pas en tort.",

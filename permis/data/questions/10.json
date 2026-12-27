@@ -628,7 +628,8 @@
   "codes": [
    "C3"
   ],
-  "alt": "Rond blanc à bord rouge."
+  "alt": "Rond blanc à bord rouge.",
+  "dessin": true
  },
  "enonce": "Une personne avec un brassard, près de l'école, lève ce disque devant vous. Que faites-vous ?",
  "propositions": [
@@ -742,7 +743,13 @@
  "chapitre": 10,
  "lecon": "10-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "canne"
+  ],
+  "alt": "Photo : une personne marche avec une canne blanche et un chien guide."
+ },
  "enonce": "Un piéton attend au bord avec une canne blanche. Que savez-vous de cette personne ?",
  "propositions": [
   "Elle est blessée à la jambe.",
@@ -1319,7 +1326,13 @@
  "chapitre": 10,
  "lecon": "10-3",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "verglas"
+  ],
+  "alt": "Photo : du verglas sur la route."
+ },
  "enonce": "Une piste cyclable existe, mais elle est couverte de verglas. Le cycliste peut-il rouler sur la chaussée ?",
  "propositions": [
   "Non, la piste est toujours obligatoire.",
@@ -1623,7 +1636,13 @@
  "chapitre": 10,
  "lecon": "10-4",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "cyclomoteur"
+  ],
+  "alt": "Photo : un cyclomoteur jaune."
+ },
  "enonce": "Un cyclomoteur de classe A roule sur la piste cyclable. Est-ce normal ?",
  "propositions": [
   "Non, il a un moteur.",

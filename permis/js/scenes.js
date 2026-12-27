@@ -1,10 +1,17 @@
 // Dessine les images des questions et des leçons à partir d'une description (champ "image" du JSON).
-// Types : panneau, carrefour, rondpoint, bus, conducteur, distance, route (tronçon vu du dessus), feux, objets, profil.
+// Les véhicules, arbres, toits, sols et décors sont des images de synthèse (img/3d) ; les vraies photos sont dans img/photos.
+// Types : photo, panneau, carrefour, rondpoint, bus, conducteur, distance, route (tronçon vu du dessus), feux, objets, profil.
 import { panneau, placer } from './panneaux.js';
+import { PHOTOS } from './photos.js';
 
 const COUL = { bleue: '#1668c7', rouge: '#d3122a', verte: '#13894a', jaune: '#f2b600', grise: '#7b8794' };
-const ROUTE = '#5a626b', HERBE = '#a9d18e', PAVE = '#d9d2c5', BLANC = '#fff';
+const BLANC = '#fff';
 let uid = 0;
+const im3 = (nom, x, y, w, h, extra = '') => `<image href="img/3d/${nom}.webp" x="${x}" y="${y}" width="${w}" height="${h}" ${extra}/>`;
+// Sols texturés, communs à toutes les vues du dessus.
+const sols = () => ['route', 'herbe', 'pave'].map((n) => `<pattern id="${n}${uid}" width="${n === 'pave' ? 74 : 120}" height="${n === 'pave' ? 74 : 120}" patternUnits="userSpaceOnUse">${im3('sol-' + n, 0, 0, n === 'pave' ? 74 : 120, n === 'pave' ? 74 : 120)}</pattern>`).join('');
+const sol = (n) => `url(#${n}${uid})`;
+const arbre = (x, y, i = 0) => im3('arbre' + (i % 3 + 1), x - 21, y - 21, 42, 42);
 
 const svg = (w, h, alt, corps) =>
   `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${echap(alt || 'Illustration')}" class="scene">${corps}</svg>`;
@@ -14,19 +21,21 @@ const T = (t, x, y, s = 12, c = '#111', extra = '') =>
 
 /* ---------- Usagers vus du dessus (avant vers le haut, centrés en 0,0) ---------- */
 function usager(v) {
-  const c = COUL[v.couleur] || COUL.grise;
   const cli = v.clignotant ? `<g class="clignote" fill="#ff9d00" stroke="#7a3d00" stroke-width=".8">${{
     gauche: '<circle cx="-11" cy="-19" r="4"/><circle cx="-11" cy="19" r="4"/>',
     droite: '<circle cx="11" cy="-19" r="4"/><circle cx="11" cy="19" r="4"/>' }[v.clignotant]}</g>` : '';
+  const c2 = COUL[v.couleur] ? v.couleur : 'grise';
+  const S = (nom, w, h) => im3(nom, -w / 2, -h / 2, w, h);
+  const dispo = (l) => l.includes(c2) ? c2 : l[0];
   switch (v.type) {
-    case 'bus': return `<rect x="-14" y="-40" width="28" height="80" rx="4" fill="${c}" stroke="#222"/><rect x="-11" y="-37" width="22" height="9" rx="2" fill="#cfe6f7"/><rect x="-9" y="-20" width="18" height="50" rx="2" fill="#fff" opacity=".25"/>${T('BUS', 0, 8, 11, '#fff', 'transform="rotate(0)"')}${v.clignotant ? '<g class="clignote" fill="#ff9d00" stroke="#7a3d00"><circle cx="-14" cy="-35" r="5"/><circle cx="-14" cy="35" r="5"/></g>' : ''}`;
-    case 'tram': return `<rect x="-13" y="-46" width="26" height="92" rx="6" fill="${COUL.jaune}" stroke="#222"/><rect x="-10" y="-43" width="20" height="9" rx="3" fill="#cfe6f7"/><rect x="-10" y="34" width="20" height="9" rx="3" fill="#cfe6f7"/><path d="M-13 0H13" stroke="#222"/>`;
-    case 'velo': return `<path d="M0-17V17" stroke="#111" stroke-width="3.500" stroke-linecap="round"/><path d="M-8-8H8" stroke="#111" stroke-width="2.500"/><ellipse cy="2" rx="7" ry="9" fill="${c}"/><circle cy="0" r="5" fill="#fff" stroke="#111"/>`;
-    case 'ambulance': return `<rect x="-12" y="-23" width="24" height="46" rx="4" fill="#fff" stroke="#222"/><path d="M-9-13h18l-2 8H-7Z" fill="#8fc3e8"/><path d="M-3 4h6v5h5v6H3v5h-6v-5h-5V9h5Z" fill="#d3122a"/><g class="clignote"><circle cx="-7" cy="-2" r="4.500" fill="#1450ff" stroke="#fff"/><circle cx="7" cy="-2" r="4.500" fill="#1450ff" stroke="#fff"/></g>`;
-    case 'camion': return `<rect x="-14" y="-24" width="28" height="64" rx="2" fill="${c}" stroke="#222"/><path d="M-14-6h28M-14 14h28M-14 32h28" stroke="#fff" opacity=".45"/><rect x="-13" y="-42" width="26" height="17" rx="4" fill="#e9edf0" stroke="#222"/><rect x="-10" y="-40" width="20" height="6" rx="2" fill="#8fc3e8"/>${v.clignotant ? cli : ''}`;
-    case 'moto': return `<path d="M0-19V19" stroke="#111" stroke-width="6" stroke-linecap="round"/><path d="M-10-9H10" stroke="#111" stroke-width="3"/><rect x="-7" y="-6" width="14" height="19" rx="6" fill="${c}" stroke="#222"/><circle cy="-2" r="6" fill="#222"/><path d="M-4-5h8" stroke="#8fc3e8" stroke-width="3"/>`;
-    case 'trottinette': return `<path d="M0-13V13" stroke="#111" stroke-width="5" stroke-linecap="round"/><path d="M-8-12H8" stroke="#111" stroke-width="3"/><ellipse cy="2" rx="8" ry="6" fill="${c}"/><circle cy="1" r="5" fill="#fff" stroke="#111"/>`;
-    default: return `<rect x="-11" y="-21" width="22" height="42" rx="6" fill="${c}" stroke="#1b1b1b"/><path d="M-8-9q8-4 16 0l-1 8H-7Z" fill="#cfe6f7"/><path d="M-7 13h14l1 4q-8 2-16 0Z" fill="#cfe6f7"/><rect x="-8" y="-20" width="5" height="3" fill="#fff6c2"/><rect x="3" y="-20" width="5" height="3" fill="#fff6c2"/>${cli}`;
+    case 'bus': return `${S('bus-' + dispo(['rouge', 'bleue', 'jaune']), 40, 92)}${T('BUS', 0, 8, 11, '#fff', 'stroke="#111" stroke-width="2.500" paint-order="stroke"')}${v.clignotant ? '<g class="clignote" fill="#ff9d00" stroke="#7a3d00"><circle cx="-14" cy="-35" r="5"/><circle cx="-14" cy="35" r="5"/></g>' : ''}`;
+    case 'tram': return S('tram', 38, 104);
+    case 'velo': return S('velo-' + dispo(['verte', 'jaune', 'rouge', 'bleue']), 28, 51);
+    case 'ambulance': return `${S('ambulance', 34, 58)}<g class="clignote" fill="#1450ff" stroke="#fff"><circle cx="-7" cy="-9" r="3.500"/><circle cx="7" cy="-9" r="3.500"/></g>`;
+    case 'camion': return S('camion-' + dispo(['grise', 'bleue', 'rouge']), 38, 94) + cli;
+    case 'moto': return S('moto-' + dispo(['grise', 'rouge', 'bleue']), 30, 52);
+    case 'trottinette': return S('trottinette-' + dispo(['verte', 'jaune', 'rouge', 'bleue']), 26, 34);
+    default: return S('auto-' + c2, 30, 50) + cli;
   }
 }
 const pose = (v, x, y, a) => `<g transform="translate(${x} ${y}) rotate(${a})">${usager(v)}</g>`;
@@ -34,8 +43,9 @@ const etiquette = (t, x, y, moi) => {
   const l = t.length * 6.8 + 10;
   return `<rect x="${x - l / 2}" y="${y - 9}" width="${l}" height="17" rx="8" fill="${moi ? '#ffd400' : '#fff'}" stroke="#111"/>${T(t, x, y + 4, 11)}`;
 };
-const pieton = (x, y) => `<g transform="translate(${x} ${y})"><circle r="9" fill="#ff6f61" stroke="#111"/><circle r="4.500" fill="#4a2b14"/></g>`;
-const maison = (x, y, w, h, c) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}" stroke="#7a6a58"/><path d="M${x} ${y + h / 2}h${w}" stroke="#7a6a58" stroke-width=".8"/>`;
+const pieton = (x, y) => im3('pieton', x - 19, y - 19, 38, 38);
+let toits = 0;
+const maison = (x, y, w, h) => `<g><rect x="${x + 3}" y="${y + 4}" width="${w}" height="${h}" opacity=".3"/>${im3('toit' + (toits++ % 4 + 1), x, y, w, h, 'preserveAspectRatio="xMidYMid slice"')}</g>`;
 const defFleche = (id, c) => `<marker id="${id}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.500" markerHeight="4.500" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="${c}"/></marker>`;
 
 /* ---------- Carrefour vu du dessus ---------- */
@@ -48,13 +58,13 @@ const DIR = {
 function carrefour(d) {
   const b = d.branches || ['N', 'E', 'S', 'W'], m = 36, X = 180, Y = 150;
   const terre = d.terre || [];
-  let o = `<rect width="360" height="300" fill="${d.ville ? PAVE : HERBE}"/>`;
+  let o = `<rect width="360" height="300" fill="${sol(d.ville ? 'pave' : 'herbe')}"/>`;
   const defs = [];
   if (d.ville) o += maison(12, 12, 84, 62, '#e2a98a') + maison(268, 12, 80, 54, '#c9b08f') + maison(12, 236, 80, 54, '#b9c4cf') + maison(276, 236, 74, 54, '#e6c39a');
-  else o += [[40, 45], [80, 30], [325, 40], [30, 262], [75, 275], [320, 268]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="15" fill="#5d9a4c"/><circle cx="${x - 3}" cy="${y - 3}" r="8" fill="#79b765"/>`).join('');
+  else o += [[40, 45], [80, 30], [325, 40], [30, 262], [75, 275], [320, 268]].map(([x, y], i) => arbre(x, y, i)).join('');
   const rect = { N: [X - m, 0, 2 * m, Y], S: [X - m, Y, 2 * m, 150], W: [0, Y - m, X, 2 * m], E: [X, Y - m, 180, 2 * m] };
-  for (const k of [...terre, ...b.filter((k) => !terre.includes(k))]) { const [x, y, w, h] = rect[k]; o += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${terre.includes(k) ? '#b98d5a' : ROUTE}"/>`; }
-  o += `<rect x="${X - m}" y="${Y - m}" width="${2 * m}" height="${2 * m}" fill="${ROUTE}"/>`;
+  for (const k of [...terre, ...b.filter((k) => !terre.includes(k))]) { const [x, y, w, h] = rect[k]; o += `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${terre.includes(k) ? '#b98d5a' : sol('route')}"/>`; }
+  o += `<rect x="${X - m}" y="${Y - m}" width="${2 * m}" height="${2 * m}" fill="${sol('route')}"/>`;
   for (const k of terre) { // ornières et cailloux du chemin de terre
     const e = k === 'E' ? 1 : -1; const x0 = X + e * m;
     o += `<path d="M${x0} 137H${e > 0 ? 360 : 0} M${x0} 163H${e > 0 ? 360 : 0}" stroke="#8f6838" stroke-width="7" stroke-dasharray="22 5"/><path d="M${x0} 150H${e > 0 ? 360 : 0}" stroke="#8bb56a" stroke-width="7" stroke-dasharray="16 6"/>`;
@@ -115,16 +125,16 @@ function carrefour(d) {
     const nom = v.moi ? 'VOUS' : v.nom || '';
     if (nom) { const [lx, ly] = { S: [v.surPiste ? 252 : 134, v.surPiste ? 284 : 262], N: [208 + 16, 40], E: [310, 104], W: [48, 199] }[v.de]; voitures += etiquette(nom, lx, ly, v.moi); }
   }
-  return svg(360, 300, d.alt, `<defs>${defs.join('')}</defs>${o}${voitures}`);
+  return svg(360, 300, d.alt, `<defs>${sols()}${defs.join('')}</defs>${o}${voitures}`);
 }
 
 /* ---------- Rond-point ---------- */
 function rondpoint(d) {
   const X = 180, Y = 150, re = 94, ri = 42, rm = 68, m = 27; const defs = [];
-  let o = `<rect width="360" height="300" fill="${HERBE}"/>`;
-  o += `<path d="M${X} 0V300M0 ${Y}H360" stroke="${ROUTE}" stroke-width="${2 * m}"/><circle cx="${X}" cy="${Y}" r="${re}" fill="${ROUTE}"/>`;
+  let o = `<rect width="360" height="300" fill="${sol('herbe')}"/>`;
+  o += `<path d="M${X} 0V300M0 ${Y}H360" stroke="${sol('route')}" stroke-width="${2 * m}"/><circle cx="${X}" cy="${Y}" r="${re}" fill="${sol('route')}"/>`;
   o += `<path d="M${X} 0V38M${X} 300V262M0 ${Y}H68M360 ${Y}H292" stroke="#fff" stroke-width="2.500" stroke-dasharray="9 6"/>`;
-  o += `<circle cx="${X}" cy="${Y}" r="${ri}" fill="#7dbb62" stroke="#eee" stroke-width="4"/><circle cx="${X}" cy="${Y}" r="14" fill="#4c8a3c"/>`;
+  o += `<circle cx="${X}" cy="${Y}" r="${ri}" fill="${sol('herbe')}" stroke="#eee" stroke-width="4"/>${arbre(X, Y, 1)}`;
   for (const a of [0, 90, 180, 270]) { // triangles de cession, B1 et D5 à chaque accès
     o += `<g transform="translate(${X} ${Y}) rotate(${a})">${[0, 1, 2].map((i) => `<path d="M${2 + i * 8} 93h7l-3.500 9Z" fill="#fff"/>`).join('')}</g>`;
   }
@@ -144,18 +154,18 @@ function rondpoint(d) {
     } else { [x, y, a] = { S: [194, 272, 0], W: [40, 164, 90] }[v.entree]; ch = v.entree === 'S' ? `M194 247Q196 218 222 208` : `M66 164Q92 164 100 190`; l = v.entree === 'S' ? [140, 284] : [36, 134]; }
     vv += `<path d="${ch}" fill="none" stroke="${c}" stroke-width="4" stroke-dasharray="8 4" marker-end="url(#${id})"/>` + pose(v, x, y, a) + (l ? etiquette(v.moi ? 'VOUS' : v.nom, l[0], l[1], v.moi) : '');
   }
-  return svg(360, 300, d.alt, `<defs>${defs.join('')}</defs>${o}${vv}`);
+  return svg(360, 300, d.alt, `<defs>${sols()}${defs.join('')}</defs>${o}${vv}`);
 }
 
 /* ---------- Bus qui quitte son arrêt ---------- */
 function bus(d) {
   const id = `m${uid}`;
-  let o = `<rect width="360" height="300" fill="${d.ville ? PAVE : HERBE}"/>`;
-  o += d.ville ? maison(10, 10, 76, 80, '#e2a98a') + maison(10, 106, 76, 80, '#b9c4cf') + maison(10, 202, 76, 88, '#c9b08f') + maison(280, 10, 72, 90, '#e6c39a') : [[40, 50], [70, 130], [35, 220], [320, 40], [335, 250]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="17" fill="#5d9a4c"/>`).join('');
-  o += `<rect x="112" y="0" width="112" height="300" fill="${ROUTE}"/><path d="M224 20q34 8 34 36v116q0 28-34 36Z" fill="#747d87"/><path d="M168 0V300" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/><path d="M224 14V214" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>`;
+  let o = `<rect width="360" height="300" fill="${sol(d.ville ? 'pave' : 'herbe')}"/>`;
+  o += d.ville ? maison(10, 10, 76, 80, '#e2a98a') + maison(10, 106, 76, 80, '#b9c4cf') + maison(10, 202, 76, 88, '#c9b08f') + maison(280, 10, 72, 90, '#e6c39a') : [[40, 50], [70, 130], [35, 220], [320, 40], [335, 250]].map(([x, y], i) => arbre(x, y, i)).join('');
+  o += `<rect x="112" y="0" width="112" height="300" fill="${sol('route')}"/><path d="M224 20q34 8 34 36v116q0 28-34 36Z" fill="#747d87"/><path d="M168 0V300" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/><path d="M224 14V214" stroke="#fff" stroke-width="2" stroke-dasharray="5 5"/>`;
   o += `<rect x="262" y="104" width="12" height="44" rx="2" fill="#7db7e0" stroke="#345"/>${T('ARRÊT', 296, 130, 12)}`;
   if (d.panneau) o += placer(d.panneau, 296, 256, 50);
-  o += `<defs>${defFleche(id, COUL.rouge)}${defFleche(id + 'b', COUL.bleue)}</defs>`;
+  o += `<defs>${sols()}${defFleche(id, COUL.rouge)}${defFleche(id + 'b', COUL.bleue)}</defs>`;
   o += `<path d="M236 74Q230 40 200 28" fill="none" stroke="${COUL.rouge}" stroke-width="4" stroke-dasharray="8 4" marker-end="url(#${id})"/><path d="M197 214V160" stroke="${COUL.bleue}" stroke-width="4" stroke-dasharray="8 4" marker-end="url(#${id}b)"/>`;
   o += pose({ type: 'bus', couleur: 'rouge', clignotant: 'gauche' }, 241, 118, 0) + pose({ couleur: 'bleue' }, 197, 244, 0) + etiquette('VOUS', 197, 280, true);
   return svg(360, 300, d.alt, o);
@@ -167,20 +177,17 @@ const pt = (x, s) => [VX + (x - VX) * s, VY + (BAS - VY) * s];
 const bandeP = (x1, x2, c, s1 = 0.02, s2 = 1.35) => { const a = pt(x1, s1), b = pt(x2, s1), e = pt(x2, s2), f = pt(x1, s2); return `<path d="M${a}L${b}L${e}L${f}Z" fill="${c}"/>`; };
 const continu = (x, l = 9, c = BLANC) => bandeP(x - l / 2, x + l / 2, c);
 const pointille = (x, l = 9, c = BLANC, pas = 1) => { let o = ''; for (let z = 0.8; z < 16; z += pas) o += bandeP(x - l / 2, x + l / 2, c, 1 / (z + pas * .45), 1 / z); return o; };
-function voitureArriere(x, s, c) {
+function voitureArriere(x, s, c) { // à gauche de la ligne axiale, la voiture vient en face
   const [px, py] = pt(x, s);
-  return `<g transform="translate(${px} ${py}) scale(${s})"><ellipse cy="2" rx="72" ry="9" opacity=".3"/><rect x="-60" y="-14" width="24" height="16" fill="#111"/><rect x="36" y="-14" width="24" height="16" fill="#111"/><path d="M-46-96h92l16 42q8 4 8 14v30h-140v-30q0-10 8-14Z" fill="${c}" stroke="#222" stroke-width="2"/><path d="M-40-90h80l12 34h-104Z" fill="#bcdcf0"/><rect x="-66" y="-46" width="22" height="13" fill="#d3122a"/><rect x="44" y="-46" width="22" height="13" fill="#d3122a"/><rect x="-24" y="-32" width="48" height="13" fill="#fff" stroke="#a00"/></g>`;
+  return `<g transform="translate(${px} ${py}) scale(${s})">${im3(x < 51 ? 'face-grise' : 'arriere-' + (COUL[c] ? c : 'rouge'), -95, -116, 190, 130)}</g>`;
 }
+const lampe = (y, r, c, on) => (on ? `<circle cy="${y}" r="${r * 1.7}" fill="${c}" opacity=".28"/>` : '') + `<circle cy="${y}" r="${r}" fill="${on ? c : '#2b2f33'}" stroke="#000" stroke-width=".8"/><ellipse cx="${-r * .3}" cy="${y - r * .42}" rx="${r * .42}" ry="${r * .24}" fill="#fff" opacity="${on ? .6 : .14}" transform="rotate(-30 ${-r * .3} ${y - r * .42})"/><path d="M${-r - 1.500} ${y - 1}A${r + 1.500} ${r + 1.500} 0 0 1 ${r + 1.500} ${y - 1}" fill="none" stroke="#050607" stroke-width="3"/>`;
 function feuTricolore(x, y, allume, k = 1) {
-  const on = (n, c) => allume === n || (n === 'orange' && allume === 'clignotant') ? c : '#333';
+  const on = (n) => allume === n || (n === 'orange' && allume === 'clignotant');
   const halo = allume === 'clignotant' ? '<g stroke="#ffab00" stroke-width="3" class="clignote"><path d="M-22 0h-9M22 0h9M-17-15l-7-6M17-15l7-6M-17 15l-7 6M17 15l7 6"/></g>' : '';
-  return `<g transform="translate(${x} ${y}) scale(${k})"><rect x="-15" y="-44" width="30" height="88" rx="6" fill="#111" stroke="#fff" stroke-width="2"/><circle cy="-28" r="11" fill="${on('rouge', '#ff2a2a')}"/><circle r="11" fill="${on('orange', '#ffab00')}"/><circle cy="28" r="11" fill="${on('vert', '#19d25f')}"/>${halo}</g>`;
+  return `<g transform="translate(${x} ${y}) scale(${k})"><rect x="-17" y="-46" width="34" height="92" rx="8" fill="#15181b" stroke="#fff" stroke-width="2"/><rect x="-14" y="-43" width="28" height="86" rx="6" fill="#22272b"/>${lampe(-28, 11, '#ff2a2a', on('rouge'))}${lampe(0, 11, '#ffab00', on('orange'))}${lampe(28, 11, '#19d25f', on('vert'))}${halo}</g>`;
 }
-function agent(x, y, geste, k = 1) {
-  const bras = geste === 'leve' ? '<path d="M17-42 27-72 26-104" stroke="#13294d" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M26-104v-13" stroke="#fff" stroke-width="12"/><path d="M-17-42-24-12-22 8" stroke="#13294d" stroke-width="11" fill="none"/>'
-    : '<path d="M-15-38H-56M15-38H56" stroke="#13294d" stroke-width="12"/><path d="M-56-38h-12M56-38h12" stroke="#fff" stroke-width="12"/>';
-  return `<g transform="translate(${x} ${y}) scale(${k})" stroke-linecap="round"><ellipse cy="72" rx="34" ry="6" opacity=".3"/><path d="M-8 14V68M8 14V68" stroke="#13294d" stroke-width="13"/><rect x="-19" y="-49" width="38" height="68" rx="8" fill="#13294d"/><path d="M-19-34h38v34h-38Z" fill="#e4f222"/><path d="M-19-20h38v7h-38Z" fill="#c8ccd0"/>${T('POLICE', 0, -3, 8.500)}${bras}<circle cy="-62" r="12" fill="#e7b48f"/><path d="M-15-66q0-15 15-15t15 15Z" fill="#13294d"/><path d="M-15-66h30v4h-30Z" fill="#fff"/></g>`;
-}
+const agent = (x, y, geste, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">${im3(geste === 'leve' ? 'agent-leve' : 'agent-bras', -90, -131, 180, 215)}</g>`;
 // Lignes au milieu de la chaussée : C continue, D discontinue, c traits courts, CD et DC doubles (gauche puis droite).
 function ligneP(x, t) {
   const un = (x, k) => k === 'C' ? continu(x, 10) : k === 'O' ? continu(x, 12, '#ff8a00') : k === 'c' ? pointille(x, 10, BLANC, .45) : pointille(x, 10);
@@ -189,51 +196,39 @@ function ligneP(x, t) {
 function traversee(d) { // passage pour piétons, passage à niveau, tunnel, signaux au-dessus des bandes
   let o = '';
   if (d.zebra) for (let x = -196; x < 316; x += 62) o += bandeP(x, x + 32, BLANC, .34, .5);
-  if (d.pieton) { const [x, y] = pt(d.pieton === 'chaussee' ? 170 : 372, .42); o += `<g transform="translate(${x} ${y}) scale(.72)"><path d="M-3-34-10 0M3-34 10 0" stroke="#24324a" stroke-width="7" stroke-linecap="round"/><rect x="-10" y="-66" width="20" height="36" rx="6" fill="#e4572e"/><circle cy="-76" r="9" fill="#e7b48f" stroke="#222"/><path d="M-9-60-17-42M9-60 16-42" stroke="#e4572e" stroke-width="6" stroke-linecap="round"/></g>`; }
+  if (d.pieton) { const [x, y] = pt(d.pieton === 'chaussee' ? 170 : 334, .42); o += `<g transform="translate(${x} ${y}) scale(.72)">${im3('pieton-face', -35, -92, 70, 100)}</g>`; }
   if (d.pn) {
     const y1 = pt(0, .3)[1], y2 = pt(0, .4)[1];
     o += `<rect y="${y1 - 3}" width="360" height="${y2 - y1 + 6}" fill="#8b8378"/><path d="M0 ${y1}H360M0 ${y2}H360" stroke="#333" stroke-width="3"/>`;
     if (d.pn === 'barriere') o += `<path d="M252 146H92" stroke="#fff" stroke-width="8"/><path d="M252 146H92" stroke="#d3122a" stroke-width="8" stroke-dasharray="16 16"/><path d="M252 128v50" stroke="#555" stroke-width="8"/>`;
     if (d.train) o += `<rect x="-10" y="${y1 - 40}" width="210" height="42" rx="6" fill="#2f5fa8" stroke="#222"/><path d="M8 ${y1 - 32}h24v14H8Zm40 0h24v14H48Zm40 0h24v14H88Zm40 0h24v14h-24Z" fill="#dff1fb"/>`;
   }
-  if (d.tunnel) o += `<path d="M96 126V84q0-34 84-34t84 34v42" fill="#6d747b" stroke="#4a5056" stroke-width="3"/><path d="M112 ${pt(0, .17)[1]}V92q0-24 68-24t68 24v${pt(0, .17)[1] - 92}Z" fill="#1d2126"/><g fill="#ffd66b"><circle cx="150" cy="82" r="2.500"/><circle cx="180" cy="79" r="2.500"/><circle cx="210" cy="82" r="2.500"/></g>`;
   if (d.portique) { const n = d.portique.length; o += '<path d="M60 108V30H300V108" fill="none" stroke="#7b858e" stroke-width="7"/>'; d.portique.forEach((f, i) => { o += feuBande(f, 180 + (i - (n - 1) / 2) * 74, 40, .8); }); }
   return o;
 }
 function conducteur(d) {
   const W = 360, H = 250; const nuit = d.meteo === 'nuit', brume = d.meteo === 'brouillard', pluie = d.meteo === 'pluie', neige = d.meteo === 'neige';
-  const ciel = nuit ? '#17233c' : brume ? '#cfd6da' : pluie ? '#9fb0bd' : neige ? '#d8e2ea' : '#a6d8f5';
-  const sol = neige ? '#f1f5f8' : d.decor === 'ville' ? '#cfc6b8' : '#93c572';
-  let o = `<rect width="${W}" height="${VY + 2}" fill="${ciel}"/><rect y="${VY}" width="${W}" height="${H - VY}" fill="${sol}"/>`;
-  if (d.decor === 'ville') {
-    const im = (x, y, w, c) => { let f = `<rect x="${x}" y="${y}" width="${w}" height="${VY + 8 - y}" fill="${c}"/>`; for (let i = x + 5; i < x + w - 7; i += 13) for (let j = y + 7; j < VY - 6; j += 15) f += `<rect x="${i}" y="${j}" width="7" height="9" fill="#f7ecc3"/>`; return f; };
-    o += im(0, 14, 48, '#c0705a') + im(48, 34, 38, '#d9b38a') + im(86, 54, 32, '#a9b4bf') + im(118, 72, 24, '#c98f70') + im(214, 72, 26, '#b7a58d') + im(240, 54, 32, '#c0705a') + im(272, 34, 40, '#c4cbd2') + im(312, 14, 48, '#d9b38a');
-  } else if (!brume) {
-    o += `<path d="M0 ${VY}q50-24 100-8t90-6 90 4 80-8v20H0Z" fill="${neige ? '#dbe4ea' : '#6fa85a'}"/>`;
-    if (d.decor !== 'autoroute') o += [[26, 1], [62, .6], [330, .9], [300, .55]].map(([x, k]) => `<g transform="translate(${x} ${VY + 6}) scale(${k})"><rect x="-3" y="-14" width="6" height="16" fill="#6b4b2a"/><circle cy="-30" r="20" fill="#3f7f38"/></g>`).join('');
-  }
-  const r = neige ? '#c9d1d8' : pluie ? '#4c555e' : ROUTE;
+  // Décor en 3D calculé avec la même perspective que pt() : les lignes et les usagers se posent dessus.
+  const decor = neige ? 'campagne-neige' : nuit ? 'campagne-nuit' : brume ? 'campagne-brouillard' : d.route === 'autoroute' || d.decor === 'autoroute' ? (pluie ? 'autoroute-pluie' : 'autoroute')
+    : pluie ? 'campagne-pluie' : d.tunnel ? 'campagne-tunnel' : { '2x2-terreplein': 'campagne-terreplein', '2x2-lignes': 'campagne-lignes', 'voie-centrale': 'campagne-voiecentrale' }[d.route] || (d.decor === 'ville' ? 'ville' : 'campagne') + (d.carrefour ? '-carrefour' : '');
+  let o = im3(decor, 0, 0, W, H);
   switch (d.route) {
-    case '2x2-terreplein': case 'autoroute': {
-      o += bandeP(-760, -300, r) + pointille(-530) + bandeP(-300, -180, '#7fae66') + bandeP(-180, d.route === 'autoroute' ? 420 : 304, r) + continu(-176) + pointille(62) + continu(296);
-      o += `<path d="M${pt(-240, .06)}L${pt(-240, 1.2)}" stroke="#d6dade" stroke-width="5"/>`;
-      for (const z of [.12, .2, .32, .5]) { const [x, y] = pt(-240, z); o += `<path d="M${x} ${y}v${22 * z}" stroke="#777" stroke-width="${8 * z}"/><path d="M${x - 14 * z} ${y - 10 * z}h${28 * z}" stroke="#e8ebee" stroke-width="${22 * z}"/>`; }
-      break;
-    }
-    case '2x2-lignes': o += bandeP(-640, 304, r) + pointille(-405) + continu(-186, 10) + continu(-164, 10) + pointille(65); break;
-    case 'voie-centrale': o += bandeP(-90, 450, r) + pointille(38, 7, BLANC, .8) + pointille(56, 7, BLANC, .8) + pointille(304, 7, BLANC, .8) + pointille(322, 7, BLANC, .8); break;
-    default: o += bandeP(-216, 318, r) + (d.ligne ? ligneP(51, d.ligne) : pointille(51));
+    case '2x2-terreplein': case 'autoroute': o += pointille(-530) + continu(-176) + pointille(62) + continu(296); break;
+    case '2x2-lignes': o += pointille(-405) + continu(-186, 10) + continu(-164, 10) + pointille(65); break;
+    case 'voie-centrale': o += pointille(38, 7, BLANC, .8) + pointille(56, 7, BLANC, .8) + pointille(304, 7, BLANC, .8) + pointille(322, 7, BLANC, .8); break;
+    default: o += d.ligne ? ligneP(51, d.ligne) : pointille(51);
   }
-  if (d.carrefour) { // chaussée transversale devant soi
-    const s1 = .3, s2 = .44; const y1 = pt(0, s1)[1], y2 = pt(0, s2)[1]; o += `<rect y="${y1}" width="${W}" height="${y2 - y1}" fill="${r}"/>`;
+  if (d.carrefour) { // chaussée transversale devant soi : les lignes s'arrêtent au croisement
+    o += `<clipPath id="x${uid}"><rect y="${pt(0, .3)[1]}" width="${W}" height="${pt(0, .44)[1] - pt(0, .3)[1]}"/></clipPath><g clip-path="url(#x${uid})">${im3(decor, 0, 0, W, H)}</g>`;
     if (d.stop) o += bandeP(56, 312, BLANC, .5, .54);
   }
   o += traversee(d);
-  for (const v of d.devant || []) o += voitureArriere(v.x ?? 180, v.s, COUL[v.couleur] || COUL.rouge);
-  if (d.velo) { const [x, y] = pt(270, .5); o += `<g transform="translate(${x} ${y}) scale(.7)"><path d="M0 0V-30" stroke="#111" stroke-width="7"/><path d="M-9-34 -8-14 -4-6 M9-34 8-20 4-12" stroke="#223" stroke-width="7" fill="none"/><path d="M-13-66h26l-3 36h-20Z" fill="#f2b600"/><path d="M-13-62-18-40M13-62 18-40" stroke="#f2b600" stroke-width="7"/><circle cy="-76" r="10" fill="#fff" stroke="#222"/><rect x="-4" y="-26" width="8" height="5" fill="#d3122a"/></g>`; }
-  if (brume) o += `<defs><linearGradient id="b${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe4e7" stop-opacity=".96"/><stop offset=".55" stop-color="#dfe4e7" stop-opacity=".92"/><stop offset="1" stop-color="#dfe4e7" stop-opacity=".1"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#b${uid})"/>`;
-  if (pluie) { let g = ''; for (let i = 0; i < 60; i++) { const x = (i * 67) % 370, y = (i * 41) % 205; g += `M${x} ${y}l-4 13`; } o += `<path d="${g}" stroke="#eaf4fb" stroke-width="1.500" opacity=".8"/>`; }
-  if (neige) for (let i = 0; i < 55; i++) o += `<circle cx="${(i * 67) % 362}" cy="${(i * 43) % 205}" r="2.200" fill="#fff" stroke="#b8c6d0" stroke-width=".5"/>`;
+  for (const v of d.devant || []) o += voitureArriere(v.x ?? 180, v.s, v.couleur);
+  if (d.velo) { const [x, y] = pt(270, .5); o += `<g transform="translate(${x} ${y}) scale(.72)">${im3('velo-arriere', -35, -104, 70, 112)}</g>`; }
+  if (brume) o += `<rect width="${W}" height="${H}" fill="#dfe4e7" opacity=".18"/>`;
+  const h = (i, k) => Math.abs(Math.sin(i * k) * 43758.5453) % 1; // répartition irrégulière mais toujours identique
+  if (pluie) { let g = ''; for (let i = 0; i < 90; i++) { const l = 6 + h(i, 3.7) * 12; g += `M${(h(i, 12.9) * 370).toFixed(1)} ${(h(i, 78.2) * 205).toFixed(1)}l${(-l * .28).toFixed(1)} ${l.toFixed(1)}`; } o += `<path d="${g}" stroke="#eaf4fb" stroke-width="1" opacity=".6"/>`; }
+  if (neige) for (let i = 0; i < 90; i++) o += `<circle cx="${(h(i, 12.9) * 360).toFixed(1)}" cy="${(h(i, 78.2) * 205).toFixed(1)}" r="${(.8 + h(i, 5.1) * 1.700).toFixed(1)}" fill="#fff" opacity=".9"/>`;
   // Panneaux empilés sur un poteau à droite
   if (d.panneaux || d.feu || d.feuPn) {
     const tailles = (d.panneaux || []).map((p) => panneau(...String(p).split(':'))); const n = tailles.length + (d.feu || d.feuPn ? 1 : 0);
@@ -245,24 +240,57 @@ function conducteur(d) {
   }
   if (d.agent) o += agent(170, 138, d.agent, 1);
   // Tableau de bord
-  o += `<path d="M0 ${H}V222Q180 196 360 222V${H}Z" fill="#20262d"/><path d="M62 ${H}a56 50 0 0 1 112 0" fill="none" stroke="#0c0f12" stroke-width="11"/>`;
+  o += im3('tableau', 0, 0, W, H);
   return svg(W, H, d.alt, o);
 }
 
 /* ---------- Grands panneaux et schéma des distances ---------- */
+// Photo réelle d'un panneau, si nous en avons une pour ce code exact.
+const COMBI = { 'C1+MV': 'p-C1MV', 'A23+F4a:30': 'p-A23F4a', 'E9a+ADDH': 'p-E9aH' }, SANS_RAPPEL = /^(F1a|F3a|D1|F13|A3|A5)\b/; // le texte ou la flèche de la photo diffère du dessin
+const photoDe = (c) => { const n = 'p-' + (/^F[13]a:/.test(c) ? c.slice(0, 3) : c === 'F4a:30' ? 'F4a' : c.replace(':', '-')); return PHOTOS[n] ? n : null; };
+export const aPhoto = (c) => !!photoDe(c);
+const cadre = (nom, x, y, w, h, i, r = 0) => `<clipPath id="c${uid}${i}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"/></clipPath><image href="img/photos/${nom}.webp" x="${x}" y="${y}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#c${uid}${i})"/>`;
+const pastille = (t, x, y) => { const l = t.length * 9.4 + 18; return `<rect x="${x}" y="${y}" width="${l}" height="28" rx="14" fill="#fff" stroke="#111" stroke-width="1.500"/>${T(t, x + l / 2, y + 20, 16)}`; };
+function mosaique(noms, d) {
+  const n = noms.length, col = n === 3 ? 3 : n > 1 ? 2 : 1, w = 360 / col, lig = Math.ceil(n / col), h = n === 3 ? 150 : n > 3 ? 130 : n > 1 ? 180 : 240;
+  const o = noms.map((k, i) => { const x = (i % col) * w, y = Math.floor(i / col) * h; return cadre(k, x + (x ? 2 : 0), y + (y ? 2 : 0), w - (x ? 2 : 0), h - (y ? 2 : 0), i) + (d.lettres || n > 1 ? pastille('ABCD'[i], x + 8, y + 8) : ''); }).join('');
+  return svg(360, h * lig, d.alt, '<rect width="360" height="' + h * lig + '" class="fond-panneau"/>' + o);
+}
+function photo(d) {
+  if (d.noms.length > 1) return mosaique(d.noms, d);
+  const [k] = d.noms, haut = /^siege|^extincteur/.test(k); // photos en hauteur : montrées en entier
+  return svg(360, 240, d.alt, `<rect width="360" height="240" class="fond-panneau"/>${haut ? `<image href="img/photos/${k}.webp" width="360" height="240"/>` : cadre(k, 0, 0, 360, 240, 0)}${d.texte ? pastille(d.texte, 10, 202) : ''}`);
+}
 function grandPanneau(d) {
-  const H = 190, W = 360, n = d.codes.length; let o = '<rect width="360" height="190" class="fond-panneau"/>';
+  if (!d.dessin) {
+    if (d.vertical) { const k = COMBI[d.codes.join('+')]; if (k) return svg(360, 300, d.alt, `<rect width="360" height="300" class="fond-panneau"/><image href="img/photos/${k}.webp" width="360" height="300"/>`); }
+    else {
+      const k = d.codes.map(photoDe);
+      if (k.every(Boolean) && k.length === 1) { // la photo, avec le dessin officiel en rappel
+        const c = d.codes[0]; if (SANS_RAPPEL.test(c)) return svg(360, 240, d.alt, cadre(k[0], 0, 0, 360, 240, 0));
+        const p = panneau(...String(c).split(':')), e = Math.min(66 / p.h, 78 / p.w), w = p.w * e, h = p.h * e;
+        return svg(360, 240, d.alt, `${cadre(k[0], 0, 0, 360, 240, 0)}<rect x="8" y="${232 - h - 12}" width="${w + 12}" height="${h + 12}" rx="8" fill="#fff" stroke="#0003"/>${placer(c, 14 + w / 2, 226 - h / 2, h)}`);
+      }
+      if (k.every(Boolean) && k.length <= 4 && (d.lettres || !d.codes.some((c) => /^D1$/.test(c)))) return mosaique(k, d);
+    }
+  }
+  // Pas de photo : le dessin officiel, posé sur un poteau devant un décor flou.
+  const H = 200, W = 360, n = d.codes.length; const ville = /^(E|F1|F4|F12|F103|F111|Z)/.test(d.codes[0]);
+  const poteau = (x, y) => `<path d="M${x} ${y}V${H}" stroke="#6f7880" stroke-width="8"/><path d="M${x - 1.500} ${y}V${H}" stroke="#c3cad0" stroke-width="3"/>`;
+  let o = im3(ville ? 'fond-ville' : 'fond-campagne', 0, 0, W, H, 'preserveAspectRatio="xMidYMid slice"'), signes = '';
   if (d.vertical) { // panneaux superposés sur le même poteau
-    o += '<path d="M180 30V190" stroke="#8a939b" stroke-width="7"/>';
-    let y = 9; const n2 = d.codes.length;
-    for (const c of d.codes) { const p = panneau(...String(c).split(':')); const h = c.startsWith('ADD') ? 150 * p.h / p.w * .85 : n2 > 1 ? Math.min(d.codes.some((k) => k.startsWith('ADD')) ? 108 : 84, 150 * p.h / p.w) : 140; o += placer(c, 180, y + h / 2, h); y += h + 5; }
-  } else d.codes.forEach((c, i) => { const x = W * (i + .5) / n; const p = panneau(...String(c).split(':')); const hh = Math.min(150, (W / n - 24) * p.h / p.w * (n > 1 ? 1 : .7)); o += placer(c, x, H / 2 - (d.lettres ? 12 : 0), d.lettres ? hh * .85 : hh); if (d.lettres) o += T('ABCD'[i], x, 184, 16); });
-  return svg(W, H, d.alt, o);
+    o += poteau(180, 20);
+    let y = 9; for (const c of d.codes) { const p = panneau(...String(c).split(':')); const h = c.startsWith('ADD') ? 150 * p.h / p.w * .85 : n > 1 ? Math.min(d.codes.some((k) => k.startsWith('ADD')) ? 108 : 84, 150 * p.h / p.w) : 140; signes += placer(c, 180, y + h / 2, h); y += h + 5; }
+  } else d.codes.forEach((c, i) => {
+    const x = W * (i + .5) / n; const p = panneau(...String(c).split(':')); const hh = Math.min(150, (W / n - 24) * p.h / p.w * (n > 1 ? 1 : .7));
+    o += poteau(x, H / 2 - 20); signes += placer(c, x, H / 2 - (d.lettres ? 6 : 8), d.lettres ? hh * .85 : hh); if (d.lettres) signes += pastille('ABCD'[i], x - W / n / 2 + 6, 6);
+  });
+  return svg(W, H, d.alt, `${o}<g class="ob">${signes}</g>`);
 }
 function distance(d) {
   const L = d.lettres; const noms = L ? ['A', 'B'] : ['Réaction', 'Freinage'].map((n, i) => d.val ? `${n} ${d.val[i]}` : n);
-  let o = `<rect width="360" height="190" fill="#bfe3f7"/><rect y="86" width="360" height="104" fill="${HERBE}"/><rect y="92" width="360" height="40" fill="${ROUTE}"/><path d="M0 112H360" stroke="#fff" stroke-width="2.500" stroke-dasharray="14 10"/>`;
-  const auto = (x, c, frein) => `<g transform="translate(${x} 104)"><path d="M-24-6q0-7 8-8l8-10h18l9 10q8 1 8 8v7h-51Z" fill="${c}" stroke="#222"/><path d="M-6-22h7v8h-13Zm10 0h5l7 8H4Z" fill="#dff1fb"/><circle cx="-13" cy="2" r="6" fill="#111"/><circle cx="14" cy="2" r="6" fill="#111"/>${frein ? '<rect x="-27" y="-9" width="5" height="6" fill="#ff2a2a"/>' : ''}</g>`;
+  let o = `<defs>${sols()}</defs><rect width="360" height="190" fill="${sol('herbe')}"/><rect width="360" height="76" fill="#cfe8f7"/><rect y="92" width="360" height="40" fill="${sol('route')}"/><path d="M0 112H360" stroke="#fff" stroke-width="2.500" stroke-dasharray="14 10"/>`;
+  const auto = (x, c, frein) => `<g transform="translate(${x} 104)">${im3(frein ? 'cote-bleue-stop' : 'cote-bleue', -29.700, -14, 59.300, 24.800)}</g>`;
   o += auto(36, COUL.bleue) + `<g opacity=".55">${auto(140, COUL.bleue, true)}</g>` + `<g opacity=".8">${auto(306, COUL.bleue, true)}</g>`;
   o += `<path d="M36 70V150M140 70V150M306 70V150" stroke="#111" stroke-width="1.500" stroke-dasharray="4 3"/>`;
   o += T('Danger vu', 40, 62, 12) + T('Pied sur le frein', 142, 62, 12) + T('Arrêt', 306, 62, 12);
@@ -276,11 +304,11 @@ function route(d) {
   const voies = d.voies || ['b', 'h'], n = voies.length, L = d.large || Math.min(50, 200 / n), H = 300;
   const larg = (l) => (l || []).reduce((t, b) => t + (BORDS[b]?.[0] || 0), 0);
   const x0 = 180 - (n * L + larg(d.droite) - larg(d.gauche)) / 2, X = (v) => x0 + (v + .5) * L, bx = (v) => x0 + v * L;
-  const defs = []; let o = `<rect width="360" height="${H}" fill="${d.ville ? PAVE : HERBE}"/>`;
+  const defs = []; let o = `<rect width="360" height="${H}" fill="${sol(d.ville ? 'pave' : 'herbe')}"/>`;
   if (d.ville) o += maison(4, 8, 44, 84, '#e2a98a') + maison(4, 106, 44, 84, '#b9c4cf') + maison(4, 204, 44, 88, '#c9b08f') + maison(316, 8, 40, 84, '#e6c39a') + maison(316, 106, 40, 84, '#c98f70') + maison(316, 204, 40, 88, '#b9c4cf');
-  else o += [[24, 40], [30, 150], [22, 255], [338, 60], [334, 170], [340, 270]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="15" fill="#5d9a4c"/><circle cx="${x - 3}" cy="${y - 3}" r="8" fill="#79b765"/>`).join('');
+  else o += [[24, 40], [30, 150], [22, 255], [338, 60], [334, 170], [340, 270]].map(([x, y], i) => arbre(x, y, i)).join('');
   const bande = (x, k, t = 'D') => { const c = t === 'O' ? '#ff8a00' : '#fff'; const da = { C: '', O: '', D: 'stroke-dasharray="16 14"', c: 'stroke-dasharray="9 4"' }[t]; return `<path d="M${x} 0V${H}" stroke="${c}" stroke-width="${k}" ${da}/>`; };
-  o += `<rect x="${x0}" width="${n * L}" height="${H}" fill="${ROUTE}"/>`;
+  o += `<rect x="${x0}" width="${n * L}" height="${H}" fill="${sol('route')}"/>`;
   for (const [cote, e] of [['gauche', -1], ['droite', 1]]) {
     let x = e < 0 ? x0 : x0 + n * L;
     for (const b of d[cote] || []) {
@@ -299,7 +327,7 @@ function route(d) {
   const def = voies.slice(1).map(() => 'D');
   (d.lignes || def).forEach((t, i) => { if (!t) return; const x = bx(i + 1); o += t.length === 1 ? bande(x, 3.5, t) : bande(x - 4, 3.5, t[0]) + bande(x + 4, 3.5, t[1]); });
   if (d.carrefour !== undefined) {
-    const y = d.carrefour, c = d.cotes || 'GD'; o += `<rect x="${c.includes('G') ? 0 : x0}" y="${y - 32}" width="${(c.includes('D') ? 360 : x0 + n * L) - (c.includes('G') ? 0 : x0)}" height="64" fill="${ROUTE}"/>`;
+    const y = d.carrefour, c = d.cotes || 'GD'; o += `<rect x="${c.includes('G') ? 0 : x0}" y="${y - 32}" width="${(c.includes('D') ? 360 : x0 + n * L) - (c.includes('G') ? 0 : x0)}" height="64" fill="${sol('route')}"/>`;
     const q = (a, b) => `<path d="M${a} ${y}H${b}" stroke="#fff" stroke-width="2.500" stroke-dasharray="12 9"/>`;
     if (c.includes('G')) o += q(0, x0 - 6); if (c.includes('D')) o += q(x0 + n * L + 6, 360);
   }
@@ -336,7 +364,7 @@ function route(d) {
     if (c.y2 !== undefined) { const x = X(c.v); vv += `<path d="M${x} ${c.y1}V${c.y2}M${x - 7} ${c.y1}h14M${x - 7} ${c.y2}h14" ${tr}/><rect x="${x - l / 2}" y="${(c.y1 + c.y2) / 2 - 10}" width="${l}" height="20" rx="4" fill="#fff" stroke="#111"/>${T(c.t, x, (c.y1 + c.y2) / 2 + 5, 13)}`; }
     else { const a = X(c.v1), b = X(c.v2), my = c.y + (c.dy ?? -16); vv += `<path d="M${a} ${c.y}H${b}M${a} ${c.y - 7}v14M${b} ${c.y - 7}v14" ${tr}/><rect x="${(a + b) / 2 - l / 2}" y="${my - 10}" width="${l}" height="20" rx="4" fill="#fff" stroke="#111"/>${T(c.t, (a + b) / 2, my + 5, 13)}`; }
   }
-  return svg(360, H, d.alt, `<defs>${defs.join('')}</defs>${o}${vv}`);
+  return svg(360, H, d.alt, `<defs>${sols()}${defs.join('')}</defs>${o}${vv}`);
 }
 
 /* ---------- Feux de signalisation en gros plan ---------- */
@@ -349,11 +377,12 @@ function feuPn(x, y, etat, k = 1) {
   return `<g transform="translate(${x} ${y}) scale(${k})"><path d="M0-38 44 34H-44Z" fill="#111" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="-17" cy="18" r="11" fill="${r ? '#ff2a2a' : '#333'}"/><circle cx="17" cy="18" r="11" fill="${r ? '#7a1414' : '#333'}"/><circle cy="-10" r="9" fill="${r ? '#333' : '#f4f7ff'}"/>${r ? '<path d="M-34 4-26 9M-37 18h-7" stroke="#ff2a2a" stroke-width="3" class="clignote"/>' : '<path d="M-15-18l-6-4M15-18l6-4" stroke="#fff" stroke-width="3" class="clignote"/>'}</g>`;
 }
 function feux(d) {
-  const n = d.feux.length + (d.panneau ? 1 : 0), W = 360; let o = '<rect width="360" height="190" class="fond-panneau"/>';
+  const n = d.feux.length + (d.panneau ? 1 : 0), W = 360; let o = im3('fond-ville', 0, 0, 360, 190, 'preserveAspectRatio="xMidYMid slice"');
   const FL = { droite: 0, gauche: 180, haut: 270 };
   const fl = (dir, c, y) => `<g transform="translate(0 ${y}) rotate(${FL[dir]})"><path d="M-8 0H5M-1-7 6 0-1 7" fill="none" stroke="${c}" stroke-width="4"/></g>`;
   const bonhomme = (vert) => `<g fill="none" stroke="${vert ? '#19d25f' : '#ff2a2a'}" stroke-width="5" stroke-linecap="round"><path d="${vert ? 'M0-8V6L-8 18M0 6 8 18M-9 2 0-6 9 2' : 'M0-8V6M-4 6V18M4 6V18M-7-6V6M7-6V6'}"/></g><circle cy="-15" r="5" fill="${vert ? '#19d25f' : '#ff2a2a'}"/>`;
   const bici = (c) => `<g fill="none" stroke="${c}" stroke-width="3"><circle cx="-9" cy="4" r="7"/><circle cx="9" cy="4" r="7"/><path d="M-9 4-4-7H6L9 4M-4-7 0 4H-9M6-7V-11H10"/></g>`;
+  for (let i = 0; i < n; i++) o += `<path d="M${W * (i + .5) / n} 95V190" stroke="#5d666e" stroke-width="8"/>`;
   if (d.panneau) o += placer(d.panneau, W * (n - .5) / n, 95, 120);
   d.feux.forEach((f, i) => {
     const x = W * (i + .5) / n, [t, a, b] = f.split(':'); const k = n > 3 ? .95 : 1.35;
@@ -366,7 +395,7 @@ function feux(d) {
     } else if (t === 'pieton' || t === 'velo') o += `<g transform="translate(${x} 95) scale(${k})"><rect x="-22" y="-52" width="44" height="104" rx="6" fill="#111" stroke="#fff" stroke-width="2"/><g transform="translate(0 ${a === 'rouge' ? -24 : 26})">${t === 'pieton' ? bonhomme(a === 'vert') : bici(a === 'vert' ? '#19d25f' : '#ff2a2a')}</g></g>`;
     else if (t === 'pn') o += feuPn(x, 95, a, 1.700);
     else o += feuBande(t, x, 95, n > 2 ? 1.500 : 2);
-    if (d.lettres) o += T('ABC'[i], x, 182, 15);
+    if (d.lettres) o += pastille('ABC'[i], x - W / n / 2 + 6, 6);
   });
   return svg(W, 190, d.alt, o);
 }
@@ -387,7 +416,11 @@ const TEMOINS = { // symboles du tableau de bord
   pneus: ['#ffab00', '<path d="M-13-16q-10 14 0 28H13q10-14 0-28M-9 16v5M0 16v5M9 16v5" fill="none" stroke="currentColor" stroke-width="4"/><path d="M0-12V2" stroke="currentColor" stroke-width="4.500"/><circle cy="7" r="2.800" fill="currentColor"/>'],
   ceinture: ['#ff2a2a', '<circle cx="0" cy="-15" r="6" fill="currentColor"/><path d="M-10 18V0q0-6 10-6t10 6V18Z" fill="none" stroke="currentColor" stroke-width="3.500"/><path d="M-9-3 10 17" stroke="currentColor" stroke-width="4"/>'],
 };
-function objet(t, v) {
+const EN_PHOTO = { extincteur: 'extincteur', trousse: 'trousse', verre: 'biere', gsm: 'gsm2', medicament: 'medicaments', ceinture: 'ceinture', pneu: 'pneu' };
+function objet(t, v, i) {
+  if (EN_PHOTO[t]) { const w = v && t === 'pneu' ? v.length * 8 + 14 : 0; return cadre(EN_PHOTO[t], -66, -66, 132, 132, 'o' + i, 14) + (w ? `<rect x="${-w / 2}" y="40" width="${w}" height="24" rx="12" fill="#fff" stroke="#111"/>${T(v, 0, 57, 14)}` : ''); }
+  if (t === 'triangle') return im3('triangle', -65, -66, 130, 125);
+  if (t === 'gilet') return im3('gilet', -61, -72, 122, 141);
   if (t === 'temoin') { const [c, s] = TEMOINS[v]; return `<rect x="-48" y="-48" width="96" height="96" rx="14" fill="#15191e"/><g transform="scale(1.500)" style="color:${c}" stroke-linejoin="round" stroke-linecap="round">${s}</g>`; }
   switch (t) {
     case 'disque': { // l'heure d'arrivée est donnée en heures décimales
@@ -396,51 +429,41 @@ function objet(t, v) {
     }
     case 'compteur': return `<circle r="66" fill="#17222d" stroke="#8d99a5" stroke-width="4"/>${Array.from({ length: 13 }, (_, i) => `<path d="M0-60V-50" stroke="#fff" stroke-width="3" transform="rotate(${-120 + i * 20})"/>`).join('')}<path d="M0-26V-48" stroke="#ff9d00" stroke-width="5" transform="rotate(${-120 + Math.min(+v, 140) * 240 / 140})"/>${T(v, 0, 14, 40, '#fff')}${T('km/h', 0, 34, 13, '#fff')}`;
     case 'valise': return `<path d="M-16-34v-12h32v12" fill="none" stroke="#5a4632" stroke-width="7"/><rect x="-50" y="-34" width="100" height="76" rx="9" fill="#b9803f" stroke="#5a4632" stroke-width="3"/><path d="M-30-34V42M30-34V42" stroke="#5a4632" stroke-width="5"/>${T(v, 0, 14, 24)}`;
-    case 'triangle': return '<path d="M0-52 56 46H-56Z" fill="none" stroke="#d3122a" stroke-width="17" stroke-linejoin="round"/><path d="M0-52 56 46H-56Z" fill="none" stroke="#ff8b6b" stroke-width="4" stroke-dasharray="6 5"/><path d="M-60 60H60" stroke="#444" stroke-width="7"/>';
-    case 'extincteur': return '<rect x="-22" y="-30" width="44" height="92" rx="14" fill="#d3122a" stroke="#7a0d18" stroke-width="2"/><path d="M-10-30v-14H10v14M-10-46H28M10-42q34 4 30 50" fill="none" stroke="#222" stroke-width="7"/><rect x="-14" y="-6" width="28" height="34" fill="#fff"/><path d="M0 0q12 12 0 22-12-10 0-22" fill="#ff8a00"/>';
-    case 'trousse': return '<rect x="-54" y="-34" width="108" height="76" rx="10" fill="#17884a"/><path d="M-20-34v-12h40v12" fill="none" stroke="#17884a" stroke-width="8"/><path d="M-9-18H9V-5H22V13H9V27H-9V13H-22V-5H-9Z" fill="#fff"/>';
-    case 'gilet': return '<path d="M-46-50-16-58Q0-34 16-58L46-50 40 60H-40Z" fill="#d9ef1f" stroke="#7d8a10" stroke-width="2.500"/><path d="M0-40V60" stroke="#7d8a10" stroke-width="3"/><path d="M-42 6H42V20H-42ZM-41 34H41V48H-41Z" fill="#cfd4d8" stroke="#8d949a"/>';
-    case 'gsm': return '<rect x="-28" y="-56" width="56" height="112" rx="10" fill="#1b1f24"/><rect x="-23" y="-44" width="46" height="86" fill="#d8ecfb"/><rect x="-18" y="-36" width="30" height="16" rx="5" fill="#19c25a"/><rect x="-10" y="-14" width="28" height="16" rx="5" fill="#fff" stroke="#9ab"/><rect x="-18" y="8" width="30" height="16" rx="5" fill="#19c25a"/>';
-    case 'verre': return '<path d="M-28-54H28L22 54H-22Z" fill="#fff" stroke="#789" stroke-width="3"/><path d="M-26-30H26L21 51H-21Z" fill="#f2b600"/><path d="M-30-34q8-16 18-8 8-14 18-2 14-8 24 10l-2 8H-28Z" fill="#fffbe8" stroke="#dcc98a"/>';
-    case 'ethylometre': return `<rect x="-36" y="-40" width="72" height="104" rx="12" fill="#2b3440"/><rect x="-8" y="-62" width="16" height="24" rx="4" fill="#e6eef5" stroke="#789"/><rect x="-28" y="-28" width="56" height="36" rx="4" fill="#bfe8c5"/>${T(v, 0, -4, 20)}${T('mg/l', 0, 6, 9)}<circle cy="36" r="12" fill="#d3122a"/>`;
-    case 'medicament': return '<rect x="-54" y="-30" width="108" height="66" rx="8" fill="#e9edf1" stroke="#8d99a5" stroke-width="2"/>' + [[-32, -10], [0, -10], [32, -10], [-32, 16], [0, 16], [32, 16]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="12" ry="8" fill="#ff9aa8" stroke="#c85a6b"/>`).join('');
-    case 'pneu': return `<circle r="58" fill="#1c1f22"/><circle r="36" fill="#b9c2ca" stroke="#6d767e" stroke-width="3"/><g stroke="#6d767e" stroke-width="7">${[0, 72, 144, 216, 288].map((a) => `<path d="M0-8V-32" transform="rotate(${a})"/>`).join('')}</g><circle r="9" fill="#5b646c"/><circle r="54" fill="none" stroke="#3b4147" stroke-width="7" stroke-dasharray="7 5"/>${v ? `<rect x="-42" y="60" width="84" height="22" rx="4" fill="#fff" stroke="#111"/>${T(v, 0, 76, 14)}` : ''}`;
-    case 'ceinture': return '<circle cy="-46" r="17" fill="#e7b48f" stroke="#222"/><path d="M-36 60V6q0-30 36-30T36 6V60Z" fill="#2f7bff" stroke="#1b3f80" stroke-width="2"/><path d="M-26-14 34 52" stroke="#111" stroke-width="10"/><path d="M-36 52H36" stroke="#111" stroke-width="9"/><rect x="22" y="42" width="18" height="16" rx="3" fill="#d3122a"/>';
     case 'siege': { // siège enfant : dos à la route ou face à la route
       const dos = v === 'dos'; return `<path d="M-60 52H60" stroke="#444" stroke-width="6"/><g transform="scale(${dos ? -1 : 1} 1)"><path d="M-34 46Q-46-40-26-52L-10-46Q-20 0-8 20L36 22V46Z" fill="#3b4a5c" stroke="#1d2630" stroke-width="3"/><circle cx="6" cy="-24" r="14" fill="#e7b48f" stroke="#222"/><path d="M0-8Q-8 10 4 18L38 14" stroke="#ff8a00" stroke-width="13" fill="none" stroke-linecap="round"/></g><path d="M-26-74H26M14-82 28-74 14-66" stroke="#d3122a" stroke-width="5" fill="none"/>${T('ROUTE', 0, -84, 12)}`; }
     case 'papier': return `<rect x="-48" y="-34" width="96" height="66" rx="7" fill="#fff" stroke="#456" stroke-width="3"/><rect x="-48" y="-34" width="96" height="16" rx="6" fill="#0a5ea8"/><rect x="-40" y="-12" width="24" height="30" fill="#cfd9e2"/><path d="M-8-6H40M-8 6H40M-8 18H26" stroke="#8a97a3" stroke-width="4"/>${T(v, 0, 54, 13)}`;
     case 'tel': return `<circle r="56" fill="#d3122a"/>${T(v, 0, 15, 44, '#fff')}`;
-    case 'sommeil': return `<circle cx="-8" cy="8" r="42" fill="#e7b48f" stroke="#222" stroke-width="2"/><path d="M-32 4q8 7 16 0M0 4q8 7 16 0" stroke="#222" stroke-width="4" fill="none"/><ellipse cx="-8" cy="30" rx="8" ry="6" fill="#7a2b2b"/>${T('Z', 34, -24, 26)}${T('Z', 52, -46, 18)}`;
     case 'liquide': return `<path d="M-34-10h68v56h-68Z" fill="#eef3f7" stroke="#456" stroke-width="3"/><path d="M-32 14h64v30h-64Z" fill="${v === 'froid' ? '#ff7ac0' : '#7ec8f2'}"/><path d="M-14-10v-16h28v16" fill="${v === 'froid' ? '#d3122a' : '#2f7bff'}"/><path d="M-34 2h18M-34 30h18" stroke="#111" stroke-width="3"/>${T('MAX', 4, 6, 11)}${T('MIN', 4, 34, 11)}`;
     default: throw new Error('Objet inconnu : ' + t);
   }
 }
 function objets(d) {
+  if (d.noms.length === 1 && EN_PHOTO[d.noms[0]]) return photo({ noms: [EN_PHOTO[d.noms[0]]], alt: d.alt }); // un seul objet : la photo en grand
   const n = d.noms.length; let o = '<rect width="360" height="190" class="fond-panneau"/>';
-  d.noms.forEach((x, i) => { const [t, v] = x.split(':'); o += `<g transform="translate(${360 * (i + .5) / n} ${d.lettres ? 84 : 95}) scale(${n > 2 ? .8 : 1})">${objet(t, v)}</g>`; if (d.lettres) o += T('ABCD'[i], 360 * (i + .5) / n, 182, 15); });
+  d.noms.forEach((x, i) => { const [t, v] = x.split(':'); o += `<g transform="translate(${360 * (i + .5) / n} ${d.lettres ? 84 : 95}) scale(${n > 3 ? .64 : n > 2 ? .8 : 1})" class="ob">${objet(t, v, i)}</g>`; if (d.lettres) o += T('ABCD'[i], 360 * (i + .5) / n, 182, 15); });
   return svg(360, 190, d.alt, o);
 }
 
 /* ---------- Voiture vue de profil : chargement, remorque, remorquage ---------- */
 function profil(d) {
-  let o = `<rect width="360" height="190" fill="#bfe3f7"/><rect y="150" width="360" height="40" fill="${ROUTE}"/>`;
+  let o = `<defs>${sols()}</defs><rect width="360" height="190" fill="#cfe8f7"/><rect y="150" width="360" height="40" fill="${sol('route')}"/>`;
   const roue = (x) => `<circle cx="${x}" cy="148" r="13" fill="#1b1f22"/><circle cx="${x}" cy="148" r="6" fill="#b9c2ca"/>`;
-  const auto = (x, c) => `<g transform="translate(${x} 0)"><path d="M0 142V118q0-8 10-9l18-2 20-25h48l22 25 18 4q8 2 8 12v19Z" fill="${c}" stroke="#222" stroke-width="2"/><path d="M52 88h18v20H36ZM76 88h17l16 20H76Z" fill="#dff1fb"/>${roue(30)}${roue(114)}<rect x="0" y="116" width="6" height="10" fill="#d3122a"/></g>`;
+  const auto = (x, c) => im3('cote-' + c, x - 11, 97, 172, 72);
   const mesure = (x1, x2, y, t) => `<path d="M${x1} ${y}H${x2}M${x1} ${y - 8}v16M${x2} ${y - 8}v16" stroke="#111" stroke-width="2.500"/><rect x="${(x1 + x2) / 2 - t.length * 4.2 - 4}" y="${y - 28}" width="${t.length * 8.4 + 8}" height="20" rx="4" fill="#fff" stroke="#111"/>${T(t, (x1 + x2) / 2, y - 13, 14)}`;
-  if (d.remorquage) { o += auto(196, COUL.jaune) + auto(12, COUL.grise) + `<path d="M156 134H198" stroke="#111" stroke-width="4"/>` + mesure(157, 196, 104, d.remorquage); }
-  else if (d.remorque) { o += auto(190, COUL.bleue) + `<path d="M40 100H160V138H40Z" fill="#c9d1d8" stroke="#222" stroke-width="2"/><path d="M160 134H192" stroke="#222" stroke-width="5"/>${roue(98)}`; if (d.texte) o += `<rect x="46" y="60" width="${d.texte.length * 8.4 + 10}" height="24" rx="4" fill="#fff" stroke="#111"/>${T(d.texte, 51 + d.texte.length * 4.2, 77, 14)}`; }
+  if (d.remorquage) { o += auto(199, 'jaune') + auto(9, 'grise') + `<path d="M156 134H198" stroke="#111" stroke-width="4"/>` + mesure(158, 199, 96, d.remorquage); }
+  else if (d.remorque) { o += auto(193, 'bleue') + `<path d="M40 100H160V138H40Z" fill="#c9d1d8" stroke="#222" stroke-width="2"/><path d="M160 134H192" stroke="#222" stroke-width="5"/>${roue(98)}`; if (d.texte) o += `<rect x="46" y="60" width="${d.texte.length * 8.4 + 10}" height="24" rx="4" fill="#fff" stroke="#111"/>${T(d.texte, 51 + d.texte.length * 4.2, 77, 14)}`; }
   else { // planches sur le toit, l'avant de la voiture est à droite
-    const x1 = d.arriere ? 34 : 120, x2 = d.avant ? 322 : 262; o += auto(120, COUL.bleue) + `<path d="M${x1} 72H${x2}V82H${x1}Z" fill="#c8935a" stroke="#6b4520" stroke-width="2"/><path d="M${x1} 77H${x2}" stroke="#6b4520"/>`;
-    if (d.signal) o += `<g transform="translate(${x1 - 14} 66)"><rect width="28" height="28" fill="#fff" stroke="#222"/><path d="M0 12 12 0H22L0 22ZM6 28 28 6V16L16 28Z" fill="#d3122a"/></g>`;
-    if (d.arriere) o += mesure(x1, 120, 56, d.arriere); if (d.avant) o += mesure(264, x2, 56, d.avant);
+    const x1 = d.arriere ? 34 : 120, x2 = d.avant ? 322 : 262; o += auto(120, 'bleue') + `<path d="M${x1} 103H${x2}V113H${x1}Z" fill="#c8935a" stroke="#6b4520" stroke-width="2"/><path d="M${x1} 108H${x2}" stroke="#6b4520"/>`;
+    if (d.signal) o += `<g transform="translate(${x1 - 14} 94)"><rect width="28" height="28" fill="#fff" stroke="#222"/><path d="M0 12 12 0H22L0 22ZM6 28 28 6V16L16 28Z" fill="#d3122a"/></g>`;
+    if (d.arriere) o += mesure(x1, 120, 80, d.arriere); if (d.avant) o += mesure(269, x2, 80, d.avant);
   }
   return svg(360, 190, d.alt, o);
 }
 
-const TYPES = { panneau: grandPanneau, carrefour, rondpoint, bus, conducteur, distance, route, feux, objets, profil };
+const TYPES = { photo, panneau: grandPanneau, carrefour, rondpoint, bus, conducteur, distance, route, feux, objets, profil };
 export function dessiner(image) {
   if (!image) return '';
   if (!TYPES[image.type]) throw new Error("Type d'image inconnu : " + image.type);
-  uid++;
+  uid++; toits = 0;
   return TYPES[image.type](image);
 }

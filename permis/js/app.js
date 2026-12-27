@@ -2,7 +2,8 @@
 import * as L from './logique.js';
 import { Session } from './session.js';
 import * as S from './sauvegarde.js';
-import { dessiner, echap } from './scenes.js';
+import { dessiner, echap, aPhoto } from './scenes.js';
+import { PHOTOS } from './photos.js';
 import { panneau, CODES } from './panneaux.js';
 
 const $ = (s) => document.querySelector(s), vue = $('#vue');
@@ -84,7 +85,7 @@ function accueil() {
   ${horsLigne()}
   <div class="chiffres"><div><b>${n}</b><span>${n > 1 ? 'jours' : 'jour'} de suite</span></div><div><b>${Object.keys(etat.lecons).length}</b><span>leçons vues</span></div><div><b>${der ? der.score : '–'}</b><span>dernier examen${der ? ` /${der.total}` : ''}</span></div></div>
   ${p.passe ? '' : `<h2>Aujourd'hui</h2><ul class="taches">${p.taches.map(tacheHtml).join('')}</ul>`}
-  <p class="petit" style="margin-top:20px">${CH.length} chapitres, ${Object.values(LEC).flat().length} leçons, ${Q.length} questions et ${CARTES.length} flashcards.</p>`, 'accueil');
+  <p class="petit" style="margin-top:20px">${CH.length} chapitres, ${Object.values(LEC).flat().length} leçons, ${Q.length} questions et ${CARTES.length} flashcards.</p><a class="btn clair" href="#credits">Crédits des photos</a>`, 'accueil');
 }
 const boutonTache = (t) => t.type === 'lecon' ? `<a class="btn jaune" href="#lecon-${t.id}">Continuer : ${lecon(t.id).titre}</a>` : `<button class="btn jaune" data-a="${t.type}" data-id="${t.id || ''}">${echap(t.titre)}</button>`;
 
@@ -105,6 +106,7 @@ function vueLecon(id) {
   const l = lecon(id); if (!l) return aller('cours');
   afficher(tete(l.titre, `${chap(id.split('-')[0]).titre}, ${l.minutes} min`) + `<figure>${dessiner(l.schema.image)}<figcaption>${riche(l.schema.legende, l.schema.image.codes?.map((c) => c.split(':')[0]))}</figcaption></figure>
   <div class="regle">${l.regle.map((p) => `<p>${riche(p)}</p>`).join('')}</div>
+  ${l.photo ? `<figure>${dessiner(l.photo.image)}<figcaption>${riche(l.photo.legende)}</figcaption></figure>` : ''}
   ${l.details?.length ? `<section class="detail"><h2>En détail</h2><ul>${l.details.map((d) => `<li${d.codes ? ' class="signes"' : ''}>${d.codes ? `<span class="${d.codes.some((c) => /^(AD|MV|MD)/.test(c)) ? 'pile' : ''}">${d.codes.map(pan).join('')}</span>` : ''}<p>${riche(d.texte, (d.codes || []).map((c) => c.split(':')[0]))}</p></li>`).join('')}</ul></section>` : ''}
   <section class="bloc"><h2>Exemple</h2><p>${riche(l.exemple)}</p></section><section class="bloc piege"><h2>Le piège</h2><p>${riche(l.piege)}</p></section>
   <section class="bloc retenir"><h2>À retenir</h2><ul>${l.retenir.map((p) => `<li>${riche(p)}</li>`).join('')}</ul></section>
@@ -212,8 +214,12 @@ function vueCartes() {
   if (!cartesSession) { const j = L.jour(), d = CARTES.filter((c) => !etat.cartes[c.id] || etat.cartes[c.id].due <= j); cartesSession = { pile: L.melanger(d), face: false, sues: 0 }; }
   const x = cartesSession, c = x.pile[0];
   if (!c) { afficher(tete('Flashcards', x.sues ? `${s(x.sues, 'carte')} apprise${x.sues > 1 ? 's' : ''}. Elles reviendront dans quelques jours.` : 'Aucune carte à revoir aujourd\'hui.') + `<br><button class="btn" data-a="cartes-toutes">Revoir toutes les cartes</button>${retour('entrainement', 'Retour')}`, 'entrainement'); return; }
-  afficher(tete('Flashcards', `${s(x.pile.length, 'carte')} à revoir`) + `<button class="carte" data-a="retourner">${c.type === 'panneau' ? pan(c.code) : `<span class="ques">${echap(c.question)}</span>`}${x.face ? `<span class="rep">${echap(c.titre)}</span><span>${riche(c.verso, [c.code], (x) => `<span class="mini">${pan(x)}</span>`)}</span>` : '<small>Touchez pour voir la réponse</small>'}</button>
+  afficher(tete('Flashcards', `${s(x.pile.length, 'carte')} à revoir`) + `<button class="carte" data-a="retourner">${c.type === 'panneau' ? (aPhoto(c.code) ? dessiner({ type: 'panneau', codes: [c.code], alt: 'Panneau à reconnaître' }) : pan(c.code)) : `<span class="ques">${echap(c.question)}</span>`}${x.face ? `<span class="rep">${echap(c.titre)}</span><span>${riche(c.verso, [c.code], (x) => `<span class="mini">${pan(x)}</span>`)}</span>` : '<small>Touchez pour voir la réponse</small>'}</button>
   ${x.face ? `<div class="deux"><button class="btn clair" data-a="carte-non">À revoir</button><button class="btn" data-a="carte-oui">Je savais</button></div><p class="sources">Source : ${lienSource(c.source)}</p>` : ''}`, 'entrainement');
+}
+function credits() { // les licences Creative Commons demandent de nommer l'auteur, la licence et les modifications
+  afficher(tete('Crédits des photos', `${Object.keys(PHOTOS).length} photos`) + `<p>Les vraies photos viennent de Wikimedia Commons. Elles ont été recadrées et réduites pour l'application. Les scènes en 3D et les dessins de panneaux ont été faits pour cette application, avec des textures libres de Poly Haven (CC0).</p>
+  <ul class="credits">${Object.values(PHOTOS).map((p) => `<li><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.f.replace(/ /g, '_'))}" target="_blank" rel="noopener">${echap(p.f.replace(/\.\w+$/, ''))}</a>, ${echap(p.a)}, <a href="${p.u}" target="_blank" rel="noopener">${p.l}</a></li>`).join('')}</ul>${retour('reglages', 'Retour aux réglages')}`, 'accueil');
 }
 function noterCarte(sue) { const x = cartesSession, c = x.pile.shift(); L.noterCarte(etat, c.id, sue); sauver(); if (sue) x.sues++; else x.pile.splice(Math.min(4, x.pile.length), 0, c); x.face = false; vueCartes(); }
 
@@ -297,7 +303,7 @@ function router() {
   if ((m = h.match(/^lecon-(\d+-\d+)$/))) return vueLecon(m[1]);
   if ((m = h.match(/^chapitre-(\d+)$/))) return chapitre(m[1]);
   if (h === 'cartes') return CARTES.length && vueCartes();
-  ({ accueil, cours, entrainement, 'par-chapitre': parChapitre, suivi, reglages, date: vueDate, resultat: vueResultat }[h] || accueil)();
+  ({ accueil, cours, entrainement, 'par-chapitre': parChapitre, suivi, reglages, credits, date: vueDate, resultat: vueResultat }[h] || accueil)();
 }
 async function lancerApp() {
   appliquerTheme();

@@ -141,7 +141,13 @@
  "chapitre": 2,
  "lecon": "2-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "police"
+  ],
+  "alt": "Photo : une voiture de police belge."
+ },
  "enonce": "La nuit, un policier balance un feu rouge de gauche à droite dans votre direction. Que veut-il dire ?",
  "propositions": [
   "Ralentissez et passez prudemment.",
@@ -170,7 +176,13 @@
  "chapitre": 2,
  "lecon": "2-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "police"
+  ],
+  "alt": "Photo : une voiture de police belge."
+ },
  "enonce": "Votre voiture est bien garée. Un policier vous demande de la déplacer. Que faites-vous ?",
  "propositions": [
   "Je la déplace.",

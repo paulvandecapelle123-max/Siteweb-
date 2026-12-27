@@ -80,7 +80,17 @@
      "08-008"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "rue-stationnement2"
+    ],
+    "alt": "Photo : des voitures garées le long d'une rue."
+   },
+   "legende": "Les voitures sont rangées près du bord."
+  }
  },
  {
   "id": "8-2",
@@ -449,6 +459,16 @@
      "08-036"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "parcometre"
+    ],
+    "alt": "Photo : un parcomètre de la Ville de Liège."
+   },
+   "legende": "Un parcomètre de la Ville de Liège."
+  }
  }
 ]

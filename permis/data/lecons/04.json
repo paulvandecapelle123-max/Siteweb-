@@ -419,7 +419,17 @@
      "04-043"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "rondpoint-ciel"
+    ],
+    "alt": "Photo : un rond-point vu du ciel."
+   },
+   "legende": "Un vrai rond-point vu du ciel."
+  }
  },
  {
   "id": "4-4",
@@ -542,7 +552,17 @@
      "04-074"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "tram"
+    ],
+    "alt": "Photo : le tram de Liège."
+   },
+   "legende": "Le tram de Liège : il est prioritaire."
+  }
  },
  {
   "id": "4-5",

@@ -241,7 +241,17 @@
      "07-033"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "camion"
+    ],
+    "alt": "Photo : un camion bleu."
+   },
+   "legende": "Le conducteur d'un camion ne voit pas tout autour de lui."
+  }
  },
  {
   "id": "7-3",

@@ -200,7 +200,17 @@
      "01-021"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "trottinette"
+    ],
+    "alt": "Photo : une trottinette électrique."
+   },
+   "legende": "Une trottinette électrique."
+  }
  },
  {
   "id": "1-3",
@@ -305,6 +315,16 @@
      "01-022"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "rue-stationnement"
+    ],
+    "alt": "Photo : une rue belge avec des voitures garées."
+   },
+   "legende": "Ces voitures sont garées : c'est du stationnement."
+  }
  }
 ]

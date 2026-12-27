@@ -4,7 +4,13 @@
  "chapitre": 17,
  "lecon": "17-1",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "volant"
+  ],
+  "alt": "Photo : le volant et le tableau de bord d'une voiture."
+ },
  "enonce": "À partir de quel âge pouvez-vous passer l'examen théorique B en Wallonie ?",
  "propositions": [
   "17 ans",
@@ -260,7 +266,13 @@
  "chapitre": 17,
  "lecon": "17-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "campagne"
+  ],
+  "alt": "Photo : une route de campagne."
+ },
  "enonce": "Combien de kilomètres devez-vous rouler avant l'examen pratique, au minimum ?",
  "propositions": [
   "500 km",

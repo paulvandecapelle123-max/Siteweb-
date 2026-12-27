@@ -97,7 +97,17 @@
      "16-018"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "volant"
+    ],
+    "alt": "Photo : le volant et le tableau de bord d'une voiture."
+   },
+   "legende": "Les témoins s'allument devant vous, derrière le volant."
+  }
  },
  {
   "id": "16-2",
@@ -164,6 +174,16 @@
      "16-011"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "pneu-plat"
+    ],
+    "alt": "Photo : un pneu dégonflé."
+   },
+   "legende": "Un pneu dégonflé."
+  }
  }
 ]

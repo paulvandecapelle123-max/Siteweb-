@@ -5,11 +5,12 @@
  "lecon": "11-1",
  "difficulte": 1,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "ethylometre:0,22"
+   "ethylometre"
   ],
-  "alt": "Appareil de contrôle de l'haleine affichant 0,22."
+  "alt": "Photo : un appareil qui mesure l'alcool dans l'haleine. Indication : 0,22 mg/l.",
+  "texte": "0,22 mg/l"
  },
  "enonce": "Vous soufflez et l'appareil mesure 0,22 mg par litre d'air. Êtes-vous en infraction ?",
  "propositions": [
@@ -38,11 +39,11 @@
  "lecon": "11-1",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "verre"
+   "biere"
   ],
-  "alt": "Un verre d'alcool."
+  "alt": "Photo : un verre de bière."
  },
  "enonce": "À partir de quel taux d'alcool dans le sang est-il interdit de conduire une voiture ?",
  "propositions": [
@@ -73,11 +74,11 @@
  "lecon": "11-1",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "verre"
+   "biere"
   ],
-  "alt": "Un verre d'alcool."
+  "alt": "Photo : un verre de bière."
  },
  "enonce": "À partir de quel taux l'alcool commence-t-il à diminuer votre attention au volant ?",
  "propositions": [
@@ -108,11 +109,12 @@
  "lecon": "11-1",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "ethylometre:0,30"
+   "ethylometre"
   ],
-  "alt": "Appareil de contrôle affichant 0,30."
+  "alt": "Photo : un appareil qui mesure l'alcool dans l'haleine. Indication : 0,30 mg/l.",
+  "texte": "0,30 mg/l"
  },
  "enonce": "L'appareil affiche 0,30. Vous vous sentez bien. Quand pouvez-vous reconduire, au plus tôt ?",
  "propositions": [
@@ -142,7 +144,13 @@
  "chapitre": 11,
  "lecon": "11-1",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "ethylometre"
+  ],
+  "alt": "Photo : un appareil qui mesure l'alcool dans l'haleine."
+ },
  "enonce": "La police vous demande de souffler. Pouvez-vous refuser ?",
  "propositions": [
   "Oui, si je n'ai rien bu.",
@@ -171,7 +179,13 @@
  "chapitre": 11,
  "lecon": "11-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "cles"
+  ],
+  "alt": "Photo : des clés de voiture."
+ },
  "enonce": "Un ami a visiblement trop bu. Il vous demande de lui rendre ses clés, et c'est votre voiture. Que faites-vous ?",
  "propositions": [
   "Je garde les clés et j'organise son retour.",
@@ -200,7 +214,13 @@
  "chapitre": 11,
  "lecon": "11-1",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "biere"
+  ],
+  "alt": "Photo : un verre de bière."
+ },
  "enonce": "Votre maman vous accompagne pendant votre apprentissage. Peut-elle avoir bu trois bières ?",
  "propositions": [
   "Non, la limite vaut aussi pour elle.",
@@ -259,11 +279,11 @@
  "lecon": "11-2",
  "difficulte": 1,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "medicament"
+   "medicaments"
   ],
-  "alt": "Une boîte de médicaments."
+  "alt": "Photo : des gélules de médicament."
  },
  "enonce": "Votre médecin vous donne un nouveau médicament. Que faites-vous avant de conduire ?",
  "propositions": [
@@ -294,12 +314,12 @@
  "lecon": "11-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "medicament",
-   "verre"
+   "medicaments",
+   "biere"
   ],
-  "alt": "A : boîte de médicaments. B : verre d'alcool.",
+  "alt": "A : des gélules de médicament. B : un verre de bière.",
   "lettres": true
  },
  "enonce": "Vous prenez un calmant et on vous offre un seul verre de vin. Pouvez-vous conduire ensuite ?",
@@ -359,7 +379,13 @@
  "chapitre": 11,
  "lecon": "11-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "police"
+  ],
+  "alt": "Photo : une voiture de police belge."
+ },
  "enonce": "Comment la police contrôle-t-elle les drogues au bord de la route ?",
  "propositions": [
   "Avec un test de salive.",
@@ -418,11 +444,11 @@
  "lecon": "11-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "sommeil"
+   "volant"
   ],
-  "alt": "Un conducteur fatigué."
+  "alt": "Photo : le volant et le tableau de bord d'une voiture."
  },
  "enonce": "Vos yeux se ferment sur l'autoroute. Quelle est la seule vraie solution ?",
  "propositions": [
@@ -453,11 +479,11 @@
  "lecon": "11-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "sommeil"
+   "autoroute-conducteur"
   ],
-  "alt": "Un conducteur fatigué."
+  "alt": "Photo : l'autoroute vue par le conducteur."
  },
  "enonce": "À quels moments le risque de s'endormir est-il le plus fort ?",
  "propositions": [
@@ -487,7 +513,13 @@
  "chapitre": 11,
  "lecon": "11-2",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "aire"
+  ],
+  "alt": "Photo : le panneau d'une aire de repos en Belgique."
+ },
  "enonce": "Vous partez en vacances en voiture. Tous les combien faites-vous une pause ?",
  "propositions": [
   "Toutes les 5 heures.",
@@ -517,11 +549,11 @@
  "lecon": "11-3",
  "difficulte": 1,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
    "gsm"
   ],
-  "alt": "Un téléphone."
+  "alt": "Photo : une main tient un téléphone au volant."
  },
  "enonce": "Vous êtes au feu rouge. Pouvez-vous prendre votre téléphone en main ?",
  "propositions": [
@@ -552,11 +584,11 @@
  "lecon": "11-3",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
    "gsm"
   ],
-  "alt": "Un téléphone."
+  "alt": "Photo : une main tient un téléphone au volant."
  },
  "enonce": "Vous utilisez votre téléphone comme GPS. Où doit-il être ?",
  "propositions": [
@@ -643,11 +675,11 @@
  "lecon": "11-3",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
    "gsm"
   ],
-  "alt": "Un téléphone."
+  "alt": "Photo : une main tient un téléphone au volant."
  },
  "enonce": "Vous téléphonez avec un kit mains libres. Est-ce sans danger ?",
  "propositions": [
@@ -779,11 +811,11 @@
  "lecon": "11-3",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "gsm"
+   "gsm2"
   ],
-  "alt": "Téléphone avec un écran allumé."
+  "alt": "Photo : une personne écrit sur son téléphone derrière le volant."
  },
  "enonce": "Le téléphone est posé sur vos genoux et vous roulez. Pouvez-vous taper une adresse ?",
  "propositions": [
@@ -814,11 +846,11 @@
  "lecon": "11-3",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "gsm"
+   "gsm2"
   ],
-  "alt": "Téléphone avec un écran allumé."
+  "alt": "Photo : une personne écrit sur son téléphone derrière le volant."
  },
  "enonce": "Vous devez changer l'adresse du GPS. Quand le faites-vous ?",
  "propositions": [

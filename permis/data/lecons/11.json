@@ -11,11 +11,12 @@
   "schema": {
    "legende": "0,22 mg par litre d'air : interdit.",
    "image": {
-    "type": "objets",
+    "type": "photo",
     "noms": [
-     "ethylometre:0,22"
+     "ethylometre"
     ],
-    "alt": "Appareil de contrôle affichant 0,22."
+    "alt": "Photo : appareil qui mesure l'alcool dans l'haleine. Indication : 0,22 mg/l.",
+    "texte": "0,22 mg/l"
    }
   },
   "exemple": "Vous sortez dans le Carré, à Liège. Avant le premier verre, le groupe choisit un conducteur qui ne boit pas.",
@@ -80,7 +81,17 @@
      "11-008"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "biere"
+    ],
+    "alt": "Photo : un verre de bière."
+   },
+   "legende": "Un seul verre peut déjà compter."
+  }
  },
  {
   "id": "11-2",
@@ -92,13 +103,13 @@
    "Fatigue : une seule solution, s'arrêter et dormir. Une pause toutes les 2 heures sur un long trajet."
   ],
   "schema": {
-   "legende": "Les yeux qui se ferment : arrêt.",
+   "legende": "La nuit, le risque de s'endormir est plus fort.",
    "image": {
-    "type": "objets",
+    "type": "photo",
     "noms": [
-     "sommeil"
+     "phares-neige"
     ],
-    "alt": "Un conducteur fatigué."
+    "alt": "Photo : une route de nuit éclairée par les phares."
    }
   },
   "exemple": "Retour de la mer, 14 heures. Vous bâillez trois fois. Vous prenez l'aire suivante et vous dormez 15 minutes.",
@@ -164,7 +175,17 @@
      "11-023"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "aire"
+    ],
+    "alt": "Photo : le panneau d'une aire de repos en Belgique."
+   },
+   "legende": "Une aire de repos : arrêtez-vous avant d'être épuisé."
+  }
  },
  {
   "id": "11-3",
@@ -235,6 +256,16 @@
      "11-024"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "gsm"
+    ],
+    "alt": "Photo : une main tient un téléphone au volant."
+   },
+   "legende": "Exactement ce qu'il ne faut pas faire."
+  }
  }
 ]

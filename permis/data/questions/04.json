@@ -532,7 +532,13 @@
  "chapitre": 4,
  "lecon": "4-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rondpoint"
+  ],
+  "alt": "Photo : un rond-point en Belgique."
+ },
  "enonce": "Pour entrer dans un rond-point ou en sortir, quand le clignotant est-il obligatoire ?",
  "propositions": [
   "Pour entrer et pour sortir.",
@@ -865,7 +871,13 @@
  "chapitre": 4,
  "lecon": "4-4",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "ambulance"
+  ],
+  "alt": "Photo : une ambulance belge."
+ },
  "enonce": "Selon le Code de la route, qu'est-ce qui vous oblige à dégager immédiatement pour un véhicule prioritaire ?",
  "propositions": [
   "Ses feux bleus, même sans sirène.",
@@ -1807,7 +1819,13 @@
  "chapitre": 4,
  "lecon": "4-3",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rondpoint-ciel"
+  ],
+  "alt": "Photo : un rond-point vu du ciel."
+ },
  "enonce": "Dans un rond-point sans marques au sol, devez-vous rouler le plus près possible du bord droit ?",
  "propositions": [
   "Oui, toujours.",
@@ -1836,7 +1854,13 @@
  "chapitre": 4,
  "lecon": "4-3",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rondpoint-ciel"
+  ],
+  "alt": "Photo : un rond-point vu du ciel."
+ },
  "enonce": "Dans un rond-point à deux bandes, vous passez de la bande intérieure à la bande extérieure. Qui a la priorité ?",
  "propositions": [
   "Moi, car je veux sortir.",
@@ -1894,7 +1918,13 @@
  "chapitre": 4,
  "lecon": "4-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rondpoint"
+  ],
+  "alt": "Photo : un rond-point en Belgique."
+ },
  "enonce": "Le rond-point est bouché et votre sortie est bloquée. Vous êtes encore avant l'entrée. Que faites-vous ?",
  "propositions": [
   "J'attends avant le rond-point.",
@@ -2068,7 +2098,13 @@
  "chapitre": 4,
  "lecon": "4-4",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "ambulance2"
+  ],
+  "alt": "Photo : une ambulance belge dans la rue."
+ },
  "enonce": "Vous entendez une sirène, mais vous ne voyez pas encore le véhicule. Que faites-vous ?",
  "propositions": [
   "J'attends de voir les feux bleus pour réagir.",
@@ -2133,7 +2169,13 @@
  "chapitre": 4,
  "lecon": "4-4",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "ambulance"
+  ],
+  "alt": "Photo : une ambulance belge."
+ },
  "enonce": "Une ambulance roule avec sirène. Peut-elle franchir un feu rouge ?",
  "propositions": [
   "Oui, à vitesse modérée et sans créer de danger.",

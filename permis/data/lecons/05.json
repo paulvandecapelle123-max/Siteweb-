@@ -89,7 +89,17 @@
      "05-072"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "autoroute-a3"
+    ],
+    "alt": "Photo : l'autoroute A3 en Belgique, deux chaussées séparées."
+   },
+   "legende": "L'A3 : un terre-plein sépare les deux sens."
+  }
  },
  {
   "id": "5-2",
@@ -746,6 +756,16 @@
      "05-061"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "bouchon"
+    ],
+    "alt": "Photo : un bouchon sur une autoroute belge."
+   },
+   "legende": "Gardez vos distances, surtout dans un bouchon."
+  }
  }
 ]

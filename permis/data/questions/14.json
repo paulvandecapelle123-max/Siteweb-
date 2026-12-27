@@ -317,11 +317,11 @@
  "lecon": "14-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
    "trousse"
   ],
-  "alt": "Une trousse de secours."
+  "alt": "Photo : une trousse de secours ouverte."
  },
  "enonce": "La trousse de secours est-elle obligatoire dans une voiture ?",
  "propositions": [

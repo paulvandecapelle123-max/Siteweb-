@@ -262,7 +262,13 @@
  "chapitre": 7,
  "lecon": "7-1",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "volant"
+  ],
+  "alt": "Photo : le volant et le tableau de bord d'une voiture."
+ },
  "enonce": "Vous tournez. À quelle allure exécutez-vous le virage ?",
  "propositions": [
   "À allure modérée.",
@@ -693,7 +699,13 @@
  "chapitre": 7,
  "lecon": "7-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rondpoint"
+  ],
+  "alt": "Photo : un rond-point en Belgique."
+ },
  "enonce": "Vous sortez d'un rond-point, vous vous garez, puis vous repartez. Quand le clignotant est-il obligatoire ?",
  "propositions": [
   "Seulement à la sortie du rond-point.",
@@ -1310,7 +1322,13 @@
  "chapitre": 7,
  "lecon": "7-4",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "bouchon"
+  ],
+  "alt": "Photo : un bouchon sur une autoroute belge."
+ },
  "enonce": "Vous montez sur l'autoroute dans un trafic ralenti. La tirette vous donne-t-elle la priorité ?",
  "propositions": [
   "Oui, une voiture sur deux.",
@@ -1339,7 +1357,13 @@
  "chapitre": 7,
  "lecon": "7-4",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "bouchon"
+  ],
+  "alt": "Photo : un bouchon sur une autoroute belge."
+ },
  "enonce": "Le trafic est presque arrêté et une bande se termine. Il n'y a aucun panneau « tirette ». Devez-vous l'appliquer ?",
  "propositions": [
   "Non, il faut un panneau.",

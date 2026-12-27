@@ -984,7 +984,13 @@
  "chapitre": 5,
  "lecon": "5-1",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "camions"
+  ],
+  "alt": "Photo : des camions sur une autoroute belge."
+ },
  "enonce": "Un camion de plus de 3,5 tonnes roule sur l'autoroute. Quelle est sa vitesse maximale ?",
  "propositions": [
   "120 km/h",
@@ -1013,7 +1019,13 @@
  "chapitre": 5,
  "lecon": "5-1",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "campagne"
+  ],
+  "alt": "Photo : une route de campagne."
+ },
  "enonce": "La limite est de 90 km/h. Devez-vous rouler à 90 km/h ?",
  "propositions": [
   "Oui, sinon je gêne toujours les autres.",
@@ -1455,7 +1467,13 @@
  "chapitre": 5,
  "lecon": "5-4",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "autoroute-conducteur"
+  ],
+  "alt": "Photo : l'autoroute vue par le conducteur."
+ },
  "enonce": "Sur 100 km d'autoroute, vous roulez à 130 au lieu de 120 km/h. Combien de temps gagnez-vous ?",
  "propositions": [
   "Environ 15 minutes.",
@@ -1692,7 +1710,13 @@
  "chapitre": 5,
  "lecon": "5-5",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "campagne"
+  ],
+  "alt": "Photo : une route de campagne."
+ },
  "enonce": "Vous roulez à 30 km/h sur une route à 90, sans raison. Est-ce permis ?",
  "propositions": [
   "Oui, on peut toujours rouler plus lentement.",
@@ -1721,7 +1745,13 @@
  "chapitre": 5,
  "lecon": "5-5",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "vaches"
+  ],
+  "alt": "Photo : un troupeau de vaches sur la route."
+ },
  "enonce": "Un troupeau de vaches est sur la route et les animaux semblent paniqués. Que faites-vous ?",
  "propositions": [
   "Je m'arrête.",

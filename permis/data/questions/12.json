@@ -156,7 +156,13 @@
  "chapitre": 12,
  "lecon": "12-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "nuit"
+  ],
+  "alt": "Photo : une rue belge éclairée, la nuit."
+ },
  "enonce": "En ville la nuit, l'éclairage de la rue est continu et vous voyez à plus de 100 mètres. Quels feux allumez-vous ?",
  "propositions": [
   "Les feux de route.",
@@ -218,7 +224,13 @@
  "chapitre": 12,
  "lecon": "12-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "nuit2"
+  ],
+  "alt": "Photo : une rue belge, la nuit."
+ },
  "enonce": "Votre tableau de bord est éclairé, mais seuls vos feux de jour sont allumés. Il fait nuit. Quel est le problème ?",
  "propositions": [
   "Aucun, les feux de jour suffisent.",
@@ -247,7 +259,13 @@
  "chapitre": 12,
  "lecon": "12-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "phares"
+  ],
+  "alt": "Photo : deux phares en face, dans le noir."
+ },
  "enonce": "Un conducteur en face vous fait des appels de phares rapides, la nuit. Que vérifiez-vous en premier ?",
  "propositions": [
   "Que mes feux de route sont éteints.",
@@ -276,7 +294,13 @@
  "chapitre": 12,
  "lecon": "12-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "phares-neige"
+  ],
+  "alt": "Photo : une route sans éclairage, la nuit."
+ },
  "enonce": "Vous vous garez la nuit dans une rue sans éclairage. Que devez-vous faire ?",
  "propositions": [
   "Laisser des feux de position ou de stationnement.",
@@ -509,7 +533,6 @@
   "meteo": "brouillard",
   "devant": [
    {
-    "x": 0.35,
     "s": 0.5,
     "couleur": "rouge"
    }
@@ -609,7 +632,13 @@
  "chapitre": 12,
  "lecon": "12-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "givre"
+  ],
+  "alt": "Photo : un pare-brise gelé que l'on gratte."
+ },
  "enonce": "Le matin, votre pare-brise est gelé. Pouvez-vous partir avec un petit trou gratté devant vos yeux ?",
  "propositions": [
   "Oui, si je roule doucement.",
@@ -639,11 +668,12 @@
  "lecon": "12-3",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "pneu:4 mm"
+   "pneu"
   ],
-  "alt": "Un pneu."
+  "alt": "Photo : un pneu de voiture vu de près. Indication : 4 mm.",
+  "texte": "4 mm"
  },
  "enonce": "En dessous de quelle température les pneus hiver tiennent-ils mieux la route ?",
  "propositions": [
@@ -673,7 +703,13 @@
  "chapitre": 12,
  "lecon": "12-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "chaines"
+  ],
+  "alt": "Photo : une roue équipée de chaînes à neige."
+ },
  "enonce": "Quand pouvez-vous mettre des chaînes à neige sur vos pneus ?",
  "propositions": [
   "Seulement s'il y a de la neige ou du verglas.",
@@ -731,7 +767,13 @@
  "chapitre": 12,
  "lecon": "12-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "tunnel"
+  ],
+  "alt": "Photo : l'entrée du tunnel de Cointe, à Liège."
+ },
  "enonce": "Vous sortez d'un tunnel un jour de vent violent. À quoi vous attendez-vous ?",
  "propositions": [
   "À rien de spécial.",
@@ -760,7 +802,13 @@
  "chapitre": 12,
  "lecon": "12-3",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "verglas2"
+  ],
+  "alt": "Photo : une voiture sur une route glissante."
+ },
  "enonce": "Votre voiture dérape sur du verglas. Où regardez-vous ?",
  "propositions": [
   "L'arbre que je veux éviter.",

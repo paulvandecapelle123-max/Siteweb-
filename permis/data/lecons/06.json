@@ -134,7 +134,17 @@
      "06-035"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "autoroute-a26"
+    ],
+    "alt": "Photo : l'autoroute A26 près d'Embourg."
+   },
+   "legende": "L'A26 près d'Embourg."
+  }
  },
  {
   "id": "6-2",

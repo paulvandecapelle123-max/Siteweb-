@@ -142,7 +142,17 @@
      "10-063"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "passage-pietons"
+    ],
+    "alt": "Photo : un passage pour piétons à Liège."
+   },
+   "legende": "Un passage pour piétons à Liège."
+  }
  },
  {
   "id": "10-2",

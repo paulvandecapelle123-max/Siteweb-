@@ -112,7 +112,17 @@
      "12-025"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "nuit2"
+    ],
+    "alt": "Photo : une rue belge, la nuit."
+   },
+   "legende": "Une rue belge, la nuit."
+  }
  },
  {
   "id": "12-2",
@@ -302,6 +312,16 @@
      "12-036"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "givre"
+    ],
+    "alt": "Photo : un pare-brise gelé que l'on gratte."
+   },
+   "legende": "Dégagez tout le pare-brise avant de partir."
+  }
  }
 ]

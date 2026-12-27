@@ -1456,7 +1456,7 @@
   "codes": [
    "D1"
   ],
-  "alt": "Rond bleu avec une flèche blanche qui tourne vers la gauche."
+  "alt": "Rond bleu avec une flèche blanche qui tourne vers la droite."
  },
  "enonce": "Que devez-vous faire à ce signal ?",
  "propositions": [
@@ -1858,7 +1858,6 @@
  "difficulte": 2,
  "image": {
   "type": "panneau",
-  "vertical": true,
   "codes": [
    "ZE1"
   ],
@@ -2282,7 +2281,8 @@
   "codes": [
    "A3"
   ],
-  "alt": "Triangle avec une pente descendante et 10 %."
+  "alt": "Triangle avec une pente descendante et 10 %.",
+  "dessin": true
  },
  "enonce": "Que veut dire 10 % sur ce signal ?",
  "propositions": [

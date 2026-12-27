@@ -285,7 +285,13 @@
  "chapitre": 8,
  "lecon": "8-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rue-stationnement2"
+  ],
+  "alt": "Photo : des voitures garées le long d'une rue."
+ },
  "enonce": "Vous vous garez sur la chaussée. Comment placez-vous votre voiture ?",
  "propositions": [
   "Parallèle au bord et le plus loin possible du milieu.",
@@ -374,7 +380,13 @@
  "chapitre": 8,
  "lecon": "8-1",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "cles"
+  ],
+  "alt": "Photo : des clés de voiture."
+ },
  "enonce": "Vous quittez votre voiture dans la rue. Que devez-vous faire ?",
  "propositions": [
   "Laisser la clé, si je reviens vite.",
@@ -1039,7 +1051,13 @@
  "chapitre": 8,
  "lecon": "8-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rue-stationnement2"
+  ],
+  "alt": "Photo : des voitures garées le long d'une rue."
+ },
  "enonce": "Quelle distance laissez-vous avec la voiture garée devant ou derrière vous ?",
  "propositions": [
   "Rien, si les pare-chocs ne se touchent pas.",
@@ -1287,7 +1305,13 @@
  "chapitre": 8,
  "lecon": "8-4",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "parcometre"
+  ],
+  "alt": "Photo : un parcomètre de la Ville de Liège."
+ },
  "enonce": "Le parcomètre est en panne. Que faites-vous ?",
  "propositions": [
   "Je ne fais rien : c'est gratuit.",

@@ -162,7 +162,13 @@
  "chapitre": 6,
  "lecon": "6-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "autoroute-a3"
+  ],
+  "alt": "Photo : l'autoroute A3 en Belgique, deux chaussées séparées."
+ },
  "enonce": "Deux chaussées sont séparées par un terre-plein. Laquelle prenez-vous ?",
  "propositions": [
   "Celle qui a le moins de voitures.",
@@ -220,7 +226,13 @@
  "chapitre": 6,
  "lecon": "6-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "bouchon"
+  ],
+  "alt": "Photo : un bouchon sur une autoroute belge."
+ },
  "enonce": "Qui peut rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?",
  "propositions": [
   "Pas vous : c'est interdit.",
@@ -303,7 +315,13 @@
  "chapitre": 6,
  "lecon": "6-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "bouchon"
+  ],
+  "alt": "Photo : un bouchon sur une autoroute belge."
+ },
  "enonce": "Le trafic est dense sur une chaussée à sens unique. Peut-on rouler en plusieurs files ?",
  "propositions": [
   "Non, jamais.",
@@ -744,7 +762,13 @@
  "chapitre": 6,
  "lecon": "6-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "rue-stationnement"
+  ],
+  "alt": "Photo : une rue belge avec des voitures garées."
+ },
  "enonce": "Vous passez à côté d'une voiture garée. Est-ce un dépassement, selon le Code ?",
  "propositions": [
   "Oui, car je passe à sa gauche.",

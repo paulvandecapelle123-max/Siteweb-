@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { panneau } from '../js/panneaux.js';
 import { dessiner } from '../js/scenes.js';
+import { PHOTOS } from '../js/photos.js';
 const R = path.resolve(import.meta.dirname, '..'); const lire = (f) => JSON.parse(fs.readFileSync(path.join(R, f), 'utf8'));
 const { chapitres } = lire('data/chapitres.json'); const pub = chapitres.filter((c) => c.publie); const nn = (n) => String(n).padStart(2, '0');
 const qs = pub.flatMap((c) => lire(`data/questions/${nn(c.id)}.json`)), lecons = pub.flatMap((c) => lire(`data/lecons/${nn(c.id)}.json`)), cartes = lire('data/cartes.json');
@@ -40,6 +41,12 @@ test('aucun doublon', () => {
 test('au moins 60 % des questions ont une image', () => assert.ok(qs.filter((q) => q.image).length / qs.length >= .6));
 test('toutes les images se dessinent et ont un texte alternatif', () => {
   for (const x of [...qs, ...lecons.map((l) => ({ id: l.id, image: l.schema.image }))]) if (x.image) { const s = dessiner(x.image); assert.ok(s.startsWith('<svg') && !/NaN|undefined/.test(s), x.id); assert.ok(x.image.alt, x.id); }
+});
+test('chaque image utilisée existe et chaque photo a son auteur et sa licence libre', () => {
+  const vues = new Set(); const voir = (id, im) => { for (const [, f] of dessiner(im).matchAll(/href="(img\/[^"]+)"/g)) { assert.ok(fs.existsSync(path.join(R, f)), `${id} : ${f}`); vues.add(f); } };
+  for (const q of qs) if (q.image) voir(q.id, q.image); for (const l of lecons) { voir(l.id, l.schema.image); if (l.photo) { voir(l.id, l.photo.image); assert.ok(l.photo.legende && l.photo.image.alt, l.id); } }
+  assert.deepEqual(fs.readdirSync(path.join(R, 'img/photos')).map((f) => f.replace('.webp', '')).sort(), Object.keys(PHOTOS).sort());
+  for (const [n, p] of Object.entries(PHOTOS)) { assert.ok(p.f && p.a && p.u.startsWith('https://creativecommons.org/'), n); assert.match(p.l, /^(CC0|CC BY(-SA)? \d\.\d|Domaine public)$/, n); }
 });
 test('la bonne réponse n\'est ni toujours au même endroit ni toujours la plus longue', () => {
   const trois = qs.filter((q) => q.propositions.length === 3); for (const p of [0, 1, 2]) { const t = trois.filter((q) => q.bonne === p).length / trois.length; assert.ok(t > .2 && t < .47, `position ${p + 1} : ${t}`); }

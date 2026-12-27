@@ -5,11 +5,11 @@
  "lecon": "13-1",
  "difficulte": 1,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
    "ceinture"
   ],
-  "alt": "Une ceinture de sécurité."
+  "alt": "Photo : une main attache la ceinture de sécurité."
  },
  "enonce": "Dans la voiture, qui doit porter la ceinture ?",
  "propositions": [
@@ -40,11 +40,11 @@
  "lecon": "13-1",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "ceinture"
+   "banquette"
   ],
-  "alt": "Une ceinture de sécurité."
+  "alt": "Photo : la banquette arrière d'une voiture, avec ses ceintures."
  },
  "enonce": "Un passager arrière n'est pas attaché. Qui met-il en danger en cas de choc ?",
  "propositions": [
@@ -169,7 +169,13 @@
  "chapitre": 13,
  "lecon": "13-1",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "ceinture"
+  ],
+  "alt": "Photo : une main attache la ceinture de sécurité."
+ },
  "enonce": "Vous roulez 500 mètres jusqu'à la boulangerie. Mettez-vous la ceinture ?",
  "propositions": [
   "Non, le trajet est trop court.",
@@ -198,7 +204,13 @@
  "chapitre": 13,
  "lecon": "13-1",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "banquette"
+  ],
+  "alt": "Photo : la banquette arrière d'une voiture, avec ses ceintures."
+ },
  "enonce": "Votre voiture a 5 places avec ceinture. Vous êtes 6 adultes. Pouvez-vous rouler ?",
  "propositions": [
   "Non.",
@@ -228,11 +240,11 @@
  "lecon": "13-2",
  "difficulte": 1,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "siege:face"
+   "siege-face"
   ],
-  "alt": "Siège enfant face à la route."
+  "alt": "Photo : un siège enfant avec un harnais."
  },
  "enonce": "Jusqu'à quelle taille un enfant doit-il être dans un siège enfant adapté ?",
  "propositions": [
@@ -263,11 +275,11 @@
  "lecon": "13-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "siege:dos"
+   "siege-dos"
   ],
-  "alt": "Siège bébé dos à la route."
+  "alt": "Photo : un siège bébé avec une poignée."
  },
  "enonce": "Vous installez ce siège dos à la route sur le siège avant. Que devez-vous faire d'abord ?",
  "propositions": [
@@ -332,7 +344,13 @@
  "chapitre": 13,
  "lecon": "13-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "siege-face"
+  ],
+  "alt": "Photo : un siège enfant avec un harnais."
+ },
  "enonce": "Il fait froid et votre fils porte un gros manteau. Comment l'attachez-vous dans son siège ?",
  "propositions": [
   "Avec le manteau, harnais bien serré.",
@@ -390,7 +408,13 @@
  "chapitre": 13,
  "lecon": "13-2",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "banquette"
+  ],
+  "alt": "Photo : la banquette arrière d'une voiture, avec ses ceintures."
+ },
  "enonce": "Deux sièges enfants occupent l'arrière et il n'y a pas la place pour un troisième. Un enfant de 5 ans peut-il voyager à l'arrière avec la ceinture ?",
  "propositions": [
   "Non, jamais.",
@@ -518,7 +542,13 @@
  "chapitre": 13,
  "lecon": "13-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "coffre"
+  ],
+  "alt": "Photo : le coffre vide d'une voiture."
+ },
  "enonce": "Vous chargez de lourds sacs de ciment dans le coffre. Comment votre voiture se comporte-t-elle ?",
  "propositions": [
   "Elle freine mieux, car elle est plus lourde.",
@@ -547,7 +577,13 @@
  "chapitre": 13,
  "lecon": "13-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "coffre"
+  ],
+  "alt": "Photo : le coffre vide d'une voiture."
+ },
  "enonce": "Pourquoi ne faut-il rien laisser traîner sur la plage arrière ?",
  "propositions": [
   "Parce que le soleil l'abîme.",
@@ -775,11 +811,11 @@
  "lecon": "13-3",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "valise:25 kg"
+   "coffre"
   ],
-  "alt": "Une valise de 25 kg."
+  "alt": "Photo : le coffre vide d'une voiture."
  },
  "enonce": "Comment évitez-vous que les bagages bougent quand vous freinez ?",
  "propositions": [
@@ -845,11 +881,11 @@
  "lecon": "13-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "siege:face"
+   "siege-face"
   ],
-  "alt": "Siège enfant face à la route."
+  "alt": "Photo : un siège enfant avec un harnais."
  },
  "enonce": "Vous achetez un siège pour votre enfant. Que regardez-vous dans la notice ?",
  "propositions": [
@@ -880,11 +916,11 @@
  "lecon": "13-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "siege:dos"
+   "siege-dos"
   ],
-  "alt": "Siège bébé dos à la route."
+  "alt": "Photo : un siège bébé avec une poignée."
  },
  "enonce": "Vous avez désactivé l'airbag. Comment savez-vous que cela a marché ?",
  "propositions": [
@@ -915,11 +951,11 @@
  "lecon": "13-2",
  "difficulte": 2,
  "image": {
-  "type": "objets",
+  "type": "photo",
   "noms": [
-   "siege:dos"
+   "siege-dos"
   ],
-  "alt": "Siège bébé dos à la route."
+  "alt": "Photo : un siège bébé avec une poignée."
  },
  "enonce": "Impossible de désactiver l'airbag avant. Où mettez-vous ce siège ?",
  "propositions": [

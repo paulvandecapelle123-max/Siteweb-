@@ -80,9 +80,10 @@
     "noms": [
      "triangle",
      "extincteur",
-     "trousse"
+     "trousse",
+     "gilet"
     ],
-    "alt": "Triangle, extincteur, trousse de secours.",
+    "alt": "Triangle, extincteur, trousse de secours, gilet fluo.",
     "lettres": true
    }
   },
@@ -130,6 +131,16 @@
      "14-008"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "trousse"
+    ],
+    "alt": "Photo : une trousse de secours ouverte."
+   },
+   "legende": "Une trousse de secours."
+  }
  }
 ]

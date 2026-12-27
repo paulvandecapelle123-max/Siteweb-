@@ -83,7 +83,17 @@
      "15-015"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "accident"
+    ],
+    "alt": "Photo : un accident entre une voiture et un vélo."
+   },
+   "legende": "Protégez d'abord, puis appelez les secours."
+  }
  },
  {
   "id": "15-2",
@@ -97,11 +107,11 @@
   "schema": {
    "legende": "Ambulance et pompiers : 112.",
    "image": {
-    "type": "objets",
+    "type": "photo",
     "noms": [
-     "tel:SOS"
+     "ambulance"
     ],
-    "alt": "Un bouton d'appel d'urgence."
+    "alt": "Photo : une ambulance belge."
    }
   },
   "exemple": "Accident à Fétinne : un cycliste est à terre. Vous mettez les feux de détresse, vous appelez le 112 et vous restez près de lui.",

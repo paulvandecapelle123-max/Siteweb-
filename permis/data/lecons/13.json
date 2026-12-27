@@ -141,7 +141,17 @@
      "13-012"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "siege-dos"
+    ],
+    "alt": "Photo : un siège bébé avec une poignée."
+   },
+   "legende": "Un siège bébé, à installer dos à la route."
+  }
  },
  {
   "id": "13-3",
@@ -246,6 +256,16 @@
      "13-022"
     ]
    }
-  ]
+  ],
+  "photo": {
+   "image": {
+    "type": "photo",
+    "noms": [
+     "coffre"
+    ],
+    "alt": "Photo : le coffre vide d'une voiture."
+   },
+   "legende": "Le plus lourd va en bas, contre les sièges."
+  }
  }
 ]

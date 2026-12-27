@@ -307,7 +307,13 @@
  "chapitre": 1,
  "lecon": "1-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "volant"
+  ],
+  "alt": "Photo : le volant et le tableau de bord d'une voiture."
+ },
  "enonce": "Qui est un « conducteur » au sens du Code de la route ?",
  "propositions": [
   "Seulement celui qui a un permis de conduire.",
@@ -391,7 +397,13 @@
  "chapitre": 1,
  "lecon": "1-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "trottinette"
+  ],
+  "alt": "Photo : une trottinette électrique."
+ },
  "enonce": "Une trottinette électrique est par construction limitée à une vitesse maximale. Laquelle ?",
  "propositions": [
   "45 km/h",
@@ -420,7 +432,13 @@
  "chapitre": 1,
  "lecon": "1-2",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "trottinette"
+  ],
+  "alt": "Photo : une trottinette électrique."
+ },
  "enonce": "À partir de quel âge peut-on conduire une trottinette électrique sur une rue ordinaire ?",
  "propositions": [
   "16 ans",
@@ -449,7 +467,13 @@
  "chapitre": 1,
  "lecon": "1-2",
  "difficulte": 3,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "speedpedelec"
+  ],
+  "alt": "Photo : un speed pedelec rouge."
+ },
  "enonce": "Un speed pedelec, le vélo électrique rapide, aide au pédalage jusqu'à quelle vitesse ?",
  "propositions": [
   "45 km/h",
@@ -562,7 +586,13 @@
  "chapitre": 1,
  "lecon": "1-3",
  "difficulte": 1,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "interieur"
+  ],
+  "alt": "Photo : l'intérieur d'une voiture."
+ },
  "enonce": "Vous restez au volant et vous attendez un ami pendant dix minutes. Selon le Code, votre voiture est…",
  "propositions": [
   "à l'arrêt, car le moteur tourne.",
@@ -591,7 +621,13 @@
  "chapitre": 1,
  "lecon": "1-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "recharge"
+  ],
+  "alt": "Photo : une voiture électrique en charge."
+ },
  "enonce": "Vous faites le plein d'essence ou vous rechargez une voiture électrique. Selon le Code, c'est…",
  "propositions": [
   "un arrêt.",
@@ -683,7 +719,13 @@
  "chapitre": 1,
  "lecon": "1-3",
  "difficulte": 2,
- "image": null,
+ "image": {
+  "type": "photo",
+  "noms": [
+   "cles"
+  ],
+  "alt": "Photo : des clés de voiture."
+ },
  "enonce": "Vous quittez votre voiture deux minutes. Que devez-vous faire ?",
  "propositions": [
   "Laisser le contact, car l'absence est courte.",

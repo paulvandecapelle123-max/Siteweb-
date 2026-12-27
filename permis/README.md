@@ -62,8 +62,10 @@ Ouvrir `index.html` d'un double-clic ne suffit pas. Il faut un petit serveur loc
 - Chaque leçon a un champ `base` (questions expliquées dans le texte principal) et `details` (points ajoutés, avec les questions qu'ils expliquent). Un test vérifie que les 784 questions y sont toutes.
 - `data/lecons/`, `data/cartes.json`, `data/chapitres.json` : leçons, flashcards, liste des chapitres
 - `js/panneaux.js`, `js/panneaux-traces.js` et `js/scenes.js` : dessin des panneaux et des situations
+- `img/photos/` et `js/photos.js` : vraies photos de Wikimedia Commons, avec auteur et licence (page « Crédits des photos » des réglages)
+- `img/3d/` : véhicules, piétons et décors calculés en 3D pour l'application
 - `js/logique.js` et `js/session.js` : score, répétition espacée, planning, chrono
-- `sw.js` : mode hors ligne (y ajouter chaque nouveau fichier et changer le numéro de `CACHE`)
+- `sw.js` : mode hors ligne (y ajouter chaque nouveau fichier et changer le numéro de `CACHE` ; si une image est remplacée sous le même nom, changer aussi `CACHE_IMAGES`)
 
 ## Tester
 
