@@ -2,7 +2,7 @@
  {
   "id": "4-1",
   "titre": "La priorité de droite",
-  "minutes": 3,
+  "minutes": 4,
   "regle": [
    "À un carrefour sans panneau, sans feu et sans agent, vous cédez le passage à tout conducteur qui vient de votre droite. Un cycliste est aussi un conducteur.",
    "Il y a trois exceptions. Vous ne cédez pas à droite si vous circulez dans un rond-point, si l'autre vient d'un sens interdit, ou s'il débouche d'un chemin de terre ou d'un sentier.",
@@ -143,7 +143,7 @@
  {
   "id": "4-2",
   "titre": "Les panneaux de priorité",
-  "minutes": 3,
+  "minutes": 4,
   "regle": [
    "Les panneaux passent avant la règle de droite. Certains vous demandent de céder, d'autres vous donnent la priorité.",
    "B1 (triangle pointe en bas) : vous cédez le passage. B5 (STOP) : vous vous arrêtez toujours, puis vous cédez.",
@@ -457,7 +457,7 @@
    }
   },
   "exemple": "Vous avez un signal de priorité, mais une ambulance arrive avec sa sirène. Vous la laissez passer : la sirène l'emporte.",
-  "piege": "La règle du bus change à la sortie de l'agglomération. À l'examen, cherchez le panneau blanc : barré ou non ?",
+  "piege": "La règle du bus change à la sortie de l'agglomération. À l'examen, cherchez le panneau blanc : normal (F1a) ou barré (F3a) ?",
   "retenir": [
    "Tram : il passe toujours avant moi.",
    "Bus qui démarre : je cède en agglomération seulement.",

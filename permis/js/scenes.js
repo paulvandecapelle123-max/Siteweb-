@@ -349,11 +349,12 @@ function feuPn(x, y, etat, k = 1) {
   return `<g transform="translate(${x} ${y}) scale(${k})"><path d="M0-38 44 34H-44Z" fill="#111" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><circle cx="-17" cy="18" r="11" fill="${r ? '#ff2a2a' : '#333'}"/><circle cx="17" cy="18" r="11" fill="${r ? '#7a1414' : '#333'}"/><circle cy="-10" r="9" fill="${r ? '#333' : '#f4f7ff'}"/>${r ? '<path d="M-34 4-26 9M-37 18h-7" stroke="#ff2a2a" stroke-width="3" class="clignote"/>' : '<path d="M-15-18l-6-4M15-18l6-4" stroke="#fff" stroke-width="3" class="clignote"/>'}</g>`;
 }
 function feux(d) {
-  const n = d.feux.length, W = 360; let o = '<rect width="360" height="190" class="fond-panneau"/>';
+  const n = d.feux.length + (d.panneau ? 1 : 0), W = 360; let o = '<rect width="360" height="190" class="fond-panneau"/>';
   const FL = { droite: 0, gauche: 180, haut: 270 };
   const fl = (dir, c, y) => `<g transform="translate(0 ${y}) rotate(${FL[dir]})"><path d="M-8 0H5M-1-7 6 0-1 7" fill="none" stroke="${c}" stroke-width="4"/></g>`;
   const bonhomme = (vert) => `<g fill="none" stroke="${vert ? '#19d25f' : '#ff2a2a'}" stroke-width="5" stroke-linecap="round"><path d="${vert ? 'M0-8V6L-8 18M0 6 8 18M-9 2 0-6 9 2' : 'M0-8V6M-4 6V18M4 6V18M-7-6V6M7-6V6'}"/></g><circle cy="-15" r="5" fill="${vert ? '#19d25f' : '#ff2a2a'}"/>`;
   const bici = (c) => `<g fill="none" stroke="${c}" stroke-width="3"><circle cx="-9" cy="4" r="7"/><circle cx="9" cy="4" r="7"/><path d="M-9 4-4-7H6L9 4M-4-7 0 4H-9M6-7V-11H10"/></g>`;
+  if (d.panneau) o += placer(d.panneau, W * (n - .5) / n, 95, 120);
   d.feux.forEach((f, i) => {
     const x = W * (i + .5) / n, [t, a, b] = f.split(':'); const k = n > 3 ? .95 : 1.35;
     if (['rouge', 'orange', 'vert', 'clignotant'].includes(t)) {

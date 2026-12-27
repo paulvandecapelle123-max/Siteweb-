@@ -40,7 +40,7 @@ Les textes légaux ont été lus sur **codedelaroute.be** (Vias), qui publie les
 - **Conseils de l'AWSR et de l'Autosécurité** (secondes de distance, somnolence, éco-conduite, pneus hiver, angle mort) : ce sont des conseils d'organismes reconnus, pas des articles de loi.
 - **Explications et exemples** : la source citée prouve la règle principale de la question. Certains conseils ajoutés autour, comme « regardez aussi derrière » ou « enlevez vos lunettes de soleil dans un tunnel », sont du bon sens. Ils n'ont pas de source propre.
 - **Règles qui changent souvent** (contrôle technique, permis provisoire, zones de basses émissions) : à revoir avant l'examen si vous le passez dans plusieurs mois.
-- **Dessins des panneaux** : redessinés pour l'application. Quelques signaux n'ont pas de dessin (F8 et F119 par exemple). Le texte les décrit quand ils servent.
+- **Dessins des panneaux** : redessinés pour l'application. Quelques signaux n'ont pas de dessin (F119 par exemple). Le texte les décrit quand ils servent.
 
 - **Calculs de mètres** (05-075 à 05-087 environ) : la source prouve la règle. Le calcul est le mien : vitesse divisée par 3,6. Les distances de freinage des schémas sont des exemples, pas des chiffres officiels.
 

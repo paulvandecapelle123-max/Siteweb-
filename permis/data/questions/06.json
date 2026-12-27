@@ -615,7 +615,7 @@
   "B"
  ],
  "bonne": 0,
- "explication": "Rond à bord rouge : vous cédez. Carré bleu : vous passez.",
+ "explication": "Rond à bord rouge (B19) : vous cédez. Carré bleu (B21) : vous passez.",
  "pourquoi_faux": [
   null,
   "Le carré bleu vous donne la priorité."

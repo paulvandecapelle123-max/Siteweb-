@@ -56,6 +56,10 @@ test('chaque question est expliquée dans sa leçon', () => {
     for (const d of l.details) { assert.ok(d.texte && d.questions.length, l.id); for (const c of d.codes || []) assert.ok(panneau(...c.split(':')).svg, `${l.id} ${c}`); }
   }
 });
+test('tout panneau cité par son code a un dessin', () => {
+  const routes = /^(A54|E25|E40|E42)$/, textes = [...lecons.flatMap((l) => [...l.regle, l.exemple, l.piege, ...l.retenir, l.schema.legende, ...l.details.map((d) => d.texte)]), ...qs.flatMap((q) => [q.enonce, ...q.propositions, q.explication, ...q.pourquoi_faux.filter(Boolean)]), ...cartes.map((c) => c.verso)];
+  for (const x of textes) for (const [c] of x.matchAll(/\b[A-F]\d+[a-z]*\b/g)) if (!routes.test(c)) assert.ok(panneau(c).svg, c);
+});
 test('flashcards uniques et sourcées', () => { assert.equal(new Set(cartes.map((c) => c.id)).size, cartes.length); for (const c of cartes) assert.ok(c.source.lien && c.date && c.verso, c.id); });
 
 // Solveur indépendant : qui passe avant « VOUS » ? Comparé au champ "cede" de chaque carrefour.

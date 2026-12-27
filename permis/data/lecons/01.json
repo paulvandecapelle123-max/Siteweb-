@@ -240,7 +240,7 @@
     ]
    }
   },
-  "exemple": "Vous attendez votre ami devant chez lui, moteur allumé. Au bout de dix minutes, vous êtes en stationnement. Un panneau « stationnement interdit » vous concerne donc.",
+  "exemple": "Vous attendez votre ami devant chez lui, moteur allumé. Au bout de dix minutes, vous êtes en stationnement. Un panneau « stationnement interdit » (E1) vous concerne donc.",
   "piege": "« Je suis resté au volant » ne transforme pas un stationnement en arrêt.",
   "retenir": [
    "Embarquer ou débarquer : arrêt.",

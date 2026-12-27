@@ -704,7 +704,10 @@
  "difficulte": 1,
  "image": {
   "type": "conducteur",
-  "alt": "Entrée d'un tunnel dans la campagne.",
+  "alt": "Entrée d'un tunnel dans la campagne, avec le signal « tunnel ».",
+  "panneaux": [
+   "F8"
+  ],
   "decor": "campagne",
   "tunnel": true
  },

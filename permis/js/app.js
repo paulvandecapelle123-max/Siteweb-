@@ -3,7 +3,7 @@ import * as L from './logique.js';
 import { Session } from './session.js';
 import * as S from './sauvegarde.js';
 import { dessiner, echap } from './scenes.js';
-import { panneau } from './panneaux.js';
+import { panneau, CODES } from './panneaux.js';
 
 const $ = (s) => document.querySelector(s), vue = $('#vue');
 let etat = S.charger(), CH = [], Q = [], LEC = {}, CARTES = [], seance = null, horloge = 0, cartesSession = null;
@@ -20,6 +20,19 @@ const I = {
 };
 const ic = (n, c = '') => `<svg class="${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
 const pan = (c) => { const p = panneau(...c.split(':')); return `<svg viewBox="0 0 ${p.w} ${p.h}" aria-hidden="true">${p.svg}</svg>`; };
+// Ajoute le dessin après chaque panneau cité dans un texte (code ou nom courant). Toucher le dessin l'agrandit.
+const NOMS_SIGNES = { 'losange jaune': 'B9', 'losange barré': 'B11', 'STOP': 'B5', 'panneau barré': 'F3a', 'barré de rouge': 'F3a', 'panneau d\'agglomération': 'F1a', '« dépassement interdit »': 'C35', '« ZONE 30 »': 'F4a', 'le mot ZONE': 'ZE1', 'panneau bleu avec la maison': 'F12a', 'panneau bleu à la maison': 'F12a', 'zone de rencontre': 'F12a', 'zone piétonne': 'F103', 'zone cyclable': 'F111', 'zone bleue': 'ZE9a', 'croix double': 'A47', 'croix simple': 'A45', '« tunnel »': 'F8' };
+const MOTIF_SIGNE = new RegExp(`(${Object.keys(NOMS_SIGNES).map((m) => m === 'STOP' ? m : `[${m[0].toUpperCase()}${m[0]}]${m.slice(1)}`).join('|')})|\\b(${CODES.filter((c) => /^[A-F]\d/.test(c)).sort((a, b) => b.length - a.length).join('|')})\\b`, 'g');
+const signe = (code) => `<button type="button" class="mini" data-a="signe" data-id="${code}" aria-label="Agrandir le panneau ${code}">${pan(code)}</button>`;
+function riche(texte, deja = [], dessin = signe) {
+  const vus = new Set(deja);
+  return (String(texte).match(/[^.!?]*[.!?]*\s*/g) || []).map((ph) => { // un code écrit dans la phrase passe avant le nom courant
+    const codes = new Set([...ph.matchAll(MOTIF_SIGNE)].map((m) => m[2]).filter(Boolean));
+    return echap(ph).replaceAll('&#39;', "'").replace(MOTIF_SIGNE, (t, nom, code) => {
+      const c = code || NOMS_SIGNES[nom] || NOMS_SIGNES[nom[0].toLowerCase() + nom.slice(1)]; if (vus.has(c) || (nom && codes.has(c))) return t; vus.add(c); return `<span${code ? ' class="cite"' : ''}>${t}${dessin(c)}</span>`;
+    });
+  }).join('');
+}
 const chap = (id) => CH.find((c) => c.id === +id);
 const question = (id) => Q.find((q) => q.id === id);
 const lecon = (id) => (LEC[id.split('-')[0]] || []).find((l) => l.id === id);
@@ -90,11 +103,11 @@ function chapitre(id) {
 }
 function vueLecon(id) {
   const l = lecon(id); if (!l) return aller('cours');
-  afficher(tete(l.titre, `${chap(id.split('-')[0]).titre}, ${l.minutes} min`) + `<figure>${dessiner(l.schema.image)}<figcaption>${echap(l.schema.legende)}</figcaption></figure>
-  <div class="regle">${l.regle.map((p) => `<p>${echap(p)}</p>`).join('')}</div>
-  ${l.details?.length ? `<section class="detail"><h2>En détail</h2><ul>${l.details.map((d) => `<li${d.codes ? ' class="signes"' : ''}>${d.codes ? `<span class="${d.codes.some((c) => /^(AD|MV|MD)/.test(c)) ? 'pile' : ''}">${d.codes.map(pan).join('')}</span>` : ''}<p>${echap(d.texte)}</p></li>`).join('')}</ul></section>` : ''}
-  <section class="bloc"><h2>Exemple</h2><p>${echap(l.exemple)}</p></section><section class="bloc piege"><h2>Le piège</h2><p>${echap(l.piege)}</p></section>
-  <section class="bloc retenir"><h2>À retenir</h2><ul>${l.retenir.map((p) => `<li>${echap(p)}</li>`).join('')}</ul></section>
+  afficher(tete(l.titre, `${chap(id.split('-')[0]).titre}, ${l.minutes} min`) + `<figure>${dessiner(l.schema.image)}<figcaption>${riche(l.schema.legende, l.schema.image.codes?.map((c) => c.split(':')[0]))}</figcaption></figure>
+  <div class="regle">${l.regle.map((p) => `<p>${riche(p)}</p>`).join('')}</div>
+  ${l.details?.length ? `<section class="detail"><h2>En détail</h2><ul>${l.details.map((d) => `<li${d.codes ? ' class="signes"' : ''}>${d.codes ? `<span class="${d.codes.some((c) => /^(AD|MV|MD)/.test(c)) ? 'pile' : ''}">${d.codes.map(pan).join('')}</span>` : ''}<p>${riche(d.texte, (d.codes || []).map((c) => c.split(':')[0]))}</p></li>`).join('')}</ul></section>` : ''}
+  <section class="bloc"><h2>Exemple</h2><p>${riche(l.exemple)}</p></section><section class="bloc piege"><h2>Le piège</h2><p>${riche(l.piege)}</p></section>
+  <section class="bloc retenir"><h2>À retenir</h2><ul>${l.retenir.map((p) => `<li>${riche(p)}</li>`).join('')}</ul></section>
   <button class="btn" data-a="lecon-questions" data-id="${id}">Passer aux 5 questions</button>
   <div class="sources">Sources, vérifiées le ${dateFr(l.date, { day: 'numeric', month: 'long', year: 'numeric' })} :<ul>${l.sources.map((x) => `<li>${lienSource(x)}</li>`).join('')}</ul></div>${retour(`chapitre-${id.split('-')[0]}`, 'Retour au chapitre')}`, 'cours');
 }
@@ -149,8 +162,8 @@ function vueQuestion() {
 }
 function correction(q, r) {
   const ok = r === q.bonne;
-  return `<section aria-live="polite">${r === undefined ? '' : `<p class="verdict ${ok ? 'oui' : 'non'}">${ok ? 'Bonne réponse' : r === null ? 'Pas de réponse' : 'Mauvaise réponse'}</p>`}${q.grave ? '<span class="etiq">Faute grave : −5 points</span>' : ''}<p>${echap(q.explication)}</p>
-  <h3>Pourquoi les autres réponses sont fausses</h3><ul class="pourquoi">${q.propositions.map((p, i) => (q.pourquoi_faux[i] ? `<li><b>${echap(p)}</b><br>${echap(q.pourquoi_faux[i])}</li>` : '')).join('')}</ul>
+  return `<section aria-live="polite">${r === undefined ? '' : `<p class="verdict ${ok ? 'oui' : 'non'}">${ok ? 'Bonne réponse' : r === null ? 'Pas de réponse' : 'Mauvaise réponse'}</p>`}${q.grave ? '<span class="etiq">Faute grave : −5 points</span>' : ''}<p>${riche(q.explication)}</p>
+  <h3>Pourquoi les autres réponses sont fausses</h3><ul class="pourquoi">${q.propositions.map((p, i) => (q.pourquoi_faux[i] ? `<li><b>${echap(p)}</b><br>${riche(q.pourquoi_faux[i])}</li>` : '')).join('')}</ul>
   <p class="sources">Source : ${lienSource(q.source)}. Vérifié le ${dateFr(q.date, { day: 'numeric', month: 'long', year: 'numeric' })}.${q.grave ? `<br>${echap(q.grave_base)}.` : ''}<br>Question ${q.id}</p></section>`;
 }
 function repondre(k) {
@@ -199,7 +212,7 @@ function vueCartes() {
   if (!cartesSession) { const j = L.jour(), d = CARTES.filter((c) => !etat.cartes[c.id] || etat.cartes[c.id].due <= j); cartesSession = { pile: L.melanger(d), face: false, sues: 0 }; }
   const x = cartesSession, c = x.pile[0];
   if (!c) { afficher(tete('Flashcards', x.sues ? `${s(x.sues, 'carte')} apprise${x.sues > 1 ? 's' : ''}. Elles reviendront dans quelques jours.` : 'Aucune carte à revoir aujourd\'hui.') + `<br><button class="btn" data-a="cartes-toutes">Revoir toutes les cartes</button>${retour('entrainement', 'Retour')}`, 'entrainement'); return; }
-  afficher(tete('Flashcards', `${s(x.pile.length, 'carte')} à revoir`) + `<button class="carte" data-a="retourner">${c.type === 'panneau' ? pan(c.code) : `<span class="ques">${echap(c.question)}</span>`}${x.face ? `<span class="rep">${echap(c.titre)}</span><span>${echap(c.verso)}</span>` : '<small>Touchez pour voir la réponse</small>'}</button>
+  afficher(tete('Flashcards', `${s(x.pile.length, 'carte')} à revoir`) + `<button class="carte" data-a="retourner">${c.type === 'panneau' ? pan(c.code) : `<span class="ques">${echap(c.question)}</span>`}${x.face ? `<span class="rep">${echap(c.titre)}</span><span>${riche(c.verso, [c.code], (x) => `<span class="mini">${pan(x)}</span>`)}</span>` : '<small>Touchez pour voir la réponse</small>'}</button>
   ${x.face ? `<div class="deux"><button class="btn clair" data-a="carte-non">À revoir</button><button class="btn" data-a="carte-oui">Je savais</button></div><p class="sources">Source : ${lienSource(c.source)}</p>` : ''}`, 'entrainement');
 }
 function noterCarte(sue) { const x = cartesSession, c = x.pile.shift(); L.noterCarte(etat, c.id, sue); sauver(); if (sue) x.sues++; else x.pile.splice(Math.min(4, x.pile.length), 0, c); x.face = false; vueCartes(); }
@@ -250,6 +263,7 @@ async function importer(texte) {
 
 /* ---------- Actions ---------- */
 const ACTIONS = {
+  signe: (code) => { const d = $('#dialogue'), c = CARTES.find((x) => x.code === code); d.innerHTML = `<form method="dialog" class="loupe">${pan(code)}<h2>${c ? echap(c.titre) : 'Panneau ' + code}</h2>${c ? `<p>${echap(c.verso)}</p>` : ''}<button class="btn">Fermer</button></form>`; d.showModal(); },
   ...LANCER, repondre: (id) => repondre(+id), avancer, quitter,
   voix: () => { etat.reglages.voix = !etat.reglages.voix; sauver(); $('[data-a=voix]').setAttribute('aria-pressed', etat.reglages.voix); if (etat.reglages.voix) lireQuestion(); else taire(); },
   retourner: () => { cartesSession.face = !cartesSession.face; vueCartes(); }, 'carte-oui': () => noterCarte(true), 'carte-non': () => noterCarte(false),

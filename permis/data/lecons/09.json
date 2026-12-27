@@ -2,7 +2,7 @@
  {
   "id": "9-1",
   "titre": "Entrer, rouler et sortir de l'autoroute",
-  "minutes": 3,
+  "minutes": 4,
   "regle": [
    "Pour entrer : vous prenez de la vitesse sur la bande d'accélération, vous regardez, et vous cédez à ceux qui y roulent déjà.",
    "Vous roulez à droite. Les autres bandes servent à dépasser. En temps normal, on ne roule pas à moins de 70 km/h ni à plus de 120 km/h.",
@@ -372,7 +372,7 @@
     "alt": "Deux panneaux : une issue de secours et un extincteur."
    }
   },
-  "exemple": "À Liège, vous entrez dans le tunnel de Cointe. Vous allumez vos feux et vous repérez les panneaux verts.",
+  "exemple": "À Liège, vous entrez dans le tunnel de Cointe. Vous allumez vos feux et vous repérez les panneaux verts (F52).",
   "piege": "Croix rouge au-dessus de la bande : on la quitte avant d'y arriver, même si elle semble vide.",
   "retenir": [
    "Feux allumés.",

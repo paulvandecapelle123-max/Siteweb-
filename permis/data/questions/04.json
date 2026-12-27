@@ -2428,7 +2428,8 @@
   "feux": [
    "rouge"
   ],
-  "alt": "Un feu tricolore rouge."
+  "alt": "Un feu tricolore rouge et, à côté, le signal B15.",
+  "panneau": "B15"
  },
  "enonce": "Le carrefour a des feux en service et des panneaux de priorité. Le feu est rouge et vous avez le signal B15. Que faites-vous ?",
  "propositions": [

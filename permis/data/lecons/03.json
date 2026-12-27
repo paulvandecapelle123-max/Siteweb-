@@ -4,7 +4,7 @@
   "titre": "Reconnaître la famille du panneau",
   "minutes": 3,
   "regle": [
-   "La forme et la couleur donnent déjà la réponse. Triangle pointe en haut : danger. Rond à bord rouge : interdiction. Rond bleu : obligation.",
+   "La forme et la couleur donnent déjà la réponse. Triangle pointe en haut (A51) : danger. Rond à bord rouge (C3) : interdiction. Rond bleu (D1) : obligation.",
    "Les panneaux carrés ou rectangulaires bleus donnent des indications. Les ronds bleus à bord rouge concernent l'arrêt et le stationnement.",
    "Un petit panneau bleu placé en dessous précise le signal : une distance, une durée, une catégorie de véhicules."
   ],
@@ -22,8 +22,8 @@
     "alt": "Cinq panneaux de familles différentes."
    }
   },
-  "exemple": "Vous voyez un rond bleu avec un vélo. Vous ne connaissez pas ce signal, mais rond bleu veut dire obligation : c'est la piste cyclable obligatoire.",
-  "piege": "Un rond bleu avec un bord rouge n'est pas une obligation. C'est une interdiction de stationner.",
+  "exemple": "Vous voyez un rond bleu avec un vélo (D7). Vous ne connaissez pas ce signal, mais rond bleu veut dire obligation : c'est la piste cyclable obligatoire.",
+  "piege": "Un rond bleu avec un bord rouge (E1) n'est pas une obligation. C'est une interdiction de stationner.",
   "retenir": [
    "Triangle : danger.",
    "Rond rouge : interdit.",
@@ -82,7 +82,7 @@
  {
   "id": "3-2",
   "titre": "Les dangers de la route elle-même",
-  "minutes": 3,
+  "minutes": 5,
   "regle": [
    "Ces triangles annoncent un problème sur la route : virage, pente, route étroite, bosse, gravillons, vent, eau.",
    "Le dessin se lit du bas vers le haut. Pour un zigzag, regardez de quel côté part le bas de la flèche.",
@@ -367,11 +367,11 @@
  {
   "id": "3-3",
   "titre": "Les dangers qui bougent",
-  "minutes": 3,
+  "minutes": 4,
   "regle": [
    "Ces triangles annoncent des usagers ou des obstacles : enfants, piétons, cyclistes, animaux, travaux, trains, bouchons.",
-   "Passage à niveau : une barrière sur le dessin veut dire « avec barrières ». Une locomotive veut dire « sans barrières ».",
-   "Un triangle annonce le passage pour piétons. Le carré bleu le montre, sur place."
+   "Passage à niveau : une barrière sur le dessin (A41) veut dire « avec barrières ». Une locomotive (A43) veut dire « sans barrières ».",
+   "Un triangle (A21) annonce le passage pour piétons. Le carré bleu (F49) le montre, sur place."
   ],
   "schema": {
    "legende": "Enfants, cyclistes, passage à niveau avec barrières, puis sans barrières.",
@@ -594,7 +594,7 @@
   "titre": "Priorité et passages étroits",
   "minutes": 3,
   "regle": [
-   "Les signaux de priorité ont des formes à part : triangle pointe en bas, octogone, losange. On les reconnaît même couverts de neige.",
+   "Les signaux de priorité ont des formes à part : triangle pointe en bas (B1), octogone (B5), losange (B9). On les reconnaît même couverts de neige.",
    "Passage étroit : le rond à bord rouge (B19) vous fait céder. Le carré bleu (B21) vous donne la priorité.",
    "Sur ces deux signaux, la flèche rouge montre toujours celui qui doit céder."
   ],
@@ -610,11 +610,11 @@
    }
   },
   "exemple": "Un pont étroit porte le signal B19 de votre côté. Un bus arrive en face. Vous attendez avant le pont.",
-  "piege": "Avec le carré bleu, vous avez la priorité. Mais si l'autre est déjà sur le pont, laissez-le finir.",
+  "piege": "Avec le carré bleu (B21), vous avez la priorité. Mais si l'autre est déjà sur le pont, laissez-le finir.",
   "retenir": [
    "Flèche rouge : celui-là cède.",
-   "Rond rouge : je cède.",
-   "Carré bleu : je passe."
+   "Rond rouge (B19) : je cède.",
+   "Carré bleu (B21) : je passe."
   ],
   "sources": [
    {
@@ -745,11 +745,11 @@
  {
   "id": "3-5",
   "titre": "Les interdictions",
-  "minutes": 4,
+  "minutes": 6,
   "regle": [
    "Un rond à bord rouge interdit ce qui est dessiné. Un rond rouge plein avec une barre blanche (C1) veut dire sens interdit.",
    "Les interdictions de vitesse, de dépassement et de demi-tour valent jusqu'au prochain carrefour inclus. L'interdiction de tourner vaut au prochain carrefour.",
-   "Un rond blanc avec un trait noir met fin à une interdiction."
+   "Un rond blanc avec un trait noir (C46) met fin à une interdiction."
   ],
   "schema": {
    "legende": "Sens interdit, accès interdit à tous, dépassement interdit, fin des interdictions.",
@@ -1102,9 +1102,9 @@
   "titre": "Les obligations",
   "minutes": 3,
   "regle": [
-   "Un rond bleu vous oblige. Une flèche : vous prenez cette direction. Deux flèches : vous choisissez entre les deux.",
-   "Un vélo : piste cyclable obligatoire pour les cyclistes. Un piéton : chemin pour les piétons.",
-   "Piéton et vélo avec un trait au milieu : chacun son côté. Sans trait : l'espace est partagé."
+   "Un rond bleu vous oblige. Une flèche (D1) : vous prenez cette direction. Deux flèches (D3) : vous choisissez entre les deux.",
+   "Un vélo (D7) : piste cyclable obligatoire pour les cyclistes. Un piéton (D11) : chemin pour les piétons.",
+   "Piéton et vélo avec un trait au milieu (D9) : chacun son côté. Sans trait (D10) : l'espace est partagé."
   ],
   "schema": {
    "legende": "Direction obligatoire, choix entre deux directions, piste cyclable, chemin partagé en deux.",
@@ -1119,7 +1119,7 @@
     "alt": "Quatre ronds bleus."
    }
   },
-  "exemple": "Vous voyez le rond bleu avec les flèches « tout droit » et « à droite ». Votre maison est à gauche. Vous continuez et vous tournez plus loin.",
+  "exemple": "Vous voyez le rond bleu avec les flèches « tout droit » et « à droite » (D3). Votre maison est à gauche. Vous continuez et vous tournez plus loin.",
   "piege": "Le carré bleu avec une flèche (F19) n'est pas une obligation : il annonce un sens unique.",
   "retenir": [
    "Rond bleu : j'obéis.",
@@ -1236,7 +1236,7 @@
  {
   "id": "3-7",
   "titre": "Les panneaux d'arrêt et de stationnement",
-  "minutes": 3,
+  "minutes": 6,
   "regle": [
    "Une barre rouge (E1) : stationnement interdit, l'arrêt reste permis. Deux barres en croix (E3) : arrêt et stationnement interdits.",
    "E5 : interdit du 1er au 15. E7 : interdit du 16 à la fin du mois. On change de côté le dernier jour de la période, entre 19 h 30 et 20 h.",
@@ -1545,11 +1545,11 @@
  {
   "id": "3-8",
   "titre": "Les panneaux qui informent",
-  "minutes": 3,
+  "minutes": 6,
   "regle": [
-   "Les panneaux bleus carrés ou rectangulaires vous informent : passage pour piétons, sens unique, voie sans issue, bande de bus, choix de la bande.",
-   "Certains changent les règles : autoroute, zone de rencontre, zone piétonne, agglomération.",
-   "Sur les chantiers, les panneaux d'indication sont orange."
+   "Les panneaux bleus carrés ou rectangulaires vous informent : passage pour piétons (F49), sens unique (F19), voie sans issue (F45), bande de bus (F17), choix de la bande (F13).",
+   "Certains changent les règles : autoroute (F5), zone de rencontre (F12a), zone piétonne (F103), agglomération (F1a).",
+   "Sur les chantiers, les panneaux d'indication sont orange (F79)."
   ],
   "schema": {
    "legende": "Passage pour piétons, sens unique, voie sans issue, bande réservée aux bus.",
@@ -1565,7 +1565,7 @@
    }
   },
   "exemple": "Vous cherchez votre chemin et vous voyez le T à barre rouge. La rue n'a pas de sortie : vous continuez.",
-  "piege": "Le carré bleu avec une flèche annonce un sens unique. Le rond bleu avec une flèche impose une direction.",
+  "piege": "Le carré bleu avec une flèche (F19) annonce un sens unique. Le rond bleu avec une flèche (D1) impose une direction.",
   "retenir": [
    "F19 : sens unique.",
    "F45 : cul-de-sac.",

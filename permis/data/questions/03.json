@@ -976,7 +976,7 @@
   "B"
  ],
  "bonne": 0,
- "explication": "Rond rouge : je cède. Carré bleu : je passe.",
+ "explication": "Rond rouge (B19) : je cède. Carré bleu (B21) : je passe.",
  "pourquoi_faux": [
   null,
   "Le carré bleu B vous donne la priorité."
@@ -1638,7 +1638,7 @@
   "D'entrer dans la rue."
  ],
  "bonne": 1,
- "explication": "Une barre : stationnement interdit. Deux barres en croix : arrêt et stationnement interdits.",
+ "explication": "Une barre (E1) : stationnement interdit. Deux barres en croix (E3) : arrêt et stationnement interdits.",
  "pourquoi_faux": [
   "Une seule barre : l'arrêt pour déposer quelqu'un reste permis.",
   null,
@@ -2572,7 +2572,7 @@
   "B"
  ],
  "bonne": 1,
- "explication": "Le triangle prévient à l'avance. Le carré bleu est au passage même.",
+ "explication": "Le triangle (A21) prévient à l'avance. Le carré bleu (F49) est au passage même.",
  "pourquoi_faux": [
   "Le triangle annonce le passage plus loin.",
   null
@@ -4942,7 +4942,7 @@
   "Une route internationale."
  ],
  "bonne": 2,
- "explication": "Une même route peut avoir un numéro belge, comme A3, et un numéro européen, comme E40.",
+ "explication": "Une même route peut avoir un numéro belge, avec un A, et un numéro européen, avec un E.",
  "pourquoi_faux": [
   "Le signal ne parle pas du type de voiture.",
   "L'entrée d'une ville porte son nom.",
