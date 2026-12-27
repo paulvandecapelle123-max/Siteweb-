@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-27T16:15:56+00:00",
- "credits_odds_api": 69,
+ "maj": "2026-12-27T20:46:31+00:00",
+ "credits_odds_api": 66,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -311,10 +311,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "basketball_euroleague": {
-   "le": "2026-12-24T18:48:51+00:00",
+   "le": "2026-12-27T20:46:31+00:00",
    "sport": "Basket",
    "competition": "Basketball Euroleague",
-   "matchs": 5
+   "matchs": 10
   },
   "basketball_nba": {
    "le": "2026-12-26T21:55:15+00:00",
@@ -383,10 +383,10 @@ window.JOURNAL = {
    "matchs": 4
   },
   "icehockey_nhl": {
-   "le": "2026-12-24T18:48:51+00:00",
+   "le": "2026-12-27T20:46:31+00:00",
    "sport": "Hockey sur glace",
    "competition": "NHL",
-   "matchs": 11
+   "matchs": 14
   },
   "icehockey_sweden_allsvenskan": {
    "le": "2026-12-27T01:34:36+00:00",
@@ -395,7 +395,7 @@ window.JOURNAL = {
    "matchs": 7
   },
   "icehockey_sweden_hockey_league": {
-   "le": "2026-12-24T18:48:51+00:00",
+   "le": "2026-12-27T20:46:31+00:00",
    "sport": "Hockey sur glace",
    "competition": "SHL",
    "matchs": 6
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-27T20:46:31+00:00",
+   "competitions_ouvertes": 48,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 66,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-27T16:15:56+00:00",
    "competitions_ouvertes": 51,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 231,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-17T12:51:20+00:00",
-   "competitions_ouvertes": 75,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 232,
    "capital": 10000
   }
  ],
