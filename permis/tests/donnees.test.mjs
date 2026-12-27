@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { panneau } from '../js/panneaux.js';
 import { dessiner } from '../js/scenes.js';
 const R = path.resolve(import.meta.dirname, '..'); const lire = (f) => JSON.parse(fs.readFileSync(path.join(R, f), 'utf8'));
 const { chapitres } = lire('data/chapitres.json'); const pub = chapitres.filter((c) => c.publie); const nn = (n) => String(n).padStart(2, '0');
@@ -47,6 +48,13 @@ test('la bonne réponse n\'est ni toujours au même endroit ni toujours la plus 
 test('nombre de leçons annoncé et 5 questions par leçon au minimum', () => {
   for (const c of pub) assert.equal(lecons.filter((l) => l.id.startsWith(c.id + '-')).length, c.lecons);
   for (const l of lecons) { assert.ok(qs.filter((q) => q.lecon === l.id).length >= 5, l.id); for (const k of ['regle', 'schema', 'exemple', 'piege', 'retenir', 'sources', 'date']) assert.ok(l[k]?.length || l[k]?.image, `${l.id} ${k}`); }
+});
+test('chaque question est expliquée dans sa leçon', () => {
+  for (const l of lecons) {
+    const couvertes = new Set([...l.base, ...l.details.flatMap((d) => d.questions)]);
+    assert.deepEqual([...couvertes].sort(), qs.filter((q) => q.lecon === l.id).map((q) => q.id).sort(), l.id);
+    for (const d of l.details) { assert.ok(d.texte && d.questions.length, l.id); for (const c of d.codes || []) assert.ok(panneau(...c.split(':')).svg, `${l.id} ${c}`); }
+  }
 });
 test('flashcards uniques et sourcées', () => { assert.equal(new Set(cartes.map((c) => c.id)).size, cartes.length); for (const c of cartes) assert.ok(c.source.lien && c.date && c.verso, c.id); });
 

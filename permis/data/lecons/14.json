@@ -1,105 +1,135 @@
 [
-{
- "id": "14-1",
- "titre": "Assurance, permis et documents",
- "minutes": 3,
- "regle": [
-  "Pas d'assurance responsabilité civile (RC), pas de route. Elle paie les dommages causés aux autres.",
-  "Vous avez toujours votre permis sur vous. Le certificat d'immatriculation est dans la voiture.",
-  "La plaque arrière reste visible. Un porte-vélos qui la cache reçoit une copie de la plaque."
- ],
- "schema": {
-  "legende": "L'assurance RC est obligatoire.",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "papier:Assurance"
-   ],
-   "alt": "Un document d'assurance."
-  }
+ {
+  "id": "14-1",
+  "titre": "Assurance, permis et documents",
+  "minutes": 3,
+  "regle": [
+   "Pas d'assurance responsabilité civile (RC), pas de route. Elle paie les dommages causés aux autres.",
+   "Vous avez toujours votre permis sur vous. Le certificat d'immatriculation est dans la voiture.",
+   "La plaque arrière reste visible. Un porte-vélos qui la cache reçoit une copie de la plaque."
+  ],
+  "schema": {
+   "legende": "L'assurance RC est obligatoire.",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "papier:Assurance"
+    ],
+    "alt": "Un document d'assurance."
+   }
+  },
+  "exemple": "Contrôle de police quai de la Batte. Vous montrez votre permis et les papiers de la voiture en une minute.",
+  "piege": "« Je suis assuré » avec une RC ne veut pas dire que votre propre voiture sera réparée.",
+  "retenir": [
+   "RC : la seule assurance obligatoire.",
+   "Permis sur moi.",
+   "Certificat d'immatriculation à bord."
+  ],
+  "sources": [
+   {
+    "texte": "Loi du 21 novembre 1989 (assurance obligatoire)",
+    "article": "art. 2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1989011371~e9i0a75brp"
+   },
+   {
+    "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+    "article": "art. 21 et 22",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
+   },
+   {
+    "texte": "AR du 20 juillet 2001 (immatriculation)",
+    "article": "art. 17 et 30",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/2001014153~fr97gmfasr"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Assurances",
+    "lien": "https://www.awsr.be/securite-routiere/assurances/"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "14-001",
+   "14-002",
+   "14-003",
+   "14-004",
+   "14-005"
+  ],
+  "details": [
+   {
+    "texte": "Pour réparer votre propre voiture, il faut une assurance omnium.",
+    "questions": [
+     "14-002"
+    ]
+   }
+  ]
  },
- "exemple": "Contrôle de police quai de la Batte. Vous montrez votre permis et les papiers de la voiture en une minute.",
- "piege": "« Je suis assuré » avec une RC ne veut pas dire que votre propre voiture sera réparée.",
- "retenir": [
-  "RC : la seule assurance obligatoire.",
-  "Permis sur moi.",
-  "Certificat d'immatriculation à bord."
- ],
- "sources": [
-  {
-   "texte": "Loi du 21 novembre 1989 (assurance obligatoire)",
-   "article": "art. 2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1989011371~e9i0a75brp"
+ {
+  "id": "14-2",
+  "titre": "Contrôle technique et équipement",
+  "minutes": 3,
+  "regle": [
+   "Premier contrôle technique avant les 4 ans de la voiture, puis chaque année (2 ans dans certains cas).",
+   "Certificat rouge de 15 jours : on répare et on revient. « Interdit à la circulation » : on ne roule plus.",
+   "Dans la voiture : triangle, extincteur, trousse de secours et gilet fluorescent."
+  ],
+  "schema": {
+   "legende": "Quatre objets : triangle, extincteur, trousse, gilet.",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "triangle",
+     "extincteur",
+     "trousse"
+    ],
+    "alt": "Triangle, extincteur, trousse de secours.",
+    "lettres": true
+   }
   },
-  {
-   "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
-   "article": "art. 21 et 22",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
-  },
-  {
-   "texte": "AR du 20 juillet 2001 (immatriculation)",
-   "article": "art. 17 et 30",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/2001014153~fr97gmfasr"
-  },
-  {
-   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
-   "article": "Assurances",
-   "lien": "https://www.awsr.be/securite-routiere/assurances/"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "14-2",
- "titre": "Contrôle technique et équipement",
- "minutes": 3,
- "regle": [
-  "Premier contrôle technique avant les 4 ans de la voiture, puis chaque année (2 ans dans certains cas).",
-  "Certificat rouge de 15 jours : on répare et on revient. « Interdit à la circulation » : on ne roule plus.",
-  "Dans la voiture : triangle, extincteur, trousse de secours et gilet fluorescent."
- ],
- "schema": {
-  "legende": "Quatre objets : triangle, extincteur, trousse, gilet.",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "triangle",
-    "extincteur",
-    "trousse"
-   ],
-   "alt": "Triangle, extincteur, trousse de secours.",
-   "lettres": true
-  }
- },
- "exemple": "Vous achetez une voiture d'occasion de 7 ans. Avant de payer, vous demandez le certificat de contrôle et vous vérifiez les quatre objets.",
- "piege": "Le gilet au fond du coffre ne sert à rien : vous devez pouvoir le mettre dès que vous sortez.",
- "retenir": [
-  "Premier contrôle : avant 4 ans.",
-  "Puis chaque année.",
-  "Triangle, extincteur, trousse, gilet."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 81.2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  },
-  {
-   "texte": "AR du 15 mars 1968 (conditions techniques)",
-   "article": "art. 70 et 70bis",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031501~fhniyzocos"
-  },
-  {
-   "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
-   "article": "Contrôle périodique",
-   "lien": "https://www.autosecurite.be/fr/controle-technique/vehicules/voitures/"
-  },
-  {
-   "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
-   "article": "Certificat rouge",
-   "lien": "https://www.autosecurite.be/fr/controle-technique/certificat/certificat-rouge/"
-  }
- ],
- "date": "2026-12-27"
-}
+  "exemple": "Vous achetez une voiture d'occasion de 7 ans. Avant de payer, vous demandez le certificat de contrôle et vous vérifiez les quatre objets.",
+  "piege": "Le gilet au fond du coffre ne sert à rien : vous devez pouvoir le mettre dès que vous sortez.",
+  "retenir": [
+   "Premier contrôle : avant 4 ans.",
+   "Puis chaque année.",
+   "Triangle, extincteur, trousse, gilet."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 81.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 15 mars 1968 (conditions techniques)",
+    "article": "art. 70 et 70bis",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1968031501~fhniyzocos"
+   },
+   {
+    "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
+    "article": "Contrôle périodique",
+    "lien": "https://www.autosecurite.be/fr/controle-technique/vehicules/voitures/"
+   },
+   {
+    "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
+    "article": "Certificat rouge",
+    "lien": "https://www.autosecurite.be/fr/controle-technique/certificat/certificat-rouge/"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "14-006",
+   "14-007",
+   "14-008",
+   "14-009",
+   "14-010"
+  ],
+  "details": [
+   {
+    "texte": "Une voiture « interdite à la circulation » peut faire un seul trajet direct et à vide, par exemple vers le garage.",
+    "questions": [
+     "14-008"
+    ]
+   }
+  ]
+ }
 ]

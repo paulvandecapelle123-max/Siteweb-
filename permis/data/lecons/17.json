@@ -1,82 +1,111 @@
 [
-{
- "id": "17-1",
- "titre": "Rouler avec un guide",
- "minutes": 4,
- "regle": [
-  "Théorie dès 17 ans. Deux échecs de suite : 12 heures de cours avant de recommencer.",
-  "Permis provisoire avec guide : 36 mois. Le guide a son permis B depuis 8 ans au moins, il est inscrit sur le document et assis à l'avant.",
-  "Avant de rouler : rendez-vous pédagogique de 3 heures avec le guide. Ensuite, un journal de bord. Aucun autre passager."
- ],
- "schema": {
-  "legende": "Avec guide : 36 mois.",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "papier:36 mois"
-   ],
-   "alt": "Permis provisoire 36 mois."
-  }
- },
- "exemple": "Vous réussissez la théorie. Vous demandez votre permis provisoire à la commune et vous suivez le rendez-vous en ligne avec votre papa.",
- "piege": "Votre meilleur ami n'est pas un guide, même s'il a son permis : il faut 8 ans d'expérience et être inscrit.",
- "retenir": [
-  "36 mois avec guide.",
-  "Guide : 8 ans de permis.",
-  "Pas d'autre passager."
- ],
- "sources": [
-  {
-   "texte": "AR du 10 juillet 2006 (permis B)",
-   "article": "art. 2, 3 et 7/1",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip"
+ {
+  "id": "17-1",
+  "titre": "Rouler avec un guide",
+  "minutes": 3,
+  "regle": [
+   "Théorie dès 17 ans. Deux échecs de suite : 12 heures de cours avant de recommencer.",
+   "Permis provisoire avec guide : 36 mois. Le guide a son permis B depuis 8 ans au moins, il est inscrit sur le document et assis à l'avant.",
+   "Avant de rouler : rendez-vous pédagogique de 3 heures avec le guide. Ensuite, un journal de bord. Aucun autre passager."
+  ],
+  "schema": {
+   "legende": "Avec guide : 36 mois.",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "papier:36 mois"
+    ],
+    "alt": "Permis provisoire 36 mois."
+   }
   },
-  {
-   "texte": "AR du 23 mars 1998 (permis de conduire)",
-   "article": "art. 32",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1998014078~w8ylf1lyws"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "17-2",
- "titre": "Rouler sans guide et passer l'examen pratique",
- "minutes": 4,
- "regle": [
-  "Sans guide : 18 ans et un certificat d'aptitude, après 20 heures d'auto-école ou un test réussi. Ce permis dure 18 mois.",
-  "Permis provisoire : pas de conduite de 22 h à 6 h le vendredi, le samedi, le dimanche, la veille des jours fériés et les jours fériés. Un L à l'arrière.",
-  "Examen pratique : 18 ans, théorie de moins de 3 ans, 3 mois d'apprentissage, 1.500 km et test de perception des risques réussi."
- ],
- "schema": {
-  "legende": "Sans guide : 18 mois.",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "papier:18 mois"
-   ],
-   "alt": "Permis provisoire 18 mois."
-  }
+  "exemple": "Vous réussissez la théorie. Vous demandez votre permis provisoire à la commune et vous suivez le rendez-vous en ligne avec votre papa.",
+  "piege": "Votre meilleur ami n'est pas un guide, même s'il a son permis : il faut 8 ans d'expérience et être inscrit.",
+  "retenir": [
+   "36 mois avec guide.",
+   "Guide : 8 ans de permis.",
+   "Pas d'autre passager."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 10 juillet 2006 (permis B)",
+    "article": "art. 2, 3 et 7/1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip"
+   },
+   {
+    "texte": "AR du 23 mars 1998 (permis de conduire)",
+    "article": "art. 32",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1998014078~w8ylf1lyws"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "17-001",
+   "17-002",
+   "17-003",
+   "17-004",
+   "17-005",
+   "17-006"
+  ],
+  "details": []
  },
- "exemple": "Fête d'anniversaire un samedi. Vous repartez à 21 h 30 ou vous laissez la voiture : à 22 heures, vous ne pouvez plus conduire.",
- "piege": "Le permis provisoire sans guide interdit aussi la nuit du week-end : ce n'est pas encore le vrai permis.",
- "retenir": [
-  "Sans guide : 18 ans, 18 mois.",
-  "1.500 km et 3 mois.",
-  "Théorie valable 3 ans."
- ],
- "sources": [
-  {
-   "texte": "AR du 10 juillet 2006 (permis B)",
-   "article": "art. 4, 5, 6 et 8",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip"
+ {
+  "id": "17-2",
+  "titre": "Rouler sans guide et passer l'examen pratique",
+  "minutes": 3,
+  "regle": [
+   "Sans guide : 18 ans et un certificat d'aptitude, après 20 heures d'auto-école ou un test réussi. Ce permis dure 18 mois.",
+   "Permis provisoire : pas de conduite de 22 h à 6 h le vendredi, le samedi, le dimanche, la veille des jours fériés et les jours fériés. Un L à l'arrière.",
+   "Examen pratique : 18 ans, théorie de moins de 3 ans, 3 mois d'apprentissage, 1.500 km et test de perception des risques réussi."
+  ],
+  "schema": {
+   "legende": "Sans guide : 18 mois.",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "papier:18 mois"
+    ],
+    "alt": "Permis provisoire 18 mois."
+   }
   },
-  {
-   "texte": "Autosécurité (centre d’examen agréé en Wallonie)",
-   "article": "Examens du permis B",
-   "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/"
-  }
- ],
- "date": "2026-12-27"
-}
+  "exemple": "Fête d'anniversaire un samedi. Vous repartez à 21 h 30 ou vous laissez la voiture : à 22 heures, vous ne pouvez plus conduire.",
+  "piege": "Le permis provisoire sans guide interdit aussi la nuit du week-end : ce n'est pas encore le vrai permis.",
+  "retenir": [
+   "Sans guide : 18 ans, 18 mois.",
+   "1.500 km et 3 mois.",
+   "Théorie valable 3 ans."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 10 juillet 2006 (permis B)",
+    "article": "art. 4, 5, 6 et 8",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip"
+   },
+   {
+    "texte": "Autosécurité (centre d’examen agréé en Wallonie)",
+    "article": "Examens du permis B",
+    "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/"
+   },
+   {
+    "texte": "Autosécurité (centre d’examen agréé en Wallonie)",
+    "article": "Test de perception des risques",
+    "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "17-007",
+   "17-008",
+   "17-009",
+   "17-011",
+   "17-012"
+  ],
+  "details": [
+   {
+    "texte": "Le test de perception des risques se fait sur ordinateur : 5 films, et vous cliquez sur les dangers. Il faut 6 sur 10.",
+    "questions": [
+     "17-010"
+    ]
+   }
+  ]
+ }
 ]

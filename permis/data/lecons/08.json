@@ -1,212 +1,454 @@
 [
-{
- "id": "8-1",
- "titre": "Où et comment se ranger",
- "minutes": 4,
- "regle": [
-  "Rue à double sens : à droite. Rue à sens unique : à droite ou à gauche.",
-  "Hors agglomération, vous vous mettez d'abord sur l'accotement. Vous laissez 1,50 m aux piétons s'ils doivent y passer.",
-  "Sur la chaussée : le long du bord, bien parallèle, en une seule file. Avant d'ouvrir la portière, regardez derrière vous."
- ],
- "schema": {
-  "legende": "Un vélo arrive : je n'ouvre pas ma portière.",
-  "image": {
-   "type": "route",
-   "alt": "Votre voiture est garée, un cycliste arrive derrière.",
-   "lignes": [
-    null
-   ],
-   "ville": true,
-   "gauche": [
-    "trottoir"
-   ],
-   "droite": [
-    "park",
-    "trottoir"
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1.78,
-     "y": 130
-    },
-    {
-     "id": "v",
-     "type": "velo",
-     "couleur": "verte",
-     "v": 1.25,
-     "y": 220,
-     "nom": "Vélo"
-    }
-   ]
-  }
+ {
+  "id": "8-1",
+  "titre": "Où et comment se ranger",
+  "minutes": 3,
+  "regle": [
+   "Rue à double sens : à droite. Rue à sens unique : à droite ou à gauche.",
+   "Hors agglomération, vous vous mettez d'abord sur l'accotement. Vous laissez 1,50 m aux piétons s'ils doivent y passer.",
+   "Sur la chaussée : le long du bord, bien parallèle, en une seule file. Avant d'ouvrir la portière, regardez derrière vous."
+  ],
+  "schema": {
+   "legende": "Un vélo arrive : je n'ouvre pas ma portière.",
+   "image": {
+    "type": "route",
+    "alt": "Votre voiture est garée, un cycliste arrive derrière.",
+    "lignes": [
+     null
+    ],
+    "ville": true,
+    "gauche": [
+     "trottoir"
+    ],
+    "droite": [
+     "park",
+     "trottoir"
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1.78,
+      "y": 130
+     },
+     {
+      "id": "v",
+      "type": "velo",
+      "couleur": "verte",
+      "v": 1.25,
+      "y": 220,
+      "nom": "Vélo"
+     }
+    ]
+   }
+  },
+  "exemple": "Garé en ville, vous ouvrez votre portière avec la main droite. Votre corps tourne vers l'arrière et vous voyez le vélo.",
+  "piege": "Les quatre clignotants n'autorisent pas la double file.",
+  "retenir": [
+   "Arrêt : le temps d'un passager ou d'un colis.",
+   "Double sens : à droite.",
+   "Main droite pour ouvrir."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 23 et 28",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 8.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "08-001",
+   "08-002",
+   "08-003",
+   "08-004",
+   "08-005",
+   "08-006",
+   "08-007",
+   "08-050"
+  ],
+  "details": [
+   {
+    "texte": "En quittant la voiture : moteur coupé, frein serré, antivol utilisé.",
+    "questions": [
+     "08-008"
+    ]
+   }
+  ]
  },
- "exemple": "Garé en ville, vous ouvrez votre portière avec la main droite. Votre corps tourne vers l'arrière et vous voyez le vélo.",
- "piege": "Les quatre clignotants n'autorisent pas la double file.",
- "retenir": [
-  "Arrêt : le temps d'un passager ou d'un colis.",
-  "Double sens : à droite.",
-  "Main droite pour ouvrir."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 23 et 28",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "8-2",
- "titre": "Là où même l'arrêt est interdit",
- "minutes": 4,
- "regle": [
-  "Ces endroits sont interdits, même pour une minute : trottoir, piste cyclable, passage pour piétons, passage à niveau, tunnel, virage ou côte sans visibilité.",
-  "Laissez 5 mètres avant un passage pour piétons, et 5 mètres au coin d'un carrefour.",
-  "Laissez 20 mètres avant un feu ou un panneau. Pour le signal ou le feu hors carrefour, une voiture basse a parfois une exception."
- ],
- "schema": {
-  "legende": "5 mètres libres avant le passage.",
-  "image": {
-   "type": "route",
-   "alt": "Passage pour piétons et zone de 5 mètres à laisser libre.",
-   "lignes": [
-    null
-   ],
-   "ville": true,
-   "gauche": [
-    "trottoir"
-   ],
-   "droite": [
-    "trottoir"
-   ],
-   "zebras": [
-    80
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1,
-     "y": 215
-    }
-   ],
-   "mesures": [
-    {
-     "v": 1,
-     "y1": 95,
-     "y2": 180,
-     "t": "5 m"
-    }
-   ]
-  }
+ {
+  "id": "8-2",
+  "titre": "Là où même l'arrêt est interdit",
+  "minutes": 3,
+  "regle": [
+   "Ces endroits sont interdits, même pour une minute : trottoir, piste cyclable, passage pour piétons, passage à niveau, tunnel, virage ou côte sans visibilité.",
+   "Laissez 5 mètres avant un passage pour piétons, et 5 mètres au coin d'un carrefour.",
+   "Laissez 20 mètres avant un feu ou un panneau. Pour le signal ou le feu hors carrefour, une voiture basse a parfois une exception."
+  ],
+  "schema": {
+   "legende": "5 mètres libres avant le passage.",
+   "image": {
+    "type": "route",
+    "alt": "Passage pour piétons et zone de 5 mètres à laisser libre.",
+    "lignes": [
+     null
+    ],
+    "ville": true,
+    "gauche": [
+     "trottoir"
+    ],
+    "droite": [
+     "trottoir"
+    ],
+    "zebras": [
+     80
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1,
+      "y": 215
+     }
+    ],
+    "mesures": [
+     {
+      "v": 1,
+      "y1": 95,
+      "y2": 180,
+      "t": "5 m"
+     }
+    ]
+   }
+  },
+  "exemple": "Vous déposez votre sœur devant l'école. Il reste une place juste avant le passage pour piétons. Vous continuez : votre voiture cacherait les enfants.",
+  "piege": "« Je reste au volant » ne change rien : c'est quand même un arrêt interdit.",
+  "retenir": [
+   "Trottoir et piste cyclable : non.",
+   "5 m : passage et carrefour.",
+   "20 m : feu.",
+   "Passage à niveau : faute du 4e degré."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 24",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 24, 4°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Angle mort",
+    "lien": "https://www.awsr.be/securite-routiere/angle-mort/"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 24, 7°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 24, 11°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "08-009",
+   "08-010",
+   "08-011",
+   "08-012",
+   "08-013",
+   "08-014",
+   "08-015",
+   "08-016",
+   "08-038"
+  ],
+  "details": [
+   {
+    "texte": "Les 5 mètres se comptent avant le passage pour piétons, pas après. Mais aucune partie de la voiture ne peut être sur le passage.",
+    "questions": [
+     "08-041",
+     "08-049"
+    ]
+   },
+   {
+    "texte": "Une voiture garée juste avant un passage cache les piétons, surtout les enfants. À partir de 5 mètres, la distance suffit, si rien d'autre ne l'interdit.",
+    "questions": [
+     "08-039",
+     "08-040"
+    ]
+   },
+   {
+    "texte": "Une voiture garée au coin d'un carrefour empêche les autres de voir qui arrive.",
+    "questions": [
+     "08-042"
+    ]
+   },
+   {
+    "texte": "Sur un dispositif surélevé, l'arrêt et le stationnement sont interdits, sauf règle locale.",
+    "codes": [
+     "F87"
+    ],
+    "questions": [
+     "08-037"
+    ]
+   },
+   {
+    "texte": "La fin d'une interdiction locale n'efface pas les règles générales. Un passage pour piétons reste toujours interdit.",
+    "codes": [
+     "E3",
+     "FB"
+    ],
+    "questions": [
+     "08-032"
+    ]
+   }
+  ]
  },
- "exemple": "Vous déposez votre sœur devant l'école. Il reste une place juste avant le passage pour piétons. Vous continuez : votre voiture cacherait les enfants.",
- "piege": "« Je reste au volant » ne change rien : c'est quand même un arrêt interdit.",
- "retenir": [
-  "Trottoir et piste cyclable : non.",
-  "5 m : passage et carrefour.",
-  "20 m : feu.",
-  "Passage à niveau : faute du 4e degré."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 24",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "8-3",
- "titre": "Là où je peux m'arrêter, mais pas stationner",
- "minutes": 4,
- "regle": [
-  "Devant un garage, à moins de 15 mètres d'un arrêt de bus, le long d'une ligne jaune discontinue : pas de stationnement.",
-  "Il doit rester 3 mètres de passage sur la chaussée, et 1 mètre devant et derrière les autres voitures.",
-  "Hors agglomération, sur une route avec le losange jaune, on ne stationne pas sur la chaussée."
- ],
- "schema": {
-  "legende": "Ligne jaune discontinue : arrêt oui, stationnement non.",
-  "image": {
-   "type": "route",
-   "alt": "Rue avec une ligne jaune discontinue au bord droit.",
-   "lignes": [
-    null
-   ],
-   "ville": true,
-   "gauche": [
-    "trottoir"
-   ],
-   "droite": [
-    "jaune",
-    "trottoir"
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1,
-     "y": 150
-    }
-   ]
-  }
+ {
+  "id": "8-3",
+  "titre": "Là où je peux m'arrêter, mais pas stationner",
+  "minutes": 3,
+  "regle": [
+   "Devant un garage, à moins de 15 mètres d'un arrêt de bus, le long d'une ligne jaune discontinue : pas de stationnement.",
+   "Il doit rester 3 mètres de passage sur la chaussée, et 1 mètre devant et derrière les autres voitures.",
+   "Hors agglomération, sur une route avec le losange jaune, on ne stationne pas sur la chaussée."
+  ],
+  "schema": {
+   "legende": "Ligne jaune discontinue : arrêt oui, stationnement non.",
+   "image": {
+    "type": "route",
+    "alt": "Rue avec une ligne jaune discontinue au bord droit.",
+    "lignes": [
+     null
+    ],
+    "ville": true,
+    "gauche": [
+     "trottoir"
+    ],
+    "droite": [
+     "jaune",
+     "trottoir"
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1,
+      "y": 150
+     }
+    ]
+   }
+  },
+  "exemple": "Vous attendez un ami devant un garage, moteur coupé, depuis cinq minutes. Ce n'est plus un arrêt : c'est un stationnement interdit.",
+  "piege": "5 mètres pour un carrefour, 15 mètres pour un arrêt de bus : ne mélangez pas les deux.",
+  "retenir": [
+   "Bus : 15 m de chaque côté.",
+   "Passage libre : 3 m.",
+   "Entre voitures : 1 m."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 25.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 25.1, 2°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 25.1, 7°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 25.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 27bis",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 25.1, 9°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "08-017",
+   "08-018",
+   "08-019",
+   "08-020",
+   "08-021",
+   "08-022"
+  ],
+  "details": [
+   {
+    "texte": "À un arrêt de bus, un court arrêt pour déposer quelqu'un est possible si vous ne gênez pas le bus.",
+    "questions": [
+     "08-043"
+    ]
+   },
+   {
+    "texte": "Les 15 mètres se comptent de chaque côté du panneau du bus, donc aussi après.",
+    "codes": [
+     "E9a",
+     "ADD:BUS"
+    ],
+    "questions": [
+     "08-044",
+     "08-045"
+    ]
+   },
+   {
+    "texte": "Pour les 3 mètres de passage, calculez ce qui reste libre. Avec 2,70 mètres, il manque 30 centimètres. Avec plus de 3 mètres, vérifiez encore les panneaux, les garages et les autres distances.",
+    "questions": [
+     "08-046",
+     "08-047"
+    ]
+   },
+   {
+    "texte": "Près d'un garage, vous laissez toujours libre l'entrée et la sortie des voitures. Seule exception devant la porte : si la plaque de votre voiture y est écrite.",
+    "questions": [
+     "08-048"
+    ]
+   },
+   {
+    "texte": "Place réservée aux personnes handicapées. Il faut la carte spéciale, et la personne doit utiliser la voiture. Sans elle, vous ne pouvez pas prendre sa carte.",
+    "codes": [
+     "E9a",
+     "ADDH"
+    ],
+    "questions": [
+     "08-023",
+     "08-035"
+    ]
+   },
+   {
+    "texte": "Si une ligne au sol divise la chaussée en bandes, vous ne stationnez pas sur la chaussée, sauf place marquée ou panneau P.",
+    "questions": [
+     "08-024"
+    ]
+   }
+  ]
  },
- "exemple": "Vous attendez un ami devant un garage, moteur coupé, depuis cinq minutes. Ce n'est plus un arrêt : c'est un stationnement interdit.",
- "piege": "5 mètres pour un carrefour, 15 mètres pour un arrêt de bus : ne mélangez pas les deux.",
- "retenir": [
-  "Bus : 15 m de chaque côté.",
-  "Passage libre : 3 m.",
-  "Entre voitures : 1 m."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 25.1",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "8-4",
- "titre": "Le disque et les durées",
- "minutes": 3,
- "regle": [
-  "En zone bleue, vous mettez la flèche sur le trait qui suit votre arrivée. Vous arrivez à 9 h 10 : la flèche va sur 9 h 30.",
-  "Sans autre indication : jours ouvrables, de 9 à 18 heures, deux heures maximum.",
-  "Parcomètre en panne : vous mettez le disque. Une remorque ou une voiture hors d'usage : 24 heures au maximum."
- ],
- "schema": {
-  "legende": "Arrivée à 9 h 10 : disque sur 9 h 30.",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "disque:9.5"
-   ],
-   "alt": "Disque de stationnement réglé sur 9 h 30."
-  }
- },
- "exemple": "Arrivée à 14 h 05 : la flèche va sur 14 h 30. Vous partez au plus tard à 16 h 30.",
- "piege": "On ne revient pas tourner le disque. Il faut d'abord quitter la place.",
- "retenir": [
-  "Trait suivant l'arrivée.",
-  "2 heures au maximum.",
-  "Panne du parcomètre : disque."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 27.1, 27.3 et 27.5",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-}
+ {
+  "id": "8-4",
+  "titre": "Le disque et les durées",
+  "minutes": 3,
+  "regle": [
+   "En zone bleue, vous mettez la flèche sur le trait qui suit votre arrivée. Vous arrivez à 9 h 10 : la flèche va sur 9 h 30.",
+   "Sans autre indication : jours ouvrables, de 9 à 18 heures, deux heures maximum.",
+   "Parcomètre en panne : vous mettez le disque. Une remorque ou une voiture hors d'usage : 24 heures au maximum."
+  ],
+  "schema": {
+   "legende": "Arrivée à 9 h 10 : disque sur 9 h 30.",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "disque:9.5"
+    ],
+    "alt": "Disque de stationnement réglé sur 9 h 30."
+   }
+  },
+  "exemple": "Arrivée à 14 h 05 : la flèche va sur 14 h 30. Vous partez au plus tard à 16 h 30.",
+  "piege": "On ne revient pas tourner le disque. Il faut d'abord quitter la place.",
+  "retenir": [
+   "Trait suivant l'arrivée.",
+   "2 heures au maximum.",
+   "Panne du parcomètre : disque."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 27.1, 27.3 et 27.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1 (E7)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 27.3.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, 3°, b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 65.5, 6",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "08-025",
+   "08-026",
+   "08-027",
+   "08-028",
+   "08-029",
+   "08-031"
+  ],
+  "details": [
+   {
+    "texte": "E5 interdit de stationner du 1er au 15 du mois. E7 l'interdit du 16 à la fin du mois.",
+    "codes": [
+     "E5",
+     "E7"
+    ],
+    "questions": [
+     "08-030"
+    ]
+   },
+   {
+    "texte": "Le mot « payant » : cherchez le parcomètre ou les indications de paiement.",
+    "codes": [
+     "E9a",
+     "ADD:Payant"
+    ],
+    "questions": [
+     "08-033"
+    ]
+   },
+   {
+    "texte": "Un disque dessiné sous le P : vous mettez votre disque derrière le pare-brise, bien visible.",
+    "questions": [
+     "08-034"
+    ]
+   },
+   {
+    "texte": "La zone bleue continue après les carrefours, jusqu'à son panneau de fin.",
+    "codes": [
+     "ZE9a"
+    ],
+    "questions": [
+     "08-036"
+    ]
+   }
+  ]
+ }
 ]

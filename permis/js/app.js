@@ -92,6 +92,7 @@ function vueLecon(id) {
   const l = lecon(id); if (!l) return aller('cours');
   afficher(tete(l.titre, `${chap(id.split('-')[0]).titre}, ${l.minutes} min`) + `<figure>${dessiner(l.schema.image)}<figcaption>${echap(l.schema.legende)}</figcaption></figure>
   <div class="regle">${l.regle.map((p) => `<p>${echap(p)}</p>`).join('')}</div>
+  ${l.details?.length ? `<section class="detail"><h2>En détail</h2><ul>${l.details.map((d) => `<li${d.codes ? ' class="signes"' : ''}>${d.codes ? `<span class="${d.codes.some((c) => /^(AD|MV|MD)/.test(c)) ? 'pile' : ''}">${d.codes.map(pan).join('')}</span>` : ''}<p>${echap(d.texte)}</p></li>`).join('')}</ul></section>` : ''}
   <section class="bloc"><h2>Exemple</h2><p>${echap(l.exemple)}</p></section><section class="bloc piege"><h2>Le piège</h2><p>${echap(l.piege)}</p></section>
   <section class="bloc retenir"><h2>À retenir</h2><ul>${l.retenir.map((p) => `<li>${echap(p)}</li>`).join('')}</ul></section>
   <button class="btn" data-a="lecon-questions" data-id="${id}">Passer aux 5 questions</button>

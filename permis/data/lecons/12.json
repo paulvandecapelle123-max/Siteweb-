@@ -1,124 +1,307 @@
 [
-{
- "id": "12-1",
- "titre": "Les feux, jour et nuit",
- "minutes": 4,
- "regle": [
-  "La nuit, et dès que vous ne voyez plus clairement à 200 mètres, vous allumez les feux de croisement ou de route. Rouler sans feux est une faute grave.",
-  "Vous passez en feux de croisement : quand quelqu'un arrive en face, quand vous suivez à moins de 50 mètres, ou quand la rue est bien éclairée.",
-  "Le klaxon sert à éviter un accident. Hors agglomération, il peut aussi avertir celui qu'on va dépasser."
- ],
- "schema": {
-  "legende": "Vert : croisement. Bleu : route.",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "temoin:croisement",
-    "temoin:route"
-   ],
-   "alt": "A : feux de croisement, vert. B : feux de route, bleu.",
-   "lettres": true
-  }
- },
- "exemple": "Route de campagne, la nuit : feux de route. Vous voyez une lueur dans le virage : vous passez tout de suite en feux de croisement.",
- "piege": "Les feux de jour n'éclairent pas l'arrière. Vérifiez toujours le témoin vert quand il fait sombre.",
- "retenir": [
-  "Vue sous 200 m : feux de croisement.",
-  "Moins de 50 m derrière : pas de feux de route.",
-  "Témoin bleu + voiture en face : j'éteins."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 30, 31 et 33",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "12-2",
- "titre": "Brouillard et pluie",
- "minutes": 4,
- "regle": [
-  "Feu de brouillard arrière : obligatoire par brouillard ou neige quand vous voyez à moins de 100 mètres, et par forte pluie. Interdit sinon.",
-  "Feux de brouillard avant : permis par brouillard, neige ou forte pluie, jamais obligatoires.",
-  "Vous roulez moins vite et vous laissez plus de distance. Si la voiture flotte, vous lâchez l'accélérateur sans freiner fort."
- ],
- "schema": {
-  "legende": "À gauche l'avant (vert), à droite l'arrière (orange).",
-  "image": {
-   "type": "objets",
-   "noms": [
-    "temoin:brouillard-av",
-    "temoin:brouillard-ar"
-   ],
-   "alt": "A : brouillard avant. B : brouillard arrière.",
-   "lettres": true
-  }
- },
- "exemple": "Brouillard sur les hauteurs de Liège : vous voyez à peine à 80 mètres. Feux de croisement, feu arrière de brouillard, vitesse réduite.",
- "piege": "Oublier le feu de brouillard arrière quand le temps est clair : vous éblouissez tout le monde derrière.",
- "retenir": [
-  "Moins de 100 m : feu arrière obligatoire.",
-  "Temps clair : je l'éteins.",
-  "Aquaplanage : pied levé, volant droit."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 30.1",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+ {
+  "id": "12-1",
+  "titre": "Les feux, jour et nuit",
+  "minutes": 3,
+  "regle": [
+   "La nuit, et dès que vous ne voyez plus clairement à 200 mètres, vous allumez les feux de croisement ou de route. Rouler sans feux est une faute grave.",
+   "Vous passez en feux de croisement : quand quelqu'un arrive en face, quand vous suivez à moins de 50 mètres, ou quand la rue est bien éclairée.",
+   "Le klaxon sert à éviter un accident. Hors agglomération, il peut aussi avertir celui qu'on va dépasser."
+  ],
+  "schema": {
+   "legende": "Vert : croisement. Bleu : route.",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "temoin:croisement",
+     "temoin:route"
+    ],
+    "alt": "A : feux de croisement, vert. B : feux de route, bleu.",
+    "lettres": true
+   }
   },
-  {
-   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
-   "article": "Conditions météo",
-   "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "12-3",
- "titre": "Neige, verglas, soleil et vent",
- "minutes": 4,
- "regle": [
-  "Neige : 4 fois plus glissant. Verglas : 8 fois plus. Tout se fait en douceur : volant, frein, accélérateur.",
-  "Avant de partir, toutes les vitres sont dégagées. Les pneus hiver sont meilleurs sous 7 °C.",
-  "Soleil bas : vous ralentissez. Vent fort : attention en sortant d'un tunnel, sur un pont et en dépassant un camion."
- ],
- "schema": {
-  "legende": "Neige : lentement, en douceur, avec de la distance.",
-  "image": {
-   "type": "conducteur",
-   "alt": "Route enneigée.",
-   "meteo": "neige"
-  }
+  "exemple": "Route de campagne, la nuit : feux de route. Vous voyez une lueur dans le virage : vous passez tout de suite en feux de croisement.",
+  "piege": "Les feux de jour n'éclairent pas l'arrière. Vérifiez toujours le témoin vert quand il fait sombre.",
+  "retenir": [
+   "Vue sous 200 m : feux de croisement.",
+   "Moins de 50 m derrière : pas de feux de route.",
+   "Témoin bleu + voiture en face : j'éteins."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 30, 31 et 33",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 30.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 30.1, 1°, d)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 30.1, 1°, a)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Visibilité",
+    "lien": "https://www.awsr.be/securite-routiere/visibilite/"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 31.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 33.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "12-002",
+   "12-003",
+   "12-005",
+   "12-006",
+   "12-009"
+  ],
+  "details": [
+   {
+    "texte": "Le témoin bleu montre que les feux de route (grands phares) sont allumés. Le témoin vert montre les feux de croisement.",
+    "questions": [
+     "12-001"
+    ]
+   },
+   {
+    "texte": "En ville la nuit, même avec un bon éclairage, vous roulez en feux de croisement.",
+    "questions": [
+     "12-004"
+    ]
+   },
+   {
+    "texte": "Si un conducteur en face fait des appels de phares rapides, vous l'éblouissez peut-être. Vérifiez que vos feux de route sont éteints.",
+    "questions": [
+     "12-007"
+    ]
+   },
+   {
+    "texte": "Si des phares vous éblouissent, ralentissez et regardez vers le bord droit de la route.",
+    "questions": [
+     "12-035"
+    ]
+   },
+   {
+    "texte": "Garé la nuit dans une rue sans éclairage, vous laissez des feux de position ou de stationnement. Si l'éclairage public rend votre voiture visible à environ 100 mètres, vous pouvez tout éteindre.",
+    "questions": [
+     "12-008"
+    ]
+   },
+   {
+    "texte": "Vous ne klaxonnez pas derrière des animaux. Le bruit peut leur faire peur.",
+    "codes": [
+     "A29"
+    ],
+    "questions": [
+     "12-025"
+    ]
+   }
+  ]
  },
- "exemple": "Moins 2 degrés, route sèche. Sur un pont au-dessus de la Meuse, une plaque de verglas. Vous aviez déjà ralenti : tout va bien.",
- "piege": "Un petit trou dans le givre ne suffit pas : c'est une infraction, et vous ne voyez pas les piétons.",
- "retenir": [
-  "Neige × 4, verglas × 8.",
-  "Pneus hiver sous 7 °C.",
-  "Je regarde où je veux aller."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 81.4.4",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+ {
+  "id": "12-2",
+  "titre": "Brouillard et pluie",
+  "minutes": 3,
+  "regle": [
+   "Feu de brouillard arrière : obligatoire par brouillard ou neige quand vous voyez à moins de 100 mètres, et par forte pluie. Interdit sinon.",
+   "Feux de brouillard avant : permis par brouillard, neige ou forte pluie, jamais obligatoires.",
+   "Vous roulez moins vite et vous laissez plus de distance. Si la voiture flotte, vous lâchez l'accélérateur sans freiner fort."
+  ],
+  "schema": {
+   "legende": "À gauche l'avant (vert), à droite l'arrière (orange).",
+   "image": {
+    "type": "objets",
+    "noms": [
+     "temoin:brouillard-av",
+     "temoin:brouillard-ar"
+    ],
+    "alt": "A : brouillard avant. B : brouillard arrière.",
+    "lettres": true
+   }
   },
-  {
-   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
-   "article": "Conditions météo",
-   "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/"
+  "exemple": "Brouillard sur les hauteurs de Liège : vous voyez à peine à 80 mètres. Feux de croisement, feu arrière de brouillard, vitesse réduite.",
+  "piege": "Oublier le feu de brouillard arrière quand le temps est clair : vous éblouissez tout le monde derrière.",
+  "retenir": [
+   "Moins de 100 m : feu arrière obligatoire.",
+   "Temps clair : je l'éteins.",
+   "Aquaplanage : pied levé, volant droit."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 30.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Conditions météo",
+    "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Visibilité",
+    "lien": "https://www.awsr.be/securite-routiere/visibilite/"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 30.1, 2°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "12-010",
+   "12-011",
+   "12-012",
+   "12-013",
+   "12-014",
+   "12-015",
+   "12-028",
+   "12-030"
+  ],
+  "details": [
+   {
+    "texte": "Dans le brouillard, évitez les feux de route : la lumière revient vers vous et vous voyez moins bien.",
+    "questions": [
+     "12-027"
+    ]
+   },
+   {
+    "texte": "Si le brouillard va et vient, vous changez vos feux à chaque fois que la vue change.",
+    "questions": [
+     "12-029"
+    ]
+   },
+   {
+    "texte": "En aquaplanage, évitez deux gestes : freiner fort et tourner le volant d'un coup.",
+    "questions": [
+     "12-031"
+    ]
+   },
+   {
+    "texte": "La neige compte comme le brouillard : si vous voyez à moins de 100 mètres, le feu de brouillard arrière est obligatoire.",
+    "questions": [
+     "12-032"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "12-3",
+  "titre": "Neige, verglas, soleil et vent",
+  "minutes": 3,
+  "regle": [
+   "Neige : 4 fois plus glissant. Verglas : 8 fois plus. Tout se fait en douceur : volant, frein, accélérateur.",
+   "Avant de partir, toutes les vitres sont dégagées. Les pneus hiver sont meilleurs sous 7 °C.",
+   "Soleil bas : vous ralentissez. Vent fort : attention en sortant d'un tunnel, sur un pont et en dépassant un camion."
+  ],
+  "schema": {
+   "legende": "Neige : lentement, en douceur, avec de la distance.",
+   "image": {
+    "type": "conducteur",
+    "alt": "Route enneigée.",
+    "meteo": "neige"
+   }
   },
-  {
-   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
-   "article": "Visibilité",
-   "lien": "https://www.awsr.be/securite-routiere/visibilite/"
-  }
- ],
- "date": "2026-12-27"
-}
+  "exemple": "Moins 2 degrés, route sèche. Sur un pont au-dessus de la Meuse, une plaque de verglas. Vous aviez déjà ralenti : tout va bien.",
+  "piege": "Un petit trou dans le givre ne suffit pas : c'est une infraction, et vous ne voyez pas les piétons.",
+  "retenir": [
+   "Neige × 4, verglas × 8.",
+   "Pneus hiver sous 7 °C.",
+   "Je regarde où je veux aller."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 81.4.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Conditions météo",
+    "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Visibilité",
+    "lien": "https://www.awsr.be/securite-routiere/visibilite/"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "12-016",
+   "12-018",
+   "12-019",
+   "12-022",
+   "12-023",
+   "12-024",
+   "12-036"
+  ],
+  "details": [
+   {
+    "texte": "Avant une descente enneigée, ralentissez avant le début. Ensuite, restez en petite vitesse, avec le frein moteur.",
+    "questions": [
+     "12-017",
+     "12-033"
+    ]
+   },
+   {
+    "texte": "Les chaînes à neige sont permises seulement s'il y a de la neige ou du verglas.",
+    "questions": [
+     "12-020"
+    ]
+   },
+   {
+    "texte": "Si le soleil bas vous aveugle, ralentissez et baissez le pare-soleil.",
+    "questions": [
+     "12-021"
+    ]
+   },
+   {
+    "texte": "Quand il fait près de 0 °C, ralentissez avant un pont : il peut y rester du verglas.",
+    "questions": [
+     "12-034"
+    ]
+   },
+   {
+    "texte": "Avec une caravane, le vent pousse encore plus fort. Ralentissez et tenez bien le volant.",
+    "codes": [
+     "A37"
+    ],
+    "questions": [
+     "12-026"
+    ]
+   },
+   {
+    "texte": "En dépassant un camion, vous êtes à l'abri du vent. Il revient d'un coup juste après.",
+    "codes": [
+     "A37"
+    ],
+    "questions": [
+     "12-036"
+    ]
+   }
+  ]
+ }
 ]

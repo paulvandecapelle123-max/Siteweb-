@@ -1,269 +1,479 @@
 [
-{
- "id": "6-1",
- "titre": "Ma place sur la route",
- "minutes": 4,
- "regle": [
-  "Vous roulez le plus près possible du bord droit de la chaussée. Sur autoroute aussi, vous revenez à droite quand vous ne dépassez pas.",
-  "En agglomération, si vous avez au moins deux bandes dans votre sens, vous choisissez la bande qui convient à votre direction.",
-  "Vous laissez les îlots et les bornes à votre gauche. La bande d'arrêt d'urgence n'est pas pour vous."
- ],
- "schema": {
-  "legende": "La bande de droite est libre : vous y retournez.",
-  "image": {
-   "type": "route",
-   "alt": "Autoroute à trois bandes : votre voiture va de la bande du milieu vers celle de droite.",
-   "voies": [
-    "h",
-    "h",
-    "h"
-   ],
-   "gauche": [
-    "terreplein"
-   ],
-   "droite": [
-    "urgence"
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1,
-     "y": 220,
-     "trajet": [
-      [
-       1,
-       170
-      ],
-      [
-       2,
-       110
-      ],
-      [
-       2,
-       50
+ {
+  "id": "6-1",
+  "titre": "Ma place sur la route",
+  "minutes": 3,
+  "regle": [
+   "Vous roulez le plus près possible du bord droit de la chaussée. Sur autoroute aussi, vous revenez à droite quand vous ne dépassez pas.",
+   "En agglomération, si vous avez au moins deux bandes dans votre sens, vous choisissez la bande qui convient à votre direction.",
+   "Vous laissez les îlots et les bornes à votre gauche. La bande d'arrêt d'urgence n'est pas pour vous."
+  ],
+  "schema": {
+   "legende": "La bande de droite est libre : vous y retournez.",
+   "image": {
+    "type": "route",
+    "alt": "Autoroute à trois bandes : votre voiture va de la bande du milieu vers celle de droite.",
+    "voies": [
+     "h",
+     "h",
+     "h"
+    ],
+    "gauche": [
+     "terreplein"
+    ],
+    "droite": [
+     "urgence"
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1,
+      "y": 220,
+      "trajet": [
+       [
+        1,
+        170
+       ],
+       [
+        2,
+        110
+       ],
+       [
+        2,
+        50
+       ]
       ]
-     ]
-    }
-   ]
-  }
+     }
+    ]
+   }
+  },
+  "exemple": "Sur l'E42, vous dépassez un camion. Ensuite, la bande de droite est vide sur 500 mètres. Vous mettez le clignotant à droite et vous y retournez.",
+  "piege": "Rester sur la bande du milieu semble plus calme, mais c'est une infraction.",
+  "retenir": [
+   "Ma place : à droite.",
+   "La bande du milieu sert à dépasser.",
+   "Bande d'urgence : jamais (faute grave)."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.3.1, 9.4, 9.6 et 9.7",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.3.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A39",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F85",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "06-001",
+   "06-002",
+   "06-003",
+   "06-005",
+   "06-006"
+  ],
+  "details": [
+   {
+    "texte": "Si deux chaussées sont séparées par un terre-plein, vous prenez celle de droite. Prendre celle de gauche est une faute grave.",
+    "questions": [
+     "06-004"
+    ]
+   },
+   {
+    "texte": "Une moto peut utiliser toute la largeur de sa bande. Ne la doublez pas dans l'espace libre à côté d'elle.",
+    "questions": [
+     "06-007"
+    ]
+   },
+   {
+    "texte": "Sur une chaussée à sens unique, si le trafic est dense, on peut rouler en plusieurs files. Aller plus vite que la file voisine n'est alors pas un dépassement.",
+    "questions": [
+     "06-008"
+    ]
+   },
+   {
+    "texte": "Après ce signal, la route passe à deux sens. Restez à droite : une voiture peut arriver en face.",
+    "codes": [
+     "A39"
+    ],
+    "questions": [
+     "06-031"
+    ]
+   },
+   {
+    "texte": "Pendant un chantier, les deux sens peuvent rouler sur la même chaussée. Les flèches vers le bas sont les voitures d'en face. Ce panneau ne promet pas de barrière au milieu.",
+    "codes": [
+     "F85"
+    ],
+    "questions": [
+     "06-034",
+     "06-035"
+    ]
+   }
+  ]
  },
- "exemple": "Sur l'E42, vous dépassez un camion. Ensuite, la bande de droite est vide sur 500 mètres. Vous mettez le clignotant à droite et vous y retournez.",
- "piege": "Rester sur la bande du milieu semble plus calme, mais c'est une infraction.",
- "retenir": [
-  "Ma place : à droite.",
-  "La bande du milieu sert à dépasser.",
-  "Bande d'urgence : jamais (faute grave)."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 9.3.1, 9.4, 9.6 et 9.7",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "6-2",
- "titre": "Croiser un autre véhicule",
- "minutes": 3,
- "regle": [
-  "On se croise à droite, en laissant assez de place sur le côté.",
-  "Si un obstacle bloque votre bande, c'est vous qui attendez. S'il bloque la bande de l'autre, c'est lui.",
-  "Sur une route étroite, vous pouvez rouler un peu sur l'accotement de plain-pied, si vous ne mettez personne en danger."
- ],
- "schema": {
-  "legende": "L'obstacle est de votre côté : vous attendez.",
-  "image": {
-   "type": "route",
-   "alt": "Une voiture garée bloque votre bande, une voiture rouge arrive en face.",
-   "ville": true,
-   "gauche": [
-    "trottoir"
-   ],
-   "droite": [
-    "trottoir"
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1,
-     "y": 250
-    },
-    {
-     "id": "g",
-     "type": "auto",
-     "couleur": "grise",
-     "v": 1,
-     "y": 140,
-     "nom": "Garée"
-    },
-    {
-     "id": "a",
-     "couleur": "rouge",
-     "nom": "Rouge",
-     "v": 0,
-     "y": 70,
-     "sens": "b"
-    }
-   ]
-  }
+ {
+  "id": "6-2",
+  "titre": "Croiser un autre véhicule",
+  "minutes": 3,
+  "regle": [
+   "On se croise à droite, en laissant assez de place sur le côté.",
+   "Si un obstacle bloque votre bande, c'est vous qui attendez. S'il bloque la bande de l'autre, c'est lui.",
+   "Sur une route étroite, vous pouvez rouler un peu sur l'accotement de plain-pied, si vous ne mettez personne en danger."
+  ],
+  "schema": {
+   "legende": "L'obstacle est de votre côté : vous attendez.",
+   "image": {
+    "type": "route",
+    "alt": "Une voiture garée bloque votre bande, une voiture rouge arrive en face.",
+    "ville": true,
+    "gauche": [
+     "trottoir"
+    ],
+    "droite": [
+     "trottoir"
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1,
+      "y": 250
+     },
+     {
+      "id": "g",
+      "type": "auto",
+      "couleur": "grise",
+      "v": 1,
+      "y": 140,
+      "nom": "Garée"
+     },
+     {
+      "id": "a",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "v": 0,
+      "y": 70,
+      "sens": "b"
+     }
+    ]
+   }
+  },
+  "exemple": "Un camion poubelle est arrêté devant vous. Une voiture arrive en face. Vous restez derrière le camion, clignotant prêt, et vous passez après elle.",
+  "piege": "Beaucoup avancent pour « prendre la place ». Les deux voitures se retrouvent nez à nez.",
+  "retenir": [
+   "On croise à droite.",
+   "Obstacle de mon côté : j'attends.",
+   "Rond rouge B19 : je cède."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 15.1 à 15.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 15.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.3.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "06-009",
+   "06-010",
+   "06-011",
+   "06-012",
+   "06-013",
+   "06-014"
+  ],
+  "details": [
+   {
+    "texte": "Même avec la priorité, si un véhicule est déjà engagé en face, vous attendez qu'il soit sorti.",
+    "codes": [
+     "B21"
+    ],
+    "questions": [
+     "06-032"
+    ]
+   },
+   {
+    "texte": "Pour contourner une voiture arrêtée : regardez derrière, mettez le clignotant, passez par la gauche quand la voie est libre, puis revenez à droite.",
+    "questions": [
+     "06-041"
+    ]
+   }
+  ]
  },
- "exemple": "Un camion poubelle est arrêté devant vous. Une voiture arrive en face. Vous restez derrière le camion, clignotant prêt, et vous passez après elle.",
- "piege": "Beaucoup avancent pour « prendre la place ». Les deux voitures se retrouvent nez à nez.",
- "retenir": [
-  "On croise à droite.",
-  "Obstacle de mon côté : j'attends.",
-  "Rond rouge B19 : je cède."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 15.1 à 15.3",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "6-3",
- "titre": "Dépasser sans danger",
- "minutes": 5,
- "regle": [
-  "On dépasse par la gauche. Avant de sortir, vous vérifiez trois choses : la voie est libre assez loin, personne ne vous dépasse déjà, et vous pourrez revenir à droite.",
-  "Vous mettez le clignotant, vous dépassez vite et en gardant de l'espace, puis vous revenez à droite avec le clignotant.",
-  "On dépasse à droite dans deux cas : l'autre tourne à gauche et s'est placé à gauche, ou c'est un tram sur la chaussée. Si c'est vous qu'on dépasse, serrez à droite et n'accélérez pas."
- ],
- "schema": {
-  "legende": "Je vérifie, je sors, je dépasse, je reviens.",
-  "image": {
-   "type": "route",
-   "alt": "Votre voiture dépasse la voiture rouge par la gauche puis revient à droite.",
-   "gauche": [
-    "accotement"
-   ],
-   "droite": [
-    "accotement"
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1,
-     "y": 240,
-     "trajet": [
-      [
-       1,
-       200
-      ],
-      [
-       0,
-       155
-      ],
-      [
-       0,
-       85
-      ],
-      [
-       1,
-       35
+ {
+  "id": "6-3",
+  "titre": "Dépasser sans danger",
+  "minutes": 3,
+  "regle": [
+   "On dépasse par la gauche. Avant de sortir, vous vérifiez trois choses : la voie est libre assez loin, personne ne vous dépasse déjà, et vous pourrez revenir à droite.",
+   "Vous mettez le clignotant, vous dépassez vite et en gardant de l'espace, puis vous revenez à droite avec le clignotant.",
+   "On dépasse à droite dans deux cas : l'autre tourne à gauche et s'est placé à gauche, ou c'est un tram sur la chaussée. Si c'est vous qu'on dépasse, serrez à droite et n'accélérez pas."
+  ],
+  "schema": {
+   "legende": "Je vérifie, je sors, je dépasse, je reviens.",
+   "image": {
+    "type": "route",
+    "alt": "Votre voiture dépasse la voiture rouge par la gauche puis revient à droite.",
+    "gauche": [
+     "accotement"
+    ],
+    "droite": [
+     "accotement"
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1,
+      "y": 240,
+      "trajet": [
+       [
+        1,
+        200
+       ],
+       [
+        0,
+        155
+       ],
+       [
+        0,
+        85
+       ],
+       [
+        1,
+        35
+       ]
       ]
-     ]
-    },
-    {
-     "id": "a",
-     "couleur": "rouge",
-     "nom": "Rouge",
-     "v": 1,
-     "y": 135
-    }
-   ]
-  }
+     },
+     {
+      "id": "a",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "v": 1,
+      "y": 135
+     }
+    ]
+   }
+  },
+  "exemple": "Derrière un tracteur, vous regardez loin devant, puis dans vos rétroviseurs, puis sur le côté. Tout est libre : clignotant, dépassement, retour à droite.",
+  "piege": "Passer à côté d'une voiture garée n'est pas un dépassement. Mais vous devez regarder de la même façon.",
+  "retenir": [
+   "Voir loin, vérifier derrière, clignotant.",
+   "Tram : par la droite.",
+   "On me dépasse : je n'accélère pas (faute grave)."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 16.1 à 16.9",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 16.6",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 16.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 16.4, 1°, c",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "06-015",
+   "06-016",
+   "06-017",
+   "06-018",
+   "06-019",
+   "06-020",
+   "06-022",
+   "06-036",
+   "06-042"
+  ],
+  "details": [
+   {
+    "texte": "Sur une chaussée à plusieurs bandes dans votre sens, vous pouvez rester à gauche si vous dépassez aussitôt un autre véhicule. Ensuite, vous revenez à droite.",
+    "questions": [
+     "06-021"
+    ]
+   },
+   {
+    "texte": "Une voiture reste au milieu sans raison ? Si la circulation est fluide, vous la dépassez par la gauche, pas par la droite.",
+    "questions": [
+     "06-038"
+    ]
+   },
+   {
+    "texte": "Avant de dépasser, vérifiez aussi qu'il y a assez de place devant l'autre voiture pour revenir sans la gêner.",
+    "questions": [
+     "06-039"
+    ]
+   }
+  ]
  },
- "exemple": "Derrière un tracteur, vous regardez loin devant, puis dans vos rétroviseurs, puis sur le côté. Tout est libre : clignotant, dépassement, retour à droite.",
- "piege": "Passer à côté d'une voiture garée n'est pas un dépassement. Mais vous devez regarder de la même façon.",
- "retenir": [
-  "Voir loin, vérifier derrière, clignotant.",
-  "Tram : par la droite.",
-  "On me dépasse : je n'accélère pas (faute grave)."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 16.1 à 16.9",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "6-4",
- "titre": "Quand dépasser est interdit",
- "minutes": 4,
- "regle": [
-  "Vous ne dépassez pas si vous ne voyez pas assez loin : côte, virage, brouillard.",
-  "Vous ne dépassez pas une voiture par la gauche : dans un carrefour à priorité de droite, avant un passage pour piétons sans feu, sur un ralentisseur, sur un passage à niveau sans barrières ni feux.",
-  "Vous ne dépassez pas une voiture qui dépasse déjà, sauf s'il y a trois bandes dans votre sens."
- ],
- "schema": {
-  "legende": "Une voiture freine devant le passage : un piéton est peut-être caché.",
-  "image": {
-   "type": "route",
-   "alt": "Une voiture rouge s'arrête devant un passage pour piétons où un piéton traverse.",
-   "ville": true,
-   "gauche": [
-    "trottoir"
-   ],
-   "droite": [
-    "trottoir"
-   ],
-   "zebras": [
-    80
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 1,
-     "y": 250
-    },
-    {
-     "id": "a",
-     "couleur": "rouge",
-     "nom": "Rouge",
-     "v": 1,
-     "y": 140
-    },
-    {
-     "id": "p",
-     "type": "pieton",
-     "v": 0,
-     "y": 80,
-     "nom": "Piéton"
-    }
-   ]
-  }
- },
- "exemple": "Une camionnette ralentit devant un passage pour piétons. Vous restez derrière elle. Un enfant sort de devant la camionnette.",
- "piege": "« Je ne vois personne » n'est pas une bonne raison de dépasser. C'est souvent parce que quelque chose est caché.",
- "retenir": [
-  "Je ne vois pas : je ne dépasse pas.",
-  "Passage pour piétons : jamais.",
-  "Côte et virage : faute du 4e degré."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 17.1 et 17.2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-}
+ {
+  "id": "6-4",
+  "titre": "Quand dépasser est interdit",
+  "minutes": 3,
+  "regle": [
+   "Vous ne dépassez pas si vous ne voyez pas assez loin : côte, virage, brouillard.",
+   "Vous ne dépassez pas une voiture par la gauche : dans un carrefour à priorité de droite, avant un passage pour piétons sans feu, sur un ralentisseur, sur un passage à niveau sans barrières ni feux.",
+   "Vous ne dépassez pas une voiture qui dépasse déjà, sauf s'il y a trois bandes dans votre sens."
+  ],
+  "schema": {
+   "legende": "Une voiture freine devant le passage : un piéton est peut-être caché.",
+   "image": {
+    "type": "route",
+    "alt": "Une voiture rouge s'arrête devant un passage pour piétons où un piéton traverse.",
+    "ville": true,
+    "gauche": [
+     "trottoir"
+    ],
+    "droite": [
+     "trottoir"
+    ],
+    "zebras": [
+     80
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 1,
+      "y": 250
+     },
+     {
+      "id": "a",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "v": 1,
+      "y": 140
+     },
+     {
+      "id": "p",
+      "type": "pieton",
+      "v": 0,
+      "y": 80,
+      "nom": "Piéton"
+     }
+    ]
+   }
+  },
+  "exemple": "Une camionnette ralentit devant un passage pour piétons. Vous restez derrière elle. Un enfant sort de devant la camionnette.",
+  "piege": "« Je ne vois personne » n'est pas une bonne raison de dépasser. C'est souvent parce que quelque chose est caché.",
+  "retenir": [
+   "Je ne vois pas : je ne dépasse pas.",
+   "Passage pour piétons : jamais.",
+   "Côte et virage : faute du 4e degré."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 17.1 et 17.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 40ter",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 72.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 17.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 16.4, 1°, a",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "06-023",
+   "06-024",
+   "06-025",
+   "06-026",
+   "06-027",
+   "06-028",
+   "06-029"
+  ],
+  "details": [
+   {
+    "texte": "Pour dépasser un cycliste, il faut 1 mètre en agglomération et 1,50 mètre en dehors. Pas la place : vous restez derrière.",
+    "questions": [
+     "06-030"
+    ]
+   },
+   {
+    "texte": "Le signal de fin d'interdiction n'efface pas les autres règles. Une ligne blanche continue reste interdite à franchir.",
+    "codes": [
+     "C37"
+    ],
+    "questions": [
+     "06-033"
+    ]
+   },
+   {
+    "texte": "Une ligne discontinue ne suffit pas pour dépasser. Il faut aussi voir assez loin, surtout avant un virage.",
+    "questions": [
+     "06-037"
+    ]
+   },
+   {
+    "texte": "Si vous avez un doute sur le temps ou la place, vous ne dépassez pas.",
+    "questions": [
+     "06-040"
+    ]
+   }
+  ]
+ }
 ]

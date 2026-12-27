@@ -2,7 +2,7 @@
  {
   "id": "5-1",
   "titre": "Les vitesses de base en Wallonie",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "En agglomération : 50 km/h. Elle commence au panneau blanc avec le nom de la localité et une silhouette de bâtiments.",
    "Hors agglomération : 90 km/h sur les routes ordinaires.",
@@ -29,14 +29,72 @@
     "texte": "Code de la route (AR du 1er décembre 1975)",
     "article": "art. 11.1 et 11.2 (Région wallonne)",
     "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 11.2, 3° (Région flamande)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 11.2, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F23c",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "05-001",
+   "05-002",
+   "05-003",
+   "05-004",
+   "05-005",
+   "05-026",
+   "05-028"
+  ],
+  "details": [
+   {
+    "texte": "En Flandre, hors agglomération, la limite est de 70 km/h sur une route ordinaire. Si vous y roulez, vous la respectez. L'examen, lui, porte sur la Wallonie.",
+    "questions": [
+     "05-027"
+    ]
+   },
+   {
+    "texte": "Un camion de plus de 3,5 tonnes est limité à 90 km/h sur autoroute. Vous arrivez donc vite derrière lui.",
+    "questions": [
+     "05-029"
+    ]
+   },
+   {
+    "texte": "La limite est un maximum, pas une obligation. Avec la pluie, un virage ou des enfants, vous roulez moins vite.",
+    "questions": [
+     "05-030"
+    ]
+   },
+   {
+    "texte": "Le numéro d'une route ne donne pas la vitesse. Elle dépend du type de route et des panneaux.",
+    "codes": [
+     "F23c:E40"
+    ],
+    "questions": [
+     "05-072"
+    ]
+   }
+  ]
  },
  {
   "id": "5-2",
   "titre": "Jusqu'où vaut un panneau de vitesse ?",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "Le signal C43 (disque à bord rouge) fixe une vitesse maximale. Il vaut jusqu'au prochain carrefour inclus.",
    "Il cesse aussi à un autre C43, ou au début ou à la fin d'une agglomération, d'une zone résidentielle, de rencontre ou piétonne.",
@@ -70,14 +128,127 @@
     "texte": "Code de la route (AR du 1er décembre 1975)",
     "article": "art. 71.2 (Région wallonne)",
     "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C43)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 65.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C43",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C45",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C46",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F91",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 11.2, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "05-006",
+   "05-007",
+   "05-008",
+   "05-009",
+   "05-010",
+   "05-031",
+   "05-033"
+  ],
+  "details": [
+   {
+    "texte": "Un signal de chantier vaut aussi quand personne ne travaille, la nuit et le dimanche, sauf si un panneau dit le contraire.",
+    "questions": [
+     "05-032"
+    ]
+   },
+   {
+    "texte": "Des heures sous le signal : la limite vaut seulement pendant ces heures. En dehors, la règle générale revient.",
+    "codes": [
+     "C43:30",
+     "ADD:7 h - 9 h"
+    ],
+    "questions": [
+     "05-034"
+    ]
+   },
+   {
+    "texte": "Une masse sous le signal : la limite vise seulement les véhicules dont la masse maximale autorisée est plus élevée.",
+    "codes": [
+     "C43:70",
+     "ADD:3,5 t"
+    ],
+    "questions": [
+     "05-035"
+    ]
+   },
+   {
+    "texte": "Vous devez être à la bonne vitesse au moment de passer le signal. Vous ralentissez donc avant. De 64 à 50 km/h, par exemple, il faut perdre au moins 14 km/h.",
+    "questions": [
+     "05-062",
+     "05-088"
+    ]
+   },
+   {
+    "texte": "La limite vaut aussi pendant un dépassement.",
+    "questions": [
+     "05-063"
+    ]
+   },
+   {
+    "texte": "La limite finit au signal, pas avant. Vous attendez d'y être pour accélérer.",
+    "codes": [
+     "C45:60"
+    ],
+    "questions": [
+     "05-064"
+    ]
+   },
+   {
+    "texte": "Après la fin des interdictions locales, les limites générales restent valables.",
+    "codes": [
+     "C46"
+    ],
+    "questions": [
+     "05-065"
+    ]
+   },
+   {
+    "texte": "Quand chaque bande a sa limite, vous prenez celle de la bande où vous roulez. Une flèche sans chiffre : la limite générale vaut, par exemple 120 km/h sur autoroute.",
+    "codes": [
+     "F91"
+    ],
+    "questions": [
+     "05-073",
+     "05-074"
+    ]
+   }
+  ]
  },
  {
   "id": "5-3",
   "titre": "Les zones à 20 et à 30",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "Zone 30 : elle commence au panneau « ZONE 30 » et se termine au panneau de fin. Les carrefours n'y changent rien.",
    "Zone résidentielle ou de rencontre (panneau bleu avec la maison) : 20 km/h. Les piétons y utilisent toute la largeur et les enfants peuvent jouer.",
@@ -112,9 +283,117 @@
     "texte": "Code de la route (AR du 1er décembre 1975)",
     "article": "art. 11.2, 3° (Région wallonne)",
     "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F1)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F4b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 2.37",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A23",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 22quater",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 11.1 (Région wallonne)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 22quinquies.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "05-011",
+   "05-012",
+   "05-013",
+   "05-014",
+   "05-015",
+   "05-038",
+   "05-070"
+  ],
+  "details": [
+   {
+    "texte": "Ce panneau met fin à la zone 30. Vous êtes toujours en agglomération : la limite redevient 50 km/h.",
+    "codes": [
+     "F4b:30"
+    ],
+    "questions": [
+     "05-036",
+     "05-069"
+    ]
+   },
+   {
+    "texte": "Aux abords d'une école : 30 km/h au maximum, même si vous ne voyez aucun enfant.",
+    "codes": [
+     "A23",
+     "F4a:30"
+    ],
+    "questions": [
+     "05-037"
+    ]
+   },
+   {
+    "texte": "Le triangle avec des enfants, seul, n'impose pas 30 km/h. Il annonce un danger : vous ralentissez.",
+    "codes": [
+     "A23"
+    ],
+    "questions": [
+     "05-057"
+    ]
+   },
+   {
+    "texte": "Vous devez déjà rouler à 30 km/h au panneau, pas quelques mètres plus loin.",
+    "codes": [
+     "F4a:30"
+    ],
+    "questions": [
+     "05-067"
+    ]
+   },
+   {
+    "texte": "Un panneau fixe vaut tous les jours, même le dimanche et pendant les vacances.",
+    "questions": [
+     "05-068"
+    ]
+   },
+   {
+    "texte": "Des cyclomoteurs sont parfois admis sur ces parties réservées. Ils y roulent à 30 km/h au maximum.",
+    "codes": [
+     "D9"
+    ],
+    "questions": [
+     "05-039"
+    ]
+   },
+   {
+    "texte": "Sur un chemin réservé, la vitesse est de 30 km/h au maximum pour tous.",
+    "codes": [
+     "F99a"
+    ],
+    "questions": [
+     "05-071"
+    ]
+   }
+  ]
  },
  {
   "id": "5-4",
@@ -154,14 +433,125 @@
     "texte": "AWSR",
     "article": "Quiz",
     "lien": "https://www.awsr.be/quiz-newsletter-juin/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Distraction",
+    "lien": "https://www.awsr.be/securite-routiere/distraction/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Poids lourds",
+    "lien": "https://www.awsr.be/securite-routiere/poids-lourds/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Pneus",
+    "lien": "https://www.awsr.be/securite-routiere/pneus/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Écoconduite",
+    "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "05-016",
+   "05-017",
+   "05-018",
+   "05-019",
+   "05-020",
+   "05-040",
+   "05-044"
+  ],
+  "details": [
+   {
+    "texte": "Pour passer des km/h aux mètres par seconde, divisez par 3,6. À 30 : 8 mètres. À 50 : 14. À 60 : 17. À 70 : 19. À 90 : 25. À 120 : 33.",
+    "questions": [
+     "05-075",
+     "05-076",
+     "05-078",
+     "05-079",
+     "05-087"
+    ]
+   },
+   {
+    "texte": "Distance de réaction = mètres par seconde × secondes. À 50 km/h avec 2 secondes : 14 × 2 = 28 mètres. À 90 km/h avec 2 secondes : 25 × 2 = 50 mètres.",
+    "questions": [
+     "05-076",
+     "05-079"
+    ]
+   },
+   {
+    "texte": "À 70 km/h avec 1,5 seconde de réaction, vous faites 29 mètres avant de freiner. Un obstacle à 20 mètres est donc déjà touché.",
+    "questions": [
+     "05-077"
+    ]
+   },
+   {
+    "texte": "Avec le même temps de réaction, une vitesse deux fois plus grande double la distance de réaction. Le freinage s'allonge aussi.",
+    "questions": [
+     "05-078",
+     "05-086"
+    ]
+   },
+   {
+    "texte": "Pour savoir si vous vous arrêtez à temps, additionnez les deux parties, puis comparez avec la distance de l'obstacle. Exemple : 14 + 18 = 32 mètres. Un obstacle à 30 mètres est touché.",
+    "questions": [
+     "05-083",
+     "05-084"
+    ]
+   },
+   {
+    "texte": "De bons pneus aident à freiner. Ils ne raccourcissent pas la réaction, car le pied n'est pas encore sur le frein.",
+    "questions": [
+     "05-085"
+    ]
+   },
+   {
+    "texte": "Pour un piéton, le risque de mourir est d'environ 1 % à 30 km/h, 5 % à 50 km/h et 50 % à 70 km/h.",
+    "questions": [
+     "05-041"
+    ]
+   },
+   {
+    "texte": "Plus vous roulez vite, plus votre champ de vision se réduit. Vous voyez moins les côtés.",
+    "questions": [
+     "05-042"
+    ]
+   },
+   {
+    "texte": "Rouler à 130 au lieu de 120 km/h fait gagner moins de 4 minutes sur 100 km. Le risque d'accident avec blessé augmente de près de 20 %.",
+    "questions": [
+     "05-043"
+    ]
+   },
+   {
+    "texte": "On freine en ligne droite, avant d'entrer dans le virage.",
+    "codes": [
+     "A1a"
+    ],
+    "questions": [
+     "05-051"
+    ]
+   },
+   {
+    "texte": "Dans une longue descente, passez une vitesse plus basse. Le moteur retient la voiture : c'est le frein moteur.",
+    "codes": [
+     "A3"
+    ],
+    "questions": [
+     "05-053",
+     "05-089"
+    ]
+   }
+  ]
  },
  {
   "id": "5-5",
   "titre": "Garder ses distances et adapter sa vitesse",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "Le Code demande une distance de sécurité suffisante, selon votre vitesse. Il ne fixe pas de nombre de mètres pour les voitures.",
    "L'AWSR conseille 2 secondes sur route sèche, 3 sur route mouillée et 4 sur neige ou verglas.",
@@ -200,8 +590,162 @@
     "texte": "AWSR",
     "article": "Distances de sécurité",
     "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Poids lourds",
+    "lien": "https://www.awsr.be/securite-routiere/poids-lourds/"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Distraction",
+    "lien": "https://www.awsr.be/securite-routiere/distraction/"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.1, 2°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.1, 3°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A33",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "05-021",
+   "05-022",
+   "05-023",
+   "05-024",
+   "05-025",
+   "05-045",
+   "05-046"
+  ],
+  "details": [
+   {
+    "texte": "Pour vérifier en mètres, multipliez les mètres par seconde par le nombre de secondes. À 90 km/h, 2 secondes font 50 mètres : 25 mètres, c'est donc 1 seconde, et c'est trop peu. À 120 km/h, 3 secondes font 100 mètres.",
+    "questions": [
+     "05-080",
+     "05-081",
+     "05-082"
+    ]
+   },
+   {
+    "texte": "Si vous êtes trop près, lâchez l'accélérateur pour recréer de la distance.",
+    "questions": [
+     "05-047"
+    ]
+   },
+   {
+    "texte": "Si quelqu'un vous colle, laissez plus de place devant vous et freinez en douceur.",
+    "questions": [
+     "05-048"
+    ]
+   },
+   {
+    "texte": "Rouler très lentement sans raison gêne la circulation : ce n'est pas permis. Le brouillard est une bonne raison, regarder le paysage non.",
+    "questions": [
+     "05-049"
+    ]
+   },
+   {
+    "texte": "Près des animaux, vous ralentissez et vous évitez le bruit. S'ils ont peur, vous vous arrêtez.",
+    "questions": [
+     "05-050",
+     "05-066"
+    ]
+   },
+   {
+    "texte": "Si un chevreuil traverse, restez lent sur votre bande : un autre peut suivre.",
+    "codes": [
+     "A27"
+    ],
+    "questions": [
+     "05-058"
+    ]
+   },
+   {
+    "texte": "Vous devez pouvoir vous arrêter dans la partie de route que vous voyez. Vous voyez à 40 mètres : votre distance d'arrêt doit être plus courte que 40 mètres.",
+    "questions": [
+     "05-052",
+     "05-090"
+    ]
+   },
+   {
+    "texte": "Avant un quai, surtout la nuit, vous ralentissez assez pour vous arrêter avant l'eau.",
+    "codes": [
+     "A11"
+    ],
+    "questions": [
+     "05-054"
+    ]
+   },
+   {
+    "texte": "Vous ralentissez avant la bosse ou le creux, pas dessus.",
+    "codes": [
+     "A13"
+    ],
+    "questions": [
+     "05-055"
+    ]
+   },
+   {
+    "texte": "Sur des gravillons, vous ralentissez et vous laissez plus de distance.",
+    "codes": [
+     "A17"
+    ],
+    "questions": [
+     "05-056"
+    ]
+   },
+   {
+    "texte": "Près d'ouvriers, vous ralentissez et vous leur laissez de la place.",
+    "codes": [
+     "A31"
+    ],
+    "questions": [
+     "05-059"
+    ]
+   },
+   {
+    "texte": "Ce triangle annonce des feux. Vous ne vous arrêtez pas au triangle, mais vous regardez s'il y a une file.",
+    "codes": [
+     "A33"
+    ],
+    "questions": [
+     "05-060"
+    ]
+   },
+   {
+    "texte": "Ce triangle annonce une file. Regardez loin devant pour freiner tôt et en douceur.",
+    "codes": [
+     "A50"
+    ],
+    "questions": [
+     "05-061"
+    ]
+   }
+  ]
  }
 ]

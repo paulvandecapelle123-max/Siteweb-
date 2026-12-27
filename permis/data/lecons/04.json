@@ -2,7 +2,7 @@
  {
   "id": "4-1",
   "titre": "La priorité de droite",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "À un carrefour sans panneau, sans feu et sans agent, vous cédez le passage à tout conducteur qui vient de votre droite. Un cycliste est aussi un conducteur.",
    "Il y a trois exceptions. Vous ne cédez pas à droite si vous circulez dans un rond-point, si l'autre vient d'un sens interdit, ou s'il débouche d'un chemin de terre ou d'un sentier.",
@@ -50,14 +50,100 @@
     "texte": "Code de la route (AR du 1er décembre 1975)",
     "article": "art. 2.13",
     "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.3.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 19.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 2.6",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "04-001",
+   "04-003",
+   "04-004",
+   "04-005",
+   "04-063",
+   "04-064",
+   "04-030"
+  ],
+  "details": [
+   {
+    "texte": "La règle marche dans les deux sens : si vous arrivez à la droite de l'autre voiture, c'est elle qui vous laisse passer. C'est vrai aussi si votre rue se termine là, ou si vous tournez. Restez prudent, elle peut l'oublier.",
+    "questions": [
+     "04-002",
+     "04-026",
+     "04-029"
+    ]
+   },
+   {
+    "texte": "S'il y a une voiture à gauche et une à droite, vous cédez à celle de droite. Celle de gauche vous cède.",
+    "questions": [
+     "04-027"
+    ]
+   },
+   {
+    "texte": "Dans un carrefour en T sans panneau, la priorité de droite s'applique aussi.",
+    "questions": [
+     "04-028"
+    ]
+   },
+   {
+    "texte": "Quand vous cédez, vous repartez seulement si vous pouvez passer sans risque. Regardez la place des autres, leur vitesse et leur distance.",
+    "questions": [
+     "04-031"
+    ]
+   },
+   {
+    "texte": "Un conducteur qui vient de droite garde sa priorité même s'il ralentit ou s'arrête presque.",
+    "questions": [
+     "04-067"
+    ]
+   },
+   {
+    "texte": "Avoir la priorité ne permet jamais de provoquer un accident. Si l'autre ne s'arrête pas, vous freinez.",
+    "questions": [
+     "04-068"
+    ]
+   },
+   {
+    "texte": "Avant de tourner, regardez aussi à gauche et cherchez les piétons qui traversent la rue où vous entrez.",
+    "questions": [
+     "04-069"
+    ]
+   },
+   {
+    "texte": "Un chemin de terre n'est pas aménagé pour la circulation des véhicules. Celui qui en sort sur une vraie route cède le passage.",
+    "questions": [
+     "04-070"
+    ]
+   }
+  ]
  },
  {
   "id": "4-2",
   "titre": "Les panneaux de priorité",
-  "minutes": 5,
+  "minutes": 3,
   "regle": [
    "Les panneaux passent avant la règle de droite. Certains vous demandent de céder, d'autres vous donnent la priorité.",
    "B1 (triangle pointe en bas) : vous cédez le passage. B5 (STOP) : vous vous arrêtez toujours, puis vous cédez.",
@@ -100,14 +186,136 @@
     "texte": "Code de la route (AR du 1er décembre 1975)",
     "article": "art. 6.2",
     "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.3.1, a)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3 (B5)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3 (B9)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 19.3, 3°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3, B11",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.4.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "04-006",
+   "04-007",
+   "04-008",
+   "04-009",
+   "04-010",
+   "04-059",
+   "04-061",
+   "04-066"
+  ],
+  "details": [
+   {
+    "texte": "Avec B1 ou un STOP, vous cédez à tous ceux qui roulent sur la route que vous abordez, à gauche comme à droite. Même si vous tournez à droite.",
+    "questions": [
+     "04-032",
+     "04-033"
+    ]
+   },
+   {
+    "texte": "Au STOP, s'arrêter ne suffit pas. Vous repartez seulement si personne ne doit freiner à cause de vous.",
+    "questions": [
+     "04-071"
+    ]
+   },
+   {
+    "texte": "B9 donne la priorité sur toute la route, jusqu'au losange barré. B15 la donne seulement au prochain carrefour.",
+    "codes": [
+     "B9",
+     "B15"
+    ],
+    "questions": [
+     "04-034"
+    ]
+   },
+   {
+    "texte": "Sur une route prioritaire, vous ne cédez pas à une voiture qui vient de droite.",
+    "codes": [
+     "B9"
+    ],
+    "questions": [
+     "04-035"
+    ]
+   },
+   {
+    "texte": "Si vous et la voiture d'en face avez tous les deux B1, vous cédez d'abord à la route prioritaire. Ensuite, si vous tournez à gauche, vous cédez à la voiture d'en face.",
+    "codes": [
+     "B1"
+    ],
+    "questions": [
+     "04-036"
+    ]
+   },
+   {
+    "texte": "Le STOP a huit côtés pour être reconnu même couvert de neige, ou vu de dos.",
+    "codes": [
+     "B5"
+    ],
+    "questions": [
+     "04-037"
+    ]
+   },
+   {
+    "texte": "Si une haie ou un mur cache la vue, vous avancez très lentement et vous vous arrêtez s'il le faut.",
+    "questions": [
+     "04-060"
+    ]
+   },
+   {
+    "texte": "Le losange barré met fin à votre priorité. Il ne vous oblige pas à vous arrêter.",
+    "codes": [
+     "B11"
+    ],
+    "questions": [
+     "04-062"
+    ]
+   },
+   {
+    "texte": "Ce petit panneau prévient que des vélos peuvent arriver des deux côtés.",
+    "codes": [
+     "B5",
+     "MD"
+    ],
+    "questions": [
+     "04-065"
+    ]
+   }
+  ]
  },
  {
   "id": "4-3",
   "titre": "Les ronds-points",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "Un vrai rond-point a le signal D5 et, à chaque entrée, un signal B1 ou B5. Vous cédez donc le passage à ceux qui tournent déjà dans l'anneau.",
    "Dans l'anneau, vous n'avez pas à céder à ceux qui arrivent par la droite.",
@@ -151,14 +359,72 @@
     "texte": "Infractions par degré (AR du 30 septembre 2005)",
     "article": "art. 3, 14°",
     "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3 (D5)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.3.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 7.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "04-011",
+   "04-012",
+   "04-013",
+   "04-014",
+   "04-015",
+   "04-039",
+   "04-042"
+  ],
+  "details": [
+   {
+    "texte": "On tourne dans le sens contraire des aiguilles d'une montre. L'îlot central reste à votre gauche.",
+    "codes": [
+     "D5"
+    ],
+    "questions": [
+     "04-038"
+    ]
+   },
+   {
+    "texte": "Dans l'anneau, vous n'êtes pas obligé de rouler tout à droite. Pour revenir à droite et sortir, vous regardez et vous cédez le passage.",
+    "questions": [
+     "04-040"
+    ]
+   },
+   {
+    "texte": "S'il y a deux bandes dans l'anneau, changer de bande est une manœuvre. Vous cédez à ceux qui sont déjà sur l'autre bande.",
+    "questions": [
+     "04-041"
+    ]
+   },
+   {
+    "texte": "Si le rond-point est bouché, vous attendez avant d'entrer. Vous n'entrez que si vous avez la place de sortir.",
+    "questions": [
+     "04-043"
+    ]
+   }
+  ]
  },
  {
   "id": "4-4",
   "titre": "Trams, bus et véhicules prioritaires",
-  "minutes": 4,
+  "minutes": 3,
   "regle": [
    "Le tram : vous lui cédez toujours le passage, qu'il vienne de gauche ou de droite, et vous dégagez les rails dès que possible.",
    "Le bus : en agglomération, vous le laissez quitter son arrêt dès qu'il met son clignotant. Hors agglomération, c'est lui qui cède.",
@@ -207,14 +473,81 @@
     "texte": "Infractions par degré (AR du 30 septembre 2005)",
     "article": "art. 3, 21°",
     "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 39",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 7.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 38",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 37.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "04-016",
+   "04-017",
+   "04-018",
+   "04-019",
+   "04-020",
+   "04-044",
+   "04-045"
+  ],
+  "details": [
+   {
+    "texte": "La règle du bus vaut seulement si vous roulez dans le même sens que lui. S'il part de l'autre côté de la rue, dans l'autre sens, elle ne vous concerne pas.",
+    "questions": [
+     "04-046"
+    ]
+   },
+   {
+    "texte": "Le chauffeur du bus doit lui aussi être prudent avant de partir. Il ne peut pas forcer le passage.",
+    "questions": [
+     "04-073"
+    ]
+   },
+   {
+    "texte": "Vous entendez une sirène sans voir le véhicule : cherchez d'où il vient et préparez-vous à dégager.",
+    "questions": [
+     "04-047"
+    ]
+   },
+   {
+    "texte": "Au feu rouge, si une ambulance arrive derrière, vous vous rangez si possible, sans vous mettre en danger.",
+    "questions": [
+     "04-048"
+    ]
+   },
+   {
+    "texte": "Un véhicule prioritaire avec sirène peut franchir un feu rouge à vitesse modérée, sans créer de danger. Même au vert, attendez-vous à le voir passer.",
+    "questions": [
+     "04-049"
+    ]
+   },
+   {
+    "texte": "Après son passage, vérifiez qu'un autre véhicule de secours n'arrive pas, puis repartez.",
+    "questions": [
+     "04-074"
+    ]
+   }
+  ]
  },
  {
   "id": "4-5",
   "titre": "Tourner, et qui commande au carrefour",
-  "minutes": 5,
+  "minutes": 3,
   "regle": [
    "À gauche : vous cédez le passage à ceux qui viennent en face.",
    "À gauche comme à droite : vous cédez aux piétons qui traversent la rue où vous entrez, et aux cyclistes qui continuent tout droit sur la piste cyclable à côté de vous.",
@@ -262,8 +595,82 @@
     "texte": "Infractions par degré (AR du 30 septembre 2005)",
     "article": "art. 2 et 3",
     "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 19.3, 3°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.3.1 et 19.3, 3°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 6.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 12.4bis",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
    }
   ],
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "base": [
+   "04-021",
+   "04-022",
+   "04-023",
+   "04-024",
+   "04-025",
+   "04-053",
+   "04-054",
+   "04-056"
+  ],
+  "details": [
+   {
+    "texte": "En tournant à gauche, vous cédez à tous ceux d'en face : voiture, vélo, et aussi celui qui tourne à sa droite vers la même rue.",
+    "questions": [
+     "04-050",
+     "04-051"
+    ]
+   },
+   {
+    "texte": "Sans panneau, deux règles s'ajoutent quand vous tournez à gauche : vous cédez à celui qui vient de droite et à celui qui vient d'en face.",
+    "questions": [
+     "04-052"
+    ]
+   },
+   {
+    "texte": "Un feu vert ne change rien : si vous tournez à gauche, vous laissez passer ceux d'en face, qui ont aussi le vert.",
+    "questions": [
+     "04-072"
+    ]
+   },
+   {
+    "texte": "Des feux qui fonctionnent commandent avant les panneaux. Au rouge, vous vous arrêtez, même avec un panneau de priorité.",
+    "questions": [
+     "04-055"
+    ]
+   },
+   {
+    "texte": "En sortant d'un garage ou d'une propriété, vous cédez à tous : piétons du trottoir, cyclistes et voitures, à gauche et à droite.",
+    "questions": [
+     "04-057"
+    ]
+   },
+   {
+    "texte": "Un trottoir traversant continue sans interruption devant une rue. Celui qui le traverse en voiture cède à ceux qui sont dessus.",
+    "questions": [
+     "04-058"
+    ]
+   }
+  ]
  }
 ]

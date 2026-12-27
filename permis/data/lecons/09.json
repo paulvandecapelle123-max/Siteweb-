@@ -1,233 +1,549 @@
 [
-{
- "id": "9-1",
- "titre": "Entrer, rouler et sortir de l'autoroute",
- "minutes": 5,
- "regle": [
-  "Pour entrer : vous prenez de la vitesse sur la bande d'accélération, vous regardez, et vous cédez à ceux qui y roulent déjà.",
-  "Vous roulez à droite. Les autres bandes servent à dépasser. En temps normal, on ne roule pas à moins de 70 km/h ni à plus de 120 km/h.",
-  "Demi-tour, marche arrière et contresens sont interdits. La route pour automobiles (F9) suit les mêmes interdictions."
- ],
- "schema": {
-  "legende": "Celui qui entre cède le passage.",
-  "image": {
-   "type": "route",
-   "alt": "Vous entrez sur l'autoroute par la bande d'insertion, une voiture rouge y roule déjà.",
-   "voies": [
-    "h",
-    "h",
-    "h"
-   ],
-   "lignes": [
-    "D",
-    "c"
-   ],
-   "gauche": [
-    "terreplein"
-   ],
-   "droite": [
-    "accotement"
-   ],
-   "usagers": [
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": 2,
-     "y": 200,
-     "clignotant": "gauche",
-     "trajet": [
-      [
-       2,
-       140
-      ],
-      [
-       1,
-       60
+ {
+  "id": "9-1",
+  "titre": "Entrer, rouler et sortir de l'autoroute",
+  "minutes": 3,
+  "regle": [
+   "Pour entrer : vous prenez de la vitesse sur la bande d'accélération, vous regardez, et vous cédez à ceux qui y roulent déjà.",
+   "Vous roulez à droite. Les autres bandes servent à dépasser. En temps normal, on ne roule pas à moins de 70 km/h ni à plus de 120 km/h.",
+   "Demi-tour, marche arrière et contresens sont interdits. La route pour automobiles (F9) suit les mêmes interdictions."
+  ],
+  "schema": {
+   "legende": "Celui qui entre cède le passage.",
+   "image": {
+    "type": "route",
+    "alt": "Vous entrez sur l'autoroute par la bande d'insertion, une voiture rouge y roule déjà.",
+    "voies": [
+     "h",
+     "h",
+     "h"
+    ],
+    "lignes": [
+     "D",
+     "c"
+    ],
+    "gauche": [
+     "terreplein"
+    ],
+    "droite": [
+     "accotement"
+    ],
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": 2,
+      "y": 200,
+      "clignotant": "gauche",
+      "trajet": [
+       [
+        2,
+        140
+       ],
+       [
+        1,
+        60
+       ]
       ]
-     ]
-    },
-    {
-     "id": "a",
-     "couleur": "rouge",
-     "nom": "Rouge",
-     "v": 1,
-     "y": 240
-    }
-   ]
-  }
- },
- "exemple": "Vous montez sur l'E40. Un camion arrive à droite. Vous levez un peu le pied, il passe, puis vous entrez derrière lui.",
- "piege": "Sortie ratée ? On continue jusqu'à la suivante. Reculer est une faute du quatrième degré.",
- "retenir": [
-  "J'entre : je cède.",
-  "Je roule à droite.",
-  "70 minimum, 120 maximum."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 21.1 à 21.4 et 22",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "9-2",
- "titre": "Bouchon et panne sur autoroute",
- "minutes": 4,
- "regle": [
-  "Dès qu'un bouchon se forme, on fait un couloir de secours. À deux bandes : la gauche serre à gauche, la droite serre à droite.",
-  "À trois bandes : la bande de gauche serre à gauche, toutes les autres serrent à droite.",
-  "En panne : bande d'arrêt d'urgence, gilet avant de sortir, triangle à 100 mètres au moins, puis on attend derrière la glissière."
- ],
- "schema": {
-  "legende": "Le couloir se forme entre les deux files.",
-  "image": {
-   "type": "route",
-   "alt": "Autoroute à deux bandes. Les voitures laissent un couloir au milieu.",
-   "voies": [
-    "h",
-    "h"
-   ],
-   "gauche": [
-    "terreplein"
-   ],
-   "droite": [
-    "urgence"
-   ],
-   "large": 60,
-   "usagers": [
-    {
-     "id": "v",
-     "type": "auto",
-     "couleur": "verte",
-     "v": -0.2,
-     "y": 80
-    },
-    {
-     "id": "moi",
-     "moi": true,
-     "couleur": "bleue",
-     "v": -0.2,
-     "y": 170
-    },
-    {
-     "id": "a",
-     "couleur": "rouge",
-     "nom": "Rouge",
-     "v": 1.2,
-     "y": 70
-    },
-    {
-     "id": "j",
-     "type": "auto",
-     "couleur": "jaune",
-     "v": 1.2,
-     "y": 150
-    },
-    {
-     "id": "u",
-     "type": "ambulance",
-     "v": 0.5,
-     "y": 240,
-     "nom": "Secours"
-    }
-   ]
-  }
- },
- "exemple": "Bouchon sur l'E42. Vous êtes à gauche : vous vous rangez contre le bord gauche tout de suite, avant d'entendre une sirène.",
- "piege": "La bande d'arrêt d'urgence n'est pas le couloir de secours : des voitures en panne peuvent s'y trouver.",
- "retenir": [
-  "Couloir dès le début du bouchon.",
-  "Gilet avant de sortir.",
-  "Triangle : 100 m."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 9.8, 21.4 et 51",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+     },
+     {
+      "id": "a",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "v": 1,
+      "y": 240
+     }
+    ]
+   }
   },
-  {
-   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
-   "article": "Couloir de secours",
-   "lien": "https://www.awsr.be/securite-routiere/couloir-de-secours/"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "9-3",
- "titre": "Les tunnels",
- "minutes": 3,
- "regle": [
-  "Avant d'entrer : feux de croisement allumés, lunettes de soleil enlevées.",
-  "Dedans : gardez vos distances, regardez les feux au-dessus des bandes et ne vous arrêtez pas.",
-  "En cas de feu : moteur coupé, vous partez à pied par les issues vertes."
- ],
- "schema": {
-  "legende": "Issue de secours et extincteur : repérez ces panneaux en roulant.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "F52",
-    "F56"
-   ],
-   "alt": "Deux panneaux : une issue de secours et un extincteur."
-  }
+  "exemple": "Vous montez sur l'E40. Un camion arrive à droite. Vous levez un peu le pied, il passe, puis vous entrez derrière lui.",
+  "piege": "Sortie ratée ? On continue jusqu'à la suivante. Reculer est une faute du quatrième degré.",
+  "retenir": [
+   "J'entre : je cède.",
+   "Je roule à droite.",
+   "70 minimum, 120 maximum."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 21.1 à 21.4 et 22",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F5)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 21.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 21.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 21.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F9",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 22.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F11",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F7)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F95",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 24",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.7",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "09-002",
+   "09-004",
+   "09-005",
+   "09-008",
+   "09-044"
+  ],
+  "details": [
+   {
+    "texte": "F5 annonce une autoroute. F9 annonce une route pour automobiles.",
+    "codes": [
+     "F5",
+     "F9"
+    ],
+    "questions": [
+     "09-001"
+    ]
+   },
+   {
+    "texte": "Sur autoroute, ces usagers sont interdits : piétons, vélos, cyclomoteurs, tracteurs, et véhicules qui ne peuvent pas atteindre 70 km/h.",
+    "questions": [
+     "09-003"
+    ]
+   },
+   {
+    "texte": "Le minimum de 70 km/h vaut quand tout est normal. Sous une pluie très forte, vous pouvez rouler moins vite.",
+    "questions": [
+     "09-006"
+    ]
+   },
+   {
+    "texte": "S'il y a trois bandes, un camion de plus de 3,5 tonnes roule seulement sur les deux bandes de droite.",
+    "questions": [
+     "09-007"
+    ]
+   },
+   {
+    "texte": "Ce signal ne donne pas à lui seul le droit de rouler à 120 km/h : cela dépend de la route et des panneaux. Vélos, piétons et cyclomoteurs ne peuvent pas y entrer.",
+    "codes": [
+     "F9"
+    ],
+    "questions": [
+     "09-032",
+     "09-033"
+    ]
+   },
+   {
+    "texte": "Fin de la route pour automobiles. Vous pouvez de nouveau rencontrer des cyclistes et des tracteurs.",
+    "codes": [
+     "F11"
+    ],
+    "questions": [
+     "09-034"
+    ]
+   },
+   {
+    "texte": "Fin de l'autoroute. Vérifiez la nouvelle limite, car votre vitesse vous semblera lente.",
+    "codes": [
+     "F7"
+    ],
+    "questions": [
+     "09-030"
+    ]
+   },
+   {
+    "texte": "Piste de détresse : elle sert à s'arrêter quand les freins ne marchent plus. On ne s'y arrête pas pour autre chose.",
+    "codes": [
+     "F95"
+    ],
+    "questions": [
+     "09-038",
+     "09-039"
+    ]
+   },
+   {
+    "texte": "Si vous ne trouvez pas de place pour entrer, vous ne continuez pas sur la bande d'arrêt d'urgence.",
+    "questions": [
+     "09-045"
+    ]
+   }
+  ]
  },
- "exemple": "À Liège, vous entrez dans le tunnel de Cointe. Vous allumez vos feux et vous repérez les panneaux verts.",
- "piege": "Croix rouge au-dessus de la bande : on la quitte avant d'y arriver, même si elle semble vide.",
- "retenir": [
-  "Feux allumés.",
-  "Pas d'arrêt, pas de demi-tour.",
-  "Fumée : je sors à pied."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 24, 5°, 62bis et 71.2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "9-4",
- "titre": "Les passages à niveau",
- "minutes": 4,
- "regle": [
-  "Trois signes interdisent de passer : barrières qui bougent ou fermées, feux rouges qui clignotent, sonnerie. Un seul suffit.",
-  "Sans barrières ni feux, vous ralentissez, vous regardez et vous écoutez.",
-  "Vous n'entrez jamais sur les rails si vous ne pouvez pas en sortir tout de suite."
- ],
- "schema": {
-  "legende": "Feux rouges : on s'arrête, même sans train en vue.",
-  "image": {
-   "type": "conducteur",
-   "alt": "Passage à niveau fermé avec feux rouges.",
-   "decor": "campagne",
-   "pn": "barriere",
-   "feuPn": "rouge",
-   "train": true
-  }
+ {
+  "id": "9-2",
+  "titre": "Bouchon et panne sur autoroute",
+  "minutes": 3,
+  "regle": [
+   "Dès qu'un bouchon se forme, on fait un couloir de secours. À deux bandes : la gauche serre à gauche, la droite serre à droite.",
+   "À trois bandes : la bande de gauche serre à gauche, toutes les autres serrent à droite.",
+   "En panne : bande d'arrêt d'urgence, gilet avant de sortir, triangle à 100 mètres au moins, puis on attend derrière la glissière."
+  ],
+  "schema": {
+   "legende": "Le couloir se forme entre les deux files.",
+   "image": {
+    "type": "route",
+    "alt": "Autoroute à deux bandes. Les voitures laissent un couloir au milieu.",
+    "voies": [
+     "h",
+     "h"
+    ],
+    "gauche": [
+     "terreplein"
+    ],
+    "droite": [
+     "urgence"
+    ],
+    "large": 60,
+    "usagers": [
+     {
+      "id": "v",
+      "type": "auto",
+      "couleur": "verte",
+      "v": -0.2,
+      "y": 80
+     },
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "v": -0.2,
+      "y": 170
+     },
+     {
+      "id": "a",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "v": 1.2,
+      "y": 70
+     },
+     {
+      "id": "j",
+      "type": "auto",
+      "couleur": "jaune",
+      "v": 1.2,
+      "y": 150
+     },
+     {
+      "id": "u",
+      "type": "ambulance",
+      "v": 0.5,
+      "y": 240,
+      "nom": "Secours"
+     }
+    ]
+   }
+  },
+  "exemple": "Bouchon sur l'E42. Vous êtes à gauche : vous vous rangez contre le bord gauche tout de suite, avant d'entendre une sirène.",
+  "piege": "La bande d'arrêt d'urgence n'est pas le couloir de secours : des voitures en panne peuvent s'y trouver.",
+  "retenir": [
+   "Couloir dès le début du bouchon.",
+   "Gilet avant de sortir.",
+   "Triangle : 100 m."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.8, 21.4 et 51",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+    "article": "Couloir de secours",
+    "lien": "https://www.awsr.be/securite-routiere/couloir-de-secours/"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 21.4, 4°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "112.be (SPF Intérieur)",
+    "article": "Comment appeler le 112",
+    "lien": "https://112.be/fr/how-call/comment-appeler-le-112"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 2.70",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 51.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "09-009",
+   "09-010",
+   "09-011",
+   "09-013",
+   "09-014",
+   "09-015",
+   "09-042"
+  ],
+  "details": [
+   {
+    "texte": "Pour lire un message ou téléphoner, vous allez jusqu'à une aire signalée par un P. La bande d'arrêt d'urgence n'est pas faite pour cela.",
+    "questions": [
+     "09-012"
+    ]
+   },
+   {
+    "texte": "Une borne d'appel aide les secours : sa place est fixe et connue.",
+    "codes": [
+     "F62"
+    ],
+    "questions": [
+     "09-037"
+    ]
+   },
+   {
+    "texte": "Après le passage d'une ambulance, vous ne la suivez pas. D'autres secours peuvent arriver.",
+    "questions": [
+     "09-043"
+    ]
+   },
+   {
+    "texte": "Pour savoir combien il manque au triangle, faites 100 moins la distance déjà faite. À 60 mètres, il manque 40 mètres.",
+    "questions": [
+     "09-046"
+    ]
+   }
+  ]
  },
- "exemple": "Le train passe. Les barrières restent fermées. Vous attendez : un deuxième train arrive dans l'autre sens.",
- "piege": "Le feu blanc clignotant veut dire que l'on peut passer. Mais on regarde quand même.",
- "retenir": [
-  "Rouge, sonnerie ou barrière : stop.",
-  "Croix double : plusieurs voies.",
-  "Faute du 4e degré, la plus grave."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 20.1 à 20.4",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-}
+ {
+  "id": "9-3",
+  "titre": "Les tunnels",
+  "minutes": 3,
+  "regle": [
+   "Avant d'entrer : feux de croisement allumés, lunettes de soleil enlevées.",
+   "Dedans : gardez vos distances, regardez les feux au-dessus des bandes et ne vous arrêtez pas.",
+   "En cas de feu : moteur coupé, vous partez à pied par les issues vertes."
+  ],
+  "schema": {
+   "legende": "Issue de secours et extincteur : repérez ces panneaux en roulant.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "F52",
+     "F56"
+    ],
+    "alt": "Deux panneaux : une issue de secours et un extincteur."
+   }
+  },
+  "exemple": "À Liège, vous entrez dans le tunnel de Cointe. Vous allumez vos feux et vous repérez les panneaux verts.",
+  "piege": "Croix rouge au-dessus de la bande : on la quitte avant d'y arriver, même si elle semble vide.",
+  "retenir": [
+   "Feux allumés.",
+   "Pas d'arrêt, pas de demi-tour.",
+   "Fumée : je sors à pied."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 24, 5°, 62bis et 71.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 7.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F8)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F8",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F52bis)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F52bis",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F62)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F98",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "09-017",
+   "09-021",
+   "09-022"
+  ],
+  "details": [
+   {
+    "texte": "Pas de demi-tour dans un tunnel. Si vous avez raté votre direction, vous sortez d'abord du tunnel.",
+    "questions": [
+     "09-018"
+    ]
+   },
+   {
+    "texte": "Le signal « tunnel » (F8) annonce un tunnel de plus de 500 mètres. Sa longueur est écrite sur un petit panneau.",
+    "questions": [
+     "09-016",
+     "09-035"
+    ]
+   },
+   {
+    "texte": "Les panneaux verts montrent la sortie de secours la plus proche, avec sa direction et sa distance.",
+    "codes": [
+     "F52bis:100 m"
+    ],
+    "questions": [
+     "09-019",
+     "09-036"
+    ]
+   },
+   {
+    "texte": "Le téléphone d'urgence du tunnel montre tout de suite aux secours où vous êtes. Il est donc mieux que votre GSM.",
+    "questions": [
+     "09-020"
+    ]
+   },
+   {
+    "texte": "Emplacement pour s'arrêter en cas de problème, par exemple une panne. Laissez-le libre le reste du temps.",
+    "codes": [
+     "F98"
+    ],
+    "questions": [
+     "09-040",
+     "09-041"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9-4",
+  "titre": "Les passages à niveau",
+  "minutes": 3,
+  "regle": [
+   "Trois signes interdisent de passer : barrières qui bougent ou fermées, feux rouges qui clignotent, sonnerie. Un seul suffit.",
+   "Sans barrières ni feux, vous ralentissez, vous regardez et vous écoutez.",
+   "Vous n'entrez jamais sur les rails si vous ne pouvez pas en sortir tout de suite."
+  ],
+  "schema": {
+   "legende": "Feux rouges : on s'arrête, même sans train en vue.",
+   "image": {
+    "type": "conducteur",
+    "alt": "Passage à niveau fermé avec feux rouges.",
+    "decor": "campagne",
+    "pn": "barriere",
+    "feuPn": "rouge",
+    "train": true
+   }
+  },
+  "exemple": "Le train passe. Les barrières restent fermées. Vous attendez : un deuxième train arrive dans l'autre sens.",
+  "piege": "Le feu blanc clignotant veut dire que l'on peut passer. Mais on regarde quand même.",
+  "retenir": [
+   "Rouge, sonnerie ou barrière : stop.",
+   "Croix double : plusieurs voies.",
+   "Faute du 4e degré, la plus grave."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 20.1 à 20.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A47)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A47",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 51.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "09-023",
+   "09-024",
+   "09-025",
+   "09-026",
+   "09-027"
+  ],
+  "details": [
+   {
+    "texte": "Croix simple : une voie. Croix double : plusieurs voies. Un train qui passe peut alors en cacher un deuxième.",
+    "codes": [
+     "A45",
+     "A47"
+    ],
+    "questions": [
+     "09-028",
+     "09-031"
+    ]
+   },
+   {
+    "texte": "Si votre voiture cale sur les rails, vous faites d'abord sortir tout le monde. Vous vous éloignez, puis vous appelez le 112.",
+    "questions": [
+     "09-029"
+    ]
+   }
+  ]
+ }
 ]

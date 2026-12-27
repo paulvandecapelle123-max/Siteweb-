@@ -59,6 +59,7 @@ Ouvrir `index.html` d'un double-clic ne suffit pas. Il faut un petit serveur loc
 ## Où se trouve quoi
 
 - `data/questions/04.json` : les questions du chapitre 4 (un fichier par chapitre)
+- Chaque leçon a un champ `base` (questions expliquées dans le texte principal) et `details` (points ajoutés, avec les questions qu'ils expliquent). Un test vérifie que les 784 questions y sont toutes.
 - `data/lecons/`, `data/cartes.json`, `data/chapitres.json` : leçons, flashcards, liste des chapitres
 - `js/panneaux.js`, `js/panneaux-traces.js` et `js/scenes.js` : dessin des panneaux et des situations
 - `js/logique.js` et `js/session.js` : score, répétition espacée, planning, chrono

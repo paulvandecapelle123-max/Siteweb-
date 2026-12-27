@@ -1,308 +1,1941 @@
 [
-{
- "id": "3-1",
- "titre": "Reconnaître la famille du panneau",
- "minutes": 4,
- "regle": [
-  "La forme et la couleur donnent déjà la réponse. Triangle pointe en haut : danger. Rond à bord rouge : interdiction. Rond bleu : obligation.",
-  "Les panneaux carrés ou rectangulaires bleus donnent des indications. Les ronds bleus à bord rouge concernent l'arrêt et le stationnement.",
-  "Un petit panneau bleu placé en dessous précise le signal : une distance, une durée, une catégorie de véhicules."
- ],
- "schema": {
-  "legende": "Danger, interdiction, obligation, stationnement, indication.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "A51",
-    "C3",
-    "D1",
-    "E1",
-    "F45"
-   ],
-   "alt": "Cinq panneaux de familles différentes."
-  }
+ {
+  "id": "3-1",
+  "titre": "Reconnaître la famille du panneau",
+  "minutes": 3,
+  "regle": [
+   "La forme et la couleur donnent déjà la réponse. Triangle pointe en haut : danger. Rond à bord rouge : interdiction. Rond bleu : obligation.",
+   "Les panneaux carrés ou rectangulaires bleus donnent des indications. Les ronds bleus à bord rouge concernent l'arrêt et le stationnement.",
+   "Un petit panneau bleu placé en dessous précise le signal : une distance, une durée, une catégorie de véhicules."
+  ],
+  "schema": {
+   "legende": "Danger, interdiction, obligation, stationnement, indication.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "A51",
+     "C3",
+     "D1",
+     "E1",
+     "F45"
+    ],
+    "alt": "Cinq panneaux de familles différentes."
+   }
+  },
+  "exemple": "Vous voyez un rond bleu avec un vélo. Vous ne connaissez pas ce signal, mais rond bleu veut dire obligation : c'est la piste cyclable obligatoire.",
+  "piege": "Un rond bleu avec un bord rouge n'est pas une obligation. C'est une interdiction de stationner.",
+  "retenir": [
+   "Triangle : danger.",
+   "Rond rouge : interdit.",
+   "Rond bleu : obligé.",
+   "Carré bleu : information."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 65.1 et 65.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C19)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "03-001",
+   "03-002",
+   "03-003",
+   "03-004",
+   "03-006"
+  ],
+  "details": [
+   {
+    "texte": "Une distance sous un signal d'interdiction veut dire que l'interdiction commence plus loin. Ici : dans environ 300 mètres.",
+    "codes": [
+     "C43:50",
+     "ADD:300 m"
+    ],
+    "questions": [
+     "03-005"
+    ]
+   },
+   {
+    "texte": "Un même dessin a trois sens. Dans un triangle : attention aux piétons. Dans un rond bleu : chemin pour les piétons. Dans un rond à bord rouge : interdit aux piétons.",
+    "codes": [
+     "A21",
+     "D11",
+     "C19"
+    ],
+    "questions": [
+     "03-006"
+    ]
+   }
+  ]
  },
- "exemple": "Vous voyez un rond bleu avec un vélo. Vous ne connaissez pas ce signal, mais rond bleu veut dire obligation : c'est la piste cyclable obligatoire.",
- "piege": "Un rond bleu avec un bord rouge n'est pas une obligation. C'est une interdiction de stationner.",
- "retenir": [
-  "Triangle : danger.",
-  "Rond rouge : interdit.",
-  "Rond bleu : obligé.",
-  "Carré bleu : information."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 65.1 et 65.2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-2",
- "titre": "Les dangers de la route elle-même",
- "minutes": 4,
- "regle": [
-  "Ces triangles annoncent un problème sur la route : virage, pente, route étroite, bosse, gravillons, vent, eau.",
-  "Le dessin se lit du bas vers le haut. Pour un zigzag, regardez de quel côté part le bas de la flèche.",
-  "Votre réaction est toujours la même : vous levez le pied, vous observez et vous êtes prêt à freiner."
- ],
- "schema": {
-  "legende": "Virage à gauche, double virage, descente, route étroite.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "A1a",
-    "A1c",
-    "A3",
-    "A7a"
-   ],
-   "alt": "Quatre triangles de danger."
-  }
+ {
+  "id": "3-2",
+  "titre": "Les dangers de la route elle-même",
+  "minutes": 3,
+  "regle": [
+   "Ces triangles annoncent un problème sur la route : virage, pente, route étroite, bosse, gravillons, vent, eau.",
+   "Le dessin se lit du bas vers le haut. Pour un zigzag, regardez de quel côté part le bas de la flèche.",
+   "Votre réaction est toujours la même : vous levez le pied, vous observez et vous êtes prêt à freiner."
+  ],
+  "schema": {
+   "legende": "Virage à gauche, double virage, descente, route étroite.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "A1a",
+     "A1c",
+     "A3",
+     "A7a"
+    ],
+    "alt": "Quatre triangles de danger."
+   }
+  },
+  "exemple": "Dans une longue descente vers la vallée de la Meuse, vous passez une vitesse plus basse. Le moteur retient la voiture et les freins restent froids.",
+  "piege": "A13 (deux bosses) annonce une route déformée. A14 (une seule bosse) annonce un dispositif placé exprès pour ralentir.",
+  "retenir": [
+   "Je ralentis avant le virage, pas dedans.",
+   "Descente : frein moteur.",
+   "Flocon : route glissante possible."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A1a)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A1b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A1c)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A1d",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A3)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A7a)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A7b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A7c",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A9",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A11)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A13)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A14",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A15)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A17)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A19",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A37)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [],
+  "details": [
+   {
+    "texte": "Virage dangereux à gauche.",
+    "codes": [
+     "A1a"
+    ],
+    "questions": [
+     "03-007"
+    ]
+   },
+   {
+    "texte": "Virage dangereux à droite.",
+    "codes": [
+     "A1b"
+    ],
+    "questions": [
+     "03-063"
+    ]
+   },
+   {
+    "texte": "Plusieurs virages, le premier à gauche.",
+    "codes": [
+     "A1c"
+    ],
+    "questions": [
+     "03-008"
+    ]
+   },
+   {
+    "texte": "Plusieurs virages, le premier à droite. Après le premier, attendez-vous à un virage dans l'autre sens.",
+    "codes": [
+     "A1d"
+    ],
+    "questions": [
+     "03-064"
+    ]
+   },
+   {
+    "texte": "Descente dangereuse. 10 % veut dire que la route descend de 10 mètres sur 100 mètres.",
+    "codes": [
+     "A3"
+    ],
+    "questions": [
+     "03-009",
+     "03-065"
+    ]
+   },
+   {
+    "texte": "Forte montée. Un camion chargé peut y rouler très lentement.",
+    "codes": [
+     "A5"
+    ],
+    "questions": [
+     "03-066"
+    ]
+   },
+   {
+    "texte": "La chaussée devient plus étroite des deux côtés.",
+    "codes": [
+     "A7a"
+    ],
+    "questions": [
+     "03-010"
+    ]
+   },
+   {
+    "texte": "La chaussée devient plus étroite à gauche. La ligne coudée montre le côté qui rétrécit.",
+    "codes": [
+     "A7b"
+    ],
+    "questions": [
+     "03-068"
+    ]
+   },
+   {
+    "texte": "La chaussée devient plus étroite à droite, donc de votre côté.",
+    "codes": [
+     "A7c"
+    ],
+    "questions": [
+     "03-069"
+    ]
+   },
+   {
+    "texte": "Pont mobile. Il peut s'ouvrir pour un bateau : attendez-vous à devoir vous arrêter.",
+    "codes": [
+     "A9"
+    ],
+    "questions": [
+     "03-070"
+    ]
+   },
+   {
+    "texte": "La route débouche sur un quai ou une berge. Au bout, il y a l'eau.",
+    "codes": [
+     "A11"
+    ],
+    "questions": [
+     "03-015"
+    ]
+   },
+   {
+    "texte": "La route est déformée : un creux ou une bosse.",
+    "codes": [
+     "A13"
+    ],
+    "questions": [
+     "03-011"
+    ]
+   },
+   {
+    "texte": "Ralentisseur ou plateau surélevé. On le franchit à 30 km/h au maximum.",
+    "codes": [
+     "A14"
+    ],
+    "questions": [
+     "03-071"
+    ]
+   },
+   {
+    "texte": "Chaussée glissante à cause du verglas ou de la neige.",
+    "codes": [
+     "A15"
+    ],
+    "questions": [
+     "03-012"
+    ]
+   },
+   {
+    "texte": "Projection de gravillons. Gardez vos distances pour protéger le pare-brise.",
+    "codes": [
+     "A17"
+    ],
+    "questions": [
+     "03-013"
+    ]
+   },
+   {
+    "texte": "Chutes de pierres. Des pierres peuvent déjà être au sol.",
+    "codes": [
+     "A19"
+    ],
+    "questions": [
+     "03-072"
+    ]
+   },
+   {
+    "texte": "Vent latéral. Il peut pousser la voiture sur le côté, surtout sur un pont ou en dépassant un camion.",
+    "codes": [
+     "A37"
+    ],
+    "questions": [
+     "03-014"
+    ]
+   }
+  ]
  },
- "exemple": "Dans une longue descente vers la vallée de la Meuse, vous passez une vitesse plus basse. Le moteur retient la voiture et les freins restent froids.",
- "piege": "A13 (deux bosses) annonce une route déformée. A14 (une seule bosse) annonce un dispositif placé exprès pour ralentir.",
- "retenir": [
-  "Je ralentis avant le virage, pas dedans.",
-  "Descente : frein moteur.",
-  "Flocon : route glissante possible."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 66.4",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-3",
- "titre": "Les dangers qui bougent",
- "minutes": 4,
- "regle": [
-  "Ces triangles annoncent des usagers ou des obstacles : enfants, piétons, cyclistes, animaux, travaux, trains, bouchons.",
-  "Passage à niveau : une barrière sur le dessin veut dire « avec barrières ». Une locomotive veut dire « sans barrières ».",
-  "Un triangle annonce le passage pour piétons. Le carré bleu le montre, sur place."
- ],
- "schema": {
-  "legende": "Enfants, cyclistes, passage à niveau avec barrières, puis sans barrières.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "A23",
-    "A25",
-    "A41",
-    "A43"
-   ],
-   "alt": "Quatre triangles de danger."
-  }
+ {
+  "id": "3-3",
+  "titre": "Les dangers qui bougent",
+  "minutes": 3,
+  "regle": [
+   "Ces triangles annoncent des usagers ou des obstacles : enfants, piétons, cyclistes, animaux, travaux, trains, bouchons.",
+   "Passage à niveau : une barrière sur le dessin veut dire « avec barrières ». Une locomotive veut dire « sans barrières ».",
+   "Un triangle annonce le passage pour piétons. Le carré bleu le montre, sur place."
+  ],
+  "schema": {
+   "legende": "Enfants, cyclistes, passage à niveau avec barrières, puis sans barrières.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "A23",
+     "A25",
+     "A41",
+     "A43"
+    ],
+    "alt": "Quatre triangles de danger."
+   }
+  },
+  "exemple": "Un chevreuil traverse devant vous en Ardenne. Vous restez arrêté un instant : un deuxième le suit.",
+  "piege": "La locomotive ne veut pas dire « gare ». Elle veut dire qu'aucune barrière ne vous protège.",
+  "retenir": [
+   "Enfants : pied sur le frein.",
+   "Barrière : avec barrières.",
+   "Locomotive : sans barrières.",
+   "Croix double : plusieurs voies."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A21)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A23)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A25)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A27)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A29",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A31)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A33",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A39)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A41)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A43)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A45)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4 (A50)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A51",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [],
+  "details": [
+   {
+    "texte": "Vous approchez d'un passage pour piétons. Le triangle prévient avant le passage.",
+    "codes": [
+     "A21"
+    ],
+    "questions": [
+     "03-017"
+    ]
+   },
+   {
+    "texte": "Endroit où il y a souvent des enfants.",
+    "codes": [
+     "A23"
+    ],
+    "questions": [
+     "03-016"
+    ]
+   },
+   {
+    "texte": "Des cyclistes traversent ou arrivent sur la chaussée.",
+    "codes": [
+     "A25"
+    ],
+    "questions": [
+     "03-018"
+    ]
+   },
+   {
+    "texte": "Du gros gibier peut traverser. Un deuxième animal suit souvent le premier.",
+    "codes": [
+     "A27"
+    ],
+    "questions": [
+     "03-019"
+    ]
+   },
+   {
+    "texte": "Du bétail peut traverser : vaches, moutons. S'ils ont peur, vous vous arrêtez.",
+    "codes": [
+     "A29"
+    ],
+    "questions": [
+     "03-074"
+    ]
+   },
+   {
+    "texte": "Travaux.",
+    "codes": [
+     "A31"
+    ],
+    "questions": [
+     "03-020"
+    ]
+   },
+   {
+    "texte": "Feux de circulation plus loin.",
+    "codes": [
+     "A33"
+    ],
+    "questions": [
+     "03-075"
+    ]
+   },
+   {
+    "texte": "La circulation passe à deux sens : des voitures arrivent maintenant en face.",
+    "codes": [
+     "A39"
+    ],
+    "questions": [
+     "03-024"
+    ]
+   },
+   {
+    "texte": "Passage à niveau avec barrières.",
+    "codes": [
+     "A41"
+    ],
+    "questions": [
+     "03-021"
+    ]
+   },
+   {
+    "texte": "Passage à niveau sans barrières.",
+    "codes": [
+     "A43"
+    ],
+    "questions": [
+     "03-022"
+    ]
+   },
+   {
+    "texte": "Cette croix est placée juste avant les rails. Simple : une seule voie. Double : plusieurs voies.",
+    "codes": [
+     "A45"
+    ],
+    "questions": [
+     "03-023"
+    ]
+   },
+   {
+    "texte": "File de voitures devant vous.",
+    "codes": [
+     "A50"
+    ],
+    "questions": [
+     "03-025"
+    ]
+   },
+   {
+    "texte": "Danger sans dessin spécial. Le petit panneau en dessous dit de quel danger il s'agit.",
+    "codes": [
+     "A51",
+     "ADD:Boue"
+    ],
+    "questions": [
+     "03-076"
+    ]
+   }
+  ]
  },
- "exemple": "Un chevreuil traverse devant vous en Ardenne. Vous restez arrêté un instant : un deuxième le suit.",
- "piege": "La locomotive ne veut pas dire « gare ». Elle veut dire qu'aucune barrière ne vous protège.",
- "retenir": [
-  "Enfants : pied sur le frein.",
-  "Barrière : avec barrières.",
-  "Locomotive : sans barrières.",
-  "Croix double : plusieurs voies."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 66.4",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-4",
- "titre": "Priorité et passages étroits",
- "minutes": 3,
- "regle": [
-  "Les signaux de priorité ont des formes à part : triangle pointe en bas, octogone, losange. On les reconnaît même couverts de neige.",
-  "Passage étroit : le rond à bord rouge (B19) vous fait céder. Le carré bleu (B21) vous donne la priorité.",
-  "Sur ces deux signaux, la flèche rouge montre toujours celui qui doit céder."
- ],
- "schema": {
-  "legende": "À gauche, vous cédez. À droite, vous passez.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "B19",
-    "B21"
-   ],
-   "alt": "Signal B19 et signal B21."
-  }
+ {
+  "id": "3-4",
+  "titre": "Priorité et passages étroits",
+  "minutes": 3,
+  "regle": [
+   "Les signaux de priorité ont des formes à part : triangle pointe en bas, octogone, losange. On les reconnaît même couverts de neige.",
+   "Passage étroit : le rond à bord rouge (B19) vous fait céder. Le carré bleu (B21) vous donne la priorité.",
+   "Sur ces deux signaux, la flèche rouge montre toujours celui qui doit céder."
+  ],
+  "schema": {
+   "legende": "À gauche, vous cédez. À droite, vous passez.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "B19",
+     "B21"
+    ],
+    "alt": "Signal B19 et signal B21."
+   }
+  },
+  "exemple": "Un pont étroit porte le signal B19 de votre côté. Un bus arrive en face. Vous attendez avant le pont.",
+  "piege": "Avec le carré bleu, vous avez la priorité. Mais si l'autre est déjà sur le pont, laissez-le finir.",
+  "retenir": [
+   "Flèche rouge : celui-là cède.",
+   "Rond rouge : je cède.",
+   "Carré bleu : je passe."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3 (B9 et B11)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3 (B17)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3, B15",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 66.4, A7a",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3, B3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3, B7",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3, B13",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 67.3, B19",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "03-026",
+   "03-027",
+   "03-028",
+   "03-081"
+  ],
+  "details": [
+   {
+    "texte": "Le losange jaune donne la priorité jusqu'au losange barré. Un signal B1 ou B5 sur votre route peut aussi vous obliger à céder.",
+    "codes": [
+     "B9",
+     "B11"
+    ],
+    "questions": [
+     "03-029"
+    ]
+   },
+   {
+    "texte": "La flèche large donne la priorité au prochain carrefour : le trait épais, c'est votre route. La croix rappelle la priorité de droite.",
+    "codes": [
+     "B15",
+     "B17"
+    ],
+    "questions": [
+     "03-030",
+     "03-080"
+    ]
+   },
+   {
+    "texte": "Ce triangle annonce seulement une route plus étroite. Il ne dit pas qui passe en premier. Pour cela, cherchez le rond rouge B19 ou le carré bleu B21.",
+    "codes": [
+     "A7a"
+    ],
+    "questions": [
+     "03-067"
+    ]
+   },
+   {
+    "texte": "Avec une distance, ce signal annonce à l'avance. Vous devrez céder le passage dans environ 200 mètres.",
+    "codes": [
+     "B1",
+     "ADD:200 m"
+    ],
+    "questions": [
+     "03-077"
+    ]
+   },
+   {
+    "texte": "Même principe pour le STOP : il se trouve dans environ 150 mètres. C'est là que vous vous arrêterez.",
+    "codes": [
+     "B1",
+     "ADD:STOP 150 m"
+    ],
+    "questions": [
+     "03-078"
+    ]
+   },
+   {
+    "texte": "La route prioritaire finit dans environ 250 mètres. Jusque-là, vous êtes encore prioritaire.",
+    "codes": [
+     "B11",
+     "ADD:250 m"
+    ],
+    "questions": [
+     "03-079"
+    ]
+   },
+   {
+    "texte": "Ce rond rouge demande de céder le passage, pas de s'arrêter toujours. Si personne ne vient en face, vous passez.",
+    "codes": [
+     "B19"
+    ],
+    "questions": [
+     "03-082"
+    ]
+   }
+  ]
  },
- "exemple": "Un pont étroit porte le signal B19 de votre côté. Un bus arrive en face. Vous attendez avant le pont.",
- "piege": "Avec le carré bleu, vous avez la priorité. Mais si l'autre est déjà sur le pont, laissez-le finir.",
- "retenir": [
-  "Flèche rouge : celui-là cède.",
-  "Rond rouge : je cède.",
-  "Carré bleu : je passe."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 67.3",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-5",
- "titre": "Les interdictions",
- "minutes": 5,
- "regle": [
-  "Un rond à bord rouge interdit ce qui est dessiné. Un rond rouge plein avec une barre blanche (C1) veut dire sens interdit.",
-  "Les interdictions de vitesse, de dépassement et de demi-tour valent jusqu'au prochain carrefour inclus. L'interdiction de tourner vaut au prochain carrefour.",
-  "Un rond blanc avec un trait noir met fin à une interdiction."
- ],
- "schema": {
-  "legende": "Sens interdit, accès interdit à tous, dépassement interdit, fin des interdictions.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "C1",
-    "C3",
-    "C35",
-    "C46"
-   ],
-   "alt": "Quatre signaux ronds."
-  }
+ {
+  "id": "3-5",
+  "titre": "Les interdictions",
+  "minutes": 4,
+  "regle": [
+   "Un rond à bord rouge interdit ce qui est dessiné. Un rond rouge plein avec une barre blanche (C1) veut dire sens interdit.",
+   "Les interdictions de vitesse, de dépassement et de demi-tour valent jusqu'au prochain carrefour inclus. L'interdiction de tourner vaut au prochain carrefour.",
+   "Un rond blanc avec un trait noir met fin à une interdiction."
+  ],
+  "schema": {
+   "legende": "Sens interdit, accès interdit à tous, dépassement interdit, fin des interdictions.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "C1",
+     "C3",
+     "C35",
+     "C46"
+    ],
+    "alt": "Quatre signaux ronds."
+   }
+  },
+  "exemple": "Après le signal « dépassement interdit », vous suivez un camion. Vous passez un carrefour et le signal n'est pas répété : l'interdiction est finie.",
+  "piege": "C35 n'interdit pas de dépasser un vélo ou une moto à deux roues. Il vise les véhicules à plus de deux roues.",
+  "retenir": [
+   "C1 : je n'entre pas (faute grave).",
+   "C35 : je ne dépasse pas (faute grave).",
+   "Valable jusqu'au carrefour inclus."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C3)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.4, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C5)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C6",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 2.46",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C11",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C19",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C21)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C21",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C23",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C25",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C27",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C29)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C29",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 10.1, 3°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C31)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C31a",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C33)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C33",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C37",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C39",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3 (C46)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 68.3, C46",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "03-031",
+   "03-033",
+   "03-034",
+   "03-035"
+  ],
+  "details": [
+   {
+    "texte": "C1 interdit d'entrer de votre côté : des voitures peuvent sortir vers vous. C3 ferme la rue aux conducteurs dans les deux sens.",
+    "codes": [
+     "C1",
+     "C3"
+    ],
+    "questions": [
+     "03-032",
+     "03-083"
+    ]
+   },
+   {
+    "texte": "Sans petit panneau, le sens interdit vaut aussi pour les cyclistes.",
+    "codes": [
+     "C1"
+    ],
+    "questions": [
+     "03-084"
+    ]
+   },
+   {
+    "texte": "Avec ce petit panneau, les vélos peuvent entrer. Pas les voitures.",
+    "codes": [
+     "C1",
+     "MV"
+    ],
+    "questions": [
+     "03-086"
+    ]
+   },
+   {
+    "texte": "Ce signal vise les conducteurs. Les piétons peuvent passer.",
+    "codes": [
+     "C3"
+    ],
+    "questions": [
+     "03-085"
+    ]
+   },
+   {
+    "texte": "Interdit aux véhicules à moteur à plus de deux roues, donc aux voitures, et aux motos avec side-car. Une moto ordinaire peut entrer.",
+    "codes": [
+     "C5"
+    ],
+    "questions": [
+     "03-041",
+     "03-087"
+    ]
+   },
+   {
+    "texte": "Interdit aux quads.",
+    "codes": [
+     "C6"
+    ],
+    "questions": [
+     "03-088"
+    ]
+   },
+   {
+    "texte": "Interdit aux vélos. Celui qui pousse son vélo est un piéton : il peut passer. Une voiture n'est pas visée.",
+    "codes": [
+     "C11"
+    ],
+    "questions": [
+     "03-089",
+     "03-090"
+    ]
+   },
+   {
+    "texte": "Interdit aux piétons. Ce signal ne donne aucune priorité aux voitures.",
+    "codes": [
+     "C19"
+    ],
+    "questions": [
+     "03-091"
+    ]
+   },
+   {
+    "texte": "Interdit aux véhicules qui pèsent plus que le chiffre. C'est la masse réelle du moment, avec le chargement et les personnes. Une masse égale au chiffre passe.",
+    "codes": [
+     "C21"
+    ],
+    "questions": [
+     "03-040",
+     "03-092",
+     "03-093"
+    ]
+   },
+   {
+    "texte": "Interdit aux véhicules construits pour transporter des marchandises, même vides. Une voiture ordinaire pleine de courses peut entrer.",
+    "codes": [
+     "C23"
+    ],
+    "questions": [
+     "03-094",
+     "03-095"
+    ]
+   },
+   {
+    "texte": "Longueur maximale. On compte tout : la voiture, la remorque et le chargement qui dépasse.",
+    "codes": [
+     "C25"
+    ],
+    "questions": [
+     "03-096",
+     "03-097"
+    ]
+   },
+   {
+    "texte": "Largeur maximale, chargement compris.",
+    "codes": [
+     "C27"
+    ],
+    "questions": [
+     "03-098"
+    ]
+   },
+   {
+    "texte": "Hauteur maximale, chargement et coffre de toit compris. Si vous avez un doute, arrêtez-vous à un endroit sûr, bien avant le pont.",
+    "codes": [
+     "C29"
+    ],
+    "questions": [
+     "03-039",
+     "03-099",
+     "03-100"
+    ]
+   },
+   {
+    "texte": "Interdit de tourner à droite au prochain carrefour. Les autres directions restent permises. Au carrefour suivant, l'interdiction est finie.",
+    "codes": [
+     "C31a"
+    ],
+    "questions": [
+     "03-037",
+     "03-101",
+     "03-102"
+    ]
+   },
+   {
+    "texte": "Demi-tour interdit, jusqu'au prochain carrefour inclus. Tourner simplement à gauche reste permis.",
+    "codes": [
+     "C33"
+    ],
+    "questions": [
+     "03-038",
+     "03-103",
+     "03-104"
+    ]
+   },
+   {
+    "texte": "Fin de l'interdiction de dépasser.",
+    "codes": [
+     "C37"
+    ],
+    "questions": [
+     "03-105"
+    ]
+   },
+   {
+    "texte": "Les véhicules de transport de plus de 3,5 tonnes ne peuvent pas dépasser par la gauche. Une petite voiture n'est pas visée.",
+    "codes": [
+     "C39"
+    ],
+    "questions": [
+     "03-106",
+     "03-107"
+    ]
+   },
+   {
+    "texte": "Fin des interdictions locales pour les véhicules qui roulent, comme la vitesse ou le dépassement. Une interdiction de stationner continue.",
+    "codes": [
+     "C46"
+    ],
+    "questions": [
+     "03-036",
+     "03-108"
+    ]
+   }
+  ]
  },
- "exemple": "Après le signal « dépassement interdit », vous suivez un camion. Vous passez un carrefour et le signal n'est pas répété : l'interdiction est finie.",
- "piege": "C35 n'interdit pas de dépasser un vélo ou une moto à deux roues. Il vise les véhicules à plus de deux roues.",
- "retenir": [
-  "C1 : je n'entre pas (faute grave).",
-  "C35 : je ne dépasse pas (faute grave).",
-  "Valable jusqu'au carrefour inclus."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 68.3",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-6",
- "titre": "Les obligations",
- "minutes": 3,
- "regle": [
-  "Un rond bleu vous oblige. Une flèche : vous prenez cette direction. Deux flèches : vous choisissez entre les deux.",
-  "Un vélo : piste cyclable obligatoire pour les cyclistes. Un piéton : chemin pour les piétons.",
-  "Piéton et vélo avec un trait au milieu : chacun son côté. Sans trait : l'espace est partagé."
- ],
- "schema": {
-  "legende": "Direction obligatoire, choix entre deux directions, piste cyclable, chemin partagé en deux.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "D1",
-    "D3",
-    "D7",
-    "D9"
-   ],
-   "alt": "Quatre ronds bleus."
-  }
+ {
+  "id": "3-6",
+  "titre": "Les obligations",
+  "minutes": 3,
+  "regle": [
+   "Un rond bleu vous oblige. Une flèche : vous prenez cette direction. Deux flèches : vous choisissez entre les deux.",
+   "Un vélo : piste cyclable obligatoire pour les cyclistes. Un piéton : chemin pour les piétons.",
+   "Piéton et vélo avec un trait au milieu : chacun son côté. Sans trait : l'espace est partagé."
+  ],
+  "schema": {
+   "legende": "Direction obligatoire, choix entre deux directions, piste cyclable, chemin partagé en deux.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "D1",
+     "D3",
+     "D7",
+     "D9"
+    ],
+    "alt": "Quatre ronds bleus."
+   }
+  },
+  "exemple": "Vous voyez le rond bleu avec les flèches « tout droit » et « à droite ». Votre maison est à gauche. Vous continuez et vous tournez plus loin.",
+  "piege": "Le carré bleu avec une flèche (F19) n'est pas une obligation : il annonce un sens unique.",
+  "retenir": [
+   "Rond bleu : j'obéis.",
+   "Deux flèches : j'ai le choix entre les deux.",
+   "Voiture sur la piste cyclable : jamais."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3 (D1)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F19",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3 (D7)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 9.1.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3, D10",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3, D11",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 69.3, D13",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "03-043",
+   "03-045",
+   "03-046"
+  ],
+  "details": [
+   {
+    "texte": "Vous devez suivre la direction de la flèche.",
+    "codes": [
+     "D1"
+    ],
+    "questions": [
+     "03-042"
+    ]
+   },
+   {
+    "texte": "Rond bleu : direction obligatoire. Carré bleu : la rue est à sens unique.",
+    "codes": [
+     "D1",
+     "F19"
+    ],
+    "questions": [
+     "03-109"
+    ]
+   },
+   {
+    "texte": "Piste cyclable obligatoire pour les cyclistes. En voiture, vous n'y roulez pas et vous ne vous y arrêtez pas, même dans un bouchon.",
+    "codes": [
+     "D7"
+    ],
+    "questions": [
+     "03-044",
+     "03-110"
+    ]
+   },
+   {
+    "texte": "Piétons et cyclistes partagent tout le chemin.",
+    "codes": [
+     "D10"
+    ],
+    "questions": [
+     "03-111"
+    ]
+   },
+   {
+    "texte": "Chemin pour les piétons. Une voiture n'y passe pas.",
+    "codes": [
+     "D11"
+    ],
+    "questions": [
+     "03-112"
+    ]
+   },
+   {
+    "texte": "Chemin pour les cavaliers.",
+    "codes": [
+     "D13"
+    ],
+    "questions": [
+     "03-113"
+    ]
+   }
+  ]
  },
- "exemple": "Vous voyez le rond bleu avec les flèches « tout droit » et « à droite ». Votre maison est à gauche. Vous continuez et vous tournez plus loin.",
- "piege": "Le carré bleu avec une flèche (F19) n'est pas une obligation : il annonce un sens unique.",
- "retenir": [
-  "Rond bleu : j'obéis.",
-  "Deux flèches : j'ai le choix entre les deux.",
-  "Voiture sur la piste cyclable : jamais."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 69.3",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-7",
- "titre": "Les panneaux d'arrêt et de stationnement",
- "minutes": 4,
- "regle": [
-  "Une barre rouge (E1) : stationnement interdit, l'arrêt reste permis. Deux barres en croix (E3) : arrêt et stationnement interdits.",
-  "E5 : interdit du 1er au 15. E7 : interdit du 16 à la fin du mois. On change de côté le dernier jour de la période, entre 19 h 30 et 20 h.",
-  "Ces signaux valent de leur côté de la rue, jusqu'au prochain carrefour. Avec le mot ZONE, ils valent dans toute la zone."
- ],
- "schema": {
-  "legende": "Stationnement interdit, arrêt interdit, interdit du 1er au 15, stationnement autorisé.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "E1",
-    "E3",
-    "E5",
-    "E9a"
-   ],
-   "alt": "Quatre signaux de stationnement."
-  }
+ {
+  "id": "3-7",
+  "titre": "Les panneaux d'arrêt et de stationnement",
+  "minutes": 3,
+  "regle": [
+   "Une barre rouge (E1) : stationnement interdit, l'arrêt reste permis. Deux barres en croix (E3) : arrêt et stationnement interdits.",
+   "E5 : interdit du 1er au 15. E7 : interdit du 16 à la fin du mois. On change de côté le dernier jour de la période, entre 19 h 30 et 20 h.",
+   "Ces signaux valent de leur côté de la rue, jusqu'au prochain carrefour. Avec le mot ZONE, ils valent dans toute la zone."
+  ],
+  "schema": {
+   "legende": "Stationnement interdit, arrêt interdit, interdit du 1er au 15, stationnement autorisé.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "E1",
+     "E3",
+     "E5",
+     "E9a"
+    ],
+    "alt": "Quatre signaux de stationnement."
+   }
+  },
+  "exemple": "Le 14 du mois, vous stationnez du côté sans signal E5. Le 15 au soir, entre 19 h 30 et 20 h, vous changez de côté.",
+  "piege": "Les chiffres de E5 et E7 donnent la période interdite, pas la période permise.",
+  "retenir": [
+   "Une barre : je peux m'arrêter un instant.",
+   "Une croix : même pas une seconde.",
+   "Valable jusqu'au carrefour."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1 et 70.2.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.2, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, 1°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9a",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1 (E9c)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9c",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9d",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1 (E9e)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9e",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9f",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9g",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9h",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, E9i",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 27ter",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 2.50",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 70.2.1, 3°, h",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [
+   "03-047",
+   "03-048",
+   "03-049",
+   "03-053",
+   "03-114"
+  ],
+  "details": [
+   {
+    "texte": "Un signal d'arrêt ou de stationnement vaut seulement de son côté de la rue, du signal jusqu'au prochain carrefour.",
+    "codes": [
+     "E1"
+    ],
+    "questions": [
+     "03-050"
+    ]
+   },
+   {
+    "texte": "Les quatre clignotants ne donnent pas le droit de s'arrêter là où c'est interdit.",
+    "codes": [
+     "E3"
+    ],
+    "questions": [
+     "03-115"
+    ]
+   },
+   {
+    "texte": "Des heures sous le signal : l'interdiction vaut seulement pendant ces heures. En dehors, les autres règles restent valables.",
+    "codes": [
+     "E1",
+     "ADD:7 h - 19 h"
+    ],
+    "questions": [
+     "03-116",
+     "03-117"
+    ]
+   },
+   {
+    "texte": "Flèche vers le haut : l'interdiction commence ici.",
+    "codes": [
+     "E1",
+     "FH"
+    ],
+    "questions": [
+     "03-118"
+    ]
+   },
+   {
+    "texte": "Flèche vers le bas : l'interdiction finit ici. Juste avant ce signal, elle vaut encore.",
+    "codes": [
+     "E3",
+     "FB"
+    ],
+    "questions": [
+     "03-119",
+     "03-120"
+    ]
+   },
+   {
+    "texte": "Une flèche avec une distance : l'interdiction vaut sur cette distance après le signal. Ici 20 mètres. Plus loin, elle est finie.",
+    "codes": [
+     "E1",
+     "FD:20 m"
+    ],
+    "questions": [
+     "03-121",
+     "03-122"
+    ]
+   },
+   {
+    "texte": "Stationnement autorisé.",
+    "codes": [
+     "E9a"
+    ],
+    "questions": [
+     "03-123"
+    ]
+   },
+   {
+    "texte": "Réservé aux motos, voitures, voitures mixtes et minibus. Pas aux camions.",
+    "codes": [
+     "E9b"
+    ],
+    "questions": [
+     "03-124",
+     "03-125"
+    ]
+   },
+   {
+    "texte": "Réservé aux camionnettes et aux camions. Pas aux voitures, même pleines de cartons.",
+    "codes": [
+     "E9c"
+    ],
+    "questions": [
+     "03-052",
+     "03-126"
+    ]
+   },
+   {
+    "texte": "Réservé aux autocars, même si la place est vide.",
+    "codes": [
+     "E9d"
+    ],
+    "questions": [
+     "03-127"
+    ]
+   },
+   {
+    "texte": "Stationnement obligatoire sur l'accotement ou le trottoir, avec les quatre roues.",
+    "codes": [
+     "E9e"
+    ],
+    "questions": [
+     "03-051",
+     "03-128"
+    ]
+   },
+   {
+    "texte": "Stationnement en partie sur le trottoir : deux roues dessus, deux roues sur la chaussée. Sur le dessin, les roues ne sont pas au même niveau.",
+    "codes": [
+     "E9f"
+    ],
+    "questions": [
+     "03-129",
+     "03-130"
+    ]
+   },
+   {
+    "texte": "Stationnement obligatoire sur la chaussée, avec toute la voiture.",
+    "codes": [
+     "E9g"
+    ],
+    "questions": [
+     "03-131"
+    ]
+   },
+   {
+    "texte": "Réservé aux camping-cars.",
+    "codes": [
+     "E9h"
+    ],
+    "questions": [
+     "03-132"
+    ]
+   },
+   {
+    "texte": "Réservé aux motos.",
+    "codes": [
+     "E9i"
+    ],
+    "questions": [
+     "03-133"
+    ]
+   },
+   {
+    "texte": "Réservé à ceux qui ont la carte de riverain de la commune.",
+    "codes": [
+     "E9a",
+     "ADD:Riverains"
+    ],
+    "questions": [
+     "03-134"
+    ]
+   },
+   {
+    "texte": "Réservé aux voitures d'un système de partage, avec une carte spéciale. Être plusieurs dans votre voiture ne suffit pas.",
+    "codes": [
+     "E9a",
+     "ADD:Voitures partagées"
+    ],
+    "questions": [
+     "03-135"
+    ]
+   },
+   {
+    "texte": "Réservé aux voitures électriques ou hybrides électriques. À une borne publique, la voiture doit être branchée.",
+    "codes": [
+     "E9a",
+     "ADDE"
+    ],
+    "questions": [
+     "03-136",
+     "03-137"
+    ]
+   }
+  ]
  },
- "exemple": "Le 14 du mois, vous stationnez du côté sans signal E5. Le 15 au soir, entre 19 h 30 et 20 h, vous changez de côté.",
- "piege": "Les chiffres de E5 et E7 donnent la période interdite, pas la période permise.",
- "retenir": [
-  "Une barre : je peux m'arrêter un instant.",
-  "Une croix : même pas une seconde.",
-  "Valable jusqu'au carrefour."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 70.2.1 et 70.2.2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-},
-{
- "id": "3-8",
- "titre": "Les panneaux qui informent",
- "minutes": 4,
- "regle": [
-  "Les panneaux bleus carrés ou rectangulaires vous informent : passage pour piétons, sens unique, voie sans issue, bande de bus, choix de la bande.",
-  "Certains changent les règles : autoroute, zone de rencontre, zone piétonne, agglomération.",
-  "Sur les chantiers, les panneaux d'indication sont orange."
- ],
- "schema": {
-  "legende": "Passage pour piétons, sens unique, voie sans issue, bande réservée aux bus.",
-  "image": {
-   "type": "panneau",
-   "codes": [
-    "F49",
-    "F19",
-    "F45",
-    "F17"
-   ],
-   "alt": "Quatre panneaux bleus."
-  }
- },
- "exemple": "Vous cherchez votre chemin et vous voyez le T à barre rouge. La rue n'a pas de sortie : vous continuez.",
- "piege": "Le carré bleu avec une flèche annonce un sens unique. Le rond bleu avec une flèche impose une direction.",
- "retenir": [
-  "F19 : sens unique.",
-  "F45 : cul-de-sac.",
-  "F13 : je choisis ma bande.",
-  "Orange : travaux."
- ],
- "sources": [
-  {
-   "texte": "AR du 1er décembre 1975 (Code de la route)",
-   "article": "art. 71.2",
-   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
-  }
- ],
- "date": "2026-12-27"
-}
+ {
+  "id": "3-8",
+  "titre": "Les panneaux qui informent",
+  "minutes": 3,
+  "regle": [
+   "Les panneaux bleus carrés ou rectangulaires vous informent : passage pour piétons, sens unique, voie sans issue, bande de bus, choix de la bande.",
+   "Certains changent les règles : autoroute, zone de rencontre, zone piétonne, agglomération.",
+   "Sur les chantiers, les panneaux d'indication sont orange."
+  ],
+  "schema": {
+   "legende": "Passage pour piétons, sens unique, voie sans issue, bande réservée aux bus.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "F49",
+     "F19",
+     "F45",
+     "F17"
+    ],
+    "alt": "Quatre panneaux bleus."
+   }
+  },
+  "exemple": "Vous cherchez votre chemin et vous voyez le T à barre rouge. La rue n'a pas de sortie : vous continuez.",
+  "piege": "Le carré bleu avec une flèche annonce un sens unique. Le rond bleu avec une flèche impose une direction.",
+  "retenir": [
+   "F19 : sens unique.",
+   "F45 : cul-de-sac.",
+   "F13 : je choisis ma bande.",
+   "Orange : travaux."
+  ],
+  "sources": [
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F49)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F49",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F45)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F45",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F45b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F19)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F13)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F17)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F21",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F23a",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F23b",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F23c",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F53",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F55",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F56",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F62",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F52)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F59",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F63",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F117)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F79)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F79",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F97",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F81",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F83",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2 (F91)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F89",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AR du 1er décembre 1975 (Code de la route)",
+    "article": "art. 71.2, F91",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27",
+  "base": [],
+  "details": [
+   {
+    "texte": "Le triangle prévient avant le passage pour piétons. Le carré bleu est placé à l'endroit exact du passage.",
+    "codes": [
+     "A21",
+     "F49"
+    ],
+    "questions": [
+     "03-054",
+     "03-073"
+    ]
+   },
+   {
+    "texte": "Voie sans issue. Vous pouvez y entrer, mais vous devrez ressortir par le même chemin.",
+    "codes": [
+     "F45"
+    ],
+    "questions": [
+     "03-055",
+     "03-142"
+    ]
+   },
+   {
+    "texte": "Voie sans issue pour les voitures. Les piétons et les cyclistes peuvent continuer au bout.",
+    "codes": [
+     "F45b"
+    ],
+    "questions": [
+     "03-143"
+    ]
+   },
+   {
+    "texte": "Rue à sens unique, dans le sens de la flèche.",
+    "codes": [
+     "F19"
+    ],
+    "questions": [
+     "03-056"
+    ]
+   },
+   {
+    "texte": "Choisissez votre bande selon votre direction. Des flèches au sol suivent.",
+    "codes": [
+     "F13"
+    ],
+    "questions": [
+     "03-057"
+    ]
+   },
+   {
+    "texte": "La bande de droite est réservée aux bus.",
+    "codes": [
+     "F17"
+    ],
+    "questions": [
+     "03-058"
+    ]
+   },
+   {
+    "texte": "Vous pouvez passer à droite ou à gauche de l'obstacle.",
+    "codes": [
+     "F21"
+    ],
+    "questions": [
+     "03-138"
+    ]
+   },
+   {
+    "texte": "Numéro d'une route ordinaire (lettre N).",
+    "codes": [
+     "F23a:N 3"
+    ],
+    "questions": [
+     "03-139"
+    ]
+   },
+   {
+    "texte": "Numéro d'une autoroute (lettre A).",
+    "codes": [
+     "F23b:A54"
+    ],
+    "questions": [
+     "03-140"
+    ]
+   },
+   {
+    "texte": "Numéro d'une route internationale (lettre E). Une même route peut aussi avoir un numéro belge.",
+    "codes": [
+     "F23c:E40"
+    ],
+    "questions": [
+     "03-141"
+    ]
+   },
+   {
+    "texte": "Hôpital ou établissement de soins. La rue n'est pas interdite aux voitures.",
+    "codes": [
+     "F53"
+    ],
+    "questions": [
+     "03-144",
+     "03-145"
+    ]
+   },
+   {
+    "texte": "Poste de secours : on y reçoit les premiers soins.",
+    "codes": [
+     "F55"
+    ],
+    "questions": [
+     "03-146"
+    ]
+   },
+   {
+    "texte": "Extincteur.",
+    "codes": [
+     "F56"
+    ],
+    "questions": [
+     "03-147"
+    ]
+   },
+   {
+    "texte": "Téléphone d'appel d'urgence.",
+    "codes": [
+     "F62"
+    ],
+    "questions": [
+     "03-149"
+    ]
+   },
+   {
+    "texte": "Issue de secours, dans un tunnel par exemple.",
+    "codes": [
+     "F52"
+    ],
+    "questions": [
+     "03-062"
+    ]
+   },
+   {
+    "texte": "Ce panneau montre la direction d'un parking. Il ne permet pas de se garer à son pied.",
+    "codes": [
+     "F59"
+    ],
+    "questions": [
+     "03-148"
+    ]
+   },
+   {
+    "texte": "Station-service.",
+    "codes": [
+     "F63"
+    ],
+    "questions": [
+     "03-150"
+    ]
+   },
+   {
+    "texte": "Entrée d'une zone de basses émissions. Certains véhicules polluants ne peuvent pas y entrer.",
+    "codes": [
+     "F117"
+    ],
+    "questions": [
+     "03-061"
+    ]
+   },
+   {
+    "texte": "Travaux : une bande va disparaître. Ici, celle de droite, dans 1.500 mètres.",
+    "codes": [
+     "F79"
+    ],
+    "questions": [
+     "03-059",
+     "03-151"
+    ]
+   },
+   {
+    "texte": "Une bande se termine : ici, celle de gauche.",
+    "codes": [
+     "F97"
+    ],
+    "questions": [
+     "03-156"
+    ]
+   },
+   {
+    "texte": "Travaux : toutes les bandes se décalent ensemble vers la droite, dans 1.500 mètres.",
+    "codes": [
+     "F81"
+    ],
+    "questions": [
+     "03-152"
+    ]
+   },
+   {
+    "texte": "Travaux : la circulation passe de l'autre côté du milieu de la route.",
+    "codes": [
+     "F83"
+    ],
+    "questions": [
+     "03-153"
+    ]
+   },
+   {
+    "texte": "Une limite de vitesse par bande : lisez le chiffre au-dessus de votre flèche. Si une distance est écrite en plus, ces limites commencent plus loin.",
+    "codes": [
+     "F91"
+    ],
+    "questions": [
+     "03-060",
+     "03-154",
+     "03-155"
+    ]
+   }
+  ]
+ }
 ]
