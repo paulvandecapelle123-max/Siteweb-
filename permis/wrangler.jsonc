@@ -1,0 +1,7 @@
+// Configuration Cloudflare (Workers) pour l'application Permis B.
+// Dans Cloudflare : Settings → Build → Root directory = permis
+{
+  "name": "permis-b",
+  "compatibility_date": "2025-09-01",
+  "assets": { "directory": "." }
+}

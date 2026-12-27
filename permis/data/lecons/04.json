@@ -1,0 +1,269 @@
+[
+ {
+  "id": "4-1",
+  "titre": "La priorité de droite",
+  "minutes": 4,
+  "regle": [
+   "À un carrefour sans panneau, sans feu et sans agent, vous cédez le passage à tout conducteur qui vient de votre droite. Un cycliste est aussi un conducteur.",
+   "Il y a trois exceptions. Vous ne cédez pas à droite si vous circulez dans un rond-point, si l'autre vient d'un sens interdit, ou s'il débouche d'un chemin de terre ou d'un sentier.",
+   "Avant chaque carrefour, vous redoublez de prudence."
+  ],
+  "schema": {
+   "legende": "La voiture rouge vient de votre droite : elle passe avant vous.",
+   "image": {
+    "type": "carrefour",
+    "alt": "Carrefour sans panneau : une voiture rouge arrive de droite.",
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "type": "auto",
+      "couleur": "bleue",
+      "de": "S",
+      "vers": "N"
+     },
+     {
+      "id": "a",
+      "type": "auto",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "de": "E",
+      "vers": "W"
+     }
+    ]
+   }
+  },
+  "exemple": "Vous roulez dans un quartier de Liège. Aucun panneau au carrefour. Une voiture sort d'une petite rue à droite. Vous ralentissez et vous la laissez passer, même si votre rue est plus large.",
+  "piege": "« Je suis arrivé le premier » ou « je suis sur la grande rue » : ces deux idées sont fausses. Seule la droite compte.",
+  "retenir": [
+   "Sans signalisation : je cède à droite.",
+   "Un cycliste compte comme un conducteur.",
+   "Chemin de terre, sens interdit, rond-point : la règle ne joue pas."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 12.2 et 12.3.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 2.13",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "4-2",
+  "titre": "Les panneaux de priorité",
+  "minutes": 5,
+  "regle": [
+   "Les panneaux passent avant la règle de droite. Certains vous demandent de céder, d'autres vous donnent la priorité.",
+   "B1 (triangle pointe en bas) : vous cédez le passage. B5 (STOP) : vous vous arrêtez toujours, puis vous cédez.",
+   "B9 (losange jaune) : vous êtes sur une voie prioritaire. B11 (losange barré) : elle est finie. B15 (flèche large) : vous avez la priorité de passage. B17 (croix) : la priorité de droite s'applique."
+  ],
+  "schema": {
+   "legende": "De gauche à droite : B1, B5, B9, B15 et B17.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "B1",
+     "B5",
+     "B9",
+     "B15",
+     "B17"
+    ],
+    "alt": "Cinq panneaux : triangle pointe en bas, STOP, losange jaune, triangle avec flèche, triangle avec croix."
+   }
+  },
+  "exemple": "Vous voyez le triangle B17 avec une croix. Il n'annonce pas une priorité pour vous : au carrefour, vous cédez à droite.",
+  "piege": "B15 et B17 sont tous les deux des triangles pointe en haut. La flèche large (B15) vous donne la priorité. La croix (B17) rappelle la priorité de droite.",
+  "retenir": [
+   "B1 : je cède, sans arrêt obligatoire.",
+   "B5 : je m'arrête toujours, même si c'est libre.",
+   "B9 et B15 : j'ai la priorité.",
+   "B11 et B17 : je cède à droite."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 67.3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 76.1 et 76.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 6.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "4-3",
+  "titre": "Les ronds-points",
+  "minutes": 4,
+  "regle": [
+   "Un vrai rond-point a le signal D5 et, à chaque entrée, un signal B1 ou B5. Vous cédez donc le passage à ceux qui tournent déjà dans l'anneau.",
+   "Dans l'anneau, vous n'avez pas à céder à ceux qui arrivent par la droite.",
+   "Pour entrer, pas de clignotant. Pour sortir, clignotant à droite. En sortant, vous cédez le passage aux piétons qui traversent."
+  ],
+  "schema": {
+   "legende": "À l'entrée, vous cédez le passage à la voiture rouge qui circule dans l'anneau.",
+   "image": {
+    "type": "rondpoint",
+    "alt": "Vous êtes à l'entrée d'un rond-point, une voiture rouge arrive de la gauche dans l'anneau.",
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "couleur": "bleue",
+      "entree": "S"
+     },
+     {
+      "id": "a",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "anneau": -48
+     }
+    ]
+   }
+  },
+  "exemple": "Vous sortez du rond-point et une dame traverse la rue où vous entrez. Vous vous arrêtez pour la laisser passer, avec votre clignotant de droite.",
+  "piege": "Beaucoup de gens mettent leur clignotant pour entrer. Ce n'est pas demandé. L'oublier pour sortir, par contre, est une infraction.",
+  "retenir": [
+   "J'entre : je cède aux véhicules de l'anneau.",
+   "Je sors : clignotant à droite.",
+   "Je sors : je cède aux piétons (faute grave sinon)."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 2.39, 12.3.1, 19.2 et 19.5",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Infractions par degré (AR du 30 septembre 2005)",
+    "article": "art. 3, 14°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "4-4",
+  "titre": "Trams, bus et véhicules prioritaires",
+  "minutes": 4,
+  "regle": [
+   "Le tram : vous lui cédez toujours le passage, qu'il vienne de gauche ou de droite, et vous dégagez les rails dès que possible.",
+   "Le bus : en agglomération, vous le laissez quitter son arrêt dès qu'il met son clignotant. Hors agglomération, c'est lui qui cède.",
+   "Les véhicules prioritaires (police, ambulance, pompiers…) : dès que vous entendez la sirène, vous dégagez et vous cédez le passage. Au besoin, vous vous arrêtez."
+  ],
+  "schema": {
+   "legende": "Le tram vient de gauche, mais il passe avant vous.",
+   "image": {
+    "type": "carrefour",
+    "ville": true,
+    "rails": "EW",
+    "alt": "Un tram jaune arrive de votre gauche à un carrefour.",
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "type": "auto",
+      "couleur": "bleue",
+      "de": "S",
+      "vers": "N"
+     },
+     {
+      "id": "t",
+      "type": "tram",
+      "nom": "Tram",
+      "de": "W",
+      "vers": "E"
+     }
+    ]
+   }
+  },
+  "exemple": "Vous avez un signal de priorité, mais une ambulance arrive avec sa sirène. Vous la laissez passer : la sirène l'emporte.",
+  "piege": "La règle du bus change à la sortie de l'agglomération. À l'examen, cherchez le panneau blanc : barré ou non ?",
+  "retenir": [
+   "Tram : il passe toujours avant moi.",
+   "Bus qui démarre : je cède en agglomération seulement.",
+   "Sirène : je dégage tout de suite (faute grave sinon)."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 12.1, 37, 38 et 39",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Infractions par degré (AR du 30 septembre 2005)",
+    "article": "art. 3, 21°",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "4-5",
+  "titre": "Tourner, et qui commande au carrefour",
+  "minutes": 5,
+  "regle": [
+   "À gauche : vous cédez le passage à ceux qui viennent en face.",
+   "À gauche comme à droite : vous cédez aux piétons qui traversent la rue où vous entrez, et aux cyclistes qui continuent tout droit sur la piste cyclable à côté de vous.",
+   "L'ordre à retenir : l'agent, puis les feux, puis les panneaux, puis les règles. Quand le feu clignote à l'orange, les panneaux de priorité redeviennent valables."
+  ],
+  "schema": {
+   "legende": "Vous tournez à gauche : la voiture d'en face passe d'abord.",
+   "image": {
+    "type": "carrefour",
+    "alt": "Vous tournez à gauche, une voiture rouge arrive en face.",
+    "usagers": [
+     {
+      "id": "moi",
+      "moi": true,
+      "type": "auto",
+      "couleur": "bleue",
+      "de": "S",
+      "vers": "W"
+     },
+     {
+      "id": "a",
+      "type": "auto",
+      "couleur": "rouge",
+      "nom": "Rouge",
+      "de": "N",
+      "vers": "S"
+     }
+    ]
+   }
+  },
+  "exemple": "Le feu est vert, mais un agent lève le bras à la verticale. Vous n'êtes pas encore dans le carrefour : vous vous arrêtez.",
+  "piege": "Tourner sans céder est une faute grave (3e degré). Oublier la priorité de droite ou le STOP est du 2e degré : à l'examen, cela compte donc comme une erreur simple.",
+  "retenir": [
+   "À gauche : je cède à ceux d'en face.",
+   "Je tourne : je cède aux piétons et aux cyclistes.",
+   "Agent, puis feux, puis panneaux, puis règles."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 4.2, 6, 19.3 à 19.5 et 64.1",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Infractions par degré (AR du 30 septembre 2005)",
+    "article": "art. 2 et 3",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+   }
+  ],
+  "date": "2026-12-27"
+ }
+]

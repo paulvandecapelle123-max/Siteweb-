@@ -1,0 +1,883 @@
+[
+{
+ "id": "05-001",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "decor": "ville",
+  "panneaux": [
+   "F1a:Liège"
+  ],
+  "alt": "Entrée d'une agglomération : panneau blanc avec le nom Liège et une silhouette de bâtiments."
+ },
+ "enonce": "Vous entrez dans cette agglomération wallonne. Sans autre signal, quelle est la vitesse maximale ?",
+ "propositions": [
+  "30 km/h",
+  "50 km/h",
+  "70 km/h"
+ ],
+ "bonne": 1,
+ "explication": "En Wallonie, la vitesse est limitée à 50 km/h dans les agglomérations, sauf signal contraire.",
+ "pourquoi_faux": [
+  "30 km/h est la règle générale à Bruxelles. En Wallonie, il faut un signal pour l'imposer.",
+  null,
+  "70 km/h en agglomération n'est possible que si un signal C43 le permet."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.1 (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "11.1 (Région wallonne). Dans les agglomérations, la vitesse est limitée à 50 km à l'heure."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-002",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "alt": "Route de campagne à deux sens, une bande par sens, sans aucun panneau."
+ },
+ "enonce": "En Wallonie, hors agglomération, sur cette route sans signal de vitesse, quelle est la vitesse maximale ?",
+ "propositions": [
+  "90 km/h",
+  "70 km/h",
+  "120 km/h"
+ ],
+ "bonne": 0,
+ "explication": "En Wallonie, la règle hors agglomération est de 90 km/h sur les routes ordinaires.",
+ "pourquoi_faux": [
+  null,
+  "70 km/h est la règle en Flandre et à Bruxelles, pas en Wallonie.",
+  "120 km/h est réservé aux autoroutes et aux routes à 2 × 2 bandes avec une séparation autre qu'un marquage."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 2° (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "11.2 (Région wallonne). En dehors des agglomérations, la vitesse est limitée :"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-003",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "decor": "autoroute",
+  "route": "autoroute",
+  "panneaux": [
+   "F5"
+  ],
+  "alt": "Autoroute à deux bandes par sens avec terre-plein central et bande d'arrêt d'urgence. Panneau bleu F5."
+ },
+ "enonce": "Quelle est la vitesse maximale d'une voiture sur cette voie, sans autre signal ?",
+ "propositions": [
+  "100 km/h",
+  "130 km/h",
+  "120 km/h"
+ ],
+ "bonne": 2,
+ "explication": "Le signal F5 marque le début d'une autoroute. La vitesse y est limitée à 120 km/h pour les voitures.",
+ "pourquoi_faux": [
+  "100 km/h ne concerne ici que certains autocars, pas les voitures.",
+  "Cette vitesse n'est autorisée sur aucune route en Belgique.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 1° a (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "a) sur les autoroutes;"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-004",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "route": "2x2-terreplein",
+  "alt": "Route hors agglomération avec deux bandes dans chaque sens. Un terre-plein avec glissière sépare les deux sens."
+ },
+ "enonce": "Hors agglomération, cette route n'est pas une autoroute. Un terre-plein sépare les deux sens. Quelle est la vitesse maximale en Wallonie ?",
+ "propositions": [
+  "90 km/h",
+  "120 km/h",
+  "70 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Avec au moins deux bandes par sens et une séparation autre que des marques routières, la limite est de 120 km/h, même si ce n'est pas une autoroute.",
+ "pourquoi_faux": [
+  "90 km/h vaut quand les sens sont séparés seulement par des marques au sol.",
+  null,
+  "Aucun signal ne limite ici la vitesse à 70 km/h."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 1° b (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "pour autant que les sens de circulation soient séparés autrement qu'avec des marques routières."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-005",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "route": "2x2-lignes",
+  "alt": "Route hors agglomération avec deux bandes dans chaque sens. Seules deux lignes blanches continues séparent les deux sens."
+ },
+ "enonce": "Hors agglomération, seules des lignes blanches séparent les deux sens. Quelle est la vitesse maximale en Wallonie ?",
+ "propositions": [
+  "90 km/h",
+  "120 km/h",
+  "70 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Quatre bandes ne suffisent pas pour rouler à 120 km/h. Si les sens ne sont séparés que par des marques routières, la limite est de 90 km/h.",
+ "pourquoi_faux": [
+  null,
+  "Il faudrait une séparation réelle, comme un terre-plein, et pas seulement des marques au sol.",
+  "C'est la limite à Bruxelles et en Flandre pour ce type de route, pas en Wallonie."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 2° a (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "dont les sens de circulation sont séparés par des marques routières;"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-006",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C43:50"
+  ],
+  "alt": "Disque blanc à bord rouge avec le nombre 50."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Vitesse conseillée : 50 km/h.",
+  "Vitesse minimale : 50 km/h.",
+  "Interdiction de rouler à plus de 50 km/h."
+ ],
+ "bonne": 2,
+ "explication": "Le signal C43 interdit de circuler à une vitesse supérieure à celle qui est indiquée.",
+ "pourquoi_faux": [
+  "Un disque à bord rouge est une interdiction, pas un conseil.",
+  "Ce signal fixe un maximum. Il n'oblige pas à atteindre 50 km/h.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C43)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "interdiction de circuler à une vitesse supérieure à celle qui est indiquée."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-007",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "carrefour": true,
+  "panneaux": [
+   "C43:70"
+  ],
+  "alt": "Route de campagne à deux sens. Un signal C43 indique 70. Un carrefour se trouve plus loin."
+ },
+ "enonce": "En Wallonie, hors agglomération, vous voyez ce signal. Après le carrefour, il n'est pas répété. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "70 km/h",
+  "90 km/h",
+  "50 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Un C43 ordinaire vaut jusqu'au prochain carrefour inclus. Après ce carrefour, sans nouveau signal, vous retrouvez la règle wallonne : 90 km/h.",
+ "pourquoi_faux": [
+  "Le signal C43 ordinaire n'est plus valable après le prochain carrefour.",
+  null,
+  "50 km/h est la règle en agglomération. Vous êtes toujours en dehors."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C43) et 11.2, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A partir du signal jusqu'au prochain carrefour inclus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-008",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "panneaux": [
+   "C45:70"
+  ],
+  "alt": "Route de campagne à deux sens. Disque blanc avec 70 en gris barré d'une bande noire."
+ },
+ "enonce": "Vous êtes hors agglomération, en Wallonie, sur une route à deux bandes. Après ce signal, quelle est la vitesse maximale ?",
+ "propositions": [
+  "90 km/h",
+  "70 km/h",
+  "Il n'y a plus de limite."
+ ],
+ "bonne": 0,
+ "explication": "Le signal C45 met fin à la limite imposée par le C43. La règle générale revient : 90 km/h hors agglomération en Wallonie.",
+ "pourquoi_faux": [
+  null,
+  "La barre noire annonce la fin de la limite à 70 km/h.",
+  "La limite locale est finie, mais la règle générale de 90 km/h s'applique toujours."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C45) et 11.2, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "C45. Fin de la limitation de vitesse imposée par le signal C 43."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-009",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C43:30",
+   "F1a:Theux"
+  ],
+  "vertical": true,
+  "alt": "Signal C43 avec 30, placé au-dessus du panneau d'entrée de l'agglomération de Theux."
+ },
+ "enonce": "Ces deux signaux sont placés l'un au-dessus de l'autre à l'entrée du village. Vous franchissez plusieurs carrefours. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "50 km/h, dès le premier carrefour.",
+  "50 km/h, partout dans l'agglomération.",
+  "30 km/h, partout dans l'agglomération."
+ ],
+ "bonne": 2,
+ "explication": "Un C43 « 30 » au-dessus du signal d'agglomération vaut sur toutes les rues, jusqu'à la sortie de l'agglomération.",
+ "pourquoi_faux": [
+  "Ce serait vrai avec un C43 seul. Placé au-dessus du signal d'agglomération, il vaut partout dans l'agglomération.",
+  "Le C43 placé au-dessus remplace ici la règle des 50 km/h.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C43)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "placé au-dessus du signal F1, F1a ou F1b vaut sur l'ensemble des voiries comprises dans les limites de l'agglomération."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-010",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "decor": "ville",
+  "carrefour": true,
+  "panneaux": [
+   "C43:70"
+  ],
+  "alt": "Rue en agglomération. Un signal C43 indique 70. Un carrefour se trouve plus loin."
+ },
+ "enonce": "Vous êtes dans une agglomération wallonne. Après le carrefour, ce signal n'est pas répété. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "70 km/h",
+  "50 km/h",
+  "90 km/h"
+ ],
+ "bonne": 1,
+ "explication": "En agglomération wallonne, la limite de 50 km/h revient à partir du carrefour qui suit le signal C43.",
+ "pourquoi_faux": [
+  "Le signal C43 cesse de valoir après le prochain carrefour.",
+  null,
+  "90 km/h est la règle hors agglomération. Vous êtes toujours en agglomération."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F1a et F1b, Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Lorsqu’à l’intérieur d’une agglomération un signal C43 indique une autre vitesse, la vitesse maximale de 50 km/h est de nouveau en vigueur à partir du carrefour suivant;"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-011",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "ville",
+  "carrefour": true,
+  "panneaux": [
+   "F4a:30"
+  ],
+  "alt": "Rue en ville. Panneau blanc rectangulaire avec ZONE et un disque 30. Un carrefour se trouve plus loin."
+ },
+ "enonce": "Vous passez ce signal, puis un carrefour. Il n'y a pas d'autre panneau. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "30 km/h",
+  "50 km/h"
+ ],
+ "bonne": 0,
+ "explication": "La zone 30 commence au signal F4a et finit au signal F4b. Les carrefours n'y changent rien.",
+ "pourquoi_faux": [
+  null,
+  "Une zone 30 ne s'arrête pas au premier carrefour. Elle vaut jusqu'au panneau de fin de zone."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22quater",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Dans les zones délimitées par les signaux routiers F4a et F4b, la vitesse est limitée à 30 km à l'heure."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-012",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F12a"
+  ],
+  "alt": "Panneau bleu avec un adulte, un enfant qui joue au ballon, une voiture et une maison."
+ },
+ "enonce": "Quelle est la vitesse maximale à partir de ce signal ?",
+ "propositions": [
+  "30 km/h",
+  "20 km/h",
+  "50 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Le signal F12a annonce une zone résidentielle ou une zone de rencontre. La vitesse y est limitée à 20 km/h et les piétons peuvent utiliser toute la largeur de la voie.",
+ "pourquoi_faux": [
+  "30 km/h est la limite des zones 30. Ici, elle est encore plus basse.",
+  null,
+  "C'est la limite ordinaire en agglomération wallonne. Ce signal annonce une zone bien plus lente."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22bis, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse est limitée à 20 km à l'heure;"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-013",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "ville",
+  "velo": true,
+  "panneaux": [
+   "F111"
+  ],
+  "alt": "Rue en ville avec un panneau bleu Zone cyclable. Un cycliste roule devant vous."
+ },
+ "enonce": "Vous entrez en voiture dans cette zone. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "20 km/h",
+  "50 km/h",
+  "30 km/h"
+ ],
+ "bonne": 2,
+ "explication": "Dans une zone cyclable, la vitesse n'est jamais supérieure à 30 km/h. En voiture ou à moto, vous ne pouvez pas non plus y dépasser les cyclistes.",
+ "pourquoi_faux": [
+  "20 km/h est la limite des zones résidentielles et de rencontre (signal F12a).",
+  "Dans une zone cyclable, la vitesse ne peut jamais dépasser 30 km/h.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22novies",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La vitesse ne peut jamais y être supérieure à 30 km/h."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-014",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A14",
+   "F87"
+  ],
+  "alt": "À gauche, un triangle de danger avec une bosse noire. À droite, un panneau bleu carré avec un triangle blanc et une bosse."
+ },
+ "enonce": "Ces deux signaux annoncent un dispositif surélevé. À quelle vitesse maximale pouvez-vous le franchir ?",
+ "propositions": [
+  "30 km/h",
+  "50 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Vous approchez en redoublant de prudence et vous franchissez le dispositif surélevé à 30 km/h au maximum. Il est aussi interdit d'y dépasser par la gauche une voiture ou une moto.",
+ "pourquoi_faux": [
+  null,
+  "Même là où la rue est limitée à 50 km/h, le dispositif annoncé par ces signaux se franchit à 30 km/h maximum."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22ter.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "de manière à franchir ceux-ci à une vitesse n'excédant pas 30 km à l'heure;"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-015",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "route": "voie-centrale",
+  "alt": "Route de campagne avec une seule voie au centre, bordée de chaque côté par deux lignes discontinues parallèles et une bande latérale."
+ },
+ "enonce": "Hors agglomération, en Wallonie, vous roulez sur cette chaussée à voie centrale. Quelle est la vitesse maximale, sans autre signal ?",
+ "propositions": [
+  "90 km/h",
+  "50 km/h",
+  "70 km/h"
+ ],
+ "bonne": 2,
+ "explication": "En Wallonie, hors agglomération, la vitesse est limitée à 70 km/h sur la chaussée à voie centrale. Les bandes latérales, où des cyclistes peuvent rouler, ne font pas partie de la chaussée.",
+ "pourquoi_faux": [
+  "90 km/h vaut sur les routes ordinaires. La chaussée à voie centrale a sa propre limite en Wallonie.",
+  "50 km/h est la règle en agglomération. Vous êtes hors agglomération.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 3° (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "3° à 70 km/h sur la chaussée à voie centrale."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-016",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 1,
+ "image": {
+  "type": "distance",
+  "lettres": true,
+  "alt": "Schéma d'une voiture qui s'arrête. La partie A va du moment où le danger est vu jusqu'au pied sur le frein. La partie B va du pied sur le frein jusqu'à l'arrêt."
+ },
+ "enonce": "Sur ce schéma, que représente la partie A ?",
+ "propositions": [
+  "La distance de freinage.",
+  "La distance de réaction.",
+  "La distance d'arrêt."
+ ],
+ "bonne": 1,
+ "explication": "La distance de réaction va du moment où vous voyez le danger jusqu'à celui où vous appuyez sur le frein. Pendant ce temps, la voiture roule encore à pleine vitesse.",
+ "pourquoi_faux": [
+  "Le freinage commence quand le pied appuie sur le frein : c'est la partie B.",
+  null,
+  "La distance d'arrêt, c'est A et B ensemble."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-017",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Comment calcule-t-on la distance d'arrêt ?",
+ "propositions": [
+  "Distance de réaction + distance de freinage.",
+  "Distance de freinage + distance de sécurité.",
+  "Distance de freinage seulement."
+ ],
+ "bonne": 0,
+ "explication": "Vous parcourez d'abord la distance de réaction, puis la distance de freinage. Les deux ensemble donnent la distance d'arrêt.",
+ "pourquoi_faux": [
+  null,
+  "La distance de sécurité est l'espace à garder derrière un autre véhicule. Elle ne sert pas à calculer l'arrêt.",
+  "Il manque les mètres parcourus pendant que vous réagissez."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Distance d’arrêt = distance de réaction + distance de freinage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-018",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "À 50 km/h sur route sèche, environ combien de mètres faut-il pour s'arrêter, réaction comprise ?",
+ "propositions": [
+  "Environ 13 mètres",
+  "Environ 64 mètres",
+  "Environ 27 mètres"
+ ],
+ "bonne": 2,
+ "explication": "Selon l'AWSR, il faut environ 13 m à 30 km/h et 27 m à 50 km/h. La vitesse n'a même pas doublé, mais la distance d'arrêt oui.",
+ "pourquoi_faux": [
+  "13 mètres est la distance d'arrêt à 30 km/h.",
+  "64 mètres est la distance d'arrêt d'une voiture à 90 km/h.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Quiz AWSR",
+  "lien": "https://www.awsr.be/quiz-newsletter-juin/",
+  "extrait": "À 30 km/h, la distance d’arrêt est de 13 mètres, à 50 km/h, elle est de 27 mètres."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-019",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Combien de temps un conducteur attentif met-il en général à réagir face à un danger ?",
+ "propositions": [
+  "Environ un dixième de seconde",
+  "Près d'une seconde",
+  "Environ quatre secondes"
+ ],
+ "bonne": 1,
+ "explication": "Même attentif, un conducteur met près d'une seconde à réagir. À 50 km/h, la voiture avance d'environ 14 mètres pendant cette seconde. Avec la fatigue ou l'alcool, c'est pire.",
+ "pourquoi_faux": [
+  "Personne ne réagit aussi vite au volant : il faut voir, comprendre, puis bouger le pied.",
+  null,
+  "C'est beaucoup trop long pour un conducteur attentif."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Même un conducteur parfaitement attentif prend en général près d’une seconde à réagir"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-020",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "meteo": "pluie",
+  "devant": [
+   {
+    "s": 0.3,
+    "x": 185,
+    "couleur": "grise"
+   }
+  ],
+  "alt": "Route de campagne mouillée, sous la pluie. Une voiture grise roule devant vous."
+ },
+ "enonce": "Il pleut. Que devient votre distance de freinage par rapport à une route sèche ?",
+ "propositions": [
+  "Elle s'allonge.",
+  "Elle ne change pas si les freins sont bons.",
+  "Elle raccourcit, car on roule plus lentement."
+ ],
+ "bonne": 0,
+ "explication": "Sur route mouillée, les pneus adhèrent moins et le freinage est plus long. Roulez moins vite et gardez plus de distance.",
+ "pourquoi_faux": [
+  null,
+  "De bons freins ne suffisent pas : sur sol mouillé, c'est l'adhérence des pneus qui manque.",
+  "À vitesse égale, on freine toujours moins bien sur une route mouillée."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "l’adhérence de vos pneus diminue et les distances de freinage sont encore plus longues."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-021",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "devant": [
+   {
+    "s": 0.24,
+    "x": 185,
+    "couleur": "rouge"
+   }
+  ],
+  "alt": "Route de campagne sèche. Une voiture rouge roule devant vous."
+ },
+ "enonce": "La route est sèche. Quelle distance l'AWSR conseille-t-elle de garder avec la voiture qui précède ?",
+ "propositions": [
+  "Au moins une demi-seconde",
+  "Au moins 2 secondes",
+  "Exactement 10 mètres, à toute vitesse"
+ ],
+ "bonne": 1,
+ "explication": "Le Code demande une distance « suffisante » selon la vitesse. L'AWSR conseille au moins 2 secondes sur route sèche. Pour compter : dites « un crocodile, deux crocodiles ».",
+ "pourquoi_faux": [
+  "En une demi-seconde, vous n'avez même pas le temps de réagir.",
+  null,
+  "Une distance fixe ne convient pas : plus vous roulez vite, plus il faut d'espace."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "Sur route sèche, veillez à laisser une distance correspondant à 2 secondes par rapport au véhicule devant vous."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-022",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "autoroute",
+  "route": "autoroute",
+  "devant": [
+   {
+    "s": 0.2,
+    "x": 182,
+    "couleur": "verte"
+   }
+  ],
+  "alt": "Autoroute sèche. Une voiture verte roule devant vous sur la même bande."
+ },
+ "enonce": "Vous roulez à 120 km/h sur une autoroute sèche. À combien de mètres correspondent 2 secondes ?",
+ "propositions": [
+  "Environ 70 mètres",
+  "Environ 30 mètres",
+  "Environ 15 mètres"
+ ],
+ "bonne": 0,
+ "explication": "À 120 km/h, vous parcourez environ 33 mètres par seconde. En 2 secondes, cela fait près de 70 mètres.",
+ "pourquoi_faux": [
+  null,
+  "À 120 km/h, vous parcourez déjà plus de 30 mètres en une seule seconde.",
+  "C'est moins d'une demi-seconde à cette vitesse : beaucoup trop près."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "sur autoroute, à 120 km/h, il est conseillé de laisser environ 70 m entre 2 véhicules"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-023",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "meteo": "neige",
+  "devant": [
+   {
+    "s": 0.2,
+    "x": 185,
+    "couleur": "bleue"
+   }
+  ],
+  "alt": "Route enneigée. Une voiture bleue roule loin devant vous."
+ },
+ "enonce": "La route est enneigée. Quelle distance l'AWSR conseille-t-elle avec le véhicule qui précède ?",
+ "propositions": [
+  "2 secondes",
+  "3 secondes",
+  "4 secondes"
+ ],
+ "bonne": 2,
+ "explication": "Retenez 2, 3, 4 : 2 secondes sur route sèche, 3 sur route mouillée, 4 sur route enneigée ou verglacée.",
+ "pourquoi_faux": [
+  "2 secondes conviennent sur route sèche seulement.",
+  "3 secondes sont conseillées sur route mouillée. Sur la neige, il faut encore plus.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "« 3 secondes/crocodiles » sur route mouillée, et « 4 secondes/crocodiles » sur route enneigée ou verglacée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-024",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "decor": "campagne",
+  "meteo": "brouillard",
+  "alt": "Route de campagne dans un brouillard très épais. On ne voit que quelques mètres."
+ },
+ "enonce": "Cette route est limitée à 90 km/h, mais le brouillard est épais. À quelle vitesse roulez-vous ?",
+ "propositions": [
+  "À 90 km/h, car c'est la vitesse autorisée.",
+  "Assez lentement pour m'arrêter devant un obstacle prévisible."
+ ],
+ "bonne": 1,
+ "explication": "La limite est un maximum, pas un objectif. Vous adaptez votre vitesse à la visibilité, à la météo et à la route, pour pouvoir toujours vous arrêter devant un obstacle prévisible.",
+ "pourquoi_faux": [
+  "90 km/h est un maximum. Vous devez l'adapter au champ de visibilité et à l'état de la route.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1° et 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-025",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F5"
+  ],
+  "alt": "Panneau bleu avec une autoroute blanche à deux chaussées qui passe sous un pont."
+ },
+ "enonce": "Après ce signal, la circulation est fluide et la météo est bonne. Quelle est la vitesse minimale ?",
+ "propositions": [
+  "70 km/h",
+  "50 km/h",
+  "90 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Sur autoroute, on ne peut pas rouler à moins de 70 km/h, sauf si un signal C43 impose moins ou si les circonstances (bouchon, brouillard) l'exigent.",
+ "pourquoi_faux": [
+  null,
+  "Le Code interdit de rouler à moins de 70 km/h sur autoroute, sauf limitation inférieure ou si les circonstances l'exigent.",
+  "90 km/h est le maximum pour certains véhicules lourds, pas le minimum pour tous."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "aucun conducteur ne peut circuler sur autoroute à une vitesse inférieure à 70 km à l'heure."
+ },
+ "date": "2026-12-27"
+}
+]

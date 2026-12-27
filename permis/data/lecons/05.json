@@ -1,0 +1,207 @@
+[
+ {
+  "id": "5-1",
+  "titre": "Les vitesses de base en Wallonie",
+  "minutes": 4,
+  "regle": [
+   "En agglomération : 50 km/h. Elle commence au panneau blanc avec le nom de la localité et une silhouette de bâtiments.",
+   "Hors agglomération : 90 km/h sur les routes ordinaires.",
+   "Autoroutes : 120 km/h. Même limite sur les routes à au moins 2 × 2 bandes si les deux sens sont séparés par autre chose que des marques au sol, par exemple un terre-plein."
+  ],
+  "schema": {
+   "legende": "Un terre-plein sépare les deux sens : 120 km/h, même sans autoroute.",
+   "image": {
+    "type": "conducteur",
+    "decor": "campagne",
+    "route": "2x2-terreplein",
+    "alt": "Route à deux fois deux bandes avec terre-plein central."
+   }
+  },
+  "exemple": "Vous quittez Huy par une route à deux bandes. Après le panneau barré, sans autre signal, vous pouvez rouler à 90 km/h au maximum.",
+  "piege": "Quatre bandes séparées par de simples lignes blanches : c'est 90, pas 120. Et n'apprenez pas les 70 km/h de Flandre et de Bruxelles : vous passez l'examen en Wallonie.",
+  "retenir": [
+   "Agglomération : 50.",
+   "Hors agglomération : 90.",
+   "Autoroute, ou 2 × 2 bandes avec vraie séparation : 120."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 11.1 et 11.2 (Région wallonne)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "5-2",
+  "titre": "Jusqu'où vaut un panneau de vitesse ?",
+  "minutes": 4,
+  "regle": [
+   "Le signal C43 (disque à bord rouge) fixe une vitesse maximale. Il vaut jusqu'au prochain carrefour inclus.",
+   "Il cesse aussi à un autre C43, ou au début ou à la fin d'une agglomération, d'une zone résidentielle, de rencontre ou piétonne.",
+   "Le signal C45 (barré de noir) annonce la fin de la limite. Vous revenez alors à la règle générale."
+  ],
+  "schema": {
+   "legende": "C43 : maximum 70 km/h. C45 : fin des 70 km/h.",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "C43:70",
+     "C45:70"
+    ],
+    "alt": "À gauche un disque rouge avec 70, à droite 70 en gris barré de noir."
+   }
+  },
+  "exemple": "Hors agglomération, un C43 indique 70. Vous passez un carrefour et il n'y a plus rien : la limite redevient 90 km/h.",
+  "piege": "Un C43 « 30 » placé au-dessus du panneau d'agglomération vaut partout dans l'agglomération, et pas seulement jusqu'au carrefour.",
+  "retenir": [
+   "C43 : jusqu'au prochain carrefour inclus.",
+   "C43 au-dessus du panneau d'agglomération : partout dedans.",
+   "Après la fin : 50 en agglomération, 90 en dehors."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 68.3 (C43 et C45)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 71.2 (Région wallonne)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "5-3",
+  "titre": "Les zones à 20 et à 30",
+  "minutes": 4,
+  "regle": [
+   "Zone 30 : elle commence au panneau « ZONE 30 » et se termine au panneau de fin. Les carrefours n'y changent rien.",
+   "Zone résidentielle ou de rencontre (panneau bleu avec la maison) : 20 km/h. Les piétons y utilisent toute la largeur et les enfants peuvent jouer.",
+   "Zone cyclable : jamais plus de 30 km/h, et les véhicules à moteur n'y dépassent pas les cyclistes. Dispositif surélevé annoncé : 30 km/h au maximum."
+  ],
+  "schema": {
+   "legende": "Zone 30, zone résidentielle ou de rencontre (20), zone cyclable (30).",
+   "image": {
+    "type": "panneau",
+    "codes": [
+     "F4a:30",
+     "F12a",
+     "F111"
+    ],
+    "alt": "Trois panneaux : zone 30, zone résidentielle ou de rencontre, zone cyclable."
+   }
+  },
+  "exemple": "Vous entrez dans une rue avec le panneau bleu à la maison. Des enfants jouent au ballon. Vous roulez à 20 km/h au plus et vous vous arrêtez si c'est nécessaire.",
+  "piege": "On confond souvent la zone 30 et la zone résidentielle. Maison et enfant au ballon : c'est 20.",
+  "retenir": [
+   "Maison et enfant : 20 km/h.",
+   "Zone 30 et zone cyclable : 30 km/h.",
+   "Chaussée à voie centrale hors agglomération : 70 km/h."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 22bis, 22ter, 22quater et 22novies",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 11.2, 3° (Région wallonne)",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "5-4",
+  "titre": "S'arrêter : réaction et freinage",
+  "minutes": 4,
+  "regle": [
+   "Distance d'arrêt = distance de réaction + distance de freinage.",
+   "La réaction va du moment où vous voyez le danger jusqu'au pied sur le frein. Même attentif, il faut près d'une seconde. À 50 km/h, vous avancez d'environ 14 mètres pendant ce temps.",
+   "Sur route mouillée, les pneus adhèrent moins et le freinage s'allonge."
+  ],
+  "schema": {
+   "legende": "Tant que vous n'avez pas réagi, la voiture roule à pleine vitesse.",
+   "image": {
+    "type": "distance",
+    "alt": "Schéma : réaction en jaune, puis freinage en rouge, jusqu'à l'arrêt."
+   }
+  },
+  "exemple": "Un ballon roule sur la rue. À 30 km/h, vous vous arrêtez en 13 mètres environ. À 50 km/h, il en faut environ 27.",
+  "piege": "« Distance d'arrêt » et « distance de freinage » ne sont pas la même chose. Lisez bien le mot utilisé dans la question.",
+  "retenir": [
+   "Arrêt = réaction + freinage.",
+   "Réaction : près d'une seconde.",
+   "Sur route sèche : 13 m à 30, 27 m à 50, 64 m à 90."
+  ],
+  "sources": [
+   {
+    "texte": "AWSR",
+    "article": "Vitesse",
+    "lien": "https://www.awsr.be/securite-routiere/vitesse/"
+   },
+   {
+    "texte": "AWSR",
+    "article": "Distances de sécurité",
+    "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+   },
+   {
+    "texte": "AWSR",
+    "article": "Quiz",
+    "lien": "https://www.awsr.be/quiz-newsletter-juin/"
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "id": "5-5",
+  "titre": "Garder ses distances et adapter sa vitesse",
+  "minutes": 4,
+  "regle": [
+   "Le Code demande une distance de sécurité suffisante, selon votre vitesse. Il ne fixe pas de nombre de mètres pour les voitures.",
+   "L'AWSR conseille 2 secondes sur route sèche, 3 sur route mouillée et 4 sur neige ou verglas.",
+   "La limite est un maximum. Vous roulez moins vite en cas de pluie, de brouillard, de trafic ou de mauvaise visibilité, pour pouvoir vous arrêter devant un obstacle prévisible. Sur autoroute, on ne roule pas à moins de 70 km/h, sauf signal ou circonstances."
+  ],
+  "schema": {
+   "legende": "Comptez « un crocodile, deux crocodiles » à partir d'un repère.",
+   "image": {
+    "type": "conducteur",
+    "decor": "autoroute",
+    "route": "autoroute",
+    "devant": [
+     {
+      "s": 0.2,
+      "x": 182,
+      "couleur": "verte"
+     }
+    ],
+    "alt": "Autoroute avec une voiture verte devant vous."
+   }
+  },
+  "exemple": "Sur l'autoroute, la voiture devant passe sous un pont. Vous comptez deux secondes. Si vous passez sous le pont avant la fin, vous êtes trop près.",
+  "piege": "« C'est limité à 90, donc j'ai le droit de rouler à 90 » : non, pas dans le brouillard.",
+  "retenir": [
+   "Distances : 2, 3, 4 secondes (sec, mouillé, neige).",
+   "2 secondes à 120 km/h : environ 70 m.",
+   "Autoroute : minimum 70 km/h."
+  ],
+  "sources": [
+   {
+    "texte": "Code de la route (AR du 1er décembre 1975)",
+    "article": "art. 10.1 et 21.2",
+    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+   },
+   {
+    "texte": "AWSR",
+    "article": "Distances de sécurité",
+    "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+   }
+  ],
+  "date": "2026-12-27"
+ }
+]

@@ -1,0 +1,470 @@
+[
+ {
+  "id": "p-b1",
+  "type": "panneau",
+  "code": "B1",
+  "titre": "Céder le passage (B1)",
+  "verso": "Vous cédez aux conducteurs de la voie abordée. Arrêt seulement si nécessaire.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b5",
+  "type": "panneau",
+  "code": "B5",
+  "titre": "STOP (B5)",
+  "verso": "Marquer l'arrêt dans tous les cas, puis céder le passage.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b9",
+  "type": "panneau",
+  "code": "B9",
+  "titre": "Voie prioritaire (B9)",
+  "verso": "Vous avez la priorité aux carrefours de cette voie.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b11",
+  "type": "panneau",
+  "code": "B11",
+  "titre": "Fin de voie prioritaire (B11)",
+  "verso": "Sans autre signal, vous cédez de nouveau à droite.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b15",
+  "type": "panneau",
+  "code": "B15",
+  "titre": "Priorité de passage (B15)",
+  "verso": "Flèche large : vous avez la priorité.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b17",
+  "type": "panneau",
+  "code": "B17",
+  "titre": "Priorité de droite (B17)",
+  "verso": "Croix : la priorité de droite s'applique à ce carrefour.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b19",
+  "type": "panneau",
+  "code": "B19",
+  "titre": "Passage étroit : je cède (B19)",
+  "verso": "Vous cédez le passage aux conducteurs qui viennent en face.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-b21",
+  "type": "panneau",
+  "code": "B21",
+  "titre": "Passage étroit : je passe (B21)",
+  "verso": "Vous avez la priorité sur les conducteurs qui viennent en face.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d5",
+  "type": "panneau",
+  "code": "D5",
+  "titre": "Sens giratoire obligatoire (D5)",
+  "verso": "Vous tournez dans le sens des flèches.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c1",
+  "type": "panneau",
+  "code": "C1",
+  "titre": "Sens interdit (C1)",
+  "verso": "Interdit à tout conducteur. Ne pas le respecter est une faute grave.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c43-50",
+  "type": "panneau",
+  "code": "C43:50",
+  "titre": "Vitesse maximale (C43)",
+  "verso": "Interdit de dépasser la vitesse indiquée, jusqu'au prochain carrefour inclus.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c45-70",
+  "type": "panneau",
+  "code": "C45:70",
+  "titre": "Fin de limitation de vitesse (C45)",
+  "verso": "La règle générale de vitesse revient.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c46",
+  "type": "panneau",
+  "code": "C46",
+  "titre": "Fin des interdictions locales (C46)",
+  "verso": "Fin de toutes les interdictions locales pour les véhicules en mouvement.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f1a-liège",
+  "type": "panneau",
+  "code": "F1a:Liège",
+  "titre": "Début d'agglomération (F1a)",
+  "verso": "En Wallonie : 50 km/h, sauf autre signal.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2 et 11.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f3a-liège",
+  "type": "panneau",
+  "code": "F3a:Liège",
+  "titre": "Fin d'agglomération (F3a)",
+  "verso": "En Wallonie, sur route ordinaire : 90 km/h, sauf autre signal.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2 et 11.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f4a-30",
+  "type": "panneau",
+  "code": "F4a:30",
+  "titre": "Début de zone 30 (F4a)",
+  "verso": "30 km/h jusqu'au panneau de fin de zone, carrefours compris.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2 et 22quater",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f4b-30",
+  "type": "panneau",
+  "code": "F4b:30",
+  "titre": "Fin de zone 30 (F4b)",
+  "verso": "La limite de la zone 30 est terminée.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f5",
+  "type": "panneau",
+  "code": "F5",
+  "titre": "Autoroute (F5)",
+  "verso": "Maximum 120 km/h, minimum 70 km/h.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2, 11.2 et 21.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f7",
+  "type": "panneau",
+  "code": "F7",
+  "titre": "Fin d'autoroute (F7)",
+  "verso": "Les règles spéciales de l'autoroute s'arrêtent.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f9",
+  "type": "panneau",
+  "code": "F9",
+  "titre": "Route pour automobiles (F9)",
+  "verso": "Mêmes interdictions que sur autoroute : demi-tour, marche arrière, arrêt.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2 et 22.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f12a",
+  "type": "panneau",
+  "code": "F12a",
+  "titre": "Zone résidentielle ou de rencontre (F12a)",
+  "verso": "20 km/h. Les piétons utilisent toute la largeur, les jeux sont autorisés.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2 et 22bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f19",
+  "type": "panneau",
+  "code": "F19",
+  "titre": "Voie publique à sens unique (F19)",
+  "verso": "La circulation se fait dans le sens de la flèche.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 71.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f111",
+  "type": "panneau",
+  "code": "F111",
+  "titre": "Zone cyclable (F111)",
+  "verso": "Maximum 30 km/h. Les véhicules à moteur ne dépassent pas les cyclistes.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 22novies",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a14",
+  "type": "panneau",
+  "code": "A14",
+  "titre": "Dispositif surélevé (A14)",
+  "verso": "Danger : ralentissez. Annoncé avec le signal F87, il se franchit à 30 km/h maximum.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 66.4 et 22ter",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-agglo",
+  "type": "chiffre",
+  "question": "Vitesse maximale en agglomération, en Wallonie ?",
+  "titre": "50 km/h",
+  "verso": "Sauf signal C43 ou zone.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 11.1 (Région wallonne)",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-hors",
+  "type": "chiffre",
+  "question": "Vitesse maximale hors agglomération, route ordinaire, en Wallonie ?",
+  "titre": "90 km/h",
+  "verso": "70 km/h, c'est la Flandre et Bruxelles.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 11.2, 2° (Région wallonne)",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-auto",
+  "type": "chiffre",
+  "question": "Vitesse maximale sur autoroute ?",
+  "titre": "120 km/h",
+  "verso": "Aussi sur 2 × 2 bandes avec une séparation autre que des marques.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 11.2, 1° (Région wallonne)",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-min",
+  "type": "chiffre",
+  "question": "Vitesse minimale sur autoroute ?",
+  "titre": "70 km/h",
+  "verso": "Sauf signal inférieur ou circonstances qui obligent à ralentir.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 21.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-centrale",
+  "type": "chiffre",
+  "question": "Chaussée à voie centrale, hors agglomération, en Wallonie ?",
+  "titre": "70 km/h",
+  "verso": "Une limite propre à la Wallonie.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 11.2, 3° (Région wallonne)",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-sec",
+  "type": "chiffre",
+  "question": "Distance conseillée sur route sèche ?",
+  "titre": "2 secondes",
+  "verso": "Environ 70 m à 120 km/h.",
+  "source": {
+   "texte": "AWSR",
+   "article": "Distances de sécurité",
+   "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-mouille",
+  "type": "chiffre",
+  "question": "Distance conseillée sur route mouillée ?",
+  "titre": "3 secondes",
+  "verso": "Les pneus adhèrent moins.",
+  "source": {
+   "texte": "AWSR",
+   "article": "Distances de sécurité",
+   "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-neige",
+  "type": "chiffre",
+  "question": "Distance conseillée sur neige ou verglas ?",
+  "titre": "4 secondes",
+  "verso": "Le double de la route sèche.",
+  "source": {
+   "texte": "AWSR",
+   "article": "Distances de sécurité",
+   "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-arret30",
+  "type": "chiffre",
+  "question": "Distance d'arrêt à 30 km/h ?",
+  "titre": "Environ 13 m",
+  "verso": "Réaction comprise.",
+  "source": {
+   "texte": "AWSR",
+   "article": "Quiz",
+   "lien": "https://www.awsr.be/quiz-newsletter-juin/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-arret50",
+  "type": "chiffre",
+  "question": "Distance d'arrêt à 50 km/h ?",
+  "titre": "Environ 27 m",
+  "verso": "Le double de 30 km/h.",
+  "source": {
+   "texte": "AWSR",
+   "article": "Quiz",
+   "lien": "https://www.awsr.be/quiz-newsletter-juin/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-arret90",
+  "type": "chiffre",
+  "question": "Distance d'arrêt d'une voiture à 90 km/h, route sèche ?",
+  "titre": "Environ 64 m",
+  "verso": "Un camion a besoin de 10 à 20 m de plus.",
+  "source": {
+   "texte": "AWSR",
+   "article": "Distances de sécurité",
+   "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-velo",
+  "type": "chiffre",
+  "question": "Distance latérale minimale à côté d'un cycliste, en agglomération ?",
+  "titre": "1 mètre",
+  "verso": "Hors agglomération : 1,50 mètre.",
+  "source": {
+   "texte": "Code de la route (AR du 1er décembre 1975)",
+   "article": "art. 40ter",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ }
+]
