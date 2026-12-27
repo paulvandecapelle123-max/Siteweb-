@@ -35,9 +35,9 @@ Les points encore incertains sont listés dans `A_VERIFIER.md`.
 
 1. Va sur **dash.cloudflare.com** et connecte-toi (le compte gratuit suffit).
 2. Clique sur **Workers & Pages**, puis **Create**, puis **Import a repository**. Choisis ce dépôt GitHub.
-3. Remplis : **Project name** = `permis-b`, **Root directory** = `permis`, **Build command** = vide, **Deploy command** = `npx wrangler deploy`.
-4. Dans les réglages de branche, choisis celle qui contient le dossier `permis`.
-5. Clique sur **Deploy**. Après une minute, tu reçois une adresse qui finit par `.workers.dev`.
+3. Remplis : **Project name** = `permis-b`, **Build command** = vide, **Deploy command** = `cd permis && npx wrangler deploy`. Éteins **Enable Preview builds**. Clique sur **Deploy**.
+4. Si le premier essai échoue avec « can't cd to permis », c'est normal : Cloudflare a pris la branche `main`. Va dans **Settings**, **Build**, **Branch control** et choisis la branche qui contient le dossier `permis`. Laisse **Root directory** sur `/`.
+5. La mise en ligne démarre à la modification suivante de cette branche. Tu reçois une adresse qui finit par `.workers.dev`.
 6. Ouvre cette adresse sur ton téléphone.
    - **iPhone (Safari)** : bouton Partager, puis « Sur l'écran d'accueil ».
    - **Android (Chrome)** : menu ⋮, puis « Installer l'application ».
