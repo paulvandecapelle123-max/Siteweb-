@@ -6,7 +6,7 @@ import { dessiner, echap } from './scenes.js';
 import { panneau } from './panneaux.js';
 
 const $ = (s) => document.querySelector(s), vue = $('#vue');
-let etat = S.charger(), CH = [], Q = [], LEC = {}, CARTES = [], prevu = 500, seance = null, horloge = 0, cartesSession = null;
+let etat = S.charger(), CH = [], Q = [], LEC = {}, CARTES = [], seance = null, horloge = 0, cartesSession = null;
 const nn = (n) => String(n).padStart(2, '0');
 const sauver = () => { if (!S.sauver(etat)) annoncer("Attention : la progression n'a pas pu être enregistrée sur cet appareil."); };
 const s = (n, mot, pl = mot + 's') => `${n} ${n > 1 ? pl : mot}`;
@@ -71,12 +71,12 @@ function accueil() {
   ${horsLigne()}
   <div class="chiffres"><div><b>${n}</b><span>${n > 1 ? 'jours' : 'jour'} de suite</span></div><div><b>${Object.keys(etat.lecons).length}</b><span>leçons vues</span></div><div><b>${der ? der.score : '–'}</b><span>dernier examen${der ? ` /${der.total}` : ''}</span></div></div>
   ${p.passe ? '' : `<h2>Aujourd'hui</h2><ul class="taches">${p.taches.map(tacheHtml).join('')}</ul>`}
-  <p class="petit" style="margin-top:20px">Version d'essai : ${CH.filter((c) => c.publie).length} chapitres sur ${CH.length} et ${Q.length} questions sur ${prevu} prévues.</p>`, 'accueil');
+  <p class="petit" style="margin-top:20px">${CH.length} chapitres, ${Object.values(LEC).flat().length} leçons, ${Q.length} questions et ${CARTES.length} flashcards.</p>`, 'accueil');
 }
 const boutonTache = (t) => t.type === 'lecon' ? `<a class="btn jaune" href="#lecon-${t.id}">Continuer : ${lecon(t.id).titre}</a>` : `<button class="btn jaune" data-a="${t.type}" data-id="${t.id || ''}">${echap(t.titre)}</button>`;
 
 function cours() {
-  afficher(tete('Les 17 chapitres', `${CH.filter((c) => c.publie).length} sont prêts. Les autres arrivent par lots.`) + `<ol class="trajet">${CH.map((c) => {
+  afficher(tete('Les 17 chapitres', 'Suivez l\'ordre, ou commencez par votre point faible.') + `<ol class="trajet">${CH.map((c) => {
     if (!c.publie) return `<li class="avenir"><span class="borne" aria-hidden="true"><span>${c.id}</span></span><div class="etape"><span>${c.titre}<br><small>À venir</small></span></div></li>`;
     const vues = LEC[c.id].filter((l) => etat.lecons[l.id]).length, m = L.maitrise(etat, c.id);
     return `<li><span class="borne" aria-hidden="true"><span>${c.id}</span></span><a class="etape" href="#chapitre-${c.id}"><span><b>${c.titre}</b><br><small>${vues}/${c.lecons} leçons vues, ${m === null ? 'pas encore testé' : `maîtrise ${m} %`}</small>${barre(m)}</span>${ic('fleche', 'fl')}</a></li>`;
@@ -182,7 +182,7 @@ function vueResultat() {
   afficher(`<section class="note ${ex ? (r.reussi ? 'ok' : '') : 'neutre'}"><h1>${titre}</h1><div class="grand">${ex ? r.score : juste}<small>/${r.total}</small></div>
   <p>${ex ? `${s(r.graves, 'faute grave', 'fautes graves')} (−${r.graves * 5}), ${s(r.simples, 'erreur simple', 'erreurs simples')} (−${r.simples}), ${r.sans} sans réponse (−${r.sans})` : `${s(juste, 'bonne réponse', 'bonnes réponses')}${r.graves ? `, dont ${s(r.graves, 'faute grave', 'fautes graves')} à revoir` : ''}`}</p></section>
   ${ex ? `<p class="petit" style="margin-top:14px">${x.nouvelles} questions sur ${r.total} étaient nouvelles pour vous.</p>` : ''}
-  ${x.mode === 'diagnostic' ? `<h2>Votre plan d'étude</h2><p>Commencez par le chapitre le plus faible. Les chapitres à venir s'ajouteront ensuite.</p><ol>${tab.map(([c, a, b]) => `<li><b>${chap(c).titre}</b> : ${a}/${b}. ${a / b < .5 ? 'Suivez toutes les leçons.' : a / b < .8 ? 'Suivez les leçons, puis entraînez-vous.' : 'Bonne base : gardez le rythme avec des questions.'}</li>`).join('')}</ol>${etat.examen ? '' : `<a class="btn jaune" href="#date">Choisir ma date d'examen</a>`}<a class="btn" href="#accueil">Voir mon planning</a>` : tab.length > 1 ? `<h2>Par chapitre</h2><table>${tab.map(([c, a, b]) => `<tr><td>${chap(c).titre}</td><td>${a}/${b}</td></tr>`).join('')}</table>` : ''}
+  ${x.mode === 'diagnostic' ? `<h2>Votre plan d'étude</h2><p>Commencez par le chapitre le plus faible.</p><ol>${tab.map(([c, a, b]) => `<li><b>${chap(c).titre}</b> : ${a}/${b}. ${a / b < .5 ? 'Suivez toutes les leçons.' : a / b < .8 ? 'Suivez les leçons, puis entraînez-vous.' : 'Bonne base : gardez le rythme avec des questions.'}</li>`).join('')}</ol>${etat.examen ? '' : `<a class="btn jaune" href="#date">Choisir ma date d'examen</a>`}<a class="btn" href="#accueil">Voir mon planning</a>` : tab.length > 1 ? `<h2>Par chapitre</h2><table>${tab.map(([c, a, b]) => `<tr><td>${chap(c).titre}</td><td>${a}/${b}</td></tr>`).join('')}</table>` : ''}
   ${err.length ? `<h2>${s(err.length, 'question')} à revoir</h2>${err.map(([q, i]) => `<details><summary>${echap(q.enonce)}</summary><div>${q.image ? dessiner(q.image) : ''}<p style="margin-top:12px">Votre réponse : <b>${x.reponses[i] === null ? 'aucune' : echap(q.propositions[x.reponses[i]])}</b><br>Bonne réponse : <b>${echap(q.propositions[q.bonne])}</b></p>${correction(q)}</div></details>`).join('')}<p class="petit">Ces questions reviennent dans « Mes erreurs » dès demain.</p>` : ''}
   <br><a class="btn" href="#${x.retour || 'accueil'}">Continuer</a>${ex ? `<button class="btn clair" data-a="examen">Refaire un examen</button>` : ''}`, 'entrainement');
 }
@@ -238,7 +238,7 @@ function reglages() {
   <button class="btn" data-a="exporter">Télécharger une sauvegarde</button><button class="btn clair" data-a="copier">Copier la sauvegarde</button>
   <h2>Reprendre une sauvegarde</h2><label class="champ">Depuis un fichier<input type="file" id="fichier" accept="application/json,.json"></label><label class="champ">Ou coller le texte copié<textarea id="colle" spellcheck="false"></textarea></label><button class="btn clair" data-a="importer">Importer</button>
   <h2>Recommencer</h2><button class="btn danger" data-a="effacer">Effacer ma progression</button>
-  <h2>À propos</h2><p>Règles du Code de la route applicables en Wallonie, vérifiées le 27 décembre 2026. Outil d'entraînement non officiel : en cas de doute, le texte légal fait foi. Le nouveau Code de la voie publique, annoncé pour le 1er janvier 2028, n'est pas utilisé.</p><p class="petit">Contenu actuel : ${CH.filter((c) => c.publie).length} chapitres sur ${CH.length}, ${Q.length} questions sur ${prevu}, ${CARTES.length} flashcards.</p>`, 'accueil');
+  <h2>À propos</h2><p>Règles du Code de la route applicables en Wallonie, vérifiées le 27 décembre 2026. Outil d'entraînement non officiel : en cas de doute, le texte légal fait foi. Le nouveau Code de la voie publique, annoncé pour le 1er janvier 2028, n'est pas utilisé.</p><p class="petit">Contenu actuel : ${CH.length} chapitres, ${Q.length} questions, ${CARTES.length} flashcards.</p>`, 'accueil');
   $('#theme').value = r.theme; if (![...$('#duree').options].some((o) => +o.value === r.duree)) $('#duree').add(new Option(`${r.duree} secondes`, r.duree)); $('#duree').value = r.duree;
 }
 function appliquerTheme() { const t = etat.reglages.theme; const d = document.documentElement; if (t !== 'auto') d.dataset.theme = t; else if (['clair', 'sombre'].includes(d.dataset.theme)) d.removeAttribute('data-theme'); }
@@ -288,7 +288,7 @@ async function lancerApp() {
   appliquerTheme();
   const json = async (f) => { const r = await fetch(f); if (!r.ok) throw new Error(f); return r.json(); };
   try {
-    const d = await json('data/chapitres.json'); CH = d.chapitres; prevu = d.total_questions_prevues; const pub = CH.filter((c) => c.publie);
+    const d = await json('data/chapitres.json'); CH = d.chapitres; const pub = CH.filter((c) => c.publie);
     const [qs, ls, ca] = await Promise.all([Promise.all(pub.map((c) => json(`data/questions/${nn(c.id)}.json`))), Promise.all(pub.map((c) => json(`data/lecons/${nn(c.id)}.json`))), json('data/cartes.json')]);
     Q = qs.flat(); CARTES = ca; pub.forEach((c, i) => { LEC[c.id] = ls[i]; });
   } catch { vue.innerHTML = `${tete('Impossible de charger les questions')}<p>Vérifiez votre connexion, puis rechargez la page. Si vous avez ouvert le fichier directement, suivez le guide : l'application doit passer par une adresse web.</p>`; return; }

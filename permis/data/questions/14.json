@@ -1,0 +1,349 @@
+[
+{
+ "id": "14-001",
+ "chapitre": 14,
+ "lecon": "14-1",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Assurance"
+  ],
+  "alt": "Un document d'assurance."
+ },
+ "enonce": "Quelle assurance est obligatoire pour rouler en voiture ?",
+ "propositions": [
+  "La responsabilité civile (RC).",
+  "L'omnium.",
+  "L'assistance dépannage."
+ ],
+ "bonne": 0,
+ "explication": "La RC paie les victimes si vous causez un accident. Elle ne paie pas vos propres dégâts.",
+ "pourquoi_faux": [
+  null,
+  "Elle couvre votre propre voiture : elle est facultative.",
+  "Elle est utile, mais facultative."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 21 novembre 1989 (assurance obligatoire)",
+  "article": "art. 2, § 1er",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1989011371~e9i0a75brp",
+  "extrait": "que si la responsabilité civile à laquelle ils peuvent donner lieu est couverte par un contrat d'assurance"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-002",
+ "chapitre": 14,
+ "lecon": "14-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Assurance"
+  ],
+  "alt": "Un document d'assurance."
+ },
+ "enonce": "Vous causez un accident avec une simple assurance RC. Qui paie la réparation de votre propre voiture ?",
+ "propositions": [
+  "Mon assurance RC.",
+  "L'assurance de l'autre conducteur.",
+  "Moi."
+ ],
+ "bonne": 2,
+ "explication": "Pour vos propres dégâts, il faut une omnium. Pour vos blessures, une assurance conducteur.",
+ "pourquoi_faux": [
+  "La RC paie seulement les dommages des autres.",
+  "Il n'est pas responsable.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Assurances",
+  "lien": "https://www.awsr.be/securite-routiere/assurances/",
+  "extrait": "n’a pas pour fonction de vous indemniser en cas de blessures ou dégâts à votre véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-003",
+ "chapitre": 14,
+ "lecon": "14-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Permis"
+  ],
+  "alt": "Un permis de conduire."
+ },
+ "enonce": "Vous avez oublié votre permis à la maison. Pouvez-vous conduire ?",
+ "propositions": [
+  "Oui, une photo sur mon téléphone suffit.",
+  "Oui, si je rentre avant 24 heures.",
+  "Non, je dois l'avoir sur moi."
+ ],
+ "bonne": 2,
+ "explication": "Vous devez avoir le permis et le montrer si la police le demande.",
+ "pourquoi_faux": [
+  "La loi demande d'être porteur du permis.",
+  "Un tel délai n'existe pas dans cette règle.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 21",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "Nul ne peut conduire, sur la voie publique, un véhicule à moteur s'il n'est titulaire et porteur d'un permis de conduire"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-004",
+ "chapitre": 14,
+ "lecon": "14-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Immatriculation"
+  ],
+  "alt": "Certificat d'immatriculation."
+ },
+ "enonce": "Où gardez-vous le certificat d'immatriculation quand vous roulez ?",
+ "propositions": [
+  "À la maison, dans un classeur.",
+  "Dans la voiture.",
+  "Au garage qui entretient la voiture."
+ ],
+ "bonne": 1,
+ "explication": "S'il existe en deux parties, la première reste dans la voiture et la deuxième ailleurs.",
+ "pourquoi_faux": [
+  "Il doit être à bord quand la voiture circule.",
+  null,
+  "Il accompagne la voiture sur la route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 20 juillet 2001 (immatriculation)",
+  "article": "art. 17, § 1er",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2001014153~fr97gmfasr",
+  "extrait": "Le certificat d'immatriculation est conservé à bord du véhicule chaque fois que ce dernier participe à la circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-005",
+ "chapitre": 14,
+ "lecon": "14-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre porte-vélos cache la plaque arrière. Que faites-vous ?",
+ "propositions": [
+  "Je pars : la plaque avant suffit.",
+  "Je mets une copie de la plaque sur le porte-vélos.",
+  "J'écris le numéro sur un carton."
+ ],
+ "bonne": 1,
+ "explication": "La plaque doit toujours être visible à l'arrière.",
+ "pourquoi_faux": [
+  "La plaque arrière doit rester visible.",
+  null,
+  "Il faut une vraie reproduction de la plaque."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 20 juillet 2001 (immatriculation)",
+  "article": "art. 30",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2001014153~fr97gmfasr",
+  "extrait": "Si un support pour vélos est monté à l'arrière du véhicule ou sur son crochet, une reproduction de la marque d'immatriculation est fixée à ce support"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-006",
+ "chapitre": 14,
+ "lecon": "14-2",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Contrôle"
+  ],
+  "alt": "Un document de contrôle technique."
+ },
+ "enonce": "Votre voiture est neuve. Quand passe-t-elle son premier contrôle technique périodique ?",
+ "propositions": [
+  "Avant ses 4 ans.",
+  "Avant ses 2 ans.",
+  "Avant ses 6 ans."
+ ],
+ "bonne": 0,
+ "explication": "Ensuite, c'est chaque année. Un délai de 2 ans est possible si la voiture remplit certaines conditions.",
+ "pourquoi_faux": [
+  null,
+  "Le premier contrôle vient plus tard.",
+  "Ce serait trop tard."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
+  "article": "Contrôle périodique",
+  "lien": "https://www.autosecurite.be/fr/controle-technique/vehicules/voitures/",
+  "extrait": "votre voiture est soumise à un contrôle technique annuel, et ce, pour la première fois avant son quatrième anniversaire"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-007",
+ "chapitre": 14,
+ "lecon": "14-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:15 jours"
+  ],
+  "alt": "Certificat rouge."
+ },
+ "enonce": "Vous recevez un certificat rouge limité à 15 jours pour un défaut majeur. Que faites-vous ?",
+ "propositions": [
+  "Je fais réparer et je reviens dans les 15 jours.",
+  "J'attends le contrôle de l'année prochaine.",
+  "Je vends la voiture sans rien dire."
+ ],
+ "bonne": 0,
+ "explication": "Le défaut doit être réparé tout de suite.",
+ "pourquoi_faux": [
+  null,
+  "Le certificat n'est plus valable après 15 jours.",
+  "Le défaut doit être réparé et contrôlé."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
+  "article": "Certificat rouge",
+  "lien": "https://www.autosecurite.be/fr/controle-technique/certificat/certificat-rouge/",
+  "extrait": "puis être représenté dans un délai de 15 jours"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-008",
+ "chapitre": 14,
+ "lecon": "14-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Interdit"
+  ],
+  "alt": "Certificat rouge."
+ },
+ "enonce": "Votre voiture reçoit « Interdit à la circulation ». Pouvez-vous l'utiliser pour aller travailler ?",
+ "propositions": [
+  "Oui, pendant 15 jours.",
+  "Oui, si je roule lentement.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Elle ne peut faire qu'un trajet direct et à vide, par exemple vers le garage.",
+ "pourquoi_faux": [
+  "Les 15 jours valent pour l'autre certificat rouge.",
+  "Le danger est immédiat, à toute vitesse.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Autosécurité (contrôle technique agréé en Wallonie)",
+  "article": "Certificat rouge",
+  "lien": "https://www.autosecurite.be/fr/controle-technique/certificat/certificat-rouge/",
+  "extrait": "le véhicule n’est plus autorisé à circuler sur la voie publique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-009",
+ "chapitre": 14,
+ "lecon": "14-2",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "triangle",
+   "extincteur",
+   "gilet"
+  ],
+  "alt": "A : triangle. B : extincteur. C : gilet.",
+  "lettres": true
+ },
+ "enonce": "Lequel de ces objets devez-vous avoir dans la voiture ?",
+ "propositions": [
+  "Seulement A et B.",
+  "Seulement A et C.",
+  "Les trois."
+ ],
+ "bonne": 2,
+ "explication": "Il faut aussi une trousse de secours. Rangez le gilet à portée de main, pas dans le coffre.",
+ "pourquoi_faux": [
+  "Le gilet est obligatoire à bord aussi.",
+  "L'extincteur est obligatoire en Belgique.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 15 mars 1968 (conditions techniques)",
+  "article": "art. 70bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031501~fhniyzocos",
+  "extrait": "A bord de tous les véhicules automobiles doit se trouver une veste de sécurité rétroréfléchissante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "14-010",
+ "chapitre": 14,
+ "lecon": "14-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "trousse"
+  ],
+  "alt": "Une trousse de secours."
+ },
+ "enonce": "La trousse de secours est-elle obligatoire dans une voiture ?",
+ "propositions": [
+  "Non, elle est seulement conseillée.",
+  "Oui.",
+  "Oui, mais seulement à l'étranger."
+ ],
+ "bonne": 1,
+ "explication": "Triangle, extincteur, trousse de secours et gilet : vérifiez les quatre avant de prendre la route.",
+ "pourquoi_faux": [
+  "Elle figure dans la liste des accessoires obligatoires.",
+  null,
+  "Elle est obligatoire en Belgique."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 81.2, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "3° un coffret ou une trousse de secours"
+ },
+ "date": "2026-12-27"
+}
+]

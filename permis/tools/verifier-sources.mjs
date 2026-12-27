@@ -10,7 +10,7 @@ const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', nbsp: ' ', eacute: 'é', eg
 const texte = (h) => h.replace(/<(script|style)[\s\S]*?<\/\1>/gi, '').replace(/<[^>]+>/g, ' ').replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&(\w+);/g, (m, n) => ENT[n] ?? m);
 const norme = (s) => s.replace(/[’‘]/g, "'").replace(/[\s\u00a0\u202f]+/g, '').toLowerCase();
 const pages = {}; let ko = 0;
-for (const u of new Set(qs.map((q) => q.source.lien))) pages[u] = norme(texte(execFileSync('curl', ['-sSfL', '-m', '40', '-A', 'Mozilla/5.0', u], { encoding: 'utf8', maxBuffer: 5e7 })));
+for (const u of new Set(qs.map((q) => q.source.lien))) pages[u] = norme(texte(execFileSync('curl', ['-sSfL', '--compressed', '-m', '40', '-A', 'Mozilla/5.0', u], { encoding: 'utf8', maxBuffer: 5e7 })));
 for (const q of qs) if (!pages[q.source.lien].includes(norme(q.source.extrait))) { ko++; console.log(`✕ ${q.id} (${q.source.article}) : extrait introuvable`); }
-console.log(`${qs.length - ko} extraits retrouvés sur ${qs.length}, dans ${Object.keys(pages).length} pages officielles.`);
+console.log(`${qs.length - ko} extraits retrouvés sur ${qs.length}, dans ${Object.keys(pages).length} pages sources.`);
 process.exit(ko ? 1 : 0);

@@ -1,0 +1,299 @@
+[
+{
+ "id": "10-1",
+ "titre": "Les piétons",
+ "minutes": 5,
+ "regle": [
+  "À un passage sans feu, vous cédez au piéton qui traverse et à celui qui va traverser. Vous approchez à allure modérée.",
+  "Au feu vert, vous laissez finir le piéton qui est déjà engagé. Vous ne vous arrêtez jamais sur le passage.",
+  "Si un piéton marche sur la chaussée, vous laissez au moins 1 mètre en agglomération et 1,50 mètre en dehors."
+ ],
+ "schema": {
+  "legende": "Il va traverser : vous vous arrêtez.",
+  "image": {
+   "type": "route",
+   "alt": "Un piéton attend au bord d'un passage, votre voiture approche.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "trottoir"
+   ],
+   "zebras": [
+    110
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1,
+     "y": 225
+    },
+    {
+     "id": "p1.75110",
+     "type": "pieton",
+     "v": 1.75,
+     "y": 110,
+     "nom": "Piéton"
+    }
+   ]
+  }
+ },
+ "exemple": "Rue Saint-Gilles, à Liège : une dame regarde la rue, un pied au bord du trottoir. Vous freinez en douceur et vous la laissez passer.",
+ "piege": "« Il est encore sur le trottoir » : s'il va s'engager, il est déjà prioritaire.",
+ "retenir": [
+  "Engagé ou presque : je cède (faute grave).",
+  "1 m en ville, 1,50 m en dehors.",
+  "Tram ou bus arrêté : je ralentis."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 40.1 à 40.7",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "10-2",
+ "titre": "Enfants, écoles, personnes âgées",
+ "minutes": 4,
+ "regle": [
+  "Avec un enfant, une personne âgée ou handicapée, vous redoublez de prudence : vous ralentissez et, au besoin, vous vous arrêtez.",
+  "Vous ne coupez jamais un groupe d'enfants. Vous obéissez au surveillant qui lève le disque.",
+  "Bus scolaire avec tous les clignotants : des enfants montent ou descendent. Vous ralentissez fortement."
+ ],
+ "schema": {
+  "legende": "Abords d'école : 30 km/h au maximum.",
+  "image": {
+   "type": "panneau",
+   "vertical": true,
+   "codes": [
+    "A23",
+    "F4a:30"
+   ],
+   "alt": "Signal enfants au-dessus du panneau de zone 30."
+  }
+ },
+ "exemple": "Un ballon traverse la rue. Vous freinez avant de voir l'enfant. Une seconde plus tard, il est devant vous.",
+ "piege": "La limite de 30 km/h près de l'école vaut aussi le dimanche, si le panneau est visible et sans horaire.",
+ "retenir": [
+  "Ballon = enfant.",
+  "Groupe d'enfants : je ne coupe pas (faute grave).",
+  "Canne blanche : personne aveugle."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 2.37, 39bis, 40.2 et 40bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "10-3",
+ "titre": "Les cyclistes",
+ "minutes": 5,
+ "regle": [
+  "Pour dépasser un cycliste, il faut au moins 1 mètre en agglomération et 1,50 mètre en dehors. Pas la place : vous attendez.",
+  "En tournant, vous cédez au cycliste qui continue tout droit, à droite comme en face.",
+  "Les cyclistes peuvent rouler à deux de front si le croisement reste possible. En ville, ils peuvent parfois rouler à contresens dans une rue à sens unique."
+ ],
+ "schema": {
+  "legende": "Au moins 1 mètre en agglomération.",
+  "image": {
+   "type": "route",
+   "alt": "Votre voiture dépasse un cycliste avec un mètre de distance.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "trottoir"
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 0.5,
+     "y": 130
+    },
+    {
+     "id": "v125",
+     "type": "velo",
+     "couleur": "verte",
+     "v": 1.3,
+     "y": 125,
+     "nom": "Vélo"
+    }
+   ],
+   "mesures": [
+    {
+     "y": 200,
+     "v1": 0.74,
+     "v2": 1.2,
+     "t": "1 m",
+     "dy": 22
+    }
+   ]
+  }
+ },
+ "exemple": "Vous suivez un vélo dans une rue étroite. Une voiture arrive en face. Vous restez derrière dix secondes, puis vous dépassez largement.",
+ "piege": "Le vélo qui s'écarte des voitures garées ne vous provoque pas : il évite les portières.",
+ "retenir": [
+  "1 m / 1,50 m (faute grave).",
+  "Je tourne : le vélo passe d'abord.",
+  "Coup d'œil à droite avant de tourner."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 40ter, 19.4 et 43.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "10-4",
+ "titre": "Motos, trottinettes et angles morts",
+ "minutes": 4,
+ "regle": [
+  "Une moto est petite : elle semble loin et lente, alors qu'elle arrive vite. Attendez avant de tourner à gauche.",
+  "Dans un trafic lent, une moto peut passer entre les files, à 50 km/h au maximum. Regardez avant de changer de file.",
+  "Une trottinette électrique suit les règles du vélo. Laissez-lui la même distance."
+ ],
+ "schema": {
+  "legende": "La moto d'en face passe d'abord.",
+  "image": {
+   "type": "carrefour",
+   "alt": "Vous tournez à gauche, une moto arrive en face.",
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "type": "auto",
+     "couleur": "bleue",
+     "de": "S",
+     "vers": "W"
+    },
+    {
+     "id": "m",
+     "type": "moto",
+     "nom": "Moto",
+     "de": "N",
+     "vers": "S",
+     "couleur": "grise"
+    }
+   ],
+   "cede": [
+    "m"
+   ]
+  }
+ },
+ "exemple": "Vous voulez tourner à gauche. Vous voyez un petit phare au loin. Vous comptez : trois secondes plus tard, la moto est là.",
+ "piege": "« Je ne l'ai pas vue » est la phrase la plus fréquente après un accident avec une moto.",
+ "retenir": [
+  "Petite silhouette : j'attends.",
+  "Entre les files : une moto peut passer.",
+  "Trottinette = vélo."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 7bis et 16.2bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Motards",
+   "lien": "https://www.awsr.be/securite-routiere/motards/"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Angle mort",
+   "lien": "https://www.awsr.be/securite-routiere/angle-mort/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "10-5",
+ "titre": "Zone 30, zone de rencontre, zone piétonne",
+ "minutes": 4,
+ "regle": [
+  "Zone 30 : 30 km/h au maximum. Les piétons restent sur le trottoir.",
+  "Zone résidentielle ou de rencontre : 20 km/h. Les piétons ont toute la rue et les enfants peuvent jouer. On stationne seulement sur les places marquées P.",
+  "Zone piétonne : interdite aux voitures, sauf autorisation. Ceux qui peuvent entrer roulent au pas."
+ ],
+ "schema": {
+  "legende": "30, 20, puis au pas.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "F4a:30",
+    "F12a",
+    "F103"
+   ],
+   "alt": "Trois panneaux : zone 30, zone de rencontre, zone piétonne."
+  }
+ },
+ "exemple": "Vous entrez dans une zone de rencontre du centre de Liège. Un groupe marche au milieu. Vous roulez derrière lui, sans klaxonner.",
+ "piege": "Dans la zone de rencontre, un trottoir ne change rien : les piétons peuvent marcher au milieu.",
+ "retenir": [
+  "Zone 30 : 30.",
+  "Zone de rencontre : 20.",
+  "Zone piétonne : je n'entre pas."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 22bis, 22quater et 22sexies",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "10-6",
+ "titre": "Zone cyclable, rue scolaire, rue de jeu",
+ "minutes": 3,
+ "regle": [
+  "Zone cyclable : les voitures peuvent entrer, à 30 km/h au maximum, et ne dépassent jamais les cyclistes.",
+  "Rue scolaire : à certaines heures, elle est réservée aux piétons et aux cyclistes.",
+  "Rue réservée au jeu : seuls les riverains entrent, au pas. RAVeL et chemins réservés : pas de voiture."
+ ],
+ "schema": {
+  "legende": "Zone cyclable : je reste derrière le vélo.",
+  "image": {
+   "type": "conducteur",
+   "alt": "Zone cyclable, un cycliste roule devant vous.",
+   "decor": "ville",
+   "velo": true,
+   "panneaux": [
+    "F111"
+   ]
+  }
+ },
+ "exemple": "Dans une zone cyclable, un cycliste roule à 12 km/h au milieu. Vous restez derrière lui jusqu'à la fin de la zone.",
+ "piege": "Le mètre de distance ne suffit pas ici : dépasser un vélo est interdit, même largement.",
+ "retenir": [
+  "Zone cyclable : 30 km/h, je ne dépasse pas.",
+  "Rue scolaire : je me gare plus loin.",
+  "Rue de jeu : au pas."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 22quinquies, 22septies, 22novies et 22undecies",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

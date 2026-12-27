@@ -1,0 +1,265 @@
+[
+{
+ "id": "7-1",
+ "titre": "Tourner à droite, tourner à gauche",
+ "minutes": 4,
+ "regle": [
+  "À droite : clignotant, vous serrez à droite, vous tournez court et lentement.",
+  "À gauche : clignotant, vous vous placez vers le milieu, vous laissez passer ceux d'en face, puis vous tournez largement.",
+  "Dans les deux cas, vous cédez aux cyclistes qui continuent tout droit et aux piétons qui traversent la rue où vous entrez."
+ ],
+ "schema": {
+  "legende": "Avant de tourner, vous laissez passer le cycliste.",
+  "image": {
+   "type": "carrefour",
+   "alt": "Vous tournez à droite. Un cycliste continue tout droit sur la piste cyclable.",
+   "ville": true,
+   "pisteCyclable": true,
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "type": "auto",
+     "couleur": "bleue",
+     "de": "S",
+     "vers": "E"
+    },
+    {
+     "id": "v",
+     "type": "velo",
+     "couleur": "verte",
+     "nom": "Cycliste",
+     "de": "S",
+     "vers": "N",
+     "surPiste": true
+    }
+   ],
+   "cede": [
+    "v"
+   ]
+  }
+ },
+ "exemple": "Vous tournez à droite dans une rue de Liège. Miroir de droite, coup d'œil à droite : un vélo arrive. Vous attendez, puis vous tournez.",
+ "piege": "Dépasser un vélo juste avant de tourner à droite est un des accidents les plus graves.",
+ "retenir": [
+  "Droite : je serre à droite.",
+  "Gauche : je vais vers le milieu.",
+  "Vélo et piéton d'abord (faute grave sinon)."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 19.1 à 19.6",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "7-2",
+ "titre": "Clignotant, miroirs, angle mort",
+ "minutes": 3,
+ "regle": [
+  "Avant de bouger sur le côté : rétroviseur intérieur, rétroviseur extérieur, clignotant, coup d'œil par-dessus l'épaule.",
+  "Le clignotant se met à temps et s'éteint dès que le mouvement est fini.",
+  "Il annonce. Il ne donne jamais la priorité."
+ ],
+ "schema": {
+  "legende": "Près d'un camion, vous pouvez être invisible.",
+  "image": {
+   "type": "route",
+   "alt": "Un camion et votre voiture côte à côte.",
+   "voies": [
+    "h",
+    "h"
+   ],
+   "gauche": [
+    "terreplein"
+   ],
+   "droite": [
+    "urgence"
+   ],
+   "usagers": [
+    {
+     "id": "c",
+     "type": "camion",
+     "v": 0,
+     "y": 130,
+     "nom": "Camion"
+    },
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1,
+     "y": 120
+    }
+   ]
+  }
+ },
+ "exemple": "Vos miroirs semblent vides. Vous tournez la tête : une moto est juste à côté de vous. Le coup d'œil vous a évité un accident.",
+ "piege": "« J'ai mis mon clignotant » n'est pas une excuse. Vous devez quand même céder.",
+ "retenir": [
+  "Miroirs, clignotant, coup d'œil.",
+  "Clignotant : à temps, puis éteint.",
+  "Camion : je ne reste pas à côté."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 13 et 34",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Angle mort",
+   "lien": "https://www.awsr.be/securite-routiere/angle-mort/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "7-3",
+ "titre": "Les manœuvres : je cède à tous",
+ "minutes": 4,
+ "regle": [
+  "Une manœuvre, c'est par exemple : changer de bande, se garer, quitter une place, sortir d'un garage, faire demi-tour, reculer.",
+  "Dans une manœuvre, vous cédez à tout le monde : voitures, vélos, piétons, à droite comme à gauche.",
+  "Demi-tour et marche arrière sont interdits sur autoroute."
+ ],
+ "schema": {
+  "legende": "Vous quittez votre place : la rouge passe d'abord.",
+  "image": {
+   "type": "route",
+   "alt": "Vous quittez une place, une voiture rouge arrive.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "park",
+    "trottoir"
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1.78,
+     "y": 120,
+     "clignotant": "gauche"
+    },
+    {
+     "id": "a",
+     "couleur": "rouge",
+     "nom": "Rouge",
+     "v": 1,
+     "y": 220
+    }
+   ]
+  }
+ },
+ "exemple": "Vous sortez de votre garage. Un enfant à vélo roule sur le trottoir. Vous vous arrêtez avant le trottoir, puis encore une fois avant la rue.",
+ "piege": "La priorité de droite ne vous aide pas quand vous faites une manœuvre.",
+ "retenir": [
+  "Manœuvre : je cède à tous.",
+  "Je recule au pas.",
+  "Autoroute : ni demi-tour, ni marche arrière."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 12.4 et 12.4bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "7-4",
+ "titre": "La tirette",
+ "minutes": 3,
+ "regle": [
+  "Quand le trafic est fortement ralenti et qu'une bande se termine, on roule sur les deux bandes jusqu'au bout.",
+  "Juste avant le rétrécissement, on passe chacun son tour. Celui qui reste sur la bande libre laisse entrer une voiture.",
+  "Pas de bouchon : pas de tirette. Alors, celui dont la bande se termine doit céder."
+ ],
+ "schema": {
+  "legende": "Une voiture de chaque bande, tour à tour.",
+  "image": {
+   "type": "route",
+   "alt": "Deux bandes : celle de droite est fermée. Les voitures passent tour à tour.",
+   "voies": [
+    "h",
+    "h"
+   ],
+   "gauche": [
+    "terreplein"
+   ],
+   "droite": [
+    "urgence"
+   ],
+   "travaux": [
+    {
+     "v": 1,
+     "y": 70
+    }
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1,
+     "y": 150,
+     "trajet": [
+      [
+       1,
+       110
+      ],
+      [
+       0,
+       40
+      ]
+     ]
+    },
+    {
+     "id": "a",
+     "couleur": "rouge",
+     "nom": "Rouge",
+     "v": 0,
+     "y": 165
+    },
+    {
+     "id": "v",
+     "type": "auto",
+     "couleur": "verte",
+     "nom": "Verte",
+     "v": 0,
+     "y": 235
+    }
+   ]
+  }
+ },
+ "exemple": "Travaux sur l'E25. Vous roulez au pas sur la bande qui se ferme. Vous allez jusqu'aux barrières, la voiture d'à côté vous laisse entrer, puis elle passe.",
+ "piege": "Celui qui va jusqu'au bout n'est pas un tricheur : il applique la règle.",
+ "retenir": [
+  "Bouchon + bande supprimée = tirette.",
+  "Je m'intercale au bout.",
+  "Pas à l'entrée d'une autoroute."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 12bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Principe de la tirette",
+   "lien": "https://www.awsr.be/securite-routiere/principe-de-la-tirette/"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

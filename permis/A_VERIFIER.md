@@ -20,6 +20,8 @@ Mis à jour le 27 décembre 2026.
 - **wallex.wallonie.be**
 - **desquesnes.wallonie.be** (communiqué sur les 20 secondes)
 - **mobilite.wallonie.be**
+- **permisdeconduire.wallonie.be**, **energie.wallonie.be**, **economie.fgov.be**
+- **gocavousauto.be**, **ecoconso.be**, **safeonweb.be**, **police.be**, **touring.be** (accès refusé ou site indisponible)
 
 Les textes légaux ont été lus sur **codedelaroute.be** (Vias), qui publie les versions par Région. Pas de comparaison avec Wallex possible.
 
@@ -28,7 +30,19 @@ Les textes légaux ont été lus sur **codedelaroute.be** (Vias), qui publie les
 - **Distances de freinage seules, en mètres** : aucune source belge officielle trouvée avec un tableau complet. Seules les distances d'arrêt publiées par l'AWSR sont utilisées.
 - **Distance d'arrêt à 50 km/h au mètre près** : l'AWSR donne 26 m sur une page et 27 m sur une autre. La question demande « environ » et les autres choix sont très éloignés.
 
+- **Gestes de premiers secours détaillés** (réanimation, position latérale) : pages officielles inaccessibles. Le cours se limite à l'article 52 du Code et aux consignes du 112. Un chapitre plus complet demanderait une source médicale belge.
+
+## Sources moins solides ou conseils pratiques
+
+- **Témoins du tableau de bord (16-004, 16-005, 16-006)** : la source est un site technique, IDGarages, pas un site officiel. Le carnet d'entretien de votre voiture fait foi.
+- **Conseils de l'AWSR et de l'Autosécurité** (secondes de distance, somnolence, éco-conduite, pneus hiver, angle mort) : ce sont des conseils d'organismes reconnus, pas des articles de loi.
+- **Explications et exemples** : la source citée prouve la règle principale de la question. Certains conseils ajoutés autour, comme « regardez aussi derrière » ou « enlevez vos lunettes de soleil dans un tunnel », sont du bon sens. Ils n'ont pas de source propre.
+- **Règles qui changent souvent** (contrôle technique, permis provisoire, zones de basses émissions) : à revoir avant l'examen si vous le passez dans plusieurs mois.
+- **Dessins des panneaux** : redessinés pour l'application. Quelques signaux n'ont pas de dessin (B3, B7, B13, F8, F62 et F119 par exemple). Le texte les décrit quand ils servent.
+
 ## Classement des fautes graves
+
+Les infractions d'alcool et de drogue viennent de la loi du 16 mars 1968. Elles ne figurent pas dans la liste des degrés de l'arrêté : ces questions sont donc comptées comme simples. À la vraie épreuve, le classement peut être différent.
 
 Le caractère « grave » suit la liste de l'AR du 30 septembre 2005. Le centre d'examen ne publie pas le classement de ses propres questions. Pour B1, B5 et la priorité de droite, l'arrêté indique le 2e degré : ces questions sont donc comptées comme simples.
 

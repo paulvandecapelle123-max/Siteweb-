@@ -1,0 +1,415 @@
+[
+{
+ "id": "15-001",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture est en panne sur une route ordinaire. Un triangle est placé derrière elle.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.25,
+    "y": 80
+   }
+  ],
+  "triangle": [
+   1.25,
+   225
+  ],
+  "mesures": [
+   {
+    "v": 0.6,
+    "y1": 115,
+    "y2": 222,
+    "t": "? m"
+   }
+  ]
+ },
+ "enonce": "Votre voiture est en panne à un endroit interdit, sur une route ordinaire. À quelle distance minimale placez-vous le triangle ?",
+ "propositions": [
+  "30 mètres",
+  "10 mètres",
+  "100 mètres"
+ ],
+ "bonne": 0,
+ "explication": "Il doit être visible à environ 50 mètres par ceux qui arrivent.",
+ "pourquoi_faux": [
+  null,
+  "Les autres n'auraient pas le temps de réagir.",
+  "100 mètres est la règle sur autoroute."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à une distance minimale de 30 mètres sur les voies ordinaires et de 100 mètres sur les autoroutes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-002",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Voiture en panne dans une rue étroite en ville.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 110
+   }
+  ]
+ },
+ "enonce": "En ville, vous n'avez pas 30 mètres pour poser le triangle. Que pouvez-vous faire ?",
+ "propositions": [
+  "Ne pas l'utiliser.",
+  "Le poser au milieu du carrefour.",
+  "Le placer plus près, ou sur la voiture."
+ ],
+ "bonne": 2,
+ "explication": "En agglomération seulement, la distance peut être plus courte.",
+ "pourquoi_faux": [
+  "Il faut quand même signaler la voiture.",
+  "Il doit être derrière la voiture, visible pour ceux qui arrivent.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le triangle de danger peut être placé à une distance moindre et éventuellement sur le véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-003",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Votre voiture tombe en panne sur la chaussée. Quelle est votre première action ?",
+ "propositions": [
+  "Ouvrir le capot au milieu de la route.",
+  "Attendre dans la voiture sans rien faire.",
+  "La ranger au bord, comme pour stationner."
+ ],
+ "bonne": 2,
+ "explication": "Si vous ne pouvez pas la déplacer : feux de détresse, gilet, triangle.",
+ "pourquoi_faux": [
+  "La sécurité de la circulation passe d'abord.",
+  "Vous devez éviter un accident.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A cet effet, il doit ranger le véhicule de la même manière qu'un véhicule en stationnement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-004",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 2,
+ "image": {
+  "type": "profil",
+  "alt": "Une voiture remorque une autre voiture avec une corde.",
+  "remorquage": "? m"
+ },
+ "enonce": "Vous tirez la voiture d'un ami en panne avec une corde. À quelle vitesse maximale ?",
+ "propositions": [
+  "50 km/h",
+  "25 km/h",
+  "10 km/h"
+ ],
+ "bonne": 1,
+ "explication": "C'est permis seulement en cas de force majeure et jusqu'au lieu de réparation. Pas sur l'autoroute.",
+ "pourquoi_faux": [
+  "C'est deux fois trop vite avec une corde.",
+  null,
+  "Aucune règle n'impose de rouler si lentement."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 49.5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "exclusivement pour amener jusqu'au lieu de réparation, à une vitesse n'excédant pas 25 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-005",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 2,
+ "image": {
+  "type": "profil",
+  "alt": "La corde de remorquage mesure 4 mètres.",
+  "remorquage": "4 m"
+ },
+ "enonce": "Il y a 4 mètres entre les deux voitures reliées par une corde. En plein jour, que mettez-vous sur la corde ?",
+ "propositions": [
+  "Rien, sous 5 mètres.",
+  "Un tissu rouge.",
+  "Un triangle de danger."
+ ],
+ "bonne": 1,
+ "explication": "Quand les feux sont nécessaires, on met un feu orange visible de côté.",
+ "pourquoi_faux": [
+  "Au-delà de 3 mètres, la corde doit être signalée.",
+  null,
+  "Le triangle signale une voiture arrêtée."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 49.4.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "par un morceau d'étoffe de couleur rouge"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-006",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "tel:SOS"
+  ],
+  "alt": "Un bouton d'appel d'urgence."
+ },
+ "enonce": "Il y a un blessé après un accident. Quel numéro appelez-vous pour une ambulance ?",
+ "propositions": [
+  "Le 112",
+  "Le 101",
+  "Le 1733"
+ ],
+ "bonne": 0,
+ "explication": "Ambulance et pompiers : 112. Le 112 est gratuit dans toute l'Europe.",
+ "pourquoi_faux": [
+  null,
+  "Le 101 est la police, pour une aide urgente.",
+  "Le 1733 est le médecin de garde."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "112.be (SPF Intérieur)",
+  "article": "Numéros d'urgence",
+  "lien": "https://112.be/fr",
+  "extrait": "Appelez le 112 pour une ambulance ou les pompiers en Belgique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-007",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "tel:SOS"
+  ],
+  "alt": "Un bouton d'appel d'urgence."
+ },
+ "enonce": "Vous avez l'opérateur du 112 en ligne. Que donnez-vous d'abord ?",
+ "propositions": [
+  "L'adresse exacte de l'accident.",
+  "Le nom de mon assurance.",
+  "La marque des voitures."
+ ],
+ "bonne": 0,
+ "explication": "Dites ensuite ce qui s'est passé et le nombre de blessés. Ne raccrochez pas avant qu'on vous le dise.",
+ "pourquoi_faux": [
+  null,
+  "Les secours n'en ont pas besoin.",
+  "Le lieu est l'information la plus urgente."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "112.be (SPF Intérieur)",
+  "article": "Comment appeler le 112",
+  "lien": "https://112.be/fr/how-call/comment-appeler-le-112",
+  "extrait": "Donnez l’adresse exacte où les services de secours doivent se rendre"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-008",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous êtes impliqué dans un accident avec un blessé. Pouvez-vous partir après avoir laissé votre numéro ?",
+ "propositions": [
+  "Oui, si une ambulance arrive.",
+  "Oui, si je ne suis pas en tort.",
+  "Non, je reste sur place."
+ ],
+ "bonne": 2,
+ "explication": "Vous aidez le blessé, vous montrez votre identité et vous attendez la police. Partir chercher de l'aide est permis si vous laissez votre nom.",
+ "pourquoi_faux": [
+  "Vous devez rester pour les constatations.",
+  "L'obligation vaut pour toutes les personnes impliquées.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 52.3, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "3° rester sur place pour permettre à un agent qualifié de procéder aux constations nécessaires"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-009",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Deux voitures accidentées sur la chaussée.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 150
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 95
+   }
+  ]
+ },
+ "enonce": "Accident sans blessé : seulement de la tôle. Que faites-vous des voitures ?",
+ "propositions": [
+  "On ne touche à rien jusqu'au lendemain.",
+  "Chacun repart sans rien dire.",
+  "On les range pour dégager la route."
+ ],
+ "bonne": 2,
+ "explication": "Avec un blessé, déplacer la voiture n'est pas obligatoire. Prenez des photos avant de bouger.",
+ "pourquoi_faux": [
+  "Vous devez protéger la circulation.",
+  "Vous devez faire les constatations ensemble.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 52.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit prendre les mesures nécessaires pour garantir la sécurité et la fluidité de la circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-010",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous griffez une voiture garée et le propriétaire n'est pas là. Que faites-vous ?",
+ "propositions": [
+  "Je pars, ce n'est qu'une griffe.",
+  "Je laisse mon nom et mon adresse.",
+  "Je laisse un mot : « Désolé ! »."
+ ],
+ "bonne": 1,
+ "explication": "Donnez aussi ces informations au plus vite, directement ou par la police.",
+ "pourquoi_faux": [
+  "C'est un délit de fuite.",
+  null,
+  "Il faut de quoi vous retrouver."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 52.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "fournir sur place, l'indication de leurs nom et adresse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-011",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous causez un accident et vous fuyez pour ne pas être contrôlé. L'autre était en tort. Est-ce puni ?",
+ "propositions": [
+  "Non, puisque je ne suis pas en tort.",
+  "Oui, la fuite est punie dans tous les cas.",
+  "Non, si personne n'est blessé."
+ ],
+ "bonne": 1,
+ "explication": "Restez toujours sur place, même si vous pensez avoir raison.",
+ "pourquoi_faux": [
+  "La loi punit la fuite même sans faute.",
+  null,
+  "Même avec de simples dégâts, la fuite est punie."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 33",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "prend la fuite pour échapper aux constatations utiles, même si l'accident n'est pas imputable à sa faute"
+ },
+ "date": "2026-12-27"
+}
+]

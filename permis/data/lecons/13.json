@@ -1,0 +1,120 @@
+[
+{
+ "id": "13-1",
+ "titre": "La ceinture",
+ "minutes": 3,
+ "regle": [
+  "Tout le monde s'attache, à l'avant et à l'arrière, même pour 500 mètres.",
+  "Une personne non attachée à l'arrière peut tuer celle qui est devant.",
+  "Il n'y a jamais plus de personnes que de places prévues. Seul le conducteur peut enlever sa ceinture, pendant une marche arrière."
+ ],
+ "schema": {
+  "legende": "Clic à chaque trajet.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "ceinture"
+   ],
+   "alt": "Une ceinture de sécurité."
+  }
+ },
+ "exemple": "Quatre amis montent à l'arrière alors qu'il y a trois ceintures. Vous refusez de démarrer : l'un prend le bus.",
+ "piege": "L'airbag ne remplace pas la ceinture : il est prévu pour fonctionner avec elle.",
+ "retenir": [
+  "Avant et arrière : attachés.",
+  "Une personne par place.",
+  "Ceinture sous le ventre si enceinte."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 35 et 44.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Ceinture de sécurité",
+   "lien": "https://www.awsr.be/securite-routiere/ceinture/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "13-2",
+ "titre": "Les enfants en voiture",
+ "minutes": 4,
+ "regle": [
+  "Moins de 18 ans et moins de 135 cm : siège enfant adapté, sinon c'est une faute grave.",
+  "Siège dos à la route à l'avant : seulement si l'airbag de cette place est désactivé.",
+  "On choisit le siège selon la taille et le poids. On enlève le manteau avant de serrer le harnais."
+ ],
+ "schema": {
+  "legende": "Dos à la route : airbag désactivé à l'avant.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "siege:dos"
+   ],
+   "alt": "Siège bébé dos à la route."
+  }
+ },
+ "exemple": "Votre cousine de 9 ans mesure 1,30 m. Elle dit qu'elle est grande. Elle utilise quand même son rehausseur.",
+ "piege": "L'âge ne suffit pas : c'est 135 cm qui compte. Un enfant de 11 ans plus petit a encore besoin d'un siège.",
+ "retenir": [
+  "135 cm : le chiffre à connaître.",
+  "Bébé dos à la route + airbag actif = interdit.",
+  "Pas de gros manteau sous le harnais."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 35.1.1 et 35.1.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Sièges auto",
+   "lien": "https://www.awsr.be/securite-routiere/sieges-auto/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "13-3",
+ "titre": "Chargement et remorque",
+ "minutes": 4,
+ "regle": [
+  "Rien ne dépasse à l'avant. À l'arrière : 1 mètre au maximum, ou 3 mètres pour une longue pièce indivisible.",
+  "Dès que ça dépasse de plus d'un mètre : panneau carré rayé rouge et blanc. La nuit, un feu rouge en plus.",
+  "Permis B : remorque jusqu'à 750 kg. Au-delà, l'ensemble ne dépasse pas 3.500 kg."
+ ],
+ "schema": {
+  "legende": "Plus d'un mètre : panneau obligatoire.",
+  "image": {
+   "type": "profil",
+   "alt": "Une poutre dépasse avec son panneau rayé.",
+   "arriere": "1,50 m"
+  }
+ },
+ "exemple": "Vous achetez une poutre de 4 mètres. Elle dépasse de 1,50 m. Vous fixez le panneau rayé au bout avant de quitter le parking.",
+ "piege": "Le petit chiffon rouge attaché au bout n'est pas le signal prévu par le Code.",
+ "retenir": [
+  "Avant : 0. Arrière : 1 m, ou 3 m.",
+  "Plus d'1 m : panneau rayé.",
+  "Remorque : 750 kg, ou 3.500 kg au total."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 45, 46 et 47",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "Autosécurité (centres agréés en Wallonie)",
+   "article": "Permis B et remorque",
+   "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

@@ -1,4 +1,5 @@
 // Panneaux belges dessinés en SVG d'après les modèles officiels de l'AR du 1er décembre 1975.
+import { TRACES } from './panneaux-traces.js';
 // panneau(code, valeur) renvoie { w, h, svg } : le dessin tient dans une boîte de w × h.
 const R = '#d0021b', B = '#0a5ea8', N = '#111', J = '#ffc700', G = '#a9a9a9';
 const F = 'font-family="Overpass,Arial,sans-serif" font-weight="700" text-anchor="middle"';
@@ -32,6 +33,10 @@ const cycliste = `<g fill="none" stroke="#fff" stroke-linecap="round" stroke-lin
 
 const zone = (n) => `${texte('ZONE', 50, 29, 23)}<circle cx="50" cy="86" r="39" fill="${R}"/><circle cx="50" cy="86" r="29" fill="#fff"/>${texte(n, 50, 99, 37)}`;
 
+// Cadres des panneaux tracés d'après les modèles officiels (panneaux-traces.js).
+const CADRES = { '': '', tri: triHaut(''), rond: rond(''), gris: rondBlanc(''), bleu: `<circle cx="50" cy="50" r="49" fill="${B}"/><circle cx="50" cy="50" r="45" fill="none" stroke="#fff" stroke-width="2.5"/>` };
+const trace = (c) => CADRES[TRACES[c][3]] + `<g transform="scale(.2)">${TRACES[c][2]}</g>`;
+
 const MODELES = {
   A14: () => [100, 92, triHaut(bosse(72, N))],
   B1: () => [100, 96, triBas],
@@ -63,7 +68,15 @@ const MODELES = {
   F19: () => [100, 100, bleu(100, 100, `<path d="M43 88V42H28L50 12 72 42H57V88Z" fill="#fff"/>`)],
   F87: () => [100, 100, bleu(100, 100, `<path d="M50 14 88 82H12Z" fill="#fff"/>${bosse(74, N)}`)],
   F111: () => [100, 146, bleu(100, 146, `${texte('Zone', 50, 20, 16, '#fff')}${texte('cyclable', 50, 35, 16, '#fff')}<path d="M20 78l8-18h44l8 18q8 2 8 10v22H12V88q0-8 8-10Zm8-2h44l-5-11H33Z" fill="${R}" fill-rule="evenodd"/><path d="M16 110h14v9H16Zm54 0h14v9H70Z" fill="${R}"/>${cycliste}`)],
+  ZE1: () => [100, 140, blanc(100, 140, `${texte('ZONE', 50, 29, 23)}<g transform="translate(11 47) scale(.78)">${trace('E1')}</g>`)],
+  ZE9a: () => [100, 140, blanc(100, 140, `${texte('ZONE', 50, 29, 23)}<g transform="translate(23 40) scale(.54)">${trace('E9a')}</g>`)],
+  ZC21: () => [100, 140, blanc(100, 140, `${texte('ZONE', 50, 29, 23)}<g transform="translate(11 47) scale(.78)">${trace('C21')}</g>`)],
+  // Panneau additionnel bleu avec la personne en fauteuil roulant
+  ADDH: () => [150, 62, `<rect x="1" y="1" width="148" height="60" rx="5" fill="${B}"/><rect x="3.500" y="3.500" width="143" height="55" rx="4" fill="none" stroke="#fff" stroke-width="1.500"/><circle cx="70" cy="13" r="4.500" fill="#fff"/><path d="M70 20V36H84L91 50M70 27H82" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 28a13 13 0 1 0 17 16" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>`],
+  // Panneau additionnel bleu : ADD:texte (une barre verticale | sépare les lignes)
+  ADD: (v = '') => { const l = String(v).split('|'); const h = 14 + l.length * 24; return [150, h, `<rect x="1" y="1" width="148" height="${h - 2}" rx="5" fill="${B}"/><rect x="3.500" y="3.500" width="143" height="${h - 7}" rx="4" fill="none" stroke="#fff" stroke-width="1.500"/>${l.map((t, i) => texte(t, 75, 27 + i * 24, t.length > 13 ? 16 : 19, '#fff', t.length > 15 ? 134 : 0)).join('')}`]; },
 };
+for (const [code, [w, h, svg, cadre]] of Object.entries(TRACES)) MODELES[code] ??= () => [w, h, CADRES[cadre] + `<g transform="scale(.2)">${svg}</g>`];
 
 export const CODES = Object.keys(MODELES);
 

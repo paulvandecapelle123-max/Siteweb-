@@ -1,0 +1,106 @@
+[
+{
+ "id": "15-1",
+ "titre": "La panne",
+ "minutes": 3,
+ "regle": [
+  "Vous rangez la voiture au bord. Si c'est impossible : feux de détresse, gilet, triangle.",
+  "Triangle : 30 mètres au minimum sur route ordinaire, 100 mètres sur autoroute. En ville, il peut être plus près.",
+  "Remorquer avec une corde : seulement en cas de force majeure, à 25 km/h au maximum. Corde de plus de 3 mètres : tissu rouge."
+ ],
+ "schema": {
+  "legende": "30 mètres au minimum sur route ordinaire.",
+  "image": {
+   "type": "route",
+   "alt": "Voiture en panne et triangle à 30 mètres.",
+   "gauche": [
+    "accotement"
+   ],
+   "droite": [
+    "accotement"
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1.25,
+     "y": 80
+    }
+   ],
+   "triangle": [
+    1.25,
+    225
+   ],
+   "mesures": [
+    {
+     "v": 0.6,
+     "y1": 115,
+     "y2": 222,
+     "t": "30 m"
+    }
+   ]
+  }
+ },
+ "exemple": "Panne dans un virage près de Tilff. Vous posez le triangle avant le virage, pour qu'on le voie à temps.",
+ "piege": "Dans un virage ou derrière une bosse, 30 mètres ne suffisent pas : le triangle doit être vu à environ 50 mètres.",
+ "retenir": [
+  "Route : 30 m. Autoroute : 100 m.",
+  "Remorquage à la corde : 25 km/h.",
+  "Gilet avant de sortir."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 49.4, 49.5 et 51",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "15-2",
+ "titre": "L'accident",
+ "minutes": 4,
+ "regle": [
+  "Dans l'ordre : je protège l'endroit, j'appelle le 112 s'il y a un blessé, j'aide.",
+  "Au 112, je dis où, quoi et combien de blessés. Je ne raccroche pas le premier.",
+  "Je reste sur place, je montre ma carte d'identité et on fait les constatations. Fuir est puni."
+ ],
+ "schema": {
+  "legende": "Ambulance et pompiers : 112.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "tel:SOS"
+   ],
+   "alt": "Un bouton d'appel d'urgence."
+  }
+ },
+ "exemple": "Accident à Fétinne : un cycliste est à terre. Vous mettez les feux de détresse, vous appelez le 112 et vous restez près de lui.",
+ "piege": "« Il n'y a pas de blessé, je pars » : même pour une simple griffe, vous laissez votre nom et votre adresse.",
+ "retenir": [
+  "112 : ambulance et pompiers. 101 : police.",
+  "Je reste sur place.",
+  "Blessé : je ne suis pas obligé de déplacer la voiture."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 52",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+   "article": "art. 33",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
+  },
+  {
+   "texte": "112.be (SPF Intérieur)",
+   "article": "Comment appeler le 112",
+   "lien": "https://112.be/fr/how-call/comment-appeler-le-112"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

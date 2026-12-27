@@ -1,0 +1,671 @@
+[
+{
+ "id": "13-001",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "ceinture"
+  ],
+  "alt": "Une ceinture de sécurité."
+ },
+ "enonce": "Dans la voiture, qui doit porter la ceinture ?",
+ "propositions": [
+  "Tout le monde, à l'avant et à l'arrière.",
+  "Seulement ceux qui sont à l'avant.",
+  "Seulement le conducteur."
+ ],
+ "bonne": 0,
+ "explication": "Toutes les places équipées d'une ceinture sont concernées.",
+ "pourquoi_faux": [
+  null,
+  "À l'arrière, la ceinture est obligatoire aussi.",
+  "Tous les passagers sont concernés."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.1.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur et les passagers de véhicules automobiles en circulation doivent porter la ceinture de sécurité, aux places qui en sont équipées"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-002",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "ceinture"
+  ],
+  "alt": "Une ceinture de sécurité."
+ },
+ "enonce": "Un passager arrière n'est pas attaché. Qui met-il en danger en cas de choc ?",
+ "propositions": [
+  "Seulement lui-même.",
+  "Personne, si l'airbag fonctionne.",
+  "Lui-même et ceux de devant."
+ ],
+ "bonne": 2,
+ "explication": "Son corps est projeté vers l'avant avec une force énorme.",
+ "pourquoi_faux": [
+  "Il est projeté contre les sièges avant.",
+  "L'airbag ne remplace pas la ceinture.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Ceinture de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/ceinture/",
+  "extrait": "vous pouvez blesser gravement ou tuer les personnes à l’avant"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-003",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture recule dans une allée.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "v": 1,
+    "y": 110,
+    "recule": true,
+    "trajet": [
+     [
+      1,
+      135
+     ],
+     [
+      1,
+      225
+     ]
+    ]
+   }
+  ]
+ },
+ "enonce": "Vous faites marche arrière. Pouvez-vous enlever la ceinture ?",
+ "propositions": [
+  "Non, jamais.",
+  "Oui, et mes passagers aussi.",
+  "Oui, le conducteur en est dispensé."
+ ],
+ "bonne": 2,
+ "explication": "Remettez-la avant de repartir en marche avant.",
+ "pourquoi_faux": [
+  "Le Code prévoit une exception pour la marche arrière.",
+  "L'exception est pour le conducteur seulement.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.2.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "1° les conducteurs qui effectuent une marche-arrière"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-004",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "ceinture"
+  ],
+  "alt": "Une ceinture de sécurité."
+ },
+ "enonce": "Vous êtes enceinte et vous conduisez. Où placez-vous la partie basse de la ceinture ?",
+ "propositions": [
+  "Sur le ventre.",
+  "Sous le ventre.",
+  "Nulle part : je suis dispensée."
+ ],
+ "bonne": 1,
+ "explication": "La ceinture reste la meilleure protection pour vous et votre enfant.",
+ "pourquoi_faux": [
+  "En cas de choc, elle appuierait sur le bébé.",
+  null,
+  "Une dispense demande une décision officielle pour raison médicale."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Ceinture de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/ceinture/",
+  "extrait": "assurez-vous que votre ceinture de sécurité est bien placée en dessous de votre ventre"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-005",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous roulez 500 mètres jusqu'à la boulangerie. Mettez-vous la ceinture ?",
+ "propositions": [
+  "Non, le trajet est trop court.",
+  "Oui, toujours.",
+  "Non, si je reste sous 30 km/h."
+ ],
+ "bonne": 1,
+ "explication": "Un choc à 30 km/h ressemble à une chute du premier étage.",
+ "pourquoi_faux": [
+  "La plupart des accidents arrivent près de la maison.",
+  null,
+  "Même à 30 km/h, un choc peut être grave."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Ceinture de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/ceinture/",
+  "extrait": "L’impact d’une collision à 30 km/h est comparable à une chute libre du 1er étage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-006",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre voiture a 5 places avec ceinture. Vous êtes 6 adultes. Pouvez-vous rouler ?",
+ "propositions": [
+  "Non.",
+  "Oui, si on se serre à l'arrière.",
+  "Oui, pour un court trajet."
+ ],
+ "bonne": 0,
+ "explication": "Le nombre de personnes ne peut pas dépasser le nombre de places prévues.",
+ "pourquoi_faux": [
+  null,
+  "Une place avec ceinture par personne au maximum.",
+  "La distance ne change rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 44.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le nombre d'occupants d'un véhicule automobile ne peut excéder le nombre total de places équipées d'une ceinture"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-007",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "siege:face"
+  ],
+  "alt": "Siège enfant face à la route."
+ },
+ "enonce": "Jusqu'à quelle taille un enfant doit-il être dans un siège enfant adapté ?",
+ "propositions": [
+  "Jusqu'à 135 cm",
+  "Jusqu'à 120 cm",
+  "Jusqu'à 150 cm"
+ ],
+ "bonne": 0,
+ "explication": "Moins de 18 ans et moins de 135 cm : siège ou rehausseur adapté. Sinon, c'est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "La limite est plus haute.",
+  "150 cm n'est pas la limite belge."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 20°/1)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.1.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les enfants de moins de 18 ans et dont la taille est inférieure à 135 cm doivent être transportés dans un dispositif de retenue pour enfants qui leur est adapté"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-008",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "siege:dos"
+  ],
+  "alt": "Siège bébé dos à la route."
+ },
+ "enonce": "Vous installez ce siège dos à la route sur le siège avant. Que devez-vous faire d'abord ?",
+ "propositions": [
+  "Reculer le siège au maximum.",
+  "Rien, si le trajet est court.",
+  "Désactiver l'airbag de cette place."
+ ],
+ "bonne": 2,
+ "explication": "Un airbag qui s'ouvre contre un siège dos à la route est mortel. C'est une faute grave.",
+ "pourquoi_faux": [
+  "L'airbag peut quand même frapper le siège du bébé.",
+  "L'airbag peut tuer le bébé, même sur un petit trajet.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 20°/1)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.1.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne sont pas transportés dans un dispositif de retenue pour enfants dos à la route sur un siège passager protégé par un coussin de sécurité frontal, à moins que ce coussin ait été désactivé"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-009",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "siege:dos",
+   "siege:face"
+  ],
+  "alt": "A : siège dos à la route. B : siège face à la route.",
+  "lettres": true
+ },
+ "enonce": "Quelle position protège le mieux la nuque d'un bébé ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 0,
+ "explication": "Gardez la position dos à la route le plus longtemps possible.",
+ "pourquoi_faux": [
+  null,
+  "Face à la route, la tête lourde du bébé est projetée vers l'avant."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Sièges auto",
+  "lien": "https://www.awsr.be/securite-routiere/sieges-auto/",
+  "extrait": "Conservez la position dos à la route le plus longtemps possible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-010",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Il fait froid et votre fils porte un gros manteau. Comment l'attachez-vous dans son siège ?",
+ "propositions": [
+  "Avec le manteau, harnais bien serré.",
+  "Avec le manteau, harnais un peu lâche.",
+  "Sans le manteau, avec une couverture par-dessus."
+ ],
+ "bonne": 2,
+ "explication": "Le harnais doit être contre le corps, sans épaisseur.",
+ "pourquoi_faux": [
+  "Le manteau s'écrase dans le choc et l'enfant peut être éjecté.",
+  "Un harnais lâche ne retient pas l'enfant.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Sièges auto",
+  "lien": "https://www.awsr.be/securite-routiere/sieges-auto/",
+  "extrait": "L’épaisseur du manteau peut, en effet, gêner le bon fonctionnement du harnais"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-011",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre neveu de 6 ans mesure 1,15 m et veut s'asseoir à l'avant. Est-ce permis ?",
+ "propositions": [
+  "Non, l'avant est interdit avant 12 ans.",
+  "Oui, dans un siège enfant adapté.",
+  "Oui, avec la ceinture seule."
+ ],
+ "bonne": 1,
+ "explication": "À l'arrière, c'est souvent plus sûr. À l'avant, le siège enfant reste obligatoire.",
+ "pourquoi_faux": [
+  "Cette règle n'existe pas en Belgique : c'est la taille qui compte.",
+  null,
+  "Sous 135 cm, il lui faut un siège adapté."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 20°/1)",
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Sièges auto",
+  "lien": "https://www.awsr.be/securite-routiere/sieges-auto/",
+  "extrait": "Le siège auto peut être installé soit à l’arrière soit à l’avant du véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-012",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Deux sièges enfants occupent l'arrière et il n'y a pas la place pour un troisième. Un enfant de 5 ans peut-il voyager à l'arrière avec la ceinture ?",
+ "propositions": [
+  "Non, jamais.",
+  "Oui, à partir de 3 ans dans ce cas.",
+  "Oui, même un bébé."
+ ],
+ "bonne": 1,
+ "explication": "L'exception vaut quand deux sièges occupés empêchent d'en installer un troisième. Et seulement à l'arrière.",
+ "pourquoi_faux": [
+  "Le Code prévoit cette exception pour un troisième enfant.",
+  null,
+  "Un enfant de moins de 3 ans doit avoir son siège."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 20°/1)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.1.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "de transporter un troisième enfant de 3 ans ou plus et dont la taille est inférieure à 135 cm, s'il porte la ceinture de sécurité"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-013",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 1,
+ "image": {
+  "type": "profil",
+  "alt": "Une planche dépasse à l'arrière de la voiture.",
+  "arriere": "? m"
+ },
+ "enonce": "Vous transportez une pièce qui n'est pas longue et indivisible. De combien peut-elle dépasser à l'arrière, au maximum ?",
+ "propositions": [
+  "1 mètre",
+  "2 mètres",
+  "3 mètres"
+ ],
+ "bonne": 0,
+ "explication": "1 mètre en général. 3 mètres pour une longue pièce indivisible, comme une poutre.",
+ "pourquoi_faux": [
+  null,
+  "C'est le double du maximum.",
+  "3 mètres vaut pour une longue pièce qu'on ne peut pas couper."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 46.2.3 (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le chargement des autres véhicules ne peut dépasser l'extrémité arrière du véhicule de plus d'un mètre"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-014",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": {
+  "type": "profil",
+  "alt": "Une poutre dépasse de 1,50 mètre à l'arrière de la voiture.",
+  "arriere": "1,50 m"
+ },
+ "enonce": "Votre longue poutre dépasse de 1,50 m à l'arrière. Que mettez-vous au bout, en plein jour ?",
+ "propositions": [
+  "Un panneau carré rayé rouge et blanc.",
+  "Un chiffon rouge.",
+  "Rien, sous 3 mètres."
+ ],
+ "bonne": 0,
+ "explication": "Le panneau mesure 50 cm de côté. La nuit, on ajoute un feu rouge et des catadioptres orange.",
+ "pourquoi_faux": [
+  null,
+  "Un chiffon ne suffit pas en Belgique.",
+  "Le signal est obligatoire au-delà d'un mètre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 47.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les chargements dépassant de plus d'un mètre l'extrémité arrière du véhicule sont signalés par un panneau carré"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-015",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": {
+  "type": "profil",
+  "alt": "Une échelle dépasse à l'avant de la voiture.",
+  "avant": "?"
+ },
+ "enonce": "Votre échelle dépasse à l'avant de la voiture. Est-ce permis ?",
+ "propositions": [
+  "Oui, jusqu'à 1 mètre.",
+  "Oui, avec un chiffon rouge.",
+  "Non, jamais."
+ ],
+ "bonne": 2,
+ "explication": "À l'avant, rien ne dépasse. À l'arrière, 1 mètre en général.",
+ "pourquoi_faux": [
+  "1 mètre est la règle pour l'arrière.",
+  "Aucun signal ne le rend permis.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 46.2.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "En aucun cas le chargement ne peut dépasser, à l'avant, l'extrémité du véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-016",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous chargez de lourds sacs de ciment dans le coffre. Comment votre voiture se comporte-t-elle ?",
+ "propositions": [
+  "Elle freine mieux, car elle est plus lourde.",
+  "Comme d'habitude.",
+  "Elle freine sur une plus longue distance."
+ ],
+ "bonne": 2,
+ "explication": "Placez le lourd en bas, attachez tout, et gardez plus de distance.",
+ "pourquoi_faux": [
+  "Le poids allonge le freinage.",
+  "Freinage, virages et départ changent.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "État du véhicule",
+  "lien": "https://www.awsr.be/securite-routiere/etat-du-vehicule/",
+  "extrait": "a besoin d’une plus grande distance de freinage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-017",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Pourquoi ne faut-il rien laisser traîner sur la plage arrière ?",
+ "propositions": [
+  "Parce que le soleil l'abîme.",
+  "Au freinage, l'objet devient un projectile.",
+  "Parce que c'est mal rangé."
+ ],
+ "bonne": 1,
+ "explication": "À 120 km/h, une simple canette frappe comme un poids de près de 10 kilos.",
+ "pourquoi_faux": [
+  "Le vrai danger, c'est le choc.",
+  null,
+  "C'est une question de sécurité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "État du véhicule",
+  "lien": "https://www.awsr.be/securite-routiere/etat-du-vehicule/",
+  "extrait": "Une simple canette pèse par exemple près de 10 kilos à une vitesse de 120 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-018",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": {
+  "type": "profil",
+  "alt": "Une voiture tire une petite remorque marquée 750 kg.",
+  "remorque": true,
+  "texte": "750 kg"
+ },
+ "enonce": "Avec un permis B, pouvez-vous tirer une remorque dont la masse maximale autorisée est de 750 kg ?",
+ "propositions": [
+  "Non, il faut toujours un permis BE.",
+  "Oui.",
+  "Oui, mais seulement hors autoroute."
+ ],
+ "bonne": 1,
+ "explication": "Au-delà de 750 kg, le B suffit seulement si voiture et remorque ensemble ne dépassent pas 3.500 kg.",
+ "pourquoi_faux": [
+  "Jusqu'à 750 kg, le permis B suffit.",
+  null,
+  "Aucune règle de ce type pour cette remorque."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Autosécurité (centres agréés en Wallonie)",
+  "article": "Permis B et remorque",
+  "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/",
+  "extrait": "peut conduire un ensemble composé d’un véhicule de la catégorie B et d’une remorque dont la masse maximale autorisée ne dépasse pas 750 kg"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-019",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 3,
+ "image": {
+  "type": "profil",
+  "alt": "Une voiture tire une remorque marquée 1.000 kg.",
+  "remorque": true,
+  "texte": "1.000 kg"
+ },
+ "enonce": "Votre voiture a une masse maximale de 2.000 kg et la remorque de 1.000 kg. Le permis B suffit-il ?",
+ "propositions": [
+  "Oui, l'ensemble fait 3.000 kg.",
+  "Non, la remorque dépasse 750 kg.",
+  "Non, le total ne peut pas dépasser 2.500 kg."
+ ],
+ "bonne": 0,
+ "explication": "On additionne les masses maximales autorisées, écrites sur les documents.",
+ "pourquoi_faux": [
+  null,
+  "Au-delà de 750 kg, on regarde le total : 3.500 kg au maximum.",
+  "La limite de l'ensemble est de 3.500 kg."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Autosécurité (centres agréés en Wallonie)",
+  "article": "Permis B et remorque",
+  "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/",
+  "extrait": "sous réserve que la masse maximale autorisée de cet ensemble ne dépasse pas 3.500 kg"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-020",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre chargement cache la plaque et un feu arrière. Pouvez-vous partir ?",
+ "propositions": [
+  "Non, je dois le déplacer.",
+  "Oui, s'il fait jour.",
+  "Oui, pour un petit trajet."
+ ],
+ "bonne": 0,
+ "explication": "Le chargement ne peut cacher ni les feux, ni les catadioptres, ni la plaque.",
+ "pourquoi_faux": [
+  null,
+  "Plaque et feux doivent rester visibles jour et nuit.",
+  "La distance ne change rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 45.1, 6°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "6° masquer les feux, les catadioptres et le numéro d'immatriculation"
+ },
+ "date": "2026-12-27"
+}
+]

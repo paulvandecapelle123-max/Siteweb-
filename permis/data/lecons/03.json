@@ -1,0 +1,308 @@
+[
+{
+ "id": "3-1",
+ "titre": "Reconnaître la famille du panneau",
+ "minutes": 4,
+ "regle": [
+  "La forme et la couleur donnent déjà la réponse. Triangle pointe en haut : danger. Rond à bord rouge : interdiction. Rond bleu : obligation.",
+  "Les panneaux carrés ou rectangulaires bleus donnent des indications. Les ronds bleus à bord rouge concernent l'arrêt et le stationnement.",
+  "Un petit panneau bleu placé en dessous précise le signal : une distance, une durée, une catégorie de véhicules."
+ ],
+ "schema": {
+  "legende": "Danger, interdiction, obligation, stationnement, indication.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "A51",
+    "C3",
+    "D1",
+    "E1",
+    "F45"
+   ],
+   "alt": "Cinq panneaux de familles différentes."
+  }
+ },
+ "exemple": "Vous voyez un rond bleu avec un vélo. Vous ne connaissez pas ce signal, mais rond bleu veut dire obligation : c'est la piste cyclable obligatoire.",
+ "piege": "Un rond bleu avec un bord rouge n'est pas une obligation. C'est une interdiction de stationner.",
+ "retenir": [
+  "Triangle : danger.",
+  "Rond rouge : interdit.",
+  "Rond bleu : obligé.",
+  "Carré bleu : information."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 65.1 et 65.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-2",
+ "titre": "Les dangers de la route elle-même",
+ "minutes": 4,
+ "regle": [
+  "Ces triangles annoncent un problème sur la route : virage, pente, route étroite, bosse, gravillons, vent, eau.",
+  "Le dessin se lit du bas vers le haut. Pour un zigzag, regardez de quel côté part le bas de la flèche.",
+  "Votre réaction est toujours la même : vous levez le pied, vous observez et vous êtes prêt à freiner."
+ ],
+ "schema": {
+  "legende": "Virage à gauche, double virage, descente, route étroite.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "A1a",
+    "A1c",
+    "A3",
+    "A7a"
+   ],
+   "alt": "Quatre triangles de danger."
+  }
+ },
+ "exemple": "Dans une longue descente vers la vallée de la Meuse, vous passez une vitesse plus basse. Le moteur retient la voiture et les freins restent froids.",
+ "piege": "A13 (deux bosses) annonce une route déformée. A14 (une seule bosse) annonce un dispositif placé exprès pour ralentir.",
+ "retenir": [
+  "Je ralentis avant le virage, pas dedans.",
+  "Descente : frein moteur.",
+  "Flocon : route glissante possible."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66.4",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-3",
+ "titre": "Les dangers qui bougent",
+ "minutes": 4,
+ "regle": [
+  "Ces triangles annoncent des usagers ou des obstacles : enfants, piétons, cyclistes, animaux, travaux, trains, bouchons.",
+  "Passage à niveau : une barrière sur le dessin veut dire « avec barrières ». Une locomotive veut dire « sans barrières ».",
+  "Un triangle annonce le passage pour piétons. Le carré bleu le montre, sur place."
+ ],
+ "schema": {
+  "legende": "Enfants, cyclistes, passage à niveau avec barrières, puis sans barrières.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "A23",
+    "A25",
+    "A41",
+    "A43"
+   ],
+   "alt": "Quatre triangles de danger."
+  }
+ },
+ "exemple": "Un chevreuil traverse devant vous en Ardenne. Vous restez arrêté un instant : un deuxième le suit.",
+ "piege": "La locomotive ne veut pas dire « gare ». Elle veut dire qu'aucune barrière ne vous protège.",
+ "retenir": [
+  "Enfants : pied sur le frein.",
+  "Barrière : avec barrières.",
+  "Locomotive : sans barrières.",
+  "Croix double : plusieurs voies."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66.4",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-4",
+ "titre": "Priorité et passages étroits",
+ "minutes": 3,
+ "regle": [
+  "Les signaux de priorité ont des formes à part : triangle pointe en bas, octogone, losange. On les reconnaît même couverts de neige.",
+  "Passage étroit : le rond à bord rouge (B19) vous fait céder. Le carré bleu (B21) vous donne la priorité.",
+  "Sur ces deux signaux, la flèche rouge montre toujours celui qui doit céder."
+ ],
+ "schema": {
+  "legende": "À gauche, vous cédez. À droite, vous passez.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "B19",
+    "B21"
+   ],
+   "alt": "Signal B19 et signal B21."
+  }
+ },
+ "exemple": "Un pont étroit porte le signal B19 de votre côté. Un bus arrive en face. Vous attendez avant le pont.",
+ "piege": "Avec le carré bleu, vous avez la priorité. Mais si l'autre est déjà sur le pont, laissez-le finir.",
+ "retenir": [
+  "Flèche rouge : celui-là cède.",
+  "Rond rouge : je cède.",
+  "Carré bleu : je passe."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 67.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-5",
+ "titre": "Les interdictions",
+ "minutes": 5,
+ "regle": [
+  "Un rond à bord rouge interdit ce qui est dessiné. Un rond rouge plein avec une barre blanche (C1) veut dire sens interdit.",
+  "Les interdictions de vitesse, de dépassement et de demi-tour valent jusqu'au prochain carrefour inclus. L'interdiction de tourner vaut au prochain carrefour.",
+  "Un rond blanc avec un trait noir met fin à une interdiction."
+ ],
+ "schema": {
+  "legende": "Sens interdit, accès interdit à tous, dépassement interdit, fin des interdictions.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "C1",
+    "C3",
+    "C35",
+    "C46"
+   ],
+   "alt": "Quatre signaux ronds."
+  }
+ },
+ "exemple": "Après le signal « dépassement interdit », vous suivez un camion. Vous passez un carrefour et le signal n'est pas répété : l'interdiction est finie.",
+ "piege": "C35 n'interdit pas de dépasser un vélo ou une moto à deux roues. Il vise les véhicules à plus de deux roues.",
+ "retenir": [
+  "C1 : je n'entre pas (faute grave).",
+  "C35 : je ne dépasse pas (faute grave).",
+  "Valable jusqu'au carrefour inclus."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-6",
+ "titre": "Les obligations",
+ "minutes": 3,
+ "regle": [
+  "Un rond bleu vous oblige. Une flèche : vous prenez cette direction. Deux flèches : vous choisissez entre les deux.",
+  "Un vélo : piste cyclable obligatoire pour les cyclistes. Un piéton : chemin pour les piétons.",
+  "Piéton et vélo avec un trait au milieu : chacun son côté. Sans trait : l'espace est partagé."
+ ],
+ "schema": {
+  "legende": "Direction obligatoire, choix entre deux directions, piste cyclable, chemin partagé en deux.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "D1",
+    "D3",
+    "D7",
+    "D9"
+   ],
+   "alt": "Quatre ronds bleus."
+  }
+ },
+ "exemple": "Vous voyez le rond bleu avec les flèches « tout droit » et « à droite ». Votre maison est à gauche. Vous continuez et vous tournez plus loin.",
+ "piege": "Le carré bleu avec une flèche (F19) n'est pas une obligation : il annonce un sens unique.",
+ "retenir": [
+  "Rond bleu : j'obéis.",
+  "Deux flèches : j'ai le choix entre les deux.",
+  "Voiture sur la piste cyclable : jamais."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-7",
+ "titre": "Les panneaux d'arrêt et de stationnement",
+ "minutes": 4,
+ "regle": [
+  "Une barre rouge (E1) : stationnement interdit, l'arrêt reste permis. Deux barres en croix (E3) : arrêt et stationnement interdits.",
+  "E5 : interdit du 1er au 15. E7 : interdit du 16 à la fin du mois. On change de côté le dernier jour de la période, entre 19 h 30 et 20 h.",
+  "Ces signaux valent de leur côté de la rue, jusqu'au prochain carrefour. Avec le mot ZONE, ils valent dans toute la zone."
+ ],
+ "schema": {
+  "legende": "Stationnement interdit, arrêt interdit, interdit du 1er au 15, stationnement autorisé.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "E1",
+    "E3",
+    "E5",
+    "E9a"
+   ],
+   "alt": "Quatre signaux de stationnement."
+  }
+ },
+ "exemple": "Le 14 du mois, vous stationnez du côté sans signal E5. Le 15 au soir, entre 19 h 30 et 20 h, vous changez de côté.",
+ "piege": "Les chiffres de E5 et E7 donnent la période interdite, pas la période permise.",
+ "retenir": [
+  "Une barre : je peux m'arrêter un instant.",
+  "Une croix : même pas une seconde.",
+  "Valable jusqu'au carrefour."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.2.1 et 70.2.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "3-8",
+ "titre": "Les panneaux qui informent",
+ "minutes": 4,
+ "regle": [
+  "Les panneaux bleus carrés ou rectangulaires vous informent : passage pour piétons, sens unique, voie sans issue, bande de bus, choix de la bande.",
+  "Certains changent les règles : autoroute, zone de rencontre, zone piétonne, agglomération.",
+  "Sur les chantiers, les panneaux d'indication sont orange."
+ ],
+ "schema": {
+  "legende": "Passage pour piétons, sens unique, voie sans issue, bande réservée aux bus.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "F49",
+    "F19",
+    "F45",
+    "F17"
+   ],
+   "alt": "Quatre panneaux bleus."
+  }
+ },
+ "exemple": "Vous cherchez votre chemin et vous voyez le T à barre rouge. La rue n'a pas de sortie : vous continuez.",
+ "piege": "Le carré bleu avec une flèche annonce un sens unique. Le rond bleu avec une flèche impose une direction.",
+ "retenir": [
+  "F19 : sens unique.",
+  "F45 : cul-de-sac.",
+  "F13 : je choisis ma bande.",
+  "Orange : travaux."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

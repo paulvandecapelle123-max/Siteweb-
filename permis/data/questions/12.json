@@ -1,0 +1,787 @@
+[
+{
+ "id": "12-001",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:croisement",
+   "temoin:route"
+  ],
+  "alt": "A : témoin vert des feux de croisement. B : témoin bleu des feux de route.",
+  "lettres": true
+ },
+ "enonce": "Quel témoin indique que vos feux de route (grands phares) sont allumés ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "Bleu = feux de route. Si vous voyez ce témoin bleu en croisant quelqu'un, vous l'éblouissez.",
+ "pourquoi_faux": [
+  "Le témoin vert est celui des feux de croisement.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les feux de croisement ou les feux de route qui peuvent être utilisés simultanément"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-002",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "La nuit, une voiture arrive en face.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 225
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 60,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "La nuit, vos feux de route sont allumés et une voiture arrive en face. Que faites-vous ?",
+ "propositions": [
+  "Je passe en feux de croisement.",
+  "Je garde les feux de route.",
+  "J'éteins tous mes feux."
+ ],
+ "bonne": 0,
+ "explication": "Vous changez assez tôt, avant de gêner celui qui arrive.",
+ "pourquoi_faux": [
+  null,
+  "Vous éblouissez l'autre conducteur.",
+  "Vous devenez invisible."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 1°, a)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à l'approche d'un usager venant en sens inverse, à la distance nécessaire pour que celui-ci puisse continuer sa marche aisément et sans danger"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-003",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "La nuit, vous suivez une voiture de près.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 225
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 90
+   }
+  ],
+  "mesures": [
+   {
+    "v": 1.5,
+    "y1": 120,
+    "y2": 195,
+    "t": "< 50 m"
+   }
+  ]
+ },
+ "enonce": "La nuit, vous suivez une voiture à moins de 50 mètres, sans la dépasser. Quels feux utilisez-vous ?",
+ "propositions": [
+  "Les feux de route.",
+  "Les feux de position seuls.",
+  "Les feux de croisement."
+ ],
+ "bonne": 2,
+ "explication": "À moins de 50 mètres d'un véhicule, on reste en feux de croisement, sauf pendant le dépassement.",
+ "pourquoi_faux": [
+  "Vous éblouissez le conducteur devant, par ses rétroviseurs.",
+  "Ils ne suffisent pas pour rouler la nuit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 1°, c)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque le véhicule en suit un autre à une distance de moins de 50 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-004",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "En ville la nuit, l'éclairage de la rue est continu et vous voyez à plus de 100 mètres. Quels feux allumez-vous ?",
+ "propositions": [
+  "Les feux de route.",
+  "Aucun, la rue est éclairée.",
+  "Les feux de croisement."
+ ],
+ "bonne": 2,
+ "explication": "Même dans une rue bien éclairée, les feux de croisement sont obligatoires la nuit. Rouler sans feux est une faute grave.",
+ "pourquoi_faux": [
+  "Ils sont interdits quand l'éclairage suffit.",
+  "Vos feux servent aussi à être vu.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 19°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 1°, d)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque l'éclairage de la chaussée est continu et suffisant"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-005",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route par temps gris et pluvieux.",
+  "meteo": "pluie"
+ },
+ "enonce": "Il est midi. Il fait si sombre que vous ne voyez plus clairement à 200 mètres. Que devez-vous allumer ?",
+ "propositions": [
+  "Rien, il fait jour.",
+  "Les feux de croisement.",
+  "Les feux de jour suffisent."
+ ],
+ "bonne": 1,
+ "explication": "Moins de 200 mètres de vue : feux de croisement. Rouler sans feux est une faute grave.",
+ "pourquoi_faux": [
+  "La règle dépend de ce que vous voyez, pas de l'heure.",
+  null,
+  "Les feux de jour n'éclairent qu'à l'avant : l'arrière reste sans lumière."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 19°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "en toute circonstance où il n'est plus possible de voir distinctement jusqu'à une distance d'environ 200 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-006",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre tableau de bord est éclairé, mais seuls vos feux de jour sont allumés. Il fait nuit. Quel est le problème ?",
+ "propositions": [
+  "Aucun, les feux de jour suffisent.",
+  "L'arrière de ma voiture n'est pas éclairé.",
+  "Ils éblouissent les autres."
+ ],
+ "bonne": 1,
+ "explication": "Vérifiez le témoin vert. Sinon, tournez la commande sur feux de croisement.",
+ "pourquoi_faux": [
+  "Ils ne se trouvent qu'à l'avant.",
+  null,
+  "Le problème est l'arrière : on ne vous voit pas."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 19°)",
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Visibilité",
+  "lien": "https://www.awsr.be/securite-routiere/visibilite/",
+  "extrait": "Ces feux ne se trouvent qu’à l’avant du véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-007",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un conducteur en face vous fait des appels de phares rapides, la nuit. Que vérifiez-vous en premier ?",
+ "propositions": [
+  "Que mes feux de route sont éteints.",
+  "Que mon coffre est fermé.",
+  "Que je roule assez vite."
+ ],
+ "bonne": 0,
+ "explication": "Allumer et éteindre vite les feux de route veut dire : « vous m'éblouissez ».",
+ "pourquoi_faux": [
+  null,
+  "Il vous signale d'abord un éblouissement.",
+  "Ce n'est pas la signification de ces appels."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 1°, a)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "allume et éteint successivement et rapidement ses feux de route pour faire comprendre qu'il est ébloui"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-008",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous vous garez la nuit dans une rue sans éclairage. Que devez-vous faire ?",
+ "propositions": [
+  "Laisser des feux de position ou de stationnement.",
+  "Allumer les feux de route.",
+  "Rien, la voiture ne roule plus."
+ ],
+ "bonne": 0,
+ "explication": "Si l'éclairage public permet de voir votre voiture à environ 100 mètres, vous pouvez tout éteindre.",
+ "pourquoi_faux": [
+  null,
+  "Ils éblouissent et ne servent pas à stationner.",
+  "Elle doit rester visible à environ 100 mètres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 31.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "n'est obligatoire que si l'éclairage public ne permet pas d'apercevoir distinctement le véhicule à une distance d'environ 100 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-009",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "En agglomération, de jour, la voiture devant est lente. Pouvez-vous klaxonner ?",
+ "propositions": [
+  "Oui, brièvement.",
+  "Oui, si elle roule sous 30 km/h.",
+  "Non, sauf pour éviter un accident."
+ ],
+ "bonne": 2,
+ "explication": "Hors agglomération, vous pouvez aussi avertir celui que vous allez dépasser. La nuit, on utilise plutôt un appel de phares.",
+ "pourquoi_faux": [
+  "En agglomération, le klaxon ne sert qu'à éviter un accident.",
+  "La vitesse de l'autre ne donne pas ce droit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 33.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ils ne sont autorisés que pour donner un avertissement nécessaire en vue d'éviter un accident"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-010",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:brouillard-av",
+   "temoin:brouillard-ar"
+  ],
+  "alt": "A : feu de brouillard avant, témoin vert. B : feu de brouillard arrière, témoin orange.",
+  "lettres": true
+ },
+ "enonce": "Quel témoin correspond au feu de brouillard arrière ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "Arrière : orange, rayons vers la droite. Avant : vert, rayons vers la gauche.",
+ "pourquoi_faux": [
+  "Le témoin vert, rayons vers la gauche, est celui de l'avant.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque le véhicule est muni de feux de brouillard arrière"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-011",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route dans un brouillard épais.",
+  "meteo": "brouillard"
+ },
+ "enonce": "Vous ne voyez plus qu'à 80 mètres dans le brouillard. Le feu de brouillard arrière est-il obligatoire ?",
+ "propositions": [
+  "Non, il est seulement conseillé.",
+  "Non, il est interdit de jour.",
+  "Oui."
+ ],
+ "bonne": 2,
+ "explication": "Brouillard ou neige avec moins de 100 mètres de vue, ou forte pluie : feu de brouillard arrière obligatoire.",
+ "pourquoi_faux": [
+  "Sous 100 mètres de visibilité, il est obligatoire.",
+  "Le jour ne change rien.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ceux-ci doivent être utilisés en cas de brouillard ou de chute de neige réduisant la visibilité à moins de 100 m environ ainsi qu'en cas de forte pluie"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-012",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:brouillard-ar"
+  ],
+  "alt": "Témoin orange du feu de brouillard arrière."
+ },
+ "enonce": "Le brouillard a disparu, mais ce témoin reste allumé. Que faites-vous ?",
+ "propositions": [
+  "Je le laisse, on me voit mieux.",
+  "J'éteins ce feu.",
+  "J'ajoute les feux de brouillard avant."
+ ],
+ "bonne": 1,
+ "explication": "Ce feu est très fort : par temps clair, il gêne tout le monde derrière vous.",
+ "pourquoi_faux": [
+  "Il éblouit celui qui vous suit et c'est interdit.",
+  null,
+  "Ils ne servent que par brouillard, neige ou forte pluie."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ces feux ne peuvent être utilisés en d'autres circonstances"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-013",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Forte pluie sur la route.",
+  "meteo": "pluie"
+ },
+ "enonce": "Il pleut très fort. Pouvez-vous allumer les feux de brouillard avant ?",
+ "propositions": [
+  "Non, seulement par brouillard.",
+  "Oui, c'est permis.",
+  "Oui, c'est obligatoire."
+ ],
+ "bonne": 1,
+ "explication": "À l'avant : permis. À l'arrière : obligatoire par forte pluie.",
+ "pourquoi_faux": [
+  "Ils sont aussi permis par neige et par forte pluie.",
+  null,
+  "À l'avant, ils ne sont jamais obligatoires."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les feux de brouillard avant ne peuvent être utilisés qu'en cas de brouillard, de chute de neige ou de forte pluie"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-014",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route sous une forte pluie.",
+  "meteo": "pluie"
+ },
+ "enonce": "La voiture flotte sur l'eau : le volant devient léger. C'est l'aquaplanage. Que faites-vous ?",
+ "propositions": [
+  "Je lâche l'accélérateur et je tiens le volant droit.",
+  "Je freine à fond.",
+  "J'accélère pour sortir de l'eau."
+ ],
+ "bonne": 0,
+ "explication": "L'eau n'est plus évacuée par les pneus. On laisse la voiture ralentir, sans geste brusque.",
+ "pourquoi_faux": [
+  null,
+  "Les roues ne touchent plus bien la route : vous risquez de glisser.",
+  "Plus vous roulez vite, plus la voiture flotte."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "la quantité d’eau sur la route ne peut plus être évacuée par vos pneus, ceux-ci perdent toute adhérence"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-015",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route dans le brouillard, une voiture devant vous.",
+  "meteo": "brouillard",
+  "devant": [
+   {
+    "x": 0.35,
+    "s": 0.5,
+    "couleur": "rouge"
+   }
+  ]
+ },
+ "enonce": "Dans le brouillard, vous suivez les feux de la voiture devant. À quelle distance restez-vous ?",
+ "propositions": [
+  "Plus loin que d'habitude.",
+  "Tout près, pour ne pas la perdre.",
+  "À la même distance que par beau temps."
+ ],
+ "bonne": 0,
+ "explication": "Réduisez votre vitesse et augmentez la distance.",
+ "pourquoi_faux": [
+  null,
+  "Si elle freine, vous n'aurez pas le temps de vous arrêter.",
+  "Vous voyez le danger plus tard : il faut plus de marge."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "Réduisez votre vitesse et augmentez la distance de sécurité avec le véhicule qui vous précède"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-016",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route enneigée.",
+  "meteo": "neige"
+ },
+ "enonce": "La route est couverte de neige. Combien de fois glisse-t-elle plus qu'une route sèche ?",
+ "propositions": [
+  "2 fois",
+  "Autant, avec de bons pneus",
+  "4 fois"
+ ],
+ "bonne": 2,
+ "explication": "Il faut rouler beaucoup plus lentement et freiner bien plus tôt.",
+ "pourquoi_faux": [
+  "C'est encore plus : 4 fois, et 8 fois avec du verglas.",
+  "Les bons pneus aident, mais la neige reste glissante.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "Une route enneigée est 4 fois plus glissante qu’une route sèche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-017",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Descente enneigée.",
+  "meteo": "neige"
+ },
+ "enonce": "Vous descendez une rue enneigée, par exemple en Pierreuse. Comment ralentissez-vous ?",
+ "propositions": [
+  "En freinant fort d'un coup.",
+  "Au point mort, pour ne pas glisser.",
+  "En petite vitesse, avec le frein moteur."
+ ],
+ "bonne": 2,
+ "explication": "Rétrogradez avant la descente et freinez en douceur.",
+ "pourquoi_faux": [
+  "Les roues glissent et vous perdez la direction.",
+  "Au point mort, le moteur ne retient plus la voiture.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "Utilisez le frein moteur en rétrogradant pour faire ralentir votre véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-018",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Le matin, votre pare-brise est gelé. Pouvez-vous partir avec un petit trou gratté devant vos yeux ?",
+ "propositions": [
+  "Oui, si je roule doucement.",
+  "Non, toutes les vitres doivent être dégagées.",
+  "Oui, le chauffage fera le reste."
+ ],
+ "bonne": 1,
+ "explication": "Grattez l'avant, les côtés et l'arrière. Enlevez aussi la neige des feux et du toit.",
+ "pourquoi_faux": [
+  "Vous ne voyez pas ce qui arrive sur les côtés.",
+  null,
+  "Vous devez bien voir avant de démarrer."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "ne sont pas totalement dégivrés, vous commettez une infraction du 2ème degré"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-019",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:4 mm"
+  ],
+  "alt": "Un pneu."
+ },
+ "enonce": "En dessous de quelle température les pneus hiver tiennent-ils mieux la route ?",
+ "propositions": [
+  "0 °C",
+  "7 °C",
+  "−10 °C"
+ ],
+ "bonne": 1,
+ "explication": "Ce n'est pas seulement une question de neige : la gomme reste souple au froid.",
+ "pourquoi_faux": [
+  "Ils sont déjà meilleurs avant le gel.",
+  null,
+  "L'avantage commence bien plus tôt."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "dès que la température descend en dessous de 7 degrés"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-020",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Quand pouvez-vous mettre des chaînes à neige sur vos pneus ?",
+ "propositions": [
+  "Seulement s'il y a de la neige ou du verglas.",
+  "Pendant tout l'hiver.",
+  "Jamais en Belgique."
+ ],
+ "bonne": 0,
+ "explication": "Enlevez-les dès que la route est dégagée.",
+ "pourquoi_faux": [
+  null,
+  "Sur une route dégagée, elles abîment la chaussée : c'est interdit.",
+  "Elles sont permises avec de la neige ou du verglas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 81.4.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les bandages ne peuvent être munis de chaînes antidérapantes qu'en cas de neige ou de verglas"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-021",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Le soleil bas vous aveugle. Que faites-vous ?",
+ "propositions": [
+  "Je ralentis et je baisse le pare-soleil.",
+  "Je garde ma vitesse, ça va passer.",
+  "Je freine à fond."
+ ],
+ "bonne": 0,
+ "explication": "Un pare-brise propre et des lunettes de soleil aident beaucoup.",
+ "pourquoi_faux": [
+  null,
+  "Vous roulez sans voir.",
+  "Celui qui vous suit est peut-être ébloui aussi."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Visibilité",
+  "lien": "https://www.awsr.be/securite-routiere/visibilite/",
+  "extrait": "Le soleil rasant peut vous aveugler et vous empêcher de voir un obstacle"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-022",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous sortez d'un tunnel un jour de vent violent. À quoi vous attendez-vous ?",
+ "propositions": [
+  "À rien de spécial.",
+  "À un freinage plus court.",
+  "À une poussée sur le côté."
+ ],
+ "bonne": 2,
+ "explication": "Ralentissez et tenez bien le volant : tunnel, pont et dépassement d'un camion sont les endroits à risque.",
+ "pourquoi_faux": [
+  "Le vent frappe d'un coup à la sortie.",
+  "Le vent ne raccourcit pas le freinage.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "Attention à la sortie de tunnels, aux ponts, ou après dépassement d’un poids lourd ou d’un car"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-023",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Votre voiture dérape sur du verglas. Où regardez-vous ?",
+ "propositions": [
+  "L'arbre que je veux éviter.",
+  "Le compteur de vitesse.",
+  "Là où je veux aller."
+ ],
+ "bonne": 2,
+ "explication": "Restez calme, sans freiner ni accélérer, et regardez la sortie.",
+ "pourquoi_faux": [
+  "Vos mains suivent votre regard : vous iriez vers l'arbre.",
+  "Il ne vous aide pas à diriger la voiture.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "Regardez toujours dans la direction vers laquelle vous voulez aller"
+ },
+ "date": "2026-12-27"
+}
+]

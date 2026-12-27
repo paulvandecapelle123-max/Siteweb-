@@ -1,0 +1,2205 @@
+[
+{
+ "id": "03-001",
+ "chapitre": 3,
+ "lecon": "3-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A51"
+  ],
+  "alt": "Triangle à bord rouge, pointe en haut, avec un point d'exclamation."
+ },
+ "enonce": "Un triangle à bord rouge, pointe en haut, annonce en général…",
+ "propositions": [
+  "un danger.",
+  "une obligation.",
+  "une interdiction."
+ ],
+ "bonne": 0,
+ "explication": "Triangle pointe en haut : attention, danger. Vous ralentissez et vous observez. Ici, le point d'exclamation annonce un danger sans symbole spécial.",
+ "pourquoi_faux": [
+  null,
+  "Les obligations sont des ronds bleus.",
+  "Les interdictions sont des ronds à bord rouge."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A51)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Danger non défini par un symbole spécial"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-002",
+ "chapitre": 3,
+ "lecon": "3-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C3"
+  ],
+  "alt": "Rond blanc à bord rouge, vide à l'intérieur."
+ },
+ "enonce": "Un rond blanc à bord rouge indique en général…",
+ "propositions": [
+  "une obligation.",
+  "un simple conseil.",
+  "une interdiction."
+ ],
+ "bonne": 2,
+ "explication": "Rond avec bord rouge : quelque chose est interdit. Le dessin dit quoi, ou à qui.",
+ "pourquoi_faux": [
+  "Une obligation a un fond bleu.",
+  "Un signal d'interdiction doit être respecté.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C3)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Accès interdit, dans les deux sens, à tout conducteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-003",
+ "chapitre": 3,
+ "lecon": "3-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D1"
+  ],
+  "alt": "Rond bleu avec une flèche blanche."
+ },
+ "enonce": "Un rond bleu avec un dessin blanc indique en général…",
+ "propositions": [
+  "une interdiction.",
+  "un danger.",
+  "une obligation."
+ ],
+ "bonne": 2,
+ "explication": "Rond bleu : vous êtes obligé de faire ce qui est montré.",
+ "pourquoi_faux": [
+  "Les interdictions ont un bord rouge.",
+  "Les dangers sont dans des triangles.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 69.3 (D1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Obligation de suivre la direction indiquée par la flèche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-004",
+ "chapitre": 3,
+ "lecon": "3-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "E9a",
+   "ADD:Max 2 h"
+  ],
+  "alt": "Panneau bleu P, avec en dessous un petit panneau bleu : Max 2 h."
+ },
+ "enonce": "À quoi sert le petit panneau bleu placé sous le signal ?",
+ "propositions": [
+  "Il annule le signal.",
+  "Il précise ou limite le signal.",
+  "Il donne un simple conseil."
+ ],
+ "bonne": 1,
+ "explication": "Le panneau additionnel précise le signal du dessus : une distance, une durée, une catégorie de véhicules.",
+ "pourquoi_faux": [
+  "Un panneau additionnel complète, précise ou limite. Il n'annule pas.",
+  null,
+  "Il fait partie du signal et doit être respecté."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 65.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La signification d'un signal routier peut être complétée, précisée ou limitée par une inscription ou un symbole en blanc"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-005",
+ "chapitre": 3,
+ "lecon": "3-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "C43:50",
+   "ADD:300 m"
+  ],
+  "alt": "Signal rond limitant à 50, avec dessous un panneau bleu : 300 m."
+ },
+ "enonce": "Sous ce signal, il est écrit 300 m. Où commence la limitation ?",
+ "propositions": [
+  "Ici, et elle dure 300 mètres.",
+  "Dans environ 300 mètres.",
+  "Ici, et elle dure jusqu'à la nuit."
+ ],
+ "bonne": 1,
+ "explication": "Un signal d'interdiction avec une distance en dessous annonce l'interdiction à l'avance. Vous ralentissez déjà pour être à 50 km/h à temps.",
+ "pourquoi_faux": [
+  "La distance annonce ici le début de l'interdiction, pas sa longueur.",
+  null,
+  "Rien n'indique un horaire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "complété par un panneau additionnel indiquant la distance approximative à laquelle commence l'interdiction"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-006",
+ "chapitre": 3,
+ "lecon": "3-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A21",
+   "D11",
+   "C19"
+  ],
+  "alt": "Trois panneaux : A est un triangle, B un rond bleu, C un rond à bord rouge."
+ },
+ "enonce": "De gauche à droite, ces signaux sont A, B et C. Lequel interdit le passage aux piétons ?",
+ "propositions": [
+  "A",
+  "B",
+  "C"
+ ],
+ "bonne": 2,
+ "explication": "Même dessin, trois sens : triangle, danger. Rond bleu, obligation. Rond à bord rouge, interdiction.",
+ "pourquoi_faux": [
+  "Le triangle A annonce un passage pour piétons.",
+  "Le rond bleu B est un chemin obligatoire pour les piétons.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C19)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Accès interdit aux piétons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-007",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A1a"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une flèche qui part vers la gauche."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Virage dangereux à gauche.",
+  "Obligation de tourner à gauche.",
+  "Virage dangereux à droite."
+ ],
+ "bonne": 0,
+ "explication": "Le dessin montre la forme de la route. Vous ralentissez avant le virage, pas dedans.",
+ "pourquoi_faux": [
+  null,
+  "L'obligation est un rond bleu avec une flèche.",
+  "La courbe du dessin part vers la gauche."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A1a)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A1a. Virage dangereux"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-008",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A1c"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une flèche en zigzag qui commence vers la gauche."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Plusieurs virages, le premier à gauche.",
+  "Plusieurs virages, le premier à droite.",
+  "Route glissante."
+ ],
+ "bonne": 0,
+ "explication": "La flèche se lit du bas vers le haut. Ici, elle part d'abord vers la gauche.",
+ "pourquoi_faux": [
+  null,
+  "Regardez le bas du dessin : la flèche part d'abord vers la gauche.",
+  "Ce danger porte un autre signal, avec une voiture qui dérape ou un flocon."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A1c)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Double virage ou succession de plus de deux virages, le premier à gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-009",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A3"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une pente et 10 %. La pente descend vers la droite."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Montée à forte inclinaison.",
+  "Interdit aux véhicules de plus de 10 tonnes.",
+  "Descente dangereuse."
+ ],
+ "bonne": 2,
+ "explication": "Dans une longue descente, vous rétrogradez pour utiliser le frein moteur. Les freins chauffent moins.",
+ "pourquoi_faux": [
+  "Ici la pente descend quand on lit de gauche à droite.",
+  "10 % est l'inclinaison de la route, pas un poids.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A3)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A3. Descente dangereuse."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-010",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A7a"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec deux traits noirs qui se rapprochent des deux côtés."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "La route se divise en deux.",
+  "Fin de la bande de gauche.",
+  "La chaussée devient plus étroite."
+ ],
+ "bonne": 2,
+ "explication": "Vous ralentissez et vous vous attendez à croiser difficilement.",
+ "pourquoi_faux": [
+  "Les bords se rapprochent : il y a moins de place.",
+  "Ici, les deux côtés se resserrent.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A7a)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Rétrécissement de la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-011",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A13"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec deux bosses avec un creux."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Un dispositif surélevé placé pour ralentir.",
+  "Un creux ou une bosse sur la route.",
+  "Des chutes de pierres."
+ ],
+ "bonne": 1,
+ "explication": "A13 annonce un cassis ou un dos d'âne : la route est déformée. Vous ralentissez.",
+ "pourquoi_faux": [
+  "Ce signal-là, A14, montre une seule bosse.",
+  null,
+  "Les chutes de pierres montrent une paroi et des cailloux."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A13)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Cassis ou dos d'âne"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-012",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A15"
+  ],
+  "alt": "Panneau bleu avec un flocon blanc."
+ },
+ "enonce": "En hiver, ce signal vous avertit de quel danger ?",
+ "propositions": [
+  "Les pneus neige sont obligatoires.",
+  "La chaussée peut être glissante à cause du verglas ou de la neige.",
+  "La route est fermée."
+ ],
+ "bonne": 1,
+ "explication": "Vous ralentissez, vous gardez une grande distance et vous évitez les gestes brusques.",
+ "pourquoi_faux": [
+  "Le signal avertit d'un danger, il n'impose pas d'équipement.",
+  null,
+  "Une route fermée porte un signal d'interdiction."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A15)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "pour indiquer que la voie publique peut être rendue glissante pour cause de verglas ou de neige"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-013",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A17"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une voiture qui projette des petits cailloux."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Projection de gravillons.",
+  "Chutes de pierres.",
+  "Route réservée aux véhicules tout-terrain."
+ ],
+ "bonne": 0,
+ "explication": "Vous roulez doucement et vous gardez vos distances, pour éviter l'éclat dans le pare-brise.",
+ "pourquoi_faux": [
+  null,
+  "Pour les chutes de pierres, les cailloux tombent d'une paroi.",
+  "Un triangle annonce un danger, pas une réservation."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A17)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Projection de gravillons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-014",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A37"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une manche à air gonflée par le vent."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Vent latéral.",
+  "Aéroport à proximité.",
+  "Zone de pêche."
+ ],
+ "bonne": 0,
+ "explication": "Le vent de côté peut faire dévier la voiture, surtout sur un pont ou en dépassant un camion. Vous tenez bien le volant et vous ralentissez.",
+ "pourquoi_faux": [
+  null,
+  "Les avions à basse altitude ont un signal avec un avion.",
+  "Le dessin est une manche à air, qui montre le vent."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A37)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A37. Vent latéral."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-015",
+ "chapitre": 3,
+ "lecon": "3-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A11"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une voiture qui tombe dans l'eau."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "La route peut être inondée.",
+  "Un pont mobile.",
+  "La route débouche sur un quai ou une berge."
+ ],
+ "bonne": 2,
+ "explication": "Au bout de la route, il y a l'eau. À Liège, on peut trouver ce genre d'endroit près de la Meuse.",
+ "pourquoi_faux": [
+  "Le dessin montre une voiture qui tombe d'un quai.",
+  "Le pont mobile est un signal différent, avec un pont qui s'ouvre.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A11)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Débouché sur un quai ou une berge"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-016",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A23"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec deux enfants qui courent."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Rue interdite aux enfants.",
+  "Chemin obligatoire pour les piétons.",
+  "Endroit où il y a souvent des enfants."
+ ],
+ "bonne": 2,
+ "explication": "Une école ou une plaine de jeux est proche. Un enfant peut surgir : vous ralentissez et vous êtes prêt à freiner.",
+ "pourquoi_faux": [
+  "Un triangle annonce un danger, il n'interdit rien.",
+  "Ce serait un rond bleu.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A23)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Endroit spécialement fréquenté par des enfants"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-017",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A21"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec un piéton sur des bandes, en noir."
+ },
+ "enonce": "Que vous annonce ce triangle ?",
+ "propositions": [
+  "Vous êtes à la hauteur du passage pour piétons.",
+  "Vous approchez d'un passage pour piétons.",
+  "Les piétons sont interdits."
+ ],
+ "bonne": 1,
+ "explication": "A21 prévient avant. F49, le carré bleu, est placé au passage. Vous approchez à allure modérée.",
+ "pourquoi_faux": [
+  "À la hauteur du passage, on place le signal carré bleu F49.",
+  null,
+  "L'interdiction serait un rond à bord rouge."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A21)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A21. Passage pour piétons."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-018",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A25"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec un vélo."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Piste cyclable obligatoire.",
+  "Des cyclistes traversent ou arrivent sur la chaussée.",
+  "Accès interdit aux cyclistes."
+ ],
+ "bonne": 1,
+ "explication": "Le signal annonce un passage pour cyclistes, ou l'endroit où une piste cyclable débouche sur la chaussée.",
+ "pourquoi_faux": [
+  "Ce serait un rond bleu avec un vélo.",
+  null,
+  "Ce serait un rond à bord rouge avec un vélo."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A25)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ou endroit où ces conducteurs débouchent d'une piste cyclable sur la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-019",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A27"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec un cerf qui bondit."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Du gros gibier peut traverser.",
+  "Des vaches peuvent traverser.",
+  "Vous entrez dans un parc animalier."
+ ],
+ "bonne": 0,
+ "explication": "En Ardenne, surtout à l'aube et au crépuscule, vous ralentissez. Si un animal traverse, un autre suit souvent.",
+ "pourquoi_faux": [
+  null,
+  "Le bétail a son propre signal, avec une vache.",
+  "Un triangle annonce un danger sur la route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A27)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Traversée de gros gibier"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-020",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A31"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec un homme qui pelle un tas."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Travaux.",
+  "Fin des travaux.",
+  "Passage pour piétons."
+ ],
+ "bonne": 0,
+ "explication": "Vous ralentissez, vous suivez les marques orange et vous faites attention aux ouvriers.",
+ "pourquoi_faux": [
+  null,
+  "La fin des travaux est un panneau bleu barré de rouge.",
+  "L'homme tient une pelle devant un tas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A31)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A31. Travaux. A33. Signaux lumineux"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-021",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A41"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une barrière."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Un passage à niveau sans barrières.",
+  "Une prairie clôturée.",
+  "Un passage à niveau avec barrières."
+ ],
+ "bonne": 2,
+ "explication": "Barrière sur le dessin : il y a des barrières. Locomotive sur le dessin : il n'y en a pas.",
+ "pourquoi_faux": [
+  "Celui-là montre une locomotive.",
+  "La barrière du dessin est celle d'un passage à niveau.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A41)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Passage à niveau avec barrières"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-022",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A43"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une locomotive à vapeur."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Un passage à niveau avec barrières.",
+  "Une gare.",
+  "Un passage à niveau sans barrières."
+ ],
+ "bonne": 2,
+ "explication": "Sans barrières, vous ralentissez fortement, vous regardez et vous écoutez des deux côtés.",
+ "pourquoi_faux": [
+  "Celui-là montre une barrière.",
+  "Un triangle annonce un danger, pas un service.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A43)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Passage à niveau sans barrières"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-023",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A45"
+  ],
+  "alt": "Croix de Saint-André rouge et blanche, sur un poteau."
+ },
+ "enonce": "Cette croix est placée juste avant une voie ferrée. Que veut-elle dire ?",
+ "propositions": [
+  "Passage à niveau à plusieurs voies.",
+  "Passage à niveau à une seule voie.",
+  "Voie ferrée abandonnée."
+ ],
+ "bonne": 1,
+ "explication": "Une croix simple : une voie. Une croix double : deux voies ou plus. Dans ce cas, un second train peut arriver après le premier.",
+ "pourquoi_faux": [
+  "Pour plusieurs voies, la croix a des branches en plus dans le bas.",
+  null,
+  "La croix marque un passage à niveau : un train peut arriver."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A45)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Passage à niveau à voie unique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-024",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A39"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec deux flèches de sens opposés."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Vous avez la priorité sur ceux d'en face.",
+  "Des voitures arrivent maintenant en face de vous.",
+  "Vous pouvez dépasser."
+ ],
+ "bonne": 1,
+ "explication": "Après une partie à sens unique, la route repasse à double sens. Vous reprenez votre place à droite.",
+ "pourquoi_faux": [
+  "La priorité dans un passage étroit est un panneau carré bleu.",
+  null,
+  "Ce signal avertit au contraire du trafic en sens inverse."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A39)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Circulation admise dans les deux sens après une section de chaussée à sens unique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-025",
+ "chapitre": 3,
+ "lecon": "3-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A50"
+  ],
+  "alt": "Triangle blanc à bord rouge, pointe en haut, avec une file de voitures."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "File de voitures devant vous.",
+  "Route réservée aux voitures.",
+  "Interdiction de dépasser."
+ ],
+ "bonne": 0,
+ "explication": "Vous ralentissez tôt et vous gardez vos distances. L'arrière d'un bouchon est un endroit dangereux.",
+ "pourquoi_faux": [
+  null,
+  "Le triangle annonce un danger, ici un bouchon.",
+  "Ce signal est un rond avec deux voitures."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A50)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A50. File. A51. Danger non défini"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-026",
+ "chapitre": 3,
+ "lecon": "3-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route étroite avec un signal rond : flèche noire vers le bas et flèche rouge vers le haut.",
+  "panneaux": [
+   "B19"
+  ],
+  "devant": [
+   {
+    "x": 20,
+    "s": 0.3,
+    "couleur": "grise"
+   }
+  ]
+ },
+ "enonce": "Le passage est étroit et une voiture arrive en face. Que faites-vous ?",
+ "propositions": [
+  "Je la laisse passer.",
+  "Je passe d'abord : ma flèche est la plus grande.",
+  "Je passe d'abord si je suis plus près."
+ ],
+ "bonne": 0,
+ "explication": "B19 : la flèche rouge va dans votre sens, vous cédez le passage à ceux d'en face.",
+ "pourquoi_faux": [
+  null,
+  "La flèche rouge est la vôtre : elle montre que vous cédez.",
+  "Le signal règle la priorité, pas la distance."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B19)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Obligation de céder le passage aux conducteurs venant en sens opposé."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-027",
+ "chapitre": 3,
+ "lecon": "3-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B21"
+  ],
+  "alt": "Carré bleu : flèche blanche vers le haut et flèche rouge vers le bas."
+ },
+ "enonce": "Vous voyez ce signal avant un passage étroit. Qui passe en premier ?",
+ "propositions": [
+  "Ceux qui viennent en face.",
+  "Celui qui arrive le premier.",
+  "Moi."
+ ],
+ "bonne": 2,
+ "explication": "B21, le carré bleu, vous donne la priorité. Vous restez prudent : l'autre peut déjà être engagé.",
+ "pourquoi_faux": [
+  "Leur flèche est la rouge : c'est à eux de céder.",
+  "Le signal vous donne la priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B21)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Priorité de passage par rapport aux conducteurs venant en sens opposé."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-028",
+ "chapitre": 3,
+ "lecon": "3-4",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B19",
+   "B21"
+  ],
+  "alt": "Deux panneaux : A est un rond à bord rouge avec deux flèches, B un carré bleu avec deux flèches."
+ },
+ "enonce": "Quel signal vous oblige à céder le passage à ceux d'en face ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 0,
+ "explication": "Rond rouge : je cède. Carré bleu : je passe.",
+ "pourquoi_faux": [
+  null,
+  "Le carré bleu B vous donne la priorité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B19 et B21)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "B19. Passage étroit"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-029",
+ "chapitre": 3,
+ "lecon": "3-4",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B9"
+  ],
+  "alt": "Losange jaune à bord blanc."
+ },
+ "enonce": "Ce signal vous donne la priorité jusqu'à quel signal ?",
+ "propositions": [
+  "Le premier carrefour.",
+  "Le premier signal de danger.",
+  "Le losange barré B11."
+ ],
+ "bonne": 2,
+ "explication": "La voie reste prioritaire jusqu'au signal B11. Un signal B1 ou B5 sur votre route peut aussi vous obliger à céder.",
+ "pourquoi_faux": [
+  "B9 marque une voie prioritaire : elle continue aux carrefours suivants.",
+  "Un signal de danger ne met pas fin à la voie prioritaire.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B9 et B11)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "B11. Fin de voie prioritaire."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-030",
+ "chapitre": 3,
+ "lecon": "3-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B15",
+   "B17"
+  ],
+  "alt": "Deux triangles : A avec une large flèche croisée d'un trait fin, B avec une croix noire."
+ },
+ "enonce": "Vous arrivez à un carrefour. Avec quel signal devez-vous céder le passage à droite ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "B17, la croix, rappelle la priorité de droite. B15, la flèche large, vous donne la priorité à ce carrefour.",
+ "pourquoi_faux": [
+  "A est le signal B15 : la flèche large vous donne la priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B17)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Carrefour où la priorité de droite est applicable"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-031",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "À l'entrée d'une rue, un rond rouge avec une barre blanche horizontale.",
+  "decor": "ville",
+  "panneaux": [
+   "C1"
+  ]
+ },
+ "enonce": "Vous voulez entrer dans cette rue en voiture. Que faites-vous ?",
+ "propositions": [
+  "J'entre lentement.",
+  "Je n'entre pas.",
+  "J'entre si la rue est vide."
+ ],
+ "bonne": 1,
+ "explication": "C1 : sens interdit pour tout conducteur. Entrer est une faute grave.",
+ "pourquoi_faux": [
+  "Le sens interdit vaut quelle que soit la vitesse.",
+  null,
+  "Des voitures peuvent arriver en face à tout moment."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 39°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Sens interdit pour tout conducteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-032",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C1",
+   "C3"
+  ],
+  "alt": "Deux panneaux : A est un rond rouge avec une barre blanche, B un rond blanc à bord rouge, vide."
+ },
+ "enonce": "Quel signal interdit l'accès dans les deux sens ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "C1 : vous ne pouvez pas entrer par ici. C3 : la rue est fermée à tous les conducteurs, dans les deux sens.",
+ "pourquoi_faux": [
+  "A interdit seulement d'entrer par ce côté : la rue est à sens unique.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C3)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Accès interdit, dans les deux sens, à tout conducteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-033",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C35"
+  ],
+  "alt": "Rond blanc à bord rouge avec une voiture rouge à gauche d'une voiture noire."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Interdiction de rouler à deux de front.",
+  "Interdiction de dépasser par la gauche.",
+  "Route interdite aux voitures."
+ ],
+ "bonne": 1,
+ "explication": "C35 interdit de dépasser une voiture par la gauche, jusqu'au prochain carrefour inclus. Le non-respect est une faute grave.",
+ "pourquoi_faux": [
+  "Le signal concerne le dépassement.",
+  null,
+  "L'interdiction d'accès montre une seule voiture."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 43°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C35)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "interdiction de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-034",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "alt": "Signal d'interdiction de dépasser. Devant vous, une moto lente.",
+  "panneaux": [
+   "C35"
+  ]
+ },
+ "enonce": "Avec ce signal, pouvez-vous dépasser une moto à deux roues par la gauche ?",
+ "propositions": [
+  "Oui, si le dépassement est sûr.",
+  "Non, tout dépassement est interdit.",
+  "Oui, mais seulement par la droite."
+ ],
+ "bonne": 0,
+ "explication": "C35 parle des véhicules attelés et des véhicules à plus de deux roues. Une moto ou un vélo peut donc être dépassé, si la visibilité et les lignes le permettent.",
+ "pourquoi_faux": [
+  null,
+  "L'interdiction vise les véhicules à plus de deux roues et les attelages.",
+  "Le dépassement se fait à gauche."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C35)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "interdiction de dépasser par la gauche un véhicule attelé ou un véhicule à plus de deux roues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-035",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Signal d'interdiction de dépasser suivi d'un carrefour.",
+  "panneaux": [
+   "C35"
+  ],
+  "carrefour": true
+ },
+ "enonce": "Ce signal n'est pas répété. Jusqu'où l'interdiction de dépasser vaut-elle ?",
+ "propositions": [
+  "Jusqu'au prochain carrefour inclus.",
+  "Jusqu'au prochain virage.",
+  "Pendant un kilomètre."
+ ],
+ "bonne": 0,
+ "explication": "L'interdiction finit après le prochain carrefour, ou plus tôt avec le signal de fin C37 ou C46.",
+ "pourquoi_faux": [
+  null,
+  "Le virage ne met pas fin à ce signal.",
+  "Le Code ne donne aucune distance de ce genre."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 43°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C35)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A partir du signal jusqu'au prochain carrefour inclus, interdiction de dépasser par la gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-036",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C46"
+  ],
+  "alt": "Rond blanc à bord gris, barré d'un trait noir, sans dessin."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Fin de l'agglomération.",
+  "Interdiction de stationner.",
+  "Fin des interdictions locales pour les véhicules qui roulent."
+ ],
+ "bonne": 2,
+ "explication": "C46 met fin aux interdictions locales, comme la vitesse ou le dépassement. Les règles générales reprennent.",
+ "pourquoi_faux": [
+  "La fin d'agglomération montre le nom de la ville, barré de rouge.",
+  "Le stationnement interdit est un rond bleu à bord rouge.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C46)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Fin de toutes les interdictions locales imposées aux véhicules en mouvement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-037",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C31a"
+  ],
+  "alt": "Rond blanc à bord rouge avec une flèche vers la droite, barrée de rouge."
+ },
+ "enonce": "Ce signal est placé avant un carrefour. Que ne pouvez-vous pas faire ?",
+ "propositions": [
+  "Aller tout droit au prochain carrefour.",
+  "Tourner à droite pendant toute la rue.",
+  "Tourner à droite au prochain carrefour."
+ ],
+ "bonne": 2,
+ "explication": "La flèche barrée montre la direction interdite, au prochain carrefour seulement.",
+ "pourquoi_faux": [
+  "Seule la direction de la flèche est interdite.",
+  "Le signal vaut pour le prochain carrefour.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C31)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Au prochain carrefour, interdiction de tourner dans le sens indiqués par la flèche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-038",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C33"
+  ],
+  "alt": "Rond blanc à bord rouge avec une flèche qui fait demi-tour, barrée de rouge."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Interdiction de tourner à gauche.",
+  "Demi-tour interdit.",
+  "Rond-point fermé."
+ ],
+ "bonne": 1,
+ "explication": "L'interdiction de faire demi-tour vaut jusqu'au prochain carrefour inclus.",
+ "pourquoi_faux": [
+  "Le dessin montre une flèche qui revient complètement en arrière.",
+  null,
+  "Le signal vise le demi-tour."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C33)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "inclus, interdiction de faire demi-tour"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-039",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C29"
+  ],
+  "alt": "Rond blanc à bord rouge avec 3,50 m entre deux flèches verticales."
+ },
+ "enonce": "Votre camionnette mesure 3,60 m de haut avec son chargement. Pouvez-vous passer ?",
+ "propositions": [
+  "Oui, car 10 cm de trop ne comptent pas.",
+  "Non.",
+  "Oui, car le chargement ne compte pas."
+ ],
+ "bonne": 1,
+ "explication": "C29 limite la hauteur, chargement compris. Vous devez connaître la hauteur de votre véhicule.",
+ "pourquoi_faux": [
+  "La limite est exacte : au-dessus, l'accès est interdit.",
+  null,
+  "La hauteur se mesure chargement compris."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C29)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Accès interdit aux conducteurs de véhicules ayant, chargement compris, une hauteur supérieure à celle indiquée."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-040",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C21"
+  ],
+  "alt": "Rond blanc à bord rouge avec 5,5 t."
+ },
+ "enonce": "Ce signal interdit l'accès aux véhicules de plus de 5,5 tonnes. De quelle masse parle-t-on ?",
+ "propositions": [
+  "La masse réelle, avec le chargement et les personnes.",
+  "La masse à vide du véhicule.",
+  "La masse de la remorque seulement."
+ ],
+ "bonne": 0,
+ "explication": "C21 vise la masse en charge : le véhicule, son chargement et ses occupants. Il protège souvent un pont fragile.",
+ "pourquoi_faux": [
+  null,
+  "Le Code parle de la masse en charge.",
+  "Le signal vise le véhicule avec son chargement."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 39/1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C21)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "dont la masse en charge dépasse la masse indiquée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-041",
+ "chapitre": 3,
+ "lecon": "3-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C5"
+  ],
+  "alt": "Rond blanc à bord rouge avec une voiture vue de face."
+ },
+ "enonce": "Pouvez-vous entrer en voiture dans une rue qui porte ce signal ?",
+ "propositions": [
+  "Non.",
+  "Oui, si je roule au pas.",
+  "Oui, le signal vise seulement les camions."
+ ],
+ "bonne": 0,
+ "explication": "C5 interdit l'accès aux véhicules à moteur à plus de deux roues et aux motos avec side-car.",
+ "pourquoi_faux": [
+  null,
+  "L'accès est interdit, quelle que soit l'allure.",
+  "Le signal vise tous les véhicules à moteur à plus de deux roues."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C5)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Accès interdit aux conducteurs de véhicules à moteur à plus de deux roues et de motocyclettes avec side-car."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-042",
+ "chapitre": 3,
+ "lecon": "3-6",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D1"
+  ],
+  "alt": "Rond bleu avec une flèche blanche qui tourne vers la gauche."
+ },
+ "enonce": "Que devez-vous faire à ce signal ?",
+ "propositions": [
+  "Éviter la direction de la flèche.",
+  "Choisir : c'est un conseil.",
+  "Suivre la direction de la flèche."
+ ],
+ "bonne": 2,
+ "explication": "Le rond bleu impose la direction montrée.",
+ "pourquoi_faux": [
+  "Le bleu oblige. L'interdiction aurait un bord rouge.",
+  "Un rond bleu est une obligation.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 69.3 (D1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Obligation de suivre la direction indiquée par la flèche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-043",
+ "chapitre": 3,
+ "lecon": "3-6",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D3"
+  ],
+  "alt": "Rond bleu avec deux flèches : tout droit et à droite."
+ },
+ "enonce": "Quelles directions pouvez-vous prendre ?",
+ "propositions": [
+  "Seulement à droite.",
+  "Toutes, sauf à droite.",
+  "Tout droit ou à droite."
+ ],
+ "bonne": 2,
+ "explication": "Vous devez prendre l'une des directions montrées. Ici, tourner à gauche n'est pas permis.",
+ "pourquoi_faux": [
+  "Deux flèches : vous avez le choix entre les deux directions.",
+  "Le signal montre ce que vous devez choisir, pas ce qui est interdit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 69.3 (D3)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Obligation de suivre une des directions indiquées par les flèches"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-044",
+ "chapitre": 3,
+ "lecon": "3-6",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D7"
+  ],
+  "alt": "Rond bleu avec un vélo blanc."
+ },
+ "enonce": "Que signifie ce signal pour un cycliste ?",
+ "propositions": [
+  "Il ne peut pas rouler ici.",
+  "Il doit suivre la piste cyclable.",
+  "Il peut choisir la chaussée ou la piste."
+ ],
+ "bonne": 1,
+ "explication": "D7 marque une piste cyclable obligatoire. Vous, en voiture, ne pouvez ni y rouler ni vous y arrêter.",
+ "pourquoi_faux": [
+  "L'interdiction aux vélos est un rond à bord rouge.",
+  null,
+  "La piste est obligatoire si elle est praticable, sauf exceptions."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 69.3 (D7)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "D7. Piste cyclable obligatoire."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-045",
+ "chapitre": 3,
+ "lecon": "3-6",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D7",
+   "C11"
+  ],
+  "alt": "Deux panneaux ronds : A bleu avec un vélo, B blanc à bord rouge avec un vélo."
+ },
+ "enonce": "Quel signal interdit l'accès aux vélos ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "Bord rouge : interdiction. Fond bleu : obligation. C'est toujours la même logique.",
+ "pourquoi_faux": [
+  "A est la piste cyclable obligatoire.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C11)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Accès interdit aux conducteurs de cycles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-046",
+ "chapitre": 3,
+ "lecon": "3-6",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D9",
+   "D10"
+  ],
+  "alt": "Deux ronds bleus : A montre un piéton et un vélo séparés par un trait, B les montre l'un au-dessus de l'autre, sans trait."
+ },
+ "enonce": "Sur quel chemin les piétons et les cyclistes ont-ils chacun leur côté ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 0,
+ "explication": "D9, avec un trait : chacun son côté. D10, sans trait : piétons et cyclistes partagent le même espace.",
+ "pourquoi_faux": [
+  null,
+  "Sans trait de séparation, l'espace est commun."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 69.3 (D9)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Partie de la voie publique réservée à la circulation des piétons, des bicyclettes et des cyclomoteurs à deux roues classe A"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-047",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "E1"
+  ],
+  "alt": "Rond bleu à bord rouge avec une seule barre rouge."
+ },
+ "enonce": "Que vous interdit ce signal ?",
+ "propositions": [
+  "De vous arrêter, même un instant.",
+  "De stationner.",
+  "D'entrer dans la rue."
+ ],
+ "bonne": 1,
+ "explication": "Une barre : stationnement interdit. Deux barres en croix : arrêt et stationnement interdits.",
+ "pourquoi_faux": [
+  "Une seule barre : l'arrêt pour déposer quelqu'un reste permis.",
+  null,
+  "Ce signal ne parle que du stationnement."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.1 (E1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "E1. Stationnement interdit."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-048",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "E3"
+  ],
+  "alt": "Rond bleu à bord rouge avec deux barres rouges en croix."
+ },
+ "enonce": "Pouvez-vous vous arrêter ici pour déposer un ami ?",
+ "propositions": [
+  "Non.",
+  "Oui, si je fais vite.",
+  "Oui, si je reste au volant."
+ ],
+ "bonne": 0,
+ "explication": "La croix rouge de E3 interdit l'arrêt et le stationnement.",
+ "pourquoi_faux": [
+  null,
+  "E3 interdit même un arrêt très court.",
+  "Rester au volant ne change rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.1 (E3)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "E3. Arrêt et stationnement interdits."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-049",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "E5"
+  ],
+  "alt": "Rond bleu à bord rouge avec une barre rouge et 1-15."
+ },
+ "enonce": "Nous sommes le 10 du mois. Pouvez-vous stationner du côté de ce signal ?",
+ "propositions": [
+  "Non.",
+  "Oui, car c'est permis du 1er au 15.",
+  "Oui, mais seulement la nuit."
+ ],
+ "bonne": 0,
+ "explication": "E5 interdit le stationnement du 1er au 15 du mois, du côté où il est placé.",
+ "pourquoi_faux": [
+  null,
+  "Les chiffres donnent la période de l'interdiction.",
+  "Le signal ne parle pas d'heures."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.1 (E5)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "E5. Stationnement interdit du 1er au 15 du mois."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-050",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus : signal de stationnement interdit à droite, puis un carrefour.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 90,
+  "panneaux": [
+   {
+    "code": "E1",
+    "x": 236,
+    "y": 230,
+    "h": 34
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250
+   }
+  ]
+ },
+ "enonce": "Le signal E1 est placé à droite et n'est suivi d'aucun autre signal. Jusqu'où l'interdiction vaut-elle ?",
+ "propositions": [
+  "Jusqu'au bout de la rue, des deux côtés.",
+  "Pendant 50 mètres.",
+  "Jusqu'au prochain carrefour, de ce côté."
+ ],
+ "bonne": 2,
+ "explication": "Les signaux d'arrêt et de stationnement valent de leur côté, du signal au prochain carrefour.",
+ "pourquoi_faux": [
+  "Le signal vaut seulement de son côté et s'arrête au carrefour.",
+  "Le Code ne fixe pas une telle distance.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ont effet du côté de la voie publique où ils sont placés et à partir du signal jusqu'au prochain carrefour"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-051",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "E9e"
+  ],
+  "alt": "Panneau bleu P avec une voiture entièrement posée sur un trait surélevé."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Je dois stationner sur la chaussée.",
+  "Je ne peux pas stationner ici.",
+  "Je dois stationner sur l'accotement ou le trottoir."
+ ],
+ "bonne": 2,
+ "explication": "Ici, le stationnement est obligatoire hors de la chaussée. C'est l'exception : normalement, on ne se gare pas sur un trottoir.",
+ "pourquoi_faux": [
+  "Le signal montre la voiture hors de la chaussée.",
+  "Le P bleu autorise et règle le stationnement.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.1 (E9e)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Stationnement obligatoire sur l'accotement ou sur le trottoir."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-052",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "E9c"
+  ],
+  "alt": "Panneau bleu P avec un camion."
+ },
+ "enonce": "Pouvez-vous stationner ici avec une voiture ?",
+ "propositions": [
+  "Oui, la nuit.",
+  "Non.",
+  "Oui, si la place est libre."
+ ],
+ "bonne": 1,
+ "explication": "Le dessin sous le P montre à qui la place est réservée. Ici : camionnettes et camions.",
+ "pourquoi_faux": [
+  "Aucune heure n'est indiquée.",
+  null,
+  "La place est réservée aux camionnettes et aux camions."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.1 (E9c)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Stationnement réservé aux camionnettes et camions"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-053",
+ "chapitre": 3,
+ "lecon": "3-7",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "ZE1"
+  ],
+  "alt": "Panneau blanc de zone avec le signal de stationnement interdit."
+ },
+ "enonce": "Le signal « stationnement interdit » est dans un panneau ZONE. Jusqu'où vaut-il ?",
+ "propositions": [
+  "Jusqu'au prochain carrefour seulement.",
+  "Dans toute la zone, jusqu'au panneau de fin.",
+  "Seulement devant le panneau."
+ ],
+ "bonne": 1,
+ "explication": "Avec le mot ZONE, la règle vaut dans toutes les rues de la zone, jusqu'au signal de fin.",
+ "pourquoi_faux": [
+  "C'est la règle sans le mot ZONE. Une zone continue après les carrefours.",
+  null,
+  "Une zone couvre plusieurs rues."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 65.5.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La réglementation a effet dans toute la zone ainsi délimitée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-054",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F49"
+  ],
+  "alt": "Carré bleu avec un triangle blanc et un piéton sur un passage."
+ },
+ "enonce": "Où ce signal est-il placé ?",
+ "propositions": [
+  "À la hauteur d'un passage pour piétons.",
+  "À l'entrée d'une zone piétonne.",
+  "À l'entrée d'un chemin interdit aux piétons."
+ ],
+ "bonne": 0,
+ "explication": "F49 montre où se trouve le passage pour piétons. Vous approchez à allure modérée.",
+ "pourquoi_faux": [
+  null,
+  "La zone piétonne est un grand panneau blanc avec le mot ZONE.",
+  "Un panneau carré bleu informe, il n'interdit pas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F49)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F49. Passage pour piétons."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-055",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F45"
+  ],
+  "alt": "Panneau bleu avec un T blanc dont la barre du haut est rouge."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Voie sans issue.",
+  "Priorité au prochain carrefour.",
+  "Route barrée par des travaux."
+ ],
+ "bonne": 0,
+ "explication": "La rue est un cul-de-sac. Vous pouvez y entrer, mais vous devrez faire demi-tour.",
+ "pourquoi_faux": [
+  null,
+  "Les signaux de priorité ont d'autres formes.",
+  "Les travaux ont un triangle avec un ouvrier."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F45)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F45. Voie sans issue."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-056",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F19"
+  ],
+  "alt": "Panneau bleu avec une flèche blanche vers le haut."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Obligation d'aller tout droit au carrefour.",
+  "J'ai la priorité au carrefour.",
+  "La rue est à sens unique."
+ ],
+ "bonne": 2,
+ "explication": "Carré bleu avec une flèche : rue à sens unique dans ce sens. Personne ne devrait arriver en face, sauf des cyclistes si un panneau l'autorise.",
+ "pourquoi_faux": [
+  "L'obligation est un rond bleu, pas un carré.",
+  "Le signal ne parle pas de priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F19)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F19. Voie publique à sens unique."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-057",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F13"
+  ],
+  "alt": "Panneau bleu avec deux flèches blanches de sélection."
+ },
+ "enonce": "Que vous demande ce signal ?",
+ "propositions": [
+  "Suivre la bande de gauche dans tous les cas.",
+  "Rouler sur deux files dans la même bande.",
+  "Choisir ma bande selon ma direction."
+ ],
+ "bonne": 2,
+ "explication": "Le signal annonce des flèches au sol. Choisissez votre bande à temps : ensuite, vous devrez suivre la flèche.",
+ "pourquoi_faux": [
+  "Vous choisissez la bande de votre direction.",
+  "Le signal annonce des flèches peintes sur la chaussée.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F13)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Signal annonçant des flèches sur la chaussée et prescrivant le choix d'une bande de circulation."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-058",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F17"
+  ],
+  "alt": "Panneau bleu : une bande est marquée BUS, à droite des autres."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Un arrêt de bus se trouve à 100 mètres.",
+  "La bande de droite est réservée aux bus.",
+  "Tous doivent rouler sur la bande de droite."
+ ],
+ "bonne": 1,
+ "explication": "En voiture, vous ne roulez pas sur la bande bus. Vous pouvez y passer juste avant un carrefour pour changer de direction.",
+ "pourquoi_faux": [
+  "Aucune distance n'est indiquée.",
+  null,
+  "Au contraire, elle est réservée."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F17)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Indication des bandes de circulation d'une chaussée parmi lesquelles une est réservée aux autobus."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-059",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F79"
+  ],
+  "alt": "Panneau orange : trois flèches, celle de droite est coupée, avec 1500 m."
+ },
+ "enonce": "Ce panneau orange annonce quoi ?",
+ "propositions": [
+  "Une bande supplémentaire dans 1.500 mètres.",
+  "Moins de bandes, dans 1.500 mètres.",
+  "Une sortie d'autoroute."
+ ],
+ "bonne": 1,
+ "explication": "À cause de travaux, une bande va disparaître. Vous avez le temps de changer de bande calmement.",
+ "pourquoi_faux": [
+  "Le dessin montre une bande qui s'arrête.",
+  null,
+  "L'orange annonce des travaux."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F79)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Signal de préavis annonçant la réduction du nombre de bandes de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-060",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F91"
+  ],
+  "alt": "Panneau bleu : trois flèches, avec 90 sur l'une et 70 sur l'autre."
+ },
+ "enonce": "Vous roulez sur la bande qui porte le chiffre 70. Quelle est votre vitesse maximale ?",
+ "propositions": [
+  "70 km/h",
+  "90 km/h",
+  "80 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Sur ce panneau, la limite dépend de la bande. Vous respectez le chiffre qui est sur la vôtre.",
+ "pourquoi_faux": [
+  null,
+  "90 vaut pour l'autre bande.",
+  "On ne fait pas la moyenne : chaque bande a sa limite."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F91)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "prescrivant une réglementation qui ne s'applique qu'à une ou plusieurs bandes de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-061",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F117"
+  ],
+  "alt": "Panneau blanc ZONE avec un rond à bord rouge et une voiture qui fume."
+ },
+ "enonce": "Que signifie ce signal ?",
+ "propositions": [
+  "Entrée d'une zone de basses émissions.",
+  "Interdiction de fumer dans la voiture.",
+  "Zone réservée aux véhicules électriques."
+ ],
+ "bonne": 0,
+ "explication": "Dans cette zone, certains véhicules polluants ne peuvent pas entrer. Vérifiez les règles de la ville avant d'y aller.",
+ "pourquoi_faux": [
+  null,
+  "Le dessin montre les gaz de la voiture.",
+  "La zone vise les véhicules les plus polluants, pas tous les moteurs."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F117)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Début d’une zone de basses émissions"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "03-062",
+ "chapitre": 3,
+ "lecon": "3-8",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F52"
+  ],
+  "alt": "Panneau vert avec un personnage qui court vers une porte."
+ },
+ "enonce": "Dans un tunnel, que montre ce panneau ?",
+ "propositions": [
+  "Un passage pour piétons.",
+  "Un chantier.",
+  "Une issue de secours."
+ ],
+ "bonne": 2,
+ "explication": "En cas de feu ou d'accident grave dans un tunnel, vous sortez à pied par cette issue.",
+ "pourquoi_faux": [
+  "Le passage pour piétons est bleu, avec des bandes.",
+  "Le chantier est annoncé en orange ou par un triangle.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F52)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Indication d'une issue de secours dans les tunnels"
+ },
+ "date": "2026-12-27"
+}
+]

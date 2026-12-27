@@ -1,0 +1,168 @@
+[
+{
+ "id": "1-1",
+ "titre": "La voie publique et ses parties",
+ "minutes": 4,
+ "regle": [
+  "La voie publique, c'est toute la rue. La chaussée est seulement la partie faite pour les véhicules. Des lignes blanches peuvent la découper en bandes de circulation.",
+  "Le trottoir, la piste cyclable, la bande de bus et la bande de stationnement ne font pas partie de la chaussée.",
+  "Une agglomération commence au panneau avec le nom de la ville (F1a) et finit au même panneau barré de rouge (F3a)."
+ ],
+ "schema": {
+  "legende": "De gauche à droite : trottoir, chaussée à deux bandes, piste cyclable, trottoir.",
+  "image": {
+   "type": "route",
+   "alt": "Rue vue du dessus avec trottoirs, chaussée et piste cyclable.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "piste",
+    "trottoir"
+   ]
+  }
+ },
+ "exemple": "Vous sortez d'un village. Il reste des maisons, mais vous venez de passer le panneau barré. Pour le Code, vous êtes hors agglomération.",
+ "piege": "Les maisons ne font pas l'agglomération : c'est le panneau qui compte.",
+ "retenir": [
+  "Chaussée : la partie pour les véhicules.",
+  "Piste cyclable et trottoir : hors de la chaussée.",
+  "Agglomération : du panneau F1a au panneau F3a."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 2.1, 2.2, 2.7 et 2.12",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "1-2",
+ "titre": "Qui utilise la route ?",
+ "minutes": 4,
+ "regle": [
+  "Le conducteur dirige un véhicule ou guide des animaux. Un cycliste et un cavalier sont donc aussi des conducteurs.",
+  "Le piéton marche. Celui qui pousse un vélo, une brouette ou une voiture d'enfant compte comme un piéton.",
+  "La trottinette électrique est limitée à 25 km/h. Celui qui l'utilise est assimilé à un cycliste. Il doit avoir 16 ans, sauf dans quelques zones."
+ ],
+ "schema": {
+  "legende": "La personne en trottinette électrique a les mêmes droits qu'un cycliste.",
+  "image": {
+   "type": "route",
+   "alt": "Une trottinette électrique et un vélo devant une voiture.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "trottoir"
+   ],
+   "usagers": [
+    {
+     "v": 1.25,
+     "y": 70,
+     "type": "velo",
+     "couleur": "jaune",
+     "nom": "Vélo"
+    },
+    {
+     "v": 1.25,
+     "y": 150,
+     "type": "trottinette",
+     "couleur": "verte",
+     "nom": "Trottinette"
+    },
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1,
+     "y": 250
+    }
+   ]
+  }
+ },
+ "exemple": "Une étudiante descend de son vélo et traverse en le tenant à la main. Pour vous, c'est un piéton.",
+ "piege": "Le même vélo peut changer de rôle : monté, c'est un cycliste. Poussé à la main, c'est un piéton.",
+ "retenir": [
+  "Cycliste : c'est un conducteur.",
+  "Vélo à la main : c'est un piéton.",
+  "Trottinette électrique : comme un cycliste, 16 ans, 25 km/h."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 2.13, 2.15.2 et 2.46",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 7bis et 8.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "1-3",
+ "titre": "Arrêt, stationnement et respect des autres",
+ "minutes": 3,
+ "regle": [
+  "L'arrêt, c'est le temps de faire monter ou descendre quelqu'un, ou de charger des choses. Plus longtemps, c'est un stationnement.",
+  "Faire le plein ou recharger la batterie compte comme un stationnement.",
+  "Vous ne mettez jamais en danger les plus fragiles : piétons, cyclistes, enfants, personnes âgées et personnes handicapées."
+ ],
+ "schema": {
+  "legende": "Le passager descend et vous repartez aussitôt : c'est un arrêt.",
+  "image": {
+   "type": "route",
+   "alt": "Une voiture au bord de la rue, un passager en descend.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "trottoir"
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1.2,
+     "y": 150
+    },
+    {
+     "v": 1.9,
+     "y": 150,
+     "type": "pieton",
+     "nom": "Passager"
+    }
+   ]
+  }
+ },
+ "exemple": "Vous attendez votre ami devant chez lui, moteur allumé. Au bout de dix minutes, vous êtes en stationnement. Un panneau « stationnement interdit » vous concerne donc.",
+ "piege": "« Je suis resté au volant » ne transforme pas un stationnement en arrêt.",
+ "retenir": [
+  "Embarquer ou débarquer : arrêt.",
+  "Attendre : stationnement.",
+  "Avec les usagers fragiles : prudence redoublée."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 2.22 et 2.23",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 7.1 et 8.5",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

@@ -1,0 +1,132 @@
+[
+{
+ "id": "11-1",
+ "titre": "L'alcool",
+ "minutes": 4,
+ "regle": [
+  "C'est interdit à partir de 0,22 mg par litre d'air, soit 0,5 gramme par litre de sang. À partir de 0,35 mg (0,8 gramme), la sanction est bien plus lourde.",
+  "Le danger commence avant : dès 0,2 gramme, votre attention baisse.",
+  "Si votre test atteint 0,22 mg, vous ne conduisez plus pendant au moins 12 heures. Refuser le test est puni. La règle vaut aussi pour l'accompagnateur."
+ ],
+ "schema": {
+  "legende": "0,22 mg par litre d'air : interdit.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "ethylometre:0,22"
+   ],
+   "alt": "Appareil de contrôle affichant 0,22."
+  }
+ },
+ "exemple": "Vous sortez dans le Carré, à Liège. Avant le premier verre, le groupe choisit un conducteur qui ne boit pas.",
+ "piege": "Café, douche froide, air frais : rien n'accélère vraiment l'élimination de l'alcool. Seul le temps compte.",
+ "retenir": [
+  "0,22 mg d'air = 0,5 g de sang.",
+  "Interdiction de conduire : 12 heures.",
+  "Je bois, je ne conduis pas."
+ ],
+ "sources": [
+  {
+   "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+   "article": "art. 34, 37, 59 et 60",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Alcool",
+   "lien": "https://www.awsr.be/securite-routiere/alcool/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "11-2",
+ "titre": "Drogues, médicaments et fatigue",
+ "minutes": 4,
+ "regle": [
+  "Drogue au volant : interdit. La police utilise un test de salive.",
+  "Médicaments : lisez la notice et demandez à votre médecin ou à votre pharmacien. Jamais avec de l'alcool.",
+  "Fatigue : une seule solution, s'arrêter et dormir. Une pause toutes les 2 heures sur un long trajet."
+ ],
+ "schema": {
+  "legende": "Les yeux qui se ferment : arrêt.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "sommeil"
+   ],
+   "alt": "Un conducteur fatigué."
+  }
+ },
+ "exemple": "Retour de la mer, 14 heures. Vous bâillez trois fois. Vous prenez l'aire suivante et vous dormez 15 minutes.",
+ "piege": "La fenêtre ouverte et la radio donnent l'impression d'aller mieux pendant quelques minutes seulement.",
+ "retenir": [
+  "Drogue : jamais au volant.",
+  "Médicament : notice et conseil.",
+  "30 minutes d'arrêt, 15 de sieste."
+ ],
+ "sources": [
+  {
+   "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+   "article": "art. 35, 37bis et 61bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Drogues",
+   "lien": "https://www.awsr.be/securite-routiere/drogues/"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Médicaments",
+   "lien": "https://www.awsr.be/securite-routiere/medicaments/"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Somnolence",
+   "lien": "https://www.awsr.be/securite-routiere/somnolence/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "11-3",
+ "titre": "Téléphone et distraction",
+ "minutes": 3,
+ "regle": [
+  "Vous ne pouvez ni tenir ni manipuler un téléphone en conduisant, même au feu rouge ou dans un bouchon. C'est une faute grave.",
+  "Comme GPS, il doit être dans un support fixé à la voiture. On règle l'adresse avant de partir.",
+  "Le kit mains libres est permis, mais votre attention baisse."
+ ],
+ "schema": {
+  "legende": "À 50 km/h, une seconde = 14 mètres.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "gsm"
+   ],
+   "alt": "Un téléphone."
+  }
+ },
+ "exemple": "Un message arrive. Vous ne le lisez pas. Vous vous garez rue suivante, moteur coupé, puis vous répondez.",
+ "piege": "Au feu rouge, vous attendez : ce n'est pas un stationnement. Le téléphone reste interdit.",
+ "retenir": [
+  "Téléphone en main : faute grave.",
+  "GPS : support et réglage avant le départ.",
+  "1 seconde à 50 km/h = 14 m."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 8.3 et 8.4",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Distraction et GSM",
+   "lien": "https://www.awsr.be/securite-routiere/distraction/"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

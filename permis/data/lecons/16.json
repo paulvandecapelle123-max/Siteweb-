@@ -1,0 +1,98 @@
+[
+{
+ "id": "16-1",
+ "titre": "Pneus et témoins",
+ "minutes": 4,
+ "regle": [
+  "Rainures des pneus : 1,6 mm au minimum. Pression : une fois par mois, à froid. Mêmes pneus sur un même essieu.",
+  "Témoin rouge : je m'arrête en sécurité et je coupe le moteur.",
+  "Témoin orange : je continue doucement et je vais vite au garage. Vert ou bleu : simple information."
+ ],
+ "schema": {
+  "legende": "Rouge : huile, température, batterie.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "temoin:huile",
+    "temoin:temperature",
+    "temoin:batterie"
+   ],
+   "alt": "Témoins rouges : huile, température, batterie.",
+   "lettres": true
+  }
+ },
+ "exemple": "Le témoin rouge de température s'allume dans la montée d'Ans. Vous vous arrêtez, moteur coupé, et vous appelez le dépannage.",
+ "piege": "Continuer « juste jusqu'à la maison » avec un témoin rouge peut casser le moteur.",
+ "retenir": [
+  "1,6 mm : le minimum légal.",
+  "Rouge : stop. Orange : garage.",
+  "Pression à froid, chaque mois."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 81.4.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Pneus",
+   "lien": "https://www.awsr.be/securite-routiere/pneus/"
+  },
+  {
+   "texte": "IDGarages Belgique (site d'information technique, non officiel)",
+   "article": "Couleurs des voyants",
+   "lien": "https://www.idgarages.com/fr-be/voyants-voiture"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "16-2",
+ "titre": "Entretien et éco-conduite",
+ "minutes": 3,
+ "regle": [
+  "Démarrer en douceur, passer vite la vitesse supérieure, garder une vitesse régulière.",
+  "Regarder loin et lâcher l'accélérateur tôt : le moteur freine et vous consommez moins.",
+  "Couper le moteur pour un arrêt long. Pas de coups d'accélérateur au point mort."
+ ],
+ "schema": {
+  "legende": "Vérifier les liquides et la pression.",
+  "image": {
+   "type": "objets",
+   "noms": [
+    "liquide:froid",
+    "liquide:vitre",
+    "pneu:OK"
+   ],
+   "alt": "Liquide de refroidissement, lave-glace et pneu.",
+   "lettres": true
+  }
+ },
+ "exemple": "Au loin, le feu est rouge. Vous levez le pied tout de suite. Il passe au vert quand vous arrivez : vous ne vous êtes pas arrêté.",
+ "piege": "Descendre au point mort ne fait pas de vous un bon conducteur : la voiture n'est plus retenue par le moteur.",
+ "retenir": [
+  "Souple = moins de carburant.",
+  "Arrêt long : moteur coupé.",
+  "Moins de poids, moins de climatisation."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 8.6",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Éco-conduite",
+   "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "État du véhicule",
+   "lien": "https://www.awsr.be/securite-routiere/etat-du-vehicule/"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

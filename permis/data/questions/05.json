@@ -879,5 +879,870 @@
   "extrait": "aucun conducteur ne peut circuler sur autoroute à une vitesse inférieure à 70 km à l'heure."
  },
  "date": "2026-12-27"
+},
+{
+ "id": "05-026",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F3a:Huy"
+  ],
+  "alt": "Panneau d'agglomération barré de rouge."
+ },
+ "enonce": "Vous passez ce panneau en Wallonie et vous arrivez sur une route à deux bandes. Sans autre signal, à combien pouvez-vous rouler au maximum ?",
+ "propositions": [
+  "50 km/h",
+  "70 km/h",
+  "90 km/h"
+ ],
+ "bonne": 2,
+ "explication": "La fin de l'agglomération fait reprendre la règle hors agglomération : 90 km/h en Wallonie.",
+ "pourquoi_faux": [
+  "50 km/h est la limite en agglomération : vous venez d'en sortir.",
+  "70 km/h est la règle en Flandre et à Bruxelles, pas en Wallonie.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 2° (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "2° à 90 km à l'heure :"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-027",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous allez de Liège à Tongres. Vous entrez en Flandre sur une route à deux bandes, hors agglomération et sans signal. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "90 km/h",
+  "80 km/h",
+  "70 km/h"
+ ],
+ "bonne": 2,
+ "explication": "La règle change avec la région. L'examen porte sur la Wallonie, mais vous devez respecter la limite là où vous roulez.",
+ "pourquoi_faux": [
+  "90 km/h est la règle en Wallonie. En Flandre, il faut un signal C43 pour rouler à 90.",
+  "Cette limite n'existe pas comme règle générale en Belgique.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 3° (Région flamande)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "3° à 70 km à l’heure :"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-028",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F1a:Seraing",
+   "F5"
+  ],
+  "alt": "Deux panneaux : A est l'entrée d'une agglomération, B le début d'une autoroute.",
+  "lettres": true
+ },
+ "enonce": "Après quel panneau pouvez-vous rouler à 120 km/h, s'il n'y a pas d'autre signal ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "F5 annonce l'autoroute : 120 km/h au maximum.",
+ "pourquoi_faux": [
+  "A est l'entrée d'une agglomération : 50 km/h en Wallonie.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 1° (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "1° à 120 km à l'heure :"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-029",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Un camion de plus de 3,5 tonnes roule sur l'autoroute. Quelle est sa vitesse maximale ?",
+ "propositions": [
+  "120 km/h",
+  "90 km/h",
+  "100 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Les camions roulent moins vite que vous. En arrivant derrière eux, anticipez la différence de vitesse.",
+ "pourquoi_faux": [
+  "120 km/h vaut pour les voitures.",
+  null,
+  "100 km/h vaut pour certains autocars."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse des véhicules et trains de véhicules dont la masse maximale autorisée est supérieure à 3,5 tonnes et des autobus y est limitée à 90 km à l’heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-030",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "La limite est de 90 km/h. Devez-vous rouler à 90 km/h ?",
+ "propositions": [
+  "Oui, sinon je gêne toujours les autres.",
+  "Non, c'est un maximum, pas une obligation.",
+  "Oui, sauf la nuit."
+ ],
+ "bonne": 1,
+ "explication": "Pluie, virage, enfants, trafic : la bonne vitesse est souvent plus basse que la limite.",
+ "pourquoi_faux": [
+  "Vous adaptez votre vitesse aux circonstances. Vous ne gênez que si vous roulez anormalement lentement sans raison.",
+  null,
+  "De jour aussi, vous adaptez votre vitesse."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit régler sa vitesse dans la mesure requise par la présence d'autres usagers et en particulier les plus vulnérables"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-031",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C43:30"
+  ],
+  "alt": "Rond blanc à bord rouge avec le nombre 30."
+ },
+ "enonce": "Ce signal est placé seul, dans une rue de l'agglomération, et non au-dessus du panneau d'entrée. Après le carrefour suivant, quelle est la vitesse maximale en Wallonie ?",
+ "propositions": [
+  "50 km/h",
+  "30 km/h",
+  "70 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Seul dans la rue : jusqu'au carrefour inclus. Au-dessus du panneau d'entrée : dans toute l'agglomération.",
+ "pourquoi_faux": [
+  null,
+  "Placé seul, le signal cesse après le prochain carrefour.",
+  "70 km/h n'est pas la règle en agglomération."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse maximale de 50 km/h est de nouveau en vigueur à partir du carrefour suivant"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-032",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne avec un signal 50 et un signal de travaux.",
+  "decor": "campagne",
+  "panneaux": [
+   "A31",
+   "C43:50"
+  ]
+ },
+ "enonce": "Il n'y a pas d'ouvrier au travail aujourd'hui. À combien pouvez-vous rouler ?",
+ "propositions": [
+  "50 km/h",
+  "90 km/h, car le chantier est vide.",
+  "70 km/h, c'est un bon compromis."
+ ],
+ "bonne": 0,
+ "explication": "Un signal vaut jour et nuit, même le dimanche, sauf si un panneau dit le contraire.",
+ "pourquoi_faux": [
+  null,
+  "Le signal reste valable tant qu'il est là.",
+  "La limite est celle du signal."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C43)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "interdiction de circuler à une vitesse supérieure à celle qui est indiquée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-033",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C45:50"
+  ],
+  "alt": "Rond blanc barré, avec 50 en gris."
+ },
+ "enonce": "Que veut dire ce signal ?",
+ "propositions": [
+  "La vitesse minimale est de 50 km/h.",
+  "La limite de 50 km/h commence ici.",
+  "La limite de 50 km/h s'arrête ici."
+ ],
+ "bonne": 2,
+ "explication": "Après ce signal, la règle générale reprend : cherchez où vous êtes, en agglomération ou non.",
+ "pourquoi_faux": [
+  "Le signal met fin à une limite, il n'impose pas de minimum.",
+  "Le début est un rond à bord rouge.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C45)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "C45. Fin de la limitation de vitesse imposée par le signal C 43."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-034",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "C43:30",
+   "ADD:7 h - 9 h"
+  ],
+  "alt": "Signal 30 avec dessous un panneau bleu : 7 à 9 h."
+ },
+ "enonce": "Il est 11 heures, en agglomération wallonne. Ce signal vaut de 7 à 9 h. Quelle est la vitesse maximale, sans autre signal ?",
+ "propositions": [
+  "30 km/h",
+  "70 km/h",
+  "50 km/h"
+ ],
+ "bonne": 2,
+ "explication": "Le panneau additionnel limite le signal à certaines heures. En dehors, la règle générale reprend.",
+ "pourquoi_faux": [
+  "La limite de 30 ne vaut que pendant les heures indiquées.",
+  "En agglomération wallonne, la règle générale est 50.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 65.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La signification d'un signal routier peut être complétée, précisée ou limitée par une inscription ou un symbole en blanc"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-035",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "C43:70",
+   "ADD:3,5 t"
+  ],
+  "alt": "Signal 70 avec dessous un panneau bleu : 3,5 t."
+ },
+ "enonce": "Le signal 70 porte la mention 3,5 t. Votre voiture pèse 1,8 tonne au maximum. Cette limite vaut-elle pour vous ?",
+ "propositions": [
+  "Oui, elle vaut pour tous.",
+  "Non, elle vise les véhicules plus lourds.",
+  "Oui, mais seulement par temps de pluie."
+ ],
+ "bonne": 1,
+ "explication": "Avec une masse sous le signal, la limite ne concerne que les véhicules dont la masse maximale autorisée est supérieure.",
+ "pourquoi_faux": [
+  "La masse indiquée réserve la limite aux véhicules qui la dépassent.",
+  null,
+  "Rien ne parle de pluie."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C43)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Lorsqu'une masse est indiquée sur un panneau additionnel, l'interdiction n'est applicable qu'aux véhicules dont la masse maximale autorisée excède la limite fixée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-036",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F4b:30"
+  ],
+  "alt": "Panneau blanc ZONE avec un rond 30 barré."
+ },
+ "enonce": "Vous passez ce panneau dans une ville wallonne. Quelle est la vitesse maximale, sans autre signal ?",
+ "propositions": [
+  "30 km/h",
+  "50 km/h",
+  "90 km/h"
+ ],
+ "bonne": 1,
+ "explication": "F4b met fin à la zone 30. En agglomération wallonne, la limite redevient 50 km/h.",
+ "pourquoi_faux": [
+  "La zone 30 se termine ici.",
+  null,
+  "Vous êtes toujours en agglomération."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse maximale de 50 km/h est de nouveau applicable à partir de la fin de la zone"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-037",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "A23",
+   "F4a:30"
+  ],
+  "alt": "Panneau de zone 30 avec le signal enfants."
+ },
+ "enonce": "Vous êtes aux abords d'une école, avec ces signaux. Il n'y a aucun enfant en vue. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "30 km/h",
+  "50 km/h, car il n'y a pas d'enfant.",
+  "40 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Aux abords d'une école, le signal A23 est combiné avec la zone 30. Un enfant peut surgir entre deux voitures.",
+ "pourquoi_faux": [
+  null,
+  "La limite vaut tant que le signal est là, enfants ou non.",
+  "Aucun signal n'indique 40."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.37",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le signal A23 est associé au signal F4a"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-038",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F12a",
+   "F4a:30",
+   "F1a:Liège"
+  ],
+  "alt": "Trois panneaux : A zone de rencontre, B zone 30, C agglomération.",
+  "lettres": true
+ },
+ "enonce": "Après quel panneau la vitesse maximale est-elle la plus basse ?",
+ "propositions": [
+  "A",
+  "B",
+  "C"
+ ],
+ "bonne": 0,
+ "explication": "Zone résidentielle ou de rencontre : 20 km/h. Zone 30 : 30 km/h. Agglomération en Wallonie : 50 km/h.",
+ "pourquoi_faux": [
+  null,
+  "Zone 30 : 30 km/h.",
+  "Agglomération wallonne : 50 km/h."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22bis, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse est limitée à 20 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-039",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D9"
+  ],
+  "alt": "Rond bleu avec un piéton et un vélo séparés par un trait."
+ },
+ "enonce": "En Wallonie, à quelle vitesse maximale les cyclomoteurs admis peuvent-ils rouler sur cette partie réservée ?",
+ "propositions": [
+  "30 km/h",
+  "45 km/h",
+  "50 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Piétons et cyclistes sont tout proches : la vitesse est limitée à 30 km/h.",
+ "pourquoi_faux": [
+  null,
+  "La partie réservée est limitée à 30 km/h en Wallonie.",
+  "50 km/h est la règle sur la chaussée en agglomération."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.1 (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La vitesse est limitée à 30 km/h sur les parties de la voie publique réservées à la circulation des piétons et cyclistes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-040",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous roulez à 50 km/h. Combien de mètres faites-vous environ en une seconde ?",
+ "propositions": [
+  "5 mètres",
+  "50 mètres",
+  "14 mètres"
+ ],
+ "bonne": 2,
+ "explication": "Pour convertir : km/h divisés par 3,6. 50 ÷ 3,6 = environ 14 mètres par seconde.",
+ "pourquoi_faux": [
+  "C'est la distance parcourue à environ 18 km/h.",
+  "50 km/h veut dire 50 kilomètres en une heure, pas 50 mètres en une seconde.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distraction",
+  "lien": "https://www.awsr.be/securite-routiere/distraction/",
+  "extrait": "14 mètres sont parcourus en une seconde lorsque l’on roule à 50 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-041",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre vitesse passe de 50 à 70 km/h. Un piéton surgit. Que devient son risque de mourir en cas de choc ?",
+ "propositions": [
+  "Il reste le même.",
+  "Il est un peu plus grand.",
+  "Il est environ dix fois plus grand."
+ ],
+ "bonne": 2,
+ "explication": "Selon l'AWSR : environ 1 % à 30 km/h, 5 % à 50 km/h et 50 % à 70 km/h.",
+ "pourquoi_faux": [
+  "Selon l'AWSR, il passe d'environ 5 % à 50 %.",
+  "L'augmentation est énorme, pas légère.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Cela monte à 5 % pour les impacts à 50 km/h, 50 % à 70 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-042",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Que fait la vitesse à votre champ de vision ?",
+ "propositions": [
+  "Elle l'élargit.",
+  "Elle le réduit : je vois moins les côtés.",
+  "Elle ne change rien."
+ ],
+ "bonne": 1,
+ "explication": "Plus vous roulez vite, moins vous voyez ce qui arrive des côtés, comme un enfant ou un vélo.",
+ "pourquoi_faux": [
+  "C'est l'inverse : les dangers sur les côtés ne sont plus perçus.",
+  null,
+  "Le cerveau reçoit trop d'informations et privilégie le centre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Les dangers sur les côtés ne sont plus perçus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-043",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Sur 100 km d'autoroute, vous roulez à 130 au lieu de 120 km/h. Combien de temps gagnez-vous ?",
+ "propositions": [
+  "Environ 15 minutes.",
+  "Moins de 4 minutes.",
+  "Environ 30 minutes."
+ ],
+ "bonne": 1,
+ "explication": "Vous gagnez moins de 4 minutes, mais votre risque d'accident corporel augmente de près de 20 %. Et vous dépassez la limite.",
+ "pourquoi_faux": [
+  "Le gain est bien plus petit.",
+  null,
+  "Même à cette distance, le gain reste de quelques minutes."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "rouler à 130 km/h au lieu de 120 km/h vous fait gagner moins de 4 minutes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-044",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 1,
+ "image": {
+  "type": "distance",
+  "alt": "Schéma d'une voiture qui s'arrête, avec la distance de réaction puis la distance de freinage."
+ },
+ "enonce": "Le conducteur est fatigué et réagit plus lentement. Quelle partie de ce schéma s'allonge en premier ?",
+ "propositions": [
+  "La distance de réaction.",
+  "La distance de freinage.",
+  "Aucune des deux."
+ ],
+ "bonne": 0,
+ "explication": "Tant que vous n'avez pas le pied sur le frein, la voiture continue à la même vitesse.",
+ "pourquoi_faux": [
+  null,
+  "Elle dépend surtout de la vitesse, de la route et des pneus.",
+  "La fatigue ralentit les réflexes."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-045",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route mouillée sous la pluie, une voiture devant.",
+  "decor": "campagne",
+  "meteo": "pluie",
+  "devant": [
+   {
+    "x": 185,
+    "s": 0.24,
+    "couleur": "verte"
+   }
+  ]
+ },
+ "enonce": "La route est mouillée. Quelle distance l'AWSR conseille-t-elle avec la voiture devant vous ?",
+ "propositions": [
+  "3 secondes",
+  "1 seconde",
+  "2 secondes"
+ ],
+ "bonne": 0,
+ "explication": "Sec : 2 secondes. Mouillé : 3 secondes. Neige ou verglas : 4 secondes.",
+ "pourquoi_faux": [
+  null,
+  "C'est à peine votre temps de réaction.",
+  "2 secondes valent sur route sèche."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "3 secondes/crocodiles » sur route mouillée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-046",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Autoroute : une voiture vous précède.",
+  "decor": "autoroute",
+  "route": "autoroute",
+  "devant": [
+   {
+    "x": 182,
+    "s": 0.22,
+    "couleur": "grise"
+   }
+  ]
+ },
+ "enonce": "Comment mesurez-vous 2 secondes avec la voiture devant vous ?",
+ "propositions": [
+  "Je regarde mon compteur de vitesse.",
+  "Je m'approche jusqu'à lire sa plaque.",
+  "Je compte à partir d'un repère fixe qu'elle vient de passer."
+ ],
+ "bonne": 2,
+ "explication": "Choisissez un repère fixe, comme un poteau. Quand la voiture le passe, comptez deux crocodiles. Si vous arrivez avant, reculez.",
+ "pourquoi_faux": [
+  "Il donne votre vitesse, pas la distance.",
+  "Lire une plaque ne mesure pas 2 secondes.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distances de sécurité",
+  "lien": "https://www.awsr.be/securite-routiere/distances-de-securite/",
+  "extrait": "choisissez un point de repère le long de la route"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-047",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : une voiture très proche devant.",
+  "decor": "campagne",
+  "devant": [
+   {
+    "x": 185,
+    "s": 0.6,
+    "couleur": "rouge"
+   }
+  ]
+ },
+ "enonce": "La voiture devant vous est beaucoup trop près. Que faites-vous ?",
+ "propositions": [
+  "Je klaxonne pour qu'elle avance.",
+  "Je reste prêt à freiner sans rien changer.",
+  "Je lâche l'accélérateur pour créer de la distance."
+ ],
+ "bonne": 2,
+ "explication": "La distance est votre temps de réaction. Vous devez toujours garder une distance suffisante.",
+ "pourquoi_faux": [
+  "Le klaxon n'est permis que pour éviter un accident.",
+  "À cette distance, vous n'avez pas le temps de réagir.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "maintenir entre son véhicule et celui qui le précède une distance de sécurité suffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-048",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Vue du dessus : une voiture rouge colle votre voiture.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 95
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 155
+   }
+  ]
+ },
+ "enonce": "La voiture rouge vous colle. Que faites-vous ?",
+ "propositions": [
+  "Je freine brusquement pour lui donner une leçon.",
+  "Je garde plus de distance devant moi et je freine en douceur.",
+  "J'accélère au-dessus de la limite."
+ ],
+ "bonne": 1,
+ "explication": "En gardant de la place devant vous, vous freinez moins fort et l'autre a le temps de réagir.",
+ "pourquoi_faux": [
+  "Un freinage soudain sans raison de sécurité est interdit.",
+  null,
+  "La pression d'un autre ne vous autorise pas à dépasser la vitesse."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "en exerçant un freinage soudain non exigé par des raisons de sécurité"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-049",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous roulez à 30 km/h sur une route à 90, sans raison. Est-ce permis ?",
+ "propositions": [
+  "Oui, on peut toujours rouler plus lentement.",
+  "Non, je gêne la circulation.",
+  "Oui, si je mets mes quatre clignotants."
+ ],
+ "bonne": 1,
+ "explication": "Ralentir à cause du brouillard ou d'un tracteur est une raison valable. Regarder le paysage n'en est pas une.",
+ "pourquoi_faux": [
+  "Rouler anormalement lentement sans raison valable est interdit.",
+  null,
+  "Les quatre clignotants ne servent pas à cela."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "en circulant sans raison valable à une vitesse anormalement réduite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-050",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un troupeau de vaches est sur la route et les animaux semblent paniqués. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête.",
+  "Je klaxonne pour les faire partir.",
+  "Je passe lentement entre elles."
+ ],
+ "bonne": 0,
+ "explication": "Vous ralentissez en approchant d'animaux. S'ils ont peur, vous vous arrêtez.",
+ "pourquoi_faux": [
+  null,
+  "Le bruit les effraie encore plus.",
+  "Quand les animaux ont peur, vous devez vous arrêter."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il doit s'arrêter lorsque ces animaux montrent des signes de frayeur"
+ },
+ "date": "2026-12-27"
 }
 ]

@@ -1,0 +1,374 @@
+[
+{
+ "id": "17-001",
+ "chapitre": 17,
+ "lecon": "17-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "À partir de quel âge pouvez-vous passer l'examen théorique B en Wallonie ?",
+ "propositions": [
+  "17 ans",
+  "16 ans",
+  "18 ans"
+ ],
+ "bonne": 0,
+ "explication": "À 17 ans, vous pouvez réussir la théorie et commencer à rouler avec un guide.",
+ "pourquoi_faux": [
+  null,
+  "C'est trop tôt pour le permis B.",
+  "18 ans est l'âge pour rouler sans guide."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 2 (Région wallonne), § 1er",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "peut participer à l’examen théorique à partir de l’âge de 17 ans"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-002",
+ "chapitre": 17,
+ "lecon": "17-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous ratez l'examen théorique deux fois de suite. Que devez-vous faire ?",
+ "propositions": [
+  "Attendre un an.",
+  "Rien, je peux me réinscrire tout de suite.",
+  "Suivre 12 heures de cours théoriques."
+ ],
+ "bonne": 2,
+ "explication": "Les cours se suivent dans une école de conduite agréée.",
+ "pourquoi_faux": [
+  "Aucun délai d'un an n'est prévu.",
+  "Après deux échecs de suite, les cours sont obligatoires.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 2 (Région wallonne), § 2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "suit douze heures de formation théorique à la conduite auprès d’une école de conduite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-003",
+ "chapitre": 17,
+ "lecon": "17-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Provisoire"
+  ],
+  "alt": "Permis provisoire."
+ },
+ "enonce": "Vous choisissez le permis provisoire avec guide. Combien de temps est-il valable ?",
+ "propositions": [
+  "18 mois",
+  "12 mois",
+  "36 mois"
+ ],
+ "bonne": 2,
+ "explication": "Avec guide : 36 mois. Sans guide : 18 mois.",
+ "pourquoi_faux": [
+  "C'est la durée du permis provisoire sans guide.",
+  "12 mois est la durée d'un permis de remplacement, après la fin du premier.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 3, § 1er",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "Ce permis de conduire provisoire est valable trente-six mois"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-004",
+ "chapitre": 17,
+ "lecon": "17-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Provisoire"
+  ],
+  "alt": "Permis provisoire."
+ },
+ "enonce": "Votre grande sœur veut être votre guide. Depuis combien de temps doit-elle avoir son permis B ?",
+ "propositions": [
+  "3 ans",
+  "8 ans",
+  "5 ans"
+ ],
+ "bonne": 1,
+ "explication": "Son nom est écrit sur votre permis provisoire et elle est assise à l'avant.",
+ "pourquoi_faux": [
+  "Ce n'est pas suffisant.",
+  null,
+  "Il faut plus d'expérience."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 3, § 2, b)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "b) il doit être, depuis 8 ans au moins, titulaire et porteur d’un permis de conduire"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-005",
+ "chapitre": 17,
+ "lecon": "17-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:Provisoire"
+  ],
+  "alt": "Permis provisoire."
+ },
+ "enonce": "Vous roulez avec votre guide. Pouvez-vous prendre aussi un ami dans la voiture ?",
+ "propositions": [
+  "Oui, à l'arrière.",
+  "Non.",
+  "Oui, s'il a son permis."
+ ],
+ "bonne": 1,
+ "explication": "Vous pouvez avoir un ou deux guides inscrits, ou un moniteur breveté. Personne d'autre.",
+ "pourquoi_faux": [
+  "Avec le permis provisoire avec guide, aucun autre passager n'est admis.",
+  null,
+  "Seuls les guides inscrits ou un moniteur peuvent vous accompagner."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 3, § 4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "à l’exclusion de tout autre passager"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-006",
+ "chapitre": 17,
+ "lecon": "17-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Avant de rouler avec un guide, que devez-vous suivre ensemble ?",
+ "propositions": [
+  "Un rendez-vous pédagogique de 3 heures.",
+  "Un cours de mécanique d'un jour.",
+  "Rien, on peut partir tout de suite."
+ ],
+ "bonne": 0,
+ "explication": "Il peut se suivre en ligne. Vous recevez aussi un journal de bord, à garder dans la voiture.",
+ "pourquoi_faux": [
+  null,
+  "Ce cours n'est pas prévu.",
+  "Le rendez-vous est obligatoire avant de commencer."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 7/1, § 2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "Ce rendez-vous pédagogique a une durée de trois heures et peut être organisé en ligne"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-007",
+ "chapitre": 17,
+ "lecon": "17-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "papier:18 mois"
+  ],
+  "alt": "Permis provisoire 18 mois."
+ },
+ "enonce": "Vous voulez rouler sans guide avec un permis provisoire. Quelles sont les conditions principales ?",
+ "propositions": [
+  "18 ans et un certificat d'aptitude.",
+  "17 ans et l'examen théorique.",
+  "18 ans et l'accord des parents."
+ ],
+ "bonne": 0,
+ "explication": "Le certificat s'obtient après 20 heures d'auto-école ou en réussissant un test de conduite.",
+ "pourquoi_faux": [
+  null,
+  "À 17 ans, il faut un guide.",
+  "L'accord des parents ne remplace pas le certificat."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "après avoir suivi 20 heures d’enseignement pratique à la conduite ou après avoir réussi un test sur les capacités techniques de conduite, un certificat d’aptitude"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-008",
+ "chapitre": 17,
+ "lecon": "17-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "C'est samedi, 23 heures. Vous avez un permis provisoire. Pouvez-vous conduire ?",
+ "propositions": [
+  "Oui, si mon guide est là.",
+  "Oui, jusqu'à minuit.",
+  "Non, c'est interdit jusqu'à 6 heures."
+ ],
+ "bonne": 2,
+ "explication": "C'est interdit de 22 h à 6 h : vendredi, samedi, dimanche, veille de jour férié et jour férié.",
+ "pourquoi_faux": [
+  "L'interdiction vaut aussi avec un guide.",
+  "L'interdiction commence à 22 heures.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "Le candidat ne peut pas conduire de 22h jusqu'au lendemain à 6h le vendredi, le samedi, le dimanche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-009",
+ "chapitre": 17,
+ "lecon": "17-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Combien de kilomètres devez-vous rouler avant l'examen pratique, au minimum ?",
+ "propositions": [
+  "500 km",
+  "5.000 km",
+  "1.500 km"
+ ],
+ "bonne": 2,
+ "explication": "Il faut aussi au moins 3 mois d'apprentissage et avoir 18 ans.",
+ "pourquoi_faux": [
+  "Il en faut trois fois plus.",
+  "C'est une bonne idée, mais ce n'est pas exigé.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 8 (Région wallonne), § 1er, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "a roulé au moins 1 500 kilomètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-010",
+ "chapitre": 17,
+ "lecon": "17-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Quel test sur ordinateur devez-vous réussir avant l'examen pratique ?",
+ "propositions": [
+  "Un test de vue.",
+  "Le test de perception des risques.",
+  "Un test de mécanique."
+ ],
+ "bonne": 1,
+ "explication": "Vous regardez 5 films et vous cliquez sur les dangers. Il faut 6 sur 10.",
+ "pourquoi_faux": [
+  "Ce n'est pas le test demandé ici.",
+  null,
+  "Il n'existe pas pour le permis B."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Autosécurité (centre d’examen agréé en Wallonie)",
+  "article": "Test de perception des risques",
+  "lien": "https://www.autosecurite.be/fr/permis-de-conduire/permis/categorie-b/",
+  "extrait": "Vous devez obtenir minimum 6/10 pour réussir"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-011",
+ "chapitre": 17,
+ "lecon": "17-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous réussissez la théorie aujourd'hui. Combien de temps reste-t-elle valable pour l'examen pratique ?",
+ "propositions": [
+  "1 an",
+  "3 ans",
+  "Toute la vie"
+ ],
+ "bonne": 1,
+ "explication": "Notez la date : l'examen pratique doit être passé avant la fin des 3 ans.",
+ "pourquoi_faux": [
+  "Vous avez plus de temps.",
+  null,
+  "Après ce délai, il faut la repasser."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 10 juillet 2006 (permis B)",
+  "article": "art. 8 (Région wallonne), § 1er, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip",
+  "extrait": "2o a réussi l’examen théorique de la Région wallonne depuis moins de trois ans"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "17-012",
+ "chapitre": 17,
+ "lecon": "17-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Quel signe placez-vous à l'arrière de la voiture pendant l'apprentissage ?",
+ "propositions": [
+  "La lettre L",
+  "La lettre A",
+  "Un triangle rouge"
+ ],
+ "bonne": 0,
+ "explication": "Le L doit être bien visible à l'arrière.",
+ "pourquoi_faux": [
+  null,
+  "Ce signe n'est pas prévu en Belgique.",
+  "Le triangle signale une panne."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 23 mars 1998 (permis de conduire)",
+  "article": "art. 6, 2°, d)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1998014078~w8ylf1lyws",
+  "extrait": "doit être muni, à l'arrière et à un endroit apparent, du signe \"L\""
+ },
+ "date": "2026-12-27"
+}
+]

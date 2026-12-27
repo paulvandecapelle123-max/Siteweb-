@@ -1,0 +1,1395 @@
+[
+{
+ "id": "07-001",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 1,
+ "image": {
+  "type": "carrefour",
+  "alt": "Carrefour. Votre voiture tourne à droite.",
+  "ville": true,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "E"
+   }
+  ],
+  "cede": []
+ },
+ "enonce": "Vous voulez tourner à droite. Où vous placez-vous avant de tourner ?",
+ "propositions": [
+  "Le plus près possible du bord droit.",
+  "Au milieu de la chaussée.",
+  "Le plus à gauche possible."
+ ],
+ "bonne": 0,
+ "explication": "Clignotant à droite, vous serrez à droite, vous tournez court et lentement.",
+ "pourquoi_faux": [
+  null,
+  "Le milieu sert à tourner à gauche.",
+  "Vous couperiez la route des autres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.2, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "serrer le plus possible le bord droit de la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-002",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue à deux sens, avec un carrefour en haut. Votre voiture est près de la ligne du milieu.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 70,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.85,
+    "y": 200,
+    "clignotant": "gauche"
+   }
+  ]
+ },
+ "enonce": "Vous voulez tourner à gauche depuis une rue à deux sens. Où vous placez-vous ?",
+ "propositions": [
+  "Contre le bord droit.",
+  "Sur la bande d'en face.",
+  "Vers la gauche de ma bande, sans gêner ceux d'en face."
+ ],
+ "bonne": 2,
+ "explication": "Vous vous rapprochez du milieu, sans le dépasser. Ceux qui vous suivent peuvent passer à votre droite.",
+ "pourquoi_faux": [
+  "Vous couperiez la route de ceux qui vous suivent.",
+  "Vous bloqueriez ceux qui arrivent.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.3, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "se porter vers la gauche sans gêner les conducteurs venant en sens inverse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-003",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue à sens unique à deux bandes, avec un carrefour en haut.",
+  "ville": true,
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 70,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 210,
+    "clignotant": "gauche"
+   }
+  ]
+ },
+ "enonce": "La rue est à sens unique et vous tournez à gauche. Où vous placez-vous ?",
+ "propositions": [
+  "Au milieu de la rue.",
+  "Le plus près possible du bord droit.",
+  "Le plus près possible du bord gauche."
+ ],
+ "bonne": 2,
+ "explication": "Sens unique : vous serrez à gauche. Double sens : vous restez dans votre moitié.",
+ "pourquoi_faux": [
+  "Personne ne vient en face : vous pouvez aller jusqu'au bord gauche.",
+  "Vous couperiez les deux bandes.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.3, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "serrer le plus possible le bord gauche de celle-ci"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-004",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : une rue à droite, un cycliste devant.",
+  "decor": "ville",
+  "velo": true,
+  "carrefour": true
+ },
+ "enonce": "Vous allez tourner à droite et un cycliste roule devant vous, à droite. Que faites-vous ?",
+ "propositions": [
+  "Je le dépasse vite et je tourne.",
+  "Je reste derrière lui et je tourne après.",
+  "Je klaxonne pour qu'il me laisse passer."
+ ],
+ "bonne": 1,
+ "explication": "En changeant de direction, vous cédez à ceux qui continuent sur la même voie, comme le cycliste.",
+ "pourquoi_faux": [
+  "Vous lui coupez la route : c'est un accident très fréquent.",
+  null,
+  "Il va tout droit : c'est vous qui cédez."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 13°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit céder le passage aux conducteurs et aux piétons qui circulent sur les autres parties de la même voie publique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-005",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue à trois bandes de même sens avec des flèches : à gauche, tout droit et à droite.",
+  "ville": true,
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "lignes": [
+   "D",
+   "D"
+  ],
+  "carrefour": 50,
+  "fleches": [
+   {
+    "v": 0,
+    "y": 120,
+    "dir": "gauche"
+   },
+   {
+    "v": 1,
+    "y": 120,
+    "dir": "haut"
+   },
+   {
+    "v": 2,
+    "y": 120,
+    "dir": "droite"
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220
+   }
+  ]
+ },
+ "enonce": "Le trafic roule en plusieurs files et vous voulez tourner à droite. Dans quelle bande devez-vous être ?",
+ "propositions": [
+  "Dans la bande du milieu.",
+  "Dans la bande de droite.",
+  "Dans n'importe laquelle, avec le clignotant."
+ ],
+ "bonne": 1,
+ "explication": "On tourne à droite depuis la file de droite, et à gauche depuis la file de gauche. Choisissez votre bande tôt.",
+ "pourquoi_faux": [
+  "Depuis là, vous devez suivre la flèche tout droit.",
+  null,
+  "Le clignotant ne permet pas de couper les autres files."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne peut tourner à droite que s'il se trouve dans la bande ou la file de droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-006",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous tournez. À quelle allure exécutez-vous le virage ?",
+ "propositions": [
+  "À allure modérée.",
+  "Au plus vite, pour dégager.",
+  "À la vitesse maximale de la rue."
+ ],
+ "bonne": 0,
+ "explication": "En tournant, vous pouvez trouver un piéton ou un cycliste. Vous devez pouvoir vous arrêter.",
+ "pourquoi_faux": [
+  null,
+  "Vous devez pouvoir vous arrêter pour un piéton.",
+  "Un virage à un carrefour demande d'aller lentement."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.2, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "exécuter le mouvement à allure modérée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-007",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Un camion roule devant vous et s'écarte vers la gauche avant un carrefour, clignotant droit allumé.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 60,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 265
+   },
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 0.75,
+    "y": 160,
+    "nom": "Camion",
+    "clignotant": "droite"
+   }
+  ]
+ },
+ "enonce": "Le camion met son clignotant à droite, mais il s'écarte à gauche. Que faites-vous ?",
+ "propositions": [
+  "Je reste derrière : il a besoin de place pour tourner.",
+  "Je passe à sa droite.",
+  "Je le dépasse à gauche dans le carrefour."
+ ],
+ "bonne": 0,
+ "explication": "Un long véhicule doit s'écarter pour tourner à droite. Son conducteur ne vous voit pas à sa droite.",
+ "pourquoi_faux": [
+  null,
+  "Il va revenir à droite et vous écraser contre le trottoir.",
+  "Il est peut-être encore en train de s'écarter."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Angle mort",
+  "lien": "https://www.awsr.be/securite-routiere/angle-mort/",
+  "extrait": "les poids lourds et les autobus sont obligés de se déporter sur la gauche pour faire passer leur essieu arrière"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-008",
+ "chapitre": 7,
+ "lecon": "7-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Vous tournez à gauche dans une rue bordée d'une piste cyclable. Un cycliste arrive en face.",
+  "ville": true,
+  "gauche": [
+   "piste",
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 90,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220,
+    "clignotant": "gauche"
+   },
+   {
+    "id": "v",
+    "type": "velo",
+    "couleur": "verte",
+    "v": -0.74,
+    "y": 40,
+    "sens": "b",
+    "nom": "Vélo"
+   }
+  ]
+ },
+ "enonce": "Vous tournez à gauche. Un cycliste arrive en face sur sa piste cyclable et continue tout droit. Que faites-vous ?",
+ "propositions": [
+  "Je passe : il est sur une piste, pas sur la rue.",
+  "Je passe s'il est plus loin que le carrefour.",
+  "J'attends qu'il ait traversé."
+ ],
+ "bonne": 2,
+ "explication": "En tournant, vous coupez aussi les pistes cyclables et les trottoirs de la rue que vous quittez.",
+ "pourquoi_faux": [
+  "La piste fait partie de la même voie publique : vous lui cédez.",
+  "Il arrive au même moment que vous.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 13°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit céder le passage aux conducteurs et aux piétons qui circulent sur les autres parties de la même voie publique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-009",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Quand mettez-vous votre clignotant ?",
+ "propositions": [
+  "Pendant que je tourne.",
+  "Seulement s'il y a quelqu'un derrière.",
+  "Avant de me déplacer, suffisamment tôt."
+ ],
+ "bonne": 2,
+ "explication": "Le clignotant annonce ce que vous allez faire. Il doit être mis à temps.",
+ "pourquoi_faux": [
+  "Trop tard : les autres n'ont plus le temps de réagir.",
+  "Vous pouvez ne pas voir tout le monde. C'est obligatoire dans tous les cas.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 13",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur doit indiquer son intention suffisamment à temps au moyen des feux indicateurs de direction"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-010",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute : votre voiture a changé de bande, son clignotant gauche est encore allumé.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 140,
+    "clignotant": "gauche"
+   }
+  ]
+ },
+ "enonce": "Vous avez fini de changer de bande. Que faites-vous du clignotant ?",
+ "propositions": [
+  "Je le laisse allumé tant que je dépasse.",
+  "Je l'éteins tout de suite.",
+  "Je le laisse, il s'éteint toujours seul."
+ ],
+ "bonne": 1,
+ "explication": "L'indication doit s'arrêter dès que le mouvement est fini.",
+ "pourquoi_faux": [
+  "Les autres croiraient que vous bougez encore.",
+  null,
+  "Après un petit coup de volant, il reste souvent allumé."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 13",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Cette indication doit cesser dès que le déplacement latéral ou la modification de direction est accompli"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-011",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous mettez votre clignotant pour changer de bande. Avez-vous alors la priorité ?",
+ "propositions": [
+  "Oui, les autres doivent me laisser passer.",
+  "Non, je dois encore céder le passage.",
+  "Oui, si je l'ai mis trois secondes."
+ ],
+ "bonne": 1,
+ "explication": "Changer de bande est une manœuvre. Vous attendez un espace suffisant.",
+ "pourquoi_faux": [
+  "Le clignotant annonce, il ne donne aucun droit.",
+  null,
+  "Aucune durée ne donne la priorité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur qui veut exécuter une manœuvre doit céder le passage aux autres usagers"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-012",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute : une voiture verte arrive vite sur la bande de gauche, derrière vous.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 130
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 0,
+    "y": 205
+   }
+  ]
+ },
+ "enonce": "Vous voulez aller sur la bande de gauche. La voiture verte est juste derrière, sur cette bande. Que faites-vous ?",
+ "propositions": [
+  "J'attends qu'elle soit passée.",
+  "Je mets le clignotant et je me déplace.",
+  "Je me déplace lentement pour la prévenir."
+ ],
+ "bonne": 0,
+ "explication": "Rétroviseur intérieur, rétroviseur de gauche, coup d'œil par-dessus l'épaule : la place doit être libre.",
+ "pourquoi_faux": [
+  null,
+  "Elle devrait freiner brusquement.",
+  "Même lentement, vous lui coupez la route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur qui veut exécuter une manœuvre doit céder le passage aux autres usagers"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-013",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Pourquoi tourner la tête avant de changer de bande, si vos rétroviseurs sont bien réglés ?",
+ "propositions": [
+  "Il reste une zone que les miroirs ne montrent pas.",
+  "C'est inutile si les miroirs sont propres.",
+  "Pour montrer aux autres que je les vois."
+ ],
+ "bonne": 0,
+ "explication": "L'angle mort peut cacher une moto entière. Un coup d'œil d'une demi-seconde suffit.",
+ "pourquoi_faux": [
+  null,
+  "Même propres, ils laissent un angle mort.",
+  "Le but est de voir ce qui est caché."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Angle mort",
+  "lien": "https://www.awsr.be/securite-routiere/angle-mort/",
+  "extrait": "Les angles morts sont les zones que vous ne pouvez pas, ou très difficilement, voir lorsque vous conduisez."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-014",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Comment réglez-vous vos rétroviseurs ?",
+ "propositions": [
+  "De façon à voir mes passagers.",
+  "De façon à voir seulement le ciel et l'horizon.",
+  "De façon à voir la circulation derrière et à gauche."
+ ],
+ "bonne": 2,
+ "explication": "Réglez-les à l'arrêt, avant de partir. Vous devez voir un véhicule qui a commencé à vous dépasser.",
+ "pourquoi_faux": [
+  "Ils servent à surveiller la route.",
+  "Vous devez voir les véhicules qui arrivent.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 34",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "surveiller la circulation vers l'arrière et sur la gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-015",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Un camion vu du dessus, votre voiture est tout près de lui, à sa droite.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 0,
+    "y": 130,
+    "nom": "Camion"
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 120
+   }
+  ]
+ },
+ "enonce": "Vous roulez longtemps ici, à la droite de la cabine du camion. Quel est le danger ?",
+ "propositions": [
+  "Aucun, il a de grands miroirs.",
+  "Mon moteur risque de chauffer.",
+  "Le chauffeur ne me voit peut-être pas."
+ ],
+ "bonne": 2,
+ "explication": "Ne restez pas à côté d'un camion. Restez derrière, à bonne distance, ou dépassez franchement.",
+ "pourquoi_faux": [
+  "Malgré ses miroirs, un camion a de grands angles morts.",
+  "Le danger vient de l'angle mort.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Angle mort",
+  "lien": "https://www.awsr.be/securite-routiere/angle-mort/",
+  "extrait": "Les angles morts des camions ou des autobus sont plus larges que ceux des voitures"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-016",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous sortez d'un rond-point, vous vous garez, puis vous repartez. Quand le clignotant est-il obligatoire ?",
+ "propositions": [
+  "Seulement à la sortie du rond-point.",
+  "À chaque fois.",
+  "Seulement quand je repars."
+ ],
+ "bonne": 1,
+ "explication": "Chaque déplacement sur le côté et chaque changement de direction s'annoncent.",
+ "pourquoi_faux": [
+  "Se garer et repartir sont aussi des mouvements sur le côté.",
+  null,
+  "Sortir du rond-point et se garer s'annoncent aussi."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 13",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Avant d'effectuer une manœuvre ou un mouvement nécessitant un déplacement latéral ou entraînant une modification de direction"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-017",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Vous quittez une place de stationnement à droite, une voiture rouge arrive derrière.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "park",
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.78,
+    "y": 120,
+    "clignotant": "gauche"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 220
+   }
+  ]
+ },
+ "enonce": "Vous quittez une place de stationnement et la voiture rouge arrive. Que faites-vous ?",
+ "propositions": [
+  "Je sors : elle doit ralentir.",
+  "Je la laisse passer.",
+  "Je sors si mon clignotant est mis."
+ ],
+ "bonne": 1,
+ "explication": "Rétroviseurs, clignotant, coup d'œil à gauche, puis vous sortez quand c'est libre.",
+ "pourquoi_faux": [
+  "Quitter une place est une manœuvre : vous cédez.",
+  null,
+  "Le clignotant ne donne pas la priorité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "quitter un emplacement de stationnement ou y entrer"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-018",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture recule vers l'entrée d'un garage, une voiture rouge arrive.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "garages": [
+   {
+    "x": 276,
+    "y": 200,
+    "w": 60
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 90,
+    "recule": true,
+    "trajet": [
+     [
+      1.9,
+      185
+     ]
+    ]
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 245
+   }
+  ]
+ },
+ "enonce": "Vous voulez faire une marche arrière. À qui cédez-vous le passage ?",
+ "propositions": [
+  "À tous les autres usagers.",
+  "Seulement aux voitures.",
+  "Seulement à ceux qui viennent de droite."
+ ],
+ "bonne": 0,
+ "explication": "La marche arrière est une manœuvre. Vous reculez au pas et vous regardez partout, surtout si des enfants sont là.",
+ "pourquoi_faux": [
+  null,
+  "Les piétons et les cyclistes sont aussi des usagers.",
+  "Une manœuvre fait céder à tout le monde."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "effectuer un demi-tour ou une marche arrière"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-019",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus. Votre voiture fait demi-tour, une voiture rouge arrive en face.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 70,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Vous voulez faire demi-tour dans cette rue, où c'est permis. Que faites-vous d'abord ?",
+ "propositions": [
+  "J'attends que la rue soit libre des deux côtés.",
+  "Je commence, la rouge s'arrêtera.",
+  "Je klaxonne et je tourne."
+ ],
+ "bonne": 0,
+ "explication": "Pendant un demi-tour, vous bloquez les deux sens. Il faut une rue libre et une bonne visibilité.",
+ "pourquoi_faux": [
+  null,
+  "Le demi-tour est une manœuvre : vous cédez.",
+  "Le klaxon ne remplace pas la priorité des autres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur qui veut exécuter une manœuvre doit céder le passage aux autres usagers"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-020",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C31a",
+   "C33"
+  ],
+  "alt": "Deux signaux ronds : A interdit de tourner à droite, B interdit le demi-tour.",
+  "lettres": true
+ },
+ "enonce": "Quel signal interdit de faire demi-tour ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "La flèche qui revient en arrière et la barre rouge : demi-tour interdit jusqu'au prochain carrefour inclus.",
+ "pourquoi_faux": [
+  "A interdit de tourner à droite au prochain carrefour.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3 (C33)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "inclus, interdiction de faire demi-tour"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-021",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Où le demi-tour est-il toujours interdit ?",
+ "propositions": [
+  "Dans une rue en ville.",
+  "Sur un parking.",
+  "Sur une autoroute."
+ ],
+ "bonne": 2,
+ "explication": "Sur une autoroute, personne ne s'attend à une voiture en travers. C'est une faute du quatrième degré.",
+ "pourquoi_faux": [
+  "C'est permis si aucun signal ne l'interdit et si c'est sans danger.",
+  "Ce n'est pas interdit en soi.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 5°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.4, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "2° de faire demi-tour"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-022",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous entrez dans votre garage en traversant un trottoir. Un piéton marche sur ce trottoir. Que faites-vous ?",
+ "propositions": [
+  "Je passe devant lui rapidement.",
+  "Je lui fais signe de s'arrêter.",
+  "Je le laisse passer."
+ ],
+ "bonne": 2,
+ "explication": "Trottoir et piste cyclable : celui qui les traverse cède toujours.",
+ "pourquoi_faux": [
+  "Vous traversez son espace : vous cédez.",
+  "C'est à vous de vous arrêter.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit céder le passage aux usagers de la route qui, conformément au présent arrêté, circulent sur le trottoir ou la piste cyclable"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-023",
+ "chapitre": 7,
+ "lecon": "7-3",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Laquelle de ces actions est une manœuvre selon le Code ?",
+ "propositions": [
+  "Rouler tout droit.",
+  "Quitter une place de stationnement.",
+  "S'arrêter à un feu rouge."
+ ],
+ "bonne": 1,
+ "explication": "Changer de bande, traverser la chaussée, se garer, sortir d'une propriété, faire demi-tour ou reculer : ce sont des manœuvres. Vous cédez.",
+ "pourquoi_faux": [
+  "Vous ne changez ni de place ni de direction.",
+  null,
+  "C'est une obligation, pas une manœuvre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Sont notamment considérées comme manœuvres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-024",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Deux bandes de même sens. La bande de droite est fermée par des travaux.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "travaux": [
+   {
+    "v": 1,
+    "y": 70
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 130
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 150
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 0,
+    "y": 225
+   },
+   {
+    "id": "j",
+    "type": "auto",
+    "couleur": "jaune",
+    "v": 1,
+    "y": 210
+   }
+  ]
+ },
+ "enonce": "Gros ralentissement. Votre bande est fermée par des travaux. Où vous intercalez-vous ?",
+ "propositions": [
+  "Dès que je vois le panneau, un kilomètre avant.",
+  "Juste avant le rétrécissement.",
+  "Nulle part : je m'arrête et j'attends qu'il n'y ait plus personne."
+ ],
+ "bonne": 1,
+ "explication": "C'est la tirette. On roule sur les deux bandes jusqu'au rétrécissement, puis une voiture sur deux passe.",
+ "pourquoi_faux": [
+  "On utilise les deux bandes jusqu'au bout.",
+  null,
+  "Les autres doivent vous laisser entrer, tour à tour."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "peuvent s’intercaler sur la bande libre adjacente seulement juste devant le rétrécissement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-025",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Deux bandes de même sens. Votre bande de gauche reste libre, celle de droite est fermée.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "travaux": [
+   {
+    "v": 1,
+    "y": 70
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 165
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "Gros ralentissement. Votre bande continue, celle de la voiture rouge est fermée. Que faites-vous au rétrécissement ?",
+ "propositions": [
+  "Je laisse entrer une voiture, puis je passe.",
+  "Je me colle à la voiture de devant.",
+  "Je laisse entrer toute la file."
+ ],
+ "bonne": 0,
+ "explication": "Une voiture de la bande libre, une voiture de la bande fermée, et ainsi de suite.",
+ "pourquoi_faux": [
+  null,
+  "Vous devez laisser entrer un conducteur.",
+  "C'est chacun son tour : une voiture."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doivent céder tour à tour, juste devant le rétrécissement, la priorité à un conducteur qui s’intercale"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-026",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Deux bandes, celle de droite est fermée plus loin. Il y a peu de voitures.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "travaux": [
+   {
+    "v": 1,
+    "y": 70
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 200
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 250
+   }
+  ]
+ },
+ "enonce": "La circulation est fluide et votre bande se termine. La tirette s'applique-t-elle ?",
+ "propositions": [
+  "Non, je dois céder le passage.",
+  "Oui, la rouge doit me laisser entrer.",
+  "Oui, celui qui est devant passe."
+ ],
+ "bonne": 0,
+ "explication": "Pas de bouchon, pas de tirette. Vous changez de bande tôt, quand c'est libre.",
+ "pourquoi_faux": [
+  null,
+  "La tirette vaut seulement si la circulation est fortement ralentie.",
+  "Changer de bande reste une manœuvre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Principe de la tirette",
+  "lien": "https://www.awsr.be/securite-routiere/principe-de-la-tirette/",
+  "extrait": "Si vous êtes sur une bande de circulation qui prend fin, mais qu’il n’y a pas d’embouteillage, vous ne pouvez pas appliquer le principe de la tirette."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-027",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Trois bandes de même sens. Celles de gauche et de droite sont fermées. Seule celle du milieu continue.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "travaux": [
+   {
+    "v": 0,
+    "y": 70
+   },
+   {
+    "v": 2,
+    "y": 70
+   }
+  ],
+  "usagers": [
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 130
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 185
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 2,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "Dans un bouchon, les bandes de gauche et de droite se terminent. Vous êtes au milieu. Qui laissez-vous entrer d'abord ?",
+ "propositions": [
+  "La rouge, à gauche.",
+  "Aucune des deux.",
+  "La verte, à droite."
+ ],
+ "bonne": 2,
+ "explication": "D'abord celui de droite, puis celui de gauche, puis vous.",
+ "pourquoi_faux": [
+  "Celle de gauche passe après celle de droite.",
+  "Vous devez céder à une voiture de chaque côté.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la priorité doit être cédée à un conducteur qui se trouve sur la bande de droite et ensuite à un conducteur qui se trouve sur la bande de gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-028",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous montez sur l'autoroute dans un trafic ralenti. La tirette vous donne-t-elle la priorité ?",
+ "propositions": [
+  "Oui, une voiture sur deux.",
+  "Oui, si je mets mon clignotant.",
+  "Non, je cède à ceux qui y roulent déjà."
+ ],
+ "bonne": 2,
+ "explication": "La tirette ne vaut pas pour entrer sur une autoroute, ni dans un rond-point ou un carrefour.",
+ "pourquoi_faux": [
+  "Une bretelle d'entrée n'est pas une bande supprimée.",
+  "Le clignotant ne donne pas la priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Principe de la tirette",
+  "lien": "https://www.awsr.be/securite-routiere/principe-de-la-tirette/",
+  "extrait": "le principe de la tirette n’est pas d’application, car ce ne sont pas des situations avec une perte de bande de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-029",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Le trafic est presque arrêté et une bande se termine. Il n'y a aucun panneau « tirette ». Devez-vous l'appliquer ?",
+ "propositions": [
+  "Non, il faut un panneau.",
+  "Oui, le panneau n'est qu'un rappel.",
+  "Non, c'est une simple politesse."
+ ],
+ "bonne": 1,
+ "explication": "Dès que le trafic est fortement ralenti et qu'une bande se termine, la tirette s'applique.",
+ "pourquoi_faux": [
+  "La règle vient du Code, pas du panneau.",
+  null,
+  "C'est obligatoire depuis 2014."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Principe de la tirette",
+  "lien": "https://www.awsr.be/securite-routiere/principe-de-la-tirette/",
+  "extrait": "même en l’absence de panneau routier"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-030",
+ "chapitre": 7,
+ "lecon": "7-4",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "S'intercaler dans une tirette, est-ce une manœuvre où vous devez céder à tous ?",
+ "propositions": [
+  "Oui, comme tout changement de bande.",
+  "Non, le Code fait une exception.",
+  "Oui, sauf sur autoroute."
+ ],
+ "bonne": 1,
+ "explication": "C'est pourquoi les autres doivent vous laisser entrer, chacun son tour. Vous avancez quand même prudemment.",
+ "pourquoi_faux": [
+  "Le Code retire la tirette de la liste des manœuvres.",
+  null,
+  "L'exception ne dépend pas du type de route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "changer de bande de circulation ou de file en application du principe de la tirette"
+ },
+ "date": "2026-12-27"
+}
+]

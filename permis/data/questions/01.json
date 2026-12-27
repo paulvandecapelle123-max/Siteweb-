@@ -1,0 +1,710 @@
+[
+{
+ "id": "01-001",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus : au milieu deux bandes grises, à droite une bande rouge, puis un trottoir.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "piste",
+   "trottoir"
+  ]
+ },
+ "enonce": "Dans cette rue, quelle partie est la chaussée ?",
+ "propositions": [
+  "La partie grise où roulent les voitures.",
+  "Toute la rue, trottoirs compris.",
+  "La partie grise et la piste cyclable rouge."
+ ],
+ "bonne": 0,
+ "explication": "La chaussée est la partie de la voie publique aménagée pour les véhicules en général. Le trottoir et la piste cyclable n'en font pas partie.",
+ "pourquoi_faux": [
+  null,
+  "Toute la rue, c'est la voie publique. La chaussée n'en est qu'une partie.",
+  "La piste cyclable ne fait pas partie de la chaussée."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.1 et 2.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "désigne la partie de la voie publique aménagée pour la circulation des véhicules en général"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-002",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D7"
+  ],
+  "alt": "Panneau rond bleu avec un vélo blanc."
+ },
+ "enonce": "La piste cyclable fait-elle partie de la chaussée ?",
+ "propositions": [
+  "Oui, toujours.",
+  "Oui, mais seulement hors agglomération.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "La piste cyclable est à côté de la chaussée. Elle est réservée aux vélos et aux cyclomoteurs à deux roues classe A. En voiture, vous n'y roulez pas et vous ne vous y arrêtez pas.",
+ "pourquoi_faux": [
+  "Le Code le dit clairement : la piste cyclable ne fait pas partie de la chaussée.",
+  "La définition est la même partout.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La piste cyclable ne fait pas partie de la chaussée."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-003",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route à trois bandes de même sens, séparées par des lignes blanches discontinues.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ]
+ },
+ "enonce": "Combien de bandes de circulation cette chaussée compte-t-elle ?",
+ "propositions": [
+  "Quatre, avec la bande d'arrêt d'urgence.",
+  "Deux.",
+  "Trois."
+ ],
+ "bonne": 2,
+ "explication": "Les lignes blanches découpent la chaussée en bandes de circulation. La bande d'arrêt d'urgence se trouve à droite de la chaussée.",
+ "pourquoi_faux": [
+  "La bande d'arrêt d'urgence est à droite de la chaussée. Ce n'est pas une bande de circulation.",
+  "Deux lignes discontinues découpent la chaussée en trois parties.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.2 et 2.62",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la bande située à droite de la chaussée de l’autoroute ou de la route pour automobiles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-004",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F1a"
+  ],
+  "alt": "Panneau blanc à bord noir avec le nom Huy et une silhouette de ville."
+ },
+ "enonce": "Qu'est-ce qui marque le début d'une agglomération ?",
+ "propositions": [
+  "La première maison du village.",
+  "Ce panneau.",
+  "Le premier réverbère."
+ ],
+ "bonne": 1,
+ "explication": "Une agglomération est un espace bâti dont les entrées portent le signal F1a (ou F1b) et les sorties le signal F3a (ou F3b).",
+ "pourquoi_faux": [
+  "Des maisons sans ce panneau ne suffisent pas : la définition exige le signal.",
+  null,
+  "L'éclairage n'entre pas dans la définition."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.12",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "désigne un espace qui comprend des immeubles bâtis et dont les accès sont indiqués par les signaux"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-005",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Lieu où deux rues se croisent, sans aucun panneau.",
+  "ville": true,
+  "usagers": []
+ },
+ "enonce": "Comment s'appelle cet endroit ?",
+ "propositions": [
+  "Un carrefour, seulement s'il y a des feux.",
+  "Un carrefour.",
+  "Une place."
+ ],
+ "bonne": 1,
+ "explication": "Un carrefour est l'endroit où deux ou plusieurs voies publiques se rencontrent, avec ou sans panneaux.",
+ "pourquoi_faux": [
+  "Un carrefour existe même sans feu ni panneau.",
+  null,
+  "Une place est un espace ouvert où l'on peut organiser d'autres activités."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.9",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "désigne le lieu de rencontre de deux ou plusieurs voies publiques"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-006",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route de campagne : à droite de la chaussée, une bande de terre au même niveau.",
+  "droite": [
+   "accotement"
+  ]
+ },
+ "enonce": "À droite, au même niveau que la chaussée, il y a une bande de terre. Comment s'appelle-t-elle ?",
+ "propositions": [
+  "Un accotement de plain-pied.",
+  "Un trottoir.",
+  "Une bande de stationnement."
+ ],
+ "bonne": 0,
+ "explication": "L'accotement de plain-pied est entre la chaussée et le fossé ou le talus, au même niveau que la chaussée. Il est en général en terre ou en gravier.",
+ "pourquoi_faux": [
+  null,
+  "Un trottoir est aménagé pour les piétons, avec un revêtement en dur.",
+  "Une bande de stationnement est délimitée par une large ligne blanche continue."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.41",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "L'accotement de plain-pied est généralement revêtu d'un matériau meuble difficilement praticable par les piétons."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-007",
+ "chapitre": 1,
+ "lecon": "1-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec une rangée de places à droite, séparée de la chaussée par une ligne blanche continue.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "park",
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "v": 1.78,
+    "y": 110,
+    "couleur": "grise"
+   },
+   {
+    "v": 1.78,
+    "y": 170,
+    "couleur": "verte"
+   }
+  ]
+ },
+ "enonce": "À quoi sert l'espace situé à droite de la large ligne blanche continue ?",
+ "propositions": [
+  "À s'arrêter et à stationner.",
+  "À dépasser par la droite.",
+  "À rouler quand il y a des bouchons."
+ ],
+ "bonne": 0,
+ "explication": "Cette large ligne marque le bord fictif de la chaussée. Au-delà, c'est la bande de stationnement, sauf sur autoroute et sur route pour automobiles.",
+ "pourquoi_faux": [
+  null,
+  "Cet espace est réservé à l'arrêt et au stationnement.",
+  "On ne circule pas en voiture sur la bande de stationnement."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 75.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "est réservée à l'arrêt et au stationnement, sauf sur les autoroutes et les routes pour automobiles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-008",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Une personne marche en tenant son vélo à la main. Comment le Code la considère-t-il ?",
+ "propositions": [
+  "Comme un cycliste.",
+  "Comme un conducteur de véhicule.",
+  "Comme un piéton."
+ ],
+ "bonne": 2,
+ "explication": "Celui qui conduit un vélo à la main est assimilé à un piéton. Vous avez donc envers lui les mêmes devoirs qu'envers un piéton.",
+ "pourquoi_faux": [
+  "Elle serait cycliste si elle roulait dessus.",
+  "Un vélo non monté n'est pas considéré comme un véhicule.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.46",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les personnes qui conduisent à la main une bicyclette, un cycle motorisé ou un cyclomoteur à deux roues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-009",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Qui est un « conducteur » au sens du Code de la route ?",
+ "propositions": [
+  "Seulement celui qui a un permis de conduire.",
+  "Seulement celui qui dirige un véhicule à moteur.",
+  "Celui qui dirige un véhicule, ou qui guide des animaux."
+ ],
+ "bonne": 2,
+ "explication": "Le conducteur dirige un véhicule ou guide des animaux. Le cycliste et le cavalier sont donc des conducteurs, avec les mêmes règles de priorité.",
+ "pourquoi_faux": [
+  "Un cycliste ou un cavalier est aussi un conducteur, sans permis B.",
+  "Le mot véhicule comprend aussi le vélo, par exemple.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.13",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "désigne toute personne qui assure la direction d'un véhicule ou qui guide ou garde des animaux de trait"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-010",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une trottinette électrique roule devant vous sur la chaussée, en ville.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "v": 1.25,
+    "y": 110,
+    "type": "trottinette",
+    "couleur": "verte",
+    "nom": "Trottinette"
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   }
+  ]
+ },
+ "enonce": "Une personne roule en trottinette électrique. À quel usager le Code l'assimile-t-il ?",
+ "propositions": [
+  "À un piéton.",
+  "À un cycliste.",
+  "À un cyclomotoriste."
+ ],
+ "bonne": 1,
+ "explication": "L'utilisateur d'un engin de déplacement motorisé est assimilé à un cycliste. Vous gardez donc les mêmes distances qu'avec un vélo.",
+ "pourquoi_faux": [
+  "Les engins motorisés sont assimilés aux cyclistes, sauf ceux réservés aux personnes à mobilité réduite, à l'allure du pas.",
+  null,
+  "L'engin est limité à 25 km/h et n'est pas assimilé à un véhicule à moteur."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les utilisateurs d’engins de déplacement motorisés sont assimilés aux cyclistes."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-011",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Une trottinette électrique est par construction limitée à une vitesse maximale. Laquelle ?",
+ "propositions": [
+  "45 km/h",
+  "25 km/h",
+  "32 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Un engin de déplacement motorisé est limité par construction à 25 km/h. Au-delà, il change de catégorie.",
+ "pourquoi_faux": [
+  "45 km/h, c'est la limite du cyclomoteur classe B et du speed pedelec.",
+  null,
+  "Le Code fixe la limite de construction à 25 km/h pour les engins de déplacement motorisés."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.15.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "dont la vitesse maximale est, par construction, limitée à 25 km à l’heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-012",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "À partir de quel âge peut-on conduire une trottinette électrique sur une rue ordinaire ?",
+ "propositions": [
+  "16 ans",
+  "12 ans",
+  "18 ans"
+ ],
+ "bonne": 0,
+ "explication": "Il faut 16 ans. Il existe des exceptions, par exemple dans les zones résidentielles, les zones piétonnes et les rues réservées au jeu.",
+ "pourquoi_faux": [
+  null,
+  "Le Code demande 16 ans, sauf dans quelques zones comme les zones de rencontre.",
+  "18 ans est l'âge pour conduire seul une voiture, pas une trottinette."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.2, 7°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "16 ans pour les conducteurs d’engins de déplacement motorisés"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-013",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Un speed pedelec, le vélo électrique rapide, aide au pédalage jusqu'à quelle vitesse ?",
+ "propositions": [
+  "45 km/h",
+  "25 km/h",
+  "60 km/h"
+ ],
+ "bonne": 0,
+ "explication": "Le speed pedelec aide jusqu'à 45 km/h. Le Code le classe dans les cyclomoteurs. Il arrive donc plus vite qu'un vélo ordinaire : regardez bien avant de tourner.",
+ "pourquoi_faux": [
+  null,
+  "25 km/h, c'est le vélo électrique ordinaire.",
+  "Le Code fixe la coupure de l'aide à 45 km/h."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.17, 3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "interrompue lorsque le véhicule atteint une vitesse maximale de 45 km à l’heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-014",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Quelle est la masse maximale autorisée d'une camionnette ordinaire ?",
+ "propositions": [
+  "5.000 kg",
+  "7.500 kg",
+  "3.500 kg"
+ ],
+ "bonne": 2,
+ "explication": "Une camionnette sert au transport de marchandises et sa masse maximale autorisée ne dépasse pas 3.500 kg. C'est aussi la limite générale du permis B.",
+ "pourquoi_faux": [
+  "Au-delà de 3.500 kg, ce n'est plus une camionnette, sauf l'exception prévue pour certains véhicules électriques ou à hydrogène.",
+  "7,5 tonnes est une autre limite, utilisée pour certains camions.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.75",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "dont la masse maximale autorisée n’excède pas 3.500 kg"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-015",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Voiture immobilisée au bord de la rue, un passager en descend.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.2,
+    "y": 150,
+    "clignotant": "droite"
+   },
+   {
+    "v": 1.9,
+    "y": 150,
+    "type": "pieton",
+    "nom": "Passager"
+   }
+  ]
+ },
+ "enonce": "Vous vous immobilisez juste le temps de laisser descendre un passager. Que faites-vous, selon le Code ?",
+ "propositions": [
+  "Un stationnement.",
+  "Une manœuvre interdite partout.",
+  "Un arrêt."
+ ],
+ "bonne": 2,
+ "explication": "L'arrêt dure seulement le temps de faire monter ou descendre des personnes, ou de charger des choses.",
+ "pourquoi_faux": [
+  "Le stationnement dure plus longtemps que le temps nécessaire pour embarquer ou débarquer.",
+  "L'arrêt est permis là où aucun signal ni aucune règle ne l'interdit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.22",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "immobilisé pendant le temps requis pour l'embarquement ou le débarquement de personnes ou de choses"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-016",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous restez au volant et vous attendez un ami pendant dix minutes. Selon le Code, votre voiture est…",
+ "propositions": [
+  "à l'arrêt, car le moteur tourne.",
+  "en stationnement.",
+  "à l'arrêt, car vous restez au volant."
+ ],
+ "bonne": 1,
+ "explication": "Dès que vous restez plus longtemps que nécessaire pour embarquer ou débarquer, c'est un stationnement. Même avec le moteur allumé, même au volant.",
+ "pourquoi_faux": [
+  "Le moteur ne change rien. C'est la durée et la raison qui comptent.",
+  null,
+  "Rester au volant ne change rien : vous dépassez le temps d'un embarquement."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.23",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "immobilisé au-delà du temps requis pour l'embarquement ou le débarquement de personnes ou de choses"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-017",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous faites le plein d'essence ou vous rechargez une voiture électrique. Selon le Code, c'est…",
+ "propositions": [
+  "un arrêt.",
+  "un stationnement.",
+  "ni l'un ni l'autre."
+ ],
+ "bonne": 1,
+ "explication": "Faire le plein ou charger la batterie est considéré comme du stationnement.",
+ "pourquoi_faux": [
+  "Le Code range expressément le plein et la recharge dans le stationnement.",
+  null,
+  "Un véhicule immobilisé est soit à l'arrêt, soit en stationnement."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.23",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Faire le plein de carburant ou charger la batterie d’un véhicule électrique ou électrique hybride est considéré comme du stationnement."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-018",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur en ville : un cycliste roule devant vous à droite.",
+  "decor": "ville",
+  "velo": true
+ },
+ "enonce": "Quels usagers demandent une prudence particulière ?",
+ "propositions": [
+  "Les piétons et les cyclistes, surtout les enfants et les personnes âgées.",
+  "Les camions, car ils sont plus lourds.",
+  "Personne en particulier : tous sont égaux."
+ ],
+ "bonne": 0,
+ "explication": "Vous ne pouvez pas mettre en danger les usagers vulnérables. Vous redoublez de prudence en leur présence, mais aussi là où leur présence est prévisible.",
+ "pourquoi_faux": [
+  null,
+  "Le Code vise les usagers les plus fragiles, pas les plus lourds.",
+  "Le Code vous demande au contraire de redoubler de prudence avec les usagers vulnérables."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne peut mettre en danger les usagers plus vulnérables, tels notamment les cyclistes et les piétons, en particulier lorsqu'il s'agit d'enfants, de personnes âgées et de personnes handicapées"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-019",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Votre passager veut jeter une canette par la fenêtre. Que dit le Code ?",
+ "propositions": [
+  "C'est interdit, partout.",
+  "C'est permis hors agglomération.",
+  "C'est permis si personne ne suit."
+ ],
+ "bonne": 0,
+ "explication": "Il est défendu de jeter ou d'abandonner quoi que ce soit sur la voie publique. Un objet sur la route peut provoquer un accident.",
+ "pourquoi_faux": [
+  null,
+  "L'interdiction vaut sur toute la voie publique.",
+  "L'objet peut gêner ou mettre en danger ceux qui arrivent après."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "soit en jetant, déposant, abandonnant ou laissant tomber sur la voie publique des objets, débris ou matières quelconques"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-020",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous quittez votre voiture deux minutes. Que devez-vous faire ?",
+ "propositions": [
+  "Laisser le contact, car l'absence est courte.",
+  "Allumer les feux de détresse, cela suffit.",
+  "Prendre les précautions contre l'accident et le vol, et utiliser l'antivol."
+ ],
+ "bonne": 2,
+ "explication": "Avant de partir, vous immobilisez la voiture (frein à main, vitesse) et vous la verrouillez. Si elle a un dispositif antivol, vous devez l'utiliser.",
+ "pourquoi_faux": [
+  "La durée ne change rien : un tiers ne doit pas pouvoir utiliser la voiture.",
+  "Les feux de détresse n'empêchent ni l'accident ni le vol.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Si le véhicule est pourvu d'un dispositif antivol, celui-ci doit être utilisé."
+ },
+ "date": "2026-12-27"
+}
+]

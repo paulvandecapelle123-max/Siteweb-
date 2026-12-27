@@ -1,0 +1,363 @@
+[
+{
+ "id": "16-001",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:? mm"
+  ],
+  "alt": "Un pneu usé."
+ },
+ "enonce": "Quelle est la profondeur minimale des rainures de vos pneus ?",
+ "propositions": [
+  "1,6 mm",
+  "1 mm",
+  "3 mm"
+ ],
+ "bonne": 0,
+ "explication": "En dessous, l'eau n'est plus évacuée et la voiture glisse.",
+ "pourquoi_faux": [
+  null,
+  "1 mm vaut pour les cyclomoteurs.",
+  "C'est une bonne marge, mais ce n'est pas le minimum légal."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 81.4.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit être d'au moins 1,6 mm"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-002",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:? bar"
+  ],
+  "alt": "Un pneu."
+ },
+ "enonce": "Quand vérifiez-vous la pression des pneus ?",
+ "propositions": [
+  "À chaud, juste après l'autoroute.",
+  "Seulement au contrôle technique.",
+  "À froid, une fois par mois."
+ ],
+ "bonne": 2,
+ "explication": "La bonne pression est souvent écrite dans l'ouverture de la portière du conducteur.",
+ "pourquoi_faux": [
+  "Un pneu chaud donne une mesure trop haute.",
+  "C'est beaucoup trop rare.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "Vérifiez toujours la pression de vos pneus à froid"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-003",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:Usé"
+  ],
+  "alt": "Un pneu."
+ },
+ "enonce": "Pouvez-vous mettre deux pneus différents sur le même essieu ?",
+ "propositions": [
+  "Oui, s'ils ont la même taille.",
+  "Oui, à l'arrière seulement.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Un essieu, ce sont les deux roues avant ou les deux roues arrière. Seule la roue de secours fait exception, pour un court dépannage.",
+ "pourquoi_faux": [
+  "La marque et le type doivent aussi être identiques.",
+  "La règle vaut pour chaque essieu.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "Il est interdit de monter des pneus différents sur un même essieu"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-004",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:huile"
+  ],
+  "alt": "Témoin rouge en forme de burette d'huile."
+ },
+ "enonce": "Ce témoin rouge s'allume en roulant. Que faites-vous ?",
+ "propositions": [
+  "Je continue jusqu'au prochain garage.",
+  "Je m'arrête en sécurité et je coupe le moteur.",
+  "Je ralentis et j'attends qu'il s'éteigne."
+ ],
+ "bonne": 1,
+ "explication": "Rouge = danger : arrêt. Orange = à vérifier vite. Vert ou bleu = information.",
+ "pourquoi_faux": [
+  "Sans pression d'huile, le moteur peut casser en peu de temps.",
+  null,
+  "Un témoin rouge demande l'arrêt."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "IDGarages Belgique (site d'information technique, non officiel)",
+  "article": "Voyants rouges",
+  "lien": "https://www.idgarages.com/fr-be/voyants-voiture",
+  "extrait": "Un voyant rouge impose un arrêt immédiat du véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-005",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:temperature",
+   "temoin:batterie"
+  ],
+  "alt": "A : témoin de température. B : témoin de batterie.",
+  "lettres": true
+ },
+ "enonce": "Quel témoin signale un moteur trop chaud ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 0,
+ "explication": "Arrêtez-vous en sécurité et coupez le moteur.",
+ "pourquoi_faux": [
+  null,
+  "C'est la batterie : elle ne se recharge plus."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "IDGarages Belgique (site d'information technique, non officiel)",
+  "article": "Voyants rouges",
+  "lien": "https://www.idgarages.com/fr-be/voyants-voiture",
+  "extrait": "température du liquide de refroidissement, qui avertit d'une surchauffe du moteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-006",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:moteur"
+  ],
+  "alt": "Témoin orange en forme de moteur."
+ },
+ "enonce": "Ce témoin orange reste allumé. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête d'urgence sur l'autoroute.",
+  "Je roule doucement et je vais vite au garage.",
+  "Je l'ignore jusqu'au contrôle technique."
+ ],
+ "bonne": 1,
+ "explication": "Orange : pas de panique, mais prenez rendez-vous rapidement.",
+ "pourquoi_faux": [
+  "L'arrêt immédiat vaut pour un témoin rouge.",
+  null,
+  "La panne peut s'aggraver."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "IDGarages Belgique (site d'information technique, non officiel)",
+  "article": "Voyants orange",
+  "lien": "https://www.idgarages.com/fr-be/voyants-voiture",
+  "extrait": "Un voyant orange vous autorise à continuer à rouler, mais impose un diagnostic rapide"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-007",
+ "chapitre": 16,
+ "lecon": "16-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Comment démarrer et rouler pour consommer moins ?",
+ "propositions": [
+  "En douceur, à vitesse constante.",
+  "En accélérant fort, puis en freinant.",
+  "Au point mort dans les descentes."
+ ],
+ "bonne": 0,
+ "explication": "Passez sans attendre la vitesse supérieure et anticipez les ralentissements.",
+ "pourquoi_faux": [
+  null,
+  "C'est ce qui consomme le plus.",
+  "Vous perdez le frein moteur : c'est dangereux."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Éco-conduite",
+  "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/",
+  "extrait": "conduisez à une vitesse aussi constante que possible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-008",
+ "chapitre": 16,
+ "lecon": "16-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:Mou"
+  ],
+  "alt": "Un pneu sous-gonflé."
+ },
+ "enonce": "Quel est l'effet d'un pneu pas assez gonflé ?",
+ "propositions": [
+  "La voiture consomme plus.",
+  "La voiture consomme moins.",
+  "La voiture freine mieux."
+ ],
+ "bonne": 0,
+ "explication": "Une pression correcte : moins de carburant et une meilleure tenue de route.",
+ "pourquoi_faux": [
+  null,
+  "Le pneu s'écrase et roule plus difficilement.",
+  "Au contraire, elle tient moins bien la route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Éco-conduite",
+  "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/",
+  "extrait": "Un pneu sous gonflé consomme plus de carburant"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-009",
+ "chapitre": 16,
+ "lecon": "16-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous attendez longtemps devant un passage à niveau fermé. Que faites-vous ?",
+ "propositions": [
+  "Je donne des coups d'accélérateur.",
+  "Je laisse tourner le moteur.",
+  "Je coupe le moteur."
+ ],
+ "bonne": 2,
+ "explication": "Pour un arrêt long, on coupe le moteur.",
+ "pourquoi_faux": [
+  "C'est interdit, bruyant et polluant.",
+  "Vous consommez pour rien.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Éco-conduite",
+  "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/",
+  "extrait": "Pensez à couper le moteur lors d’un arrêt prolongé, à un passage à niveau par exemple"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-010",
+ "chapitre": 16,
+ "lecon": "16-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Arrêté au point mort, vous faites rugir le moteur plusieurs fois. Est-ce permis ?",
+ "propositions": [
+  "Oui, pour chauffer le moteur.",
+  "Oui, hors agglomération.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "C'est du bruit et de la pollution pour rien.",
+ "pourquoi_faux": [
+  "Les accélérations répétées au point mort sont interdites.",
+  "La règle vaut partout.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il est interdit à tout conducteur de procéder, au point mort, à des accélérations répétées du moteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-011",
+ "chapitre": 16,
+ "lecon": "16-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Que pouvez-vous vérifier vous-même avant un long voyage ?",
+ "propositions": [
+  "Rien, tout est l'affaire du garage.",
+  "L'huile, le lave-glace, les feux et les pneus.",
+  "Seulement le plein de carburant."
+ ],
+ "bonne": 1,
+ "explication": "Pour les freins et les amortisseurs, allez voir un professionnel.",
+ "pourquoi_faux": [
+  "Ces contrôles sont simples et prennent quelques minutes.",
+  null,
+  "Les feux, les pneus et les liquides comptent aussi."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "État du véhicule",
+  "lien": "https://www.awsr.be/securite-routiere/etat-du-vehicule/",
+  "extrait": "Vérifiez le niveau du réservoir de liquide lave-glace, le niveau d’huile et de liquide de refroidissement"
+ },
+ "date": "2026-12-27"
+}
+]

@@ -1,0 +1,233 @@
+[
+{
+ "id": "9-1",
+ "titre": "Entrer, rouler et sortir de l'autoroute",
+ "minutes": 5,
+ "regle": [
+  "Pour entrer : vous prenez de la vitesse sur la bande d'accélération, vous regardez, et vous cédez à ceux qui y roulent déjà.",
+  "Vous roulez à droite. Les autres bandes servent à dépasser. En temps normal, on ne roule pas à moins de 70 km/h ni à plus de 120 km/h.",
+  "Demi-tour, marche arrière et contresens sont interdits. La route pour automobiles (F9) suit les mêmes interdictions."
+ ],
+ "schema": {
+  "legende": "Celui qui entre cède le passage.",
+  "image": {
+   "type": "route",
+   "alt": "Vous entrez sur l'autoroute par la bande d'insertion, une voiture rouge y roule déjà.",
+   "voies": [
+    "h",
+    "h",
+    "h"
+   ],
+   "lignes": [
+    "D",
+    "c"
+   ],
+   "gauche": [
+    "terreplein"
+   ],
+   "droite": [
+    "accotement"
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 2,
+     "y": 200,
+     "clignotant": "gauche",
+     "trajet": [
+      [
+       2,
+       140
+      ],
+      [
+       1,
+       60
+      ]
+     ]
+    },
+    {
+     "id": "a",
+     "couleur": "rouge",
+     "nom": "Rouge",
+     "v": 1,
+     "y": 240
+    }
+   ]
+  }
+ },
+ "exemple": "Vous montez sur l'E40. Un camion arrive à droite. Vous levez un peu le pied, il passe, puis vous entrez derrière lui.",
+ "piege": "Sortie ratée ? On continue jusqu'à la suivante. Reculer est une faute du quatrième degré.",
+ "retenir": [
+  "J'entre : je cède.",
+  "Je roule à droite.",
+  "70 minimum, 120 maximum."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 21.1 à 21.4 et 22",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "9-2",
+ "titre": "Bouchon et panne sur autoroute",
+ "minutes": 4,
+ "regle": [
+  "Dès qu'un bouchon se forme, on fait un couloir de secours. À deux bandes : la gauche serre à gauche, la droite serre à droite.",
+  "À trois bandes : la bande de gauche serre à gauche, toutes les autres serrent à droite.",
+  "En panne : bande d'arrêt d'urgence, gilet avant de sortir, triangle à 100 mètres au moins, puis on attend derrière la glissière."
+ ],
+ "schema": {
+  "legende": "Le couloir se forme entre les deux files.",
+  "image": {
+   "type": "route",
+   "alt": "Autoroute à deux bandes. Les voitures laissent un couloir au milieu.",
+   "voies": [
+    "h",
+    "h"
+   ],
+   "gauche": [
+    "terreplein"
+   ],
+   "droite": [
+    "urgence"
+   ],
+   "large": 60,
+   "usagers": [
+    {
+     "id": "v",
+     "type": "auto",
+     "couleur": "verte",
+     "v": -0.2,
+     "y": 80
+    },
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": -0.2,
+     "y": 170
+    },
+    {
+     "id": "a",
+     "couleur": "rouge",
+     "nom": "Rouge",
+     "v": 1.2,
+     "y": 70
+    },
+    {
+     "id": "j",
+     "type": "auto",
+     "couleur": "jaune",
+     "v": 1.2,
+     "y": 150
+    },
+    {
+     "id": "u",
+     "type": "ambulance",
+     "v": 0.5,
+     "y": 240,
+     "nom": "Secours"
+    }
+   ]
+  }
+ },
+ "exemple": "Bouchon sur l'E42. Vous êtes à gauche : vous vous rangez contre le bord gauche tout de suite, avant d'entendre une sirène.",
+ "piege": "La bande d'arrêt d'urgence n'est pas le couloir de secours : des voitures en panne peuvent s'y trouver.",
+ "retenir": [
+  "Couloir dès le début du bouchon.",
+  "Gilet avant de sortir.",
+  "Triangle : 100 m."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 9.8, 21.4 et 51",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+   "article": "Couloir de secours",
+   "lien": "https://www.awsr.be/securite-routiere/couloir-de-secours/"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "9-3",
+ "titre": "Les tunnels",
+ "minutes": 3,
+ "regle": [
+  "Avant d'entrer : feux de croisement allumés, lunettes de soleil enlevées.",
+  "Dedans : gardez vos distances, regardez les feux au-dessus des bandes et ne vous arrêtez pas.",
+  "En cas de feu : moteur coupé, vous partez à pied par les issues vertes."
+ ],
+ "schema": {
+  "legende": "Issue de secours et extincteur : repérez ces panneaux en roulant.",
+  "image": {
+   "type": "panneau",
+   "codes": [
+    "F52",
+    "F56"
+   ],
+   "alt": "Deux panneaux : une issue de secours et un extincteur."
+  }
+ },
+ "exemple": "À Liège, vous entrez dans le tunnel de Cointe. Vous allumez vos feux et vous repérez les panneaux verts.",
+ "piege": "Croix rouge au-dessus de la bande : on la quitte avant d'y arriver, même si elle semble vide.",
+ "retenir": [
+  "Feux allumés.",
+  "Pas d'arrêt, pas de demi-tour.",
+  "Fumée : je sors à pied."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 24, 5°, 62bis et 71.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "9-4",
+ "titre": "Les passages à niveau",
+ "minutes": 4,
+ "regle": [
+  "Trois signes interdisent de passer : barrières qui bougent ou fermées, feux rouges qui clignotent, sonnerie. Un seul suffit.",
+  "Sans barrières ni feux, vous ralentissez, vous regardez et vous écoutez.",
+  "Vous n'entrez jamais sur les rails si vous ne pouvez pas en sortir tout de suite."
+ ],
+ "schema": {
+  "legende": "Feux rouges : on s'arrête, même sans train en vue.",
+  "image": {
+   "type": "conducteur",
+   "alt": "Passage à niveau fermé avec feux rouges.",
+   "decor": "campagne",
+   "pn": "barriere",
+   "feuPn": "rouge",
+   "train": true
+  }
+ },
+ "exemple": "Le train passe. Les barrières restent fermées. Vous attendez : un deuxième train arrive dans l'autre sens.",
+ "piege": "Le feu blanc clignotant veut dire que l'on peut passer. Mais on regarde quand même.",
+ "retenir": [
+  "Rouge, sonnerie ou barrière : stop.",
+  "Croix double : plusieurs voies.",
+  "Faute du 4e degré, la plus grave."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 20.1 à 20.4",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

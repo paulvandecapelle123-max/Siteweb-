@@ -1,0 +1,1221 @@
+[
+{
+ "id": "09-001",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F5",
+   "F9"
+  ],
+  "alt": "Deux panneaux bleus : A montre une autoroute, B montre une voiture.",
+  "lettres": true
+ },
+ "enonce": "Quel panneau annonce une autoroute ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 0,
+ "explication": "F5 : autoroute. F9 : route pour automobiles. Les deux interdisent le demi-tour, la marche arrière et l'arrêt.",
+ "pourquoi_faux": [
+  null,
+  "B annonce une route pour automobiles."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F5)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F5. Commencement d'une autoroute ou accès à une autoroute."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-002",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Vous arrivez par la bande d'insertion, une voiture rouge roule sur l'autoroute.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   "D",
+   "c"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 2,
+    "y": 190,
+    "clignotant": "gauche"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 235
+   }
+  ]
+ },
+ "enonce": "Vous entrez sur l'autoroute et la voiture rouge y roule déjà. Que faites-vous ?",
+ "propositions": [
+  "Je lui cède le passage.",
+  "Je passe : elle doit me laisser entrer.",
+  "Je m'arrête toujours au bout de la bande."
+ ],
+ "bonne": 0,
+ "explication": "Sur la bande d'accélération, vous prenez de la vitesse, vous regardez et vous entrez dans un espace libre.",
+ "pourquoi_faux": [
+  null,
+  "Celui qui entre n'a pas la priorité.",
+  "S'arrêter est dangereux : on ajuste sa vitesse pour s'insérer."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Partage de la route",
+  "lien": "https://www.awsr.be/securite-routiere/partage-de-la-route/",
+  "extrait": "Vous devez attendre votre tour et céder le passage aux véhicules circulant déjà sur l’autoroute."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-003",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F5"
+  ],
+  "alt": "Panneau bleu avec une autoroute."
+ },
+ "enonce": "Qui ne peut pas entrer sur l'autoroute ?",
+ "propositions": [
+  "Une moto.",
+  "Une voiture avec une petite remorque.",
+  "Un cyclomoteur."
+ ],
+ "bonne": 2,
+ "explication": "Piétons, vélos, cyclomoteurs, tracteurs et véhicules qui ne peuvent pas atteindre 70 km/h : interdits.",
+ "pourquoi_faux": [
+  "Une moto y est admise.",
+  "Elle y est admise si elle peut atteindre 70 km/h.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "aux piétons, aux conducteurs de cycles, de cyclomoteurs et d'animaux"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-004",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à trois bandes. Vous roulez à gauche, la voiture rouge est loin derrière à droite.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 120
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 2,
+    "y": 240
+   }
+  ]
+ },
+ "enonce": "Vous avez dépassé et les deux bandes à votre droite sont libres. Que faites-vous ?",
+ "propositions": [
+  "Je reste à gauche.",
+  "Je vais au milieu et j'y reste.",
+  "Je retourne tout à droite."
+ ],
+ "bonne": 2,
+ "explication": "Bande de droite pour rouler, les autres pour dépasser.",
+ "pourquoi_faux": [
+  "La bande de gauche sert à dépasser.",
+  "Rester au milieu sans dépasser est une infraction.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Partage de la route",
+  "lien": "https://www.awsr.be/securite-routiere/partage-de-la-route/",
+  "extrait": "il est interdit de dépasser par la droite ou de monopoliser la bande du milieu"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-005",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Autoroute, vous approchez de votre sortie.",
+  "decor": "autoroute",
+  "route": "autoroute",
+  "devant": [
+   {
+    "x": 182,
+    "s": 0.22,
+    "couleur": "verte"
+   }
+  ]
+ },
+ "enonce": "Vous avez raté votre sortie d'autoroute. Que faites-vous ?",
+ "propositions": [
+  "Je recule sur la bande d'arrêt d'urgence.",
+  "Je continue jusqu'à la sortie suivante.",
+  "Je m'arrête pour réfléchir."
+ ],
+ "bonne": 1,
+ "explication": "Dix minutes de détour valent mieux qu'un accident à 120 km/h.",
+ "pourquoi_faux": [
+  "Reculer sur l'autoroute est une faute du quatrième degré.",
+  null,
+  "L'arrêt est interdit sur l'autoroute."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 5°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.4, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "de faire marche arrière ou de rouler en sens contraire au sens obligatoire"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-006",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Autoroute avec de la pluie.",
+  "decor": "autoroute",
+  "route": "autoroute",
+  "meteo": "pluie",
+  "devant": [
+   {
+    "x": 182,
+    "s": 0.2,
+    "couleur": "grise"
+   }
+  ]
+ },
+ "enonce": "La vitesse minimale est de 70 km/h, mais une pluie très forte réduit la vue. Pouvez-vous rouler à 60 km/h ?",
+ "propositions": [
+  "Non, jamais sous 70 km/h.",
+  "Oui, la sécurité passe d'abord.",
+  "Non, je dois rouler à 120 km/h."
+ ],
+ "bonne": 1,
+ "explication": "Le minimum de 70 km/h vaut quand les conditions sont normales.",
+ "pourquoi_faux": [
+  "Le Code vous oblige toujours à adapter votre vitesse aux conditions.",
+  null,
+  "120 est un maximum, pas une obligation."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il doit cependant régler sa vitesse conformément aux dispositions de l'article 10.1"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-007",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à trois bandes : un camion roule sur la bande du milieu.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 1,
+    "y": 110,
+    "nom": "Camion"
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 240
+   }
+  ]
+ },
+ "enonce": "Sur une autoroute à trois bandes, un camion de plus de 3,5 tonnes peut-il aller sur la bande de gauche ?",
+ "propositions": [
+  "Non, seulement sur les deux bandes de droite.",
+  "Oui, pour dépasser.",
+  "Oui, s'il roule à 120 km/h."
+ ],
+ "bonne": 0,
+ "explication": "Vous pouvez donc trouver un camion sur la bande du milieu, jamais à gauche, sauf exception par signal.",
+ "pourquoi_faux": [
+  null,
+  "Même pour dépasser, il reste sur les deux bandes de droite.",
+  "Un camion est limité à 90 km/h."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne peuvent emprunter une autre bande qu'une des deux bandes situées du côté droit de la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-008",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F9"
+  ],
+  "alt": "Panneau bleu avec une voiture blanche."
+ },
+ "enonce": "Sur cette route, pouvez-vous faire demi-tour s'il n'y a personne ?",
+ "propositions": [
+  "Non, comme sur une autoroute.",
+  "Oui, ce n'est pas une autoroute.",
+  "Oui, mais seulement le jour."
+ ],
+ "bonne": 0,
+ "explication": "Sur une route pour automobiles : pas de demi-tour, pas de marche arrière, pas d'arrêt sur la chaussée.",
+ "pourquoi_faux": [
+  null,
+  "Les mêmes interdictions s'appliquent.",
+  "L'heure ne change rien."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 5°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les dispositions de l'article 21.4. et 21.6 sont applicables sur les routes pour automobiles."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-009",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à deux bandes, trafic arrêté.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 170
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 150
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "v": 0,
+    "y": 70
+   },
+   {
+    "id": "j",
+    "type": "auto",
+    "couleur": "jaune",
+    "v": 1,
+    "y": 70
+   }
+  ]
+ },
+ "enonce": "Un bouchon se forme et vous êtes sur la bande de gauche. Où vous placez-vous ?",
+ "propositions": [
+  "Tout à droite de ma bande.",
+  "Au milieu de ma bande.",
+  "Tout à gauche de ma bande."
+ ],
+ "bonne": 2,
+ "explication": "À gauche, on serre à gauche. À droite, on serre à droite. Le couloir se forme entre les deux.",
+ "pourquoi_faux": [
+  "Vous fermeriez le couloir entre les deux files.",
+  "Les secours n'auraient pas assez de place.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.8, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les conducteurs qui circulent sur la bande de gauche serrent à gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-010",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à trois bandes, trafic arrêté. Vous êtes au milieu.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 150
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 170
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "v": 2,
+    "y": 150
+   }
+  ]
+ },
+ "enonce": "Un bouchon se forme sur trois bandes et vous êtes au milieu. De quel côté serrez-vous ?",
+ "propositions": [
+  "À gauche.",
+  "Je ne bouge pas.",
+  "À droite."
+ ],
+ "bonne": 2,
+ "explication": "Avec trois bandes, le couloir se forme entre la bande de gauche et celle du milieu. Le milieu serre donc à droite.",
+ "pourquoi_faux": [
+  "Seule la bande de gauche serre à gauche.",
+  "Vous devez former le couloir de secours.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.8, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ceux qui circulent sur les autres bandes serrent à droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-011",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Quand devez-vous former le couloir de secours ?",
+ "propositions": [
+  "Quand j'entends une sirène.",
+  "Dès que le bouchon se forme.",
+  "Quand la police me le demande."
+ ],
+ "bonne": 1,
+ "explication": "On le forme même sans voir ni entendre de secours.",
+ "pourquoi_faux": [
+  "Il est souvent trop tard : les voitures sont serrées.",
+  null,
+  "C'est une obligation automatique."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Couloir de secours",
+  "lien": "https://www.awsr.be/securite-routiere/couloir-de-secours/",
+  "extrait": "Même si les services de secours ne sont pas (encore) visibles, vous devez amorcer une manœuvre pour former un couloir de secours."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-012",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Autoroute avec une bande d'arrêt d'urgence à droite.",
+  "decor": "autoroute",
+  "route": "autoroute"
+ },
+ "enonce": "Vous voulez lire un message sur votre téléphone. Pouvez-vous vous arrêter sur la bande d'arrêt d'urgence ?",
+ "propositions": [
+  "Oui, c'est fait pour s'arrêter.",
+  "Non, je vais jusqu'à une aire.",
+  "Oui, avec les quatre clignotants."
+ ],
+ "bonne": 1,
+ "explication": "L'arrêt n'est permis que sur les aires de stationnement signalées par un P.",
+ "pourquoi_faux": [
+  "Elle sert aux pannes et aux urgences.",
+  null,
+  "Les clignotants n'autorisent pas cet arrêt."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 21.4, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "de mettre un véhicule à l'arrêt ou en stationnement, sauf sur les aires de stationnement indiquées par le signal E9a"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-013",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Voiture en panne sur la bande d'arrêt d'urgence.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.86,
+    "y": 90
+   }
+  ],
+  "triangle": [
+   1.86,
+   225
+  ],
+  "mesures": [
+   {
+    "v": 1.1,
+    "y1": 115,
+    "y2": 222,
+    "t": "? m"
+   }
+  ]
+ },
+ "enonce": "Votre voiture est en panne sur l'autoroute. À quelle distance minimale placez-vous le triangle ?",
+ "propositions": [
+  "100 mètres",
+  "30 mètres",
+  "10 mètres"
+ ],
+ "bonne": 0,
+ "explication": "Autoroute : 100 mètres. Route ordinaire : 30 mètres. Si aller le poser est trop dangereux, mettez-vous d'abord à l'abri et appelez.",
+ "pourquoi_faux": [
+  null,
+  "30 mètres valent sur les routes ordinaires.",
+  "À 120 km/h, 10 mètres passent en moins d'une seconde."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à une distance minimale de 30 mètres sur les voies ordinaires et de 100 mètres sur les autoroutes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-014",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "gilet"
+  ],
+  "alt": "Un gilet fluorescent."
+ },
+ "enonce": "Votre voiture est en panne sur la bande d'arrêt d'urgence. Quand mettez-vous ce gilet ?",
+ "propositions": [
+  "Dès que je sors de la voiture.",
+  "Seulement la nuit.",
+  "Seulement s'il pleut."
+ ],
+ "bonne": 0,
+ "explication": "Gardez le gilet dans l'habitacle, pas dans le coffre. Vous le mettez avant de sortir.",
+ "pourquoi_faux": [
+  null,
+  "Il est obligatoire de jour comme de nuit.",
+  "La météo ne compte pas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit porter une veste de sécurité rétroréfléchissante dès qu'il sort de son véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-015",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous êtes en panne sur l'autoroute. Où attendez-vous les secours ?",
+ "propositions": [
+  "Assis dans la voiture.",
+  "Debout entre la voiture et la chaussée.",
+  "Derrière la glissière, loin des voitures."
+ ],
+ "bonne": 2,
+ "explication": "Vous sortez du côté droit et vous passez derrière la glissière. Vous garantissez d'abord la sécurité.",
+ "pourquoi_faux": [
+  "Un véhicule peut percuter le vôtre.",
+  "C'est l'endroit le plus exposé.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit prendre les mesures nécessaires pour garantir la sécurité et la fluidité de la circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-016",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Entrée d'un tunnel dans la campagne.",
+  "decor": "campagne",
+  "tunnel": true
+ },
+ "enonce": "Le signal « tunnel » (F8) annonce un tunnel de quelle longueur ?",
+ "propositions": [
+  "Moins de 100 mètres.",
+  "Exactement 1 kilomètre.",
+  "Plus de 500 mètres."
+ ],
+ "bonne": 2,
+ "explication": "F8 annonce un tunnel de plus de 500 mètres.",
+ "pourquoi_faux": [
+  "Le signal est réservé aux longs tunnels.",
+  "La longueur exacte est écrite sur un panneau en dessous.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F8)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tunnel d'une longueur de plus de 500 mètres."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-017",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Entrée d'un tunnel.",
+  "decor": "campagne",
+  "tunnel": true
+ },
+ "enonce": "Avant d'entrer dans ce tunnel, que vérifiez-vous sur votre voiture ?",
+ "propositions": [
+  "Mes quatre clignotants fonctionnent.",
+  "Mes feux de croisement sont allumés.",
+  "Mes feux de brouillard arrière sont allumés."
+ ],
+ "bonne": 1,
+ "explication": "Dans un tunnel, on ne voit pas à 200 mètres comme en plein jour : les feux doivent être allumés. Enlevez vos lunettes de soleil.",
+ "pourquoi_faux": [
+  "Ils ne servent que dans des cas précis.",
+  null,
+  "Ils éblouissent quand il n'y a ni brouillard ni forte pluie."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 19°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "où il n'est plus possible de voir distinctement jusqu'à une distance d'environ 200 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-018",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Entrée d'un tunnel, une voiture devant.",
+  "decor": "campagne",
+  "tunnel": true
+ },
+ "enonce": "Vous êtes dans un tunnel et vous avez raté votre direction. Pouvez-vous faire demi-tour ?",
+ "propositions": [
+  "Oui, s'il n'y a personne.",
+  "Non, je sors du tunnel d'abord.",
+  "Oui, avec le klaxon."
+ ],
+ "bonne": 1,
+ "explication": "Un demi-tour demande de voir loin des deux côtés. Dans un tunnel, vous gêneriez et mettriez tout le monde en danger.",
+ "pourquoi_faux": [
+  "Vous ne voyez pas ce qui arrive au loin.",
+  null,
+  "Le klaxon ne remplace pas la visibilité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ils ne causent aucune gêne ou danger pour les autres usagers"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-019",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Dans un tunnel, des panneaux verts portent une flèche et un nombre de mètres. Que montrent-ils ?",
+ "propositions": [
+  "La sortie de secours la plus proche.",
+  "La sortie du tunnel pour les voitures.",
+  "La distance de sécurité à garder."
+ ],
+ "bonne": 0,
+ "explication": "Regardez-les en roulant. Le panneau montre la direction et la distance de l'issue la plus proche.",
+ "pourquoi_faux": [
+  null,
+  "Ils sont faits pour les personnes à pied.",
+  "Le nombre donne la distance jusqu'à l'issue."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F52bis)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Indication de l'issue de secours la plus proche dans la direction indiquée, dans les tunnels"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-020",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Dans un tunnel, pourquoi utiliser le téléphone d'urgence du tunnel plutôt que votre GSM ?",
+ "propositions": [
+  "Les secours savent tout de suite où je suis.",
+  "Il est moins cher.",
+  "Le GSM est interdit même à l'arrêt en cas d'urgence."
+ ],
+ "bonne": 0,
+ "explication": "Des panneaux montrent où il se trouve. Le téléphone d'urgence du tunnel indique tout de suite aux secours où vous êtes.",
+ "pourquoi_faux": [
+  null,
+  "L'appel au 112 est gratuit aussi avec un GSM.",
+  "Le Code interdit le GSM en roulant, pas en cas d'urgence à l'arrêt."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F62)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F62. Téléphone d'appel d'urgence."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-021",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Portique avec une croix rouge et une flèche verte au-dessus des bandes.",
+  "decor": "autoroute",
+  "route": "autoroute",
+  "portique": [
+   "croix",
+   "verte"
+  ]
+ },
+ "enonce": "À l'entrée du tunnel, une croix rouge est allumée au-dessus de la bande de gauche. Que faites-vous ?",
+ "propositions": [
+  "Je roule à gauche si elle est vide.",
+  "Je m'arrête sous la croix.",
+  "Je roule sur la bande de droite."
+ ],
+ "bonne": 2,
+ "explication": "La bande peut être fermée à cause d'un accident ou d'ouvriers. Rouler sous la croix rouge est une faute grave.",
+ "pourquoi_faux": [
+  "La croix rouge interdit cette bande, vide ou pas.",
+  "Vous changez de bande avant la croix.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 38°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 62bis, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le feu rouge qui a la forme d’une croix signifie sens interdit sur la bande de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-022",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un incendie se déclare dans le tunnel devant vous et la circulation est arrêtée. Que faites-vous ?",
+ "propositions": [
+  "Je reste dans la voiture, vitres fermées.",
+  "Je fais demi-tour vers l'entrée.",
+  "Je coupe le moteur, je sors et je suis les issues de secours."
+ ],
+ "bonne": 2,
+ "explication": "Les issues de secours sont indiquées en vert. Laissez les clés sur la voiture et partez à pied.",
+ "pourquoi_faux": [
+  "La fumée arrive très vite et elle tue.",
+  "Vous bloquez les secours et vous pouvez provoquer un choc.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F52)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Indication d'une issue de secours dans les tunnels"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-023",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Passage à niveau, les barrières sont baissées.",
+  "decor": "campagne",
+  "pn": "barriere",
+  "feuPn": "rouge"
+ },
+ "enonce": "Le train est passé, mais les feux rouges clignotent encore. Que faites-vous ?",
+ "propositions": [
+  "Je passe entre les barrières.",
+  "J'attends.",
+  "Je passe si je ne vois pas de train."
+ ],
+ "bonne": 1,
+ "explication": "On ne repart que quand les feux sont éteints et les barrières levées. Passer est une faute du quatrième degré.",
+ "pourquoi_faux": [
+  "Un deuxième train peut arriver dans l'autre sens.",
+  null,
+  "Les feux rouges interdisent le passage dans tous les cas."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 4°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 20.3, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "2° lorsque les feux rouges clignotants sont allumés"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-024",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Passage à niveau avec barrières.",
+  "decor": "campagne",
+  "pn": "barriere"
+ },
+ "enonce": "Les barrières commencent juste à descendre et vous êtes à 20 mètres. Que faites-vous ?",
+ "propositions": [
+  "J'accélère pour passer dessous.",
+  "Je m'arrête.",
+  "Je passe en zigzag."
+ ],
+ "bonne": 1,
+ "explication": "Dès que les barrières bougent, il est interdit de s'engager.",
+ "pourquoi_faux": [
+  "Vous risquez d'être enfermé entre les barrières.",
+  null,
+  "C'est interdit et mortel."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 4°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 20.3, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "1° lorsque les barrières sont en mouvement ou fermées"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-025",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Au passage à niveau, vous entendez la sonnerie, mais les barrières ne bougent pas encore. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête.",
+  "Je passe tant que les barrières sont levées.",
+  "Je klaxonne et je passe."
+ ],
+ "bonne": 0,
+ "explication": "Barrières qui bougent, feux rouges ou sonnerie : un seul de ces signes suffit.",
+ "pourquoi_faux": [
+  null,
+  "La sonnerie suffit à interdire le passage.",
+  "Le train ne peut pas s'arrêter pour vous."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 4°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 20.3, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "3° lorsque le signal sonore fonctionne"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-026",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Passage à niveau sans barrières.",
+  "decor": "campagne",
+  "pn": "sans"
+ },
+ "enonce": "Ce passage à niveau n'a ni barrières ni feux. Quand pouvez-vous passer ?",
+ "propositions": [
+  "Quand je suis sûr qu'aucun train n'approche.",
+  "Toujours : sans feux, les trains sont arrêtés.",
+  "Si je roule assez vite."
+ ],
+ "bonne": 0,
+ "explication": "Vous ralentissez, vous baissez la musique, vous regardez à gauche et à droite, puis encore à gauche.",
+ "pourquoi_faux": [
+  null,
+  "Un train peut arriver à tout moment.",
+  "La vitesse ne remplace pas le regard."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 20.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l'usager ne peut s'y engager qu'après s'être assuré qu'aucun véhicule sur rails n'approche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-027",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Passage à niveau vu du dessus. De l'autre côté, une file de voitures est arrêtée.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "rails": 150,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 230
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 100
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 1,
+    "y": 40
+   }
+  ]
+ },
+ "enonce": "La file est arrêtée juste après les rails et il n'y a pas de place pour vous. Que faites-vous ?",
+ "propositions": [
+  "J'avance : la file va bouger.",
+  "Je m'arrête sur les rails.",
+  "J'attends avant les rails."
+ ],
+ "bonne": 2,
+ "explication": "On ne s'engage que si on peut sortir complètement de l'autre côté.",
+ "pourquoi_faux": [
+  "Vous pourriez rester bloqué sur la voie.",
+  "C'est l'endroit le plus dangereux.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 20.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne peut s'engager sur un passage à niveau si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé sur ce passage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-028",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A45",
+   "A47"
+  ],
+  "alt": "Deux croix : A est une croix simple, B une croix avec des branches doubles.",
+  "lettres": true
+ },
+ "enonce": "Quelle croix annonce plusieurs voies ferrées ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "Avec plusieurs voies, un deuxième train peut être caché par le premier.",
+ "pourquoi_faux": [
+  "La croix simple annonce une seule voie.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4 (A47)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A47. Passage à niveau à deux ou plusieurs voies."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-029",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Votre voiture cale sur un passage à niveau et ne redémarre pas. Que faites-vous d'abord ?",
+ "propositions": [
+  "Je reste pour essayer de démarrer.",
+  "Je mets le triangle sur les rails.",
+  "Je fais sortir tout le monde et on s'éloigne."
+ ],
+ "bonne": 2,
+ "explication": "Sortez, éloignez-vous de la voie, puis appelez le 112. Un train met des centaines de mètres à s'arrêter.",
+ "pourquoi_faux": [
+  "Un train peut arriver en quelques secondes.",
+  "D'abord les personnes, puis l'alerte.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit prendre les mesures nécessaires pour garantir la sécurité et la fluidité de la circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-030",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F7"
+  ],
+  "alt": "Panneau bleu avec une autoroute barrée de rouge."
+ },
+ "enonce": "Que devez-vous vérifier après ce signal ?",
+ "propositions": [
+  "La pression de mes pneus.",
+  "La nouvelle limite de vitesse.",
+  "La présence d'une aire de repos."
+ ],
+ "bonne": 1,
+ "explication": "L'autoroute est finie. Après 120 km/h, 50 ou 70 km/h semblent très lents : regardez votre compteur.",
+ "pourquoi_faux": [
+  "Le signal parle de la route, pas de la voiture.",
+  null,
+  "Le signal annonce la fin de l'autoroute."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F7)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F7 Fin d'autoroute. Ce signal est placé à droite"
+ },
+ "date": "2026-12-27"
+}
+]

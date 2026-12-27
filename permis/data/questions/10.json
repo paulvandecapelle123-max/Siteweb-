@@ -1,0 +1,2263 @@
+[
+{
+ "id": "10-001",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Passage pour piétons sans feu. Un piéton est au bord du trottoir, prêt à traverser.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   110
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 230
+   },
+   {
+    "id": "p1.75110",
+    "type": "pieton",
+    "v": 1.75,
+    "y": 110,
+    "nom": "Piéton"
+   }
+  ]
+ },
+ "enonce": "Le piéton est encore sur le trottoir, mais il est prêt à traverser. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête pour le laisser passer.",
+  "Je passe : il n'est pas encore sur la route.",
+  "Je lui fais signe d'attendre."
+ ],
+ "bonne": 0,
+ "explication": "Au passage sans feu ni agent, vous cédez au piéton engagé et à celui qui va s'engager. Sinon, c'est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Celui qui est sur le point de s'engager est aussi prioritaire.",
+  "C'est vous qui devez céder."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 27°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.4.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il doit céder le passage aux piétons qui y sont engagés ou sont sur le point de s'y engager"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-002",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Rue en ville avec un panneau bleu de passage pour piétons.",
+  "decor": "ville",
+  "panneaux": [
+   "F49"
+  ],
+  "pieton": true
+ },
+ "enonce": "Vous approchez d'un passage pour piétons sans feu. À quelle allure ?",
+ "propositions": [
+  "À la vitesse maximale, pour libérer vite le passage.",
+  "Au pas, toujours, même s'il n'y a personne.",
+  "À allure modérée, prêt à m'arrêter."
+ ],
+ "bonne": 2,
+ "explication": "Levez le pied et regardez les deux trottoirs.",
+ "pourquoi_faux": [
+  "Vous ne pourriez plus vous arrêter à temps.",
+  "Le Code demande une allure modérée, pas toujours le pas.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 27°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.4.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne peut s'approcher d'un passage pour piétons qu'à allure modérée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-003",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu vert, un piéton termine sa traversée sur la chaussée.",
+  "decor": "ville",
+  "feu": "vert",
+  "pieton": "chaussee",
+  "carrefour": true
+ },
+ "enonce": "Votre feu passe au vert, mais un piéton finit de traverser. Que faites-vous ?",
+ "propositions": [
+  "Je démarre : c'est vert pour moi.",
+  "Je klaxonne pour qu'il se dépêche.",
+  "J'attends qu'il ait fini."
+ ],
+ "bonne": 2,
+ "explication": "Un piéton qui s'est engagé correctement peut finir sa traversée, même si votre feu devient vert.",
+ "pourquoi_faux": [
+  "Le vert ne vous permet pas de le mettre en danger.",
+  "Il peut finir à allure normale.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 26°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.4.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "permettre aux piétons qui se sont engagés régulièrement sur la chaussée, d'achever la traversée à allure normale"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-004",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Passage pour piétons. Des voitures sont arrêtées juste après.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   130
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 225
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 75
+   },
+   {
+    "id": "j",
+    "type": "auto",
+    "couleur": "jaune",
+    "v": 1,
+    "y": 25
+   }
+  ]
+ },
+ "enonce": "La file est arrêtée juste après le passage pour piétons. Que faites-vous ?",
+ "propositions": [
+  "J'avance et je m'arrête sur le passage.",
+  "J'attends avant le passage.",
+  "Je contourne la file par la gauche."
+ ],
+ "bonne": 1,
+ "explication": "On ne s'engage pas si on risque de rester bloqué sur le passage.",
+ "pourquoi_faux": [
+  "Les piétons ne pourraient plus traverser.",
+  null,
+  "Vous iriez face aux autres voitures."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur ne peut s'engager sur un passage pour piétons si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé sur ce passage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-005",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue sans trottoir praticable : un piéton marche sur la chaussée.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "p1.3110",
+    "type": "pieton",
+    "v": 1.3,
+    "y": 110,
+    "nom": "Piéton"
+   }
+  ],
+  "mesures": [
+   {
+    "y": 150,
+    "v1": 0.72,
+    "v2": 1.3,
+    "t": "? m",
+    "dy": 22
+   }
+  ]
+ },
+ "enonce": "En agglomération, un piéton marche sur la chaussée. Quelle distance laissez-vous sur le côté ?",
+ "propositions": [
+  "Au moins 50 centimètres.",
+  "Au moins 1 mètre.",
+  "Aucune, s'il me voit."
+ ],
+ "bonne": 1,
+ "explication": "Un mètre en agglomération, un mètre et demi en dehors.",
+ "pourquoi_faux": [
+  "C'est trop peu : il peut faire un écart.",
+  null,
+  "La distance est obligatoire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit laisser une distance latérale d'au moins un mètre entre son véhicule et le piéton"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-006",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route de campagne : un piéton marche au bord de la chaussée, face aux voitures.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "p-0.35100",
+    "type": "pieton",
+    "v": -0.35,
+    "y": 100,
+    "nom": "Piéton"
+   }
+  ]
+ },
+ "enonce": "Hors agglomération, un piéton marche sur la chaussée. De quel côté marche-t-il normalement ?",
+ "propositions": [
+  "À gauche, face aux voitures.",
+  "À droite, dans le sens des voitures.",
+  "Au milieu, pour être vu."
+ ],
+ "bonne": 0,
+ "explication": "Vous pouvez donc le rencontrer face à vous, au bord. La nuit, il est très difficile à voir.",
+ "pourquoi_faux": [
+  null,
+  "Il doit voir venir le danger : il marche en principe à gauche.",
+  "Il reste au bord."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 42.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ils circulent à gauche par rapport au sens de leur marche lorsqu’ils empruntent la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-007",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Hors agglomération, vous dépassez un piéton qui marche sur la chaussée. Une voiture arrive en face.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "p1.3120",
+    "type": "pieton",
+    "v": 1.3,
+    "y": 120,
+    "nom": "Piéton"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 60,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Hors agglomération, vous ne pouvez pas laisser 1,50 mètre au piéton. Que faites-vous ?",
+ "propositions": [
+  "Je passe au pas, ou je m'arrête.",
+  "Je passe vite pour le gêner moins longtemps.",
+  "Je klaxonne et je garde ma vitesse."
+ ],
+ "bonne": 0,
+ "explication": "Sans la distance minimale, on roule au pas et, au besoin, on s'arrête.",
+ "pourquoi_faux": [
+  null,
+  "L'air et la vitesse peuvent le faire tomber.",
+  "Le klaxon ne remplace pas la distance."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne peut circuler qu'à l'allure du pas et au besoin doit s'arrêter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-008",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Un bus est arrêté, un piéton passe devant le bus.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "b",
+    "type": "bus",
+    "v": 1,
+    "y": 120,
+    "nom": "Bus"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 60,
+    "sens": "b"
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 245
+   }
+  ]
+ },
+ "enonce": "Un bus est arrêté pour des voyageurs. Vous voulez le longer. Que faites-vous ?",
+ "propositions": [
+  "Je passe vite pour ne pas gêner.",
+  "Je klaxonne tout le long.",
+  "Je ralentis, un piéton peut surgir devant le bus."
+ ],
+ "bonne": 2,
+ "explication": "Quand on longe un bus, un car ou un tram arrêté pour des voyageurs, on modère sa vitesse.",
+ "pourquoi_faux": [
+  "Vous n'auriez pas le temps de freiner.",
+  "Le klaxon ne rend pas les piétons visibles.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 24°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit modérer sa vitesse pour longer un autocar, un autobus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-009",
+ "chapitre": 10,
+ "lecon": "10-1",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Un tram est arrêté sur la chaussée. Des voyageurs descendent directement sur la rue.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "large": 64,
+  "railsV": [
+   0,
+   1
+  ],
+  "usagers": [
+   {
+    "id": "t",
+    "type": "tram",
+    "v": 0.85,
+    "y": 110,
+    "nom": "Tram"
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.1,
+    "y": 250
+   },
+   {
+    "id": "p1.42120",
+    "type": "pieton",
+    "v": 1.42,
+    "y": 120,
+    "nom": ""
+   }
+  ]
+ },
+ "enonce": "Un tram est arrêté. Les voyageurs descendent sur la chaussée, juste devant vous, sans refuge. Que faites-vous ?",
+ "propositions": [
+  "Je passe lentement entre eux.",
+  "Je passe à gauche du tram à toute vitesse.",
+  "Je m'arrête jusqu'à ce qu'ils aient fini."
+ ],
+ "bonne": 2,
+ "explication": "Sans refuge, les voyageurs doivent pouvoir gagner le trottoir en sécurité. Ne pas s'arrêter est une faute grave.",
+ "pourquoi_faux": [
+  "Vous devez vous arrêter pour les laisser descendre.",
+  "C'est dangereux et interdit ici.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 25°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.3.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A cette fin, il doit s'arrêter pour permettre l'embarquement et le débarquement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-010",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Rue en ville avec le signal enfants.",
+  "decor": "ville",
+  "panneaux": [
+   "A23"
+  ],
+  "pieton": true
+ },
+ "enonce": "Un ballon roule sur la rue devant vous. Que faites-vous ?",
+ "propositions": [
+  "Je contourne le ballon.",
+  "Je freine : un enfant peut suivre.",
+  "Je klaxonne et je continue."
+ ],
+ "bonne": 1,
+ "explication": "Un ballon annonce presque toujours un enfant. Vous devez pouvoir vous arrêter devant un obstacle prévisible.",
+ "pourquoi_faux": [
+  "L'enfant qui court derrière peut surgir.",
+  null,
+  "Un enfant ne réagit pas toujours au klaxon."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit redoubler de prudence en présence d'enfants, de personnes âgées ou de personnes handicapées"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-011",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Un groupe d'enfants en rang traverse la rue avec un guide.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "p0.2110",
+    "type": "pieton",
+    "v": 0.2,
+    "y": 110,
+    "nom": ""
+   },
+   {
+    "id": "p0.55110",
+    "type": "pieton",
+    "v": 0.55,
+    "y": 110,
+    "nom": ""
+   },
+   {
+    "id": "p0.9110",
+    "type": "pieton",
+    "v": 0.9,
+    "y": 110,
+    "nom": ""
+   },
+   {
+    "id": "p1.25110",
+    "type": "pieton",
+    "v": 1.25,
+    "y": 110,
+    "nom": "Enfants"
+   }
+  ]
+ },
+ "enonce": "Des enfants en rang traversent avec leur institutrice, sans passage pour piétons. Pouvez-vous passer entre eux ?",
+ "propositions": [
+  "Oui, s'il y a un espace.",
+  "Non, c'est interdit.",
+  "Oui, si je roule au pas."
+ ],
+ "bonne": 1,
+ "explication": "Couper un groupe d'enfants, d'écoliers, de personnes âgées ou handicapées est une faute grave.",
+ "pourquoi_faux": [
+  "On ne coupe jamais un groupe d'enfants.",
+  null,
+  "Même au pas, c'est interdit."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 28°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40bis.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il est interdit aux usagers de couper un groupe d'enfants, d'écoliers, de personnes handicapées ou âgées"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-012",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C3"
+  ],
+  "alt": "Rond blanc à bord rouge."
+ },
+ "enonce": "Une personne avec un brassard, près de l'école, lève ce disque devant vous. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête.",
+  "Je passe : ce n'est pas un policier.",
+  "Je ralentis seulement."
+ ],
+ "bonne": 0,
+ "explication": "C'est un surveillant habilité. Vous devez lui obéir, sinon c'est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Les surveillants habilités peuvent arrêter la circulation.",
+  "Le disque veut dire arrêt."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 29°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40bis.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Pour arrêter la circulation, les surveillants habilités doivent faire usage d'un disque représentant le signal C3"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-013",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un bus scolaire est arrêté, tous ses clignotants allumés. Que faites-vous ?",
+ "propositions": [
+  "Je ralentis fortement et, au besoin, je m'arrête.",
+  "Je le dépasse vite avant que les enfants sortent.",
+  "Rien de spécial : il est à l'arrêt."
+ ],
+ "bonne": 0,
+ "explication": "Tous les clignotants d'un bus scolaire veulent dire : des enfants montent ou descendent. Ne pas ralentir est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Un enfant peut courir devant le bus.",
+  "Ses clignotants annoncent que des enfants montent ou descendent."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 22°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 39bis2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ils doivent en outre ralentir fortement leur allure et au besoin s'arrêter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-014",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une personne âgée traverse lentement.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "p0.6110",
+    "type": "pieton",
+    "v": 0.6,
+    "y": 110,
+    "nom": "Piéton"
+   }
+  ]
+ },
+ "enonce": "Une personne âgée traverse lentement devant vous, hors d'un passage. Que faites-vous ?",
+ "propositions": [
+  "Je passe derrière elle dès que possible.",
+  "J'avance doucement pour la faire accélérer.",
+  "Je m'arrête et je lui laisse le temps."
+ ],
+ "bonne": 2,
+ "explication": "Avec une personne âgée, vous redoublez de prudence. Vous ralentissez et, au besoin, vous vous arrêtez.",
+ "pourquoi_faux": [
+  "Elle peut s'arrêter ou reculer.",
+  "Vous l'effrayez et la mettez en danger.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il doit ralentir et au besoin s'arrêter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-015",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un piéton attend au bord avec une canne blanche. Que savez-vous de cette personne ?",
+ "propositions": [
+  "Elle est blessée à la jambe.",
+  "Elle dirige la circulation.",
+  "Elle ne voit pas, ou très mal."
+ ],
+ "bonne": 2,
+ "explication": "Elle se guide au bruit. Un véhicule électrique est très silencieux : arrêtez-vous et attendez.",
+ "pourquoi_faux": [
+  "La canne blanche ou jaune est celle des personnes aveugles.",
+  "Seul un agent dirige la circulation.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "notamment les aveugles munis d'une canne blanche ou jaune"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-016",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Pourquoi un enfant de 6 ans est-il plus en danger sur la route ?",
+ "propositions": [
+  "Il connaît mieux les règles que les adultes.",
+  "Il est petit et il juge mal les vitesses.",
+  "Il s'arrête toujours au bord."
+ ],
+ "bonne": 1,
+ "explication": "Il est caché par les voitures garées et il peut courir d'un coup. C'est à vous de prévoir.",
+ "pourquoi_faux": [
+  "C'est le contraire : il est en train d'apprendre.",
+  null,
+  "Un enfant peut courir sans regarder."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne peut mettre en danger les usagers plus vulnérables, tels notamment les cyclistes et les piétons, en particulier lorsqu'il s'agit d'enfants"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-017",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "A23",
+   "F4a:30"
+  ],
+  "alt": "Signal enfants au-dessus du panneau de zone 30."
+ },
+ "enonce": "Que délimitent ces deux signaux placés ensemble ?",
+ "propositions": [
+  "Une zone piétonne.",
+  "Les abords d'une école.",
+  "Une zone de rencontre."
+ ],
+ "bonne": 1,
+ "explication": "À partir d'ici, 30 km/h au maximum, jusqu'au panneau de fin.",
+ "pourquoi_faux": [
+  "La zone piétonne a un autre panneau, avec un piéton.",
+  null,
+  "La zone de rencontre est un panneau bleu rectangulaire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.37",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "une zone constituée d'une ou de plusieurs voies publiques, ou parties de voie publique, incluant un accès à une école"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-018",
+ "chapitre": 10,
+ "lecon": "10-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Voitures garées le long d'une école.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "park",
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "g1",
+    "type": "auto",
+    "couleur": "grise",
+    "v": 1.78,
+    "y": 150
+   },
+   {
+    "id": "g2",
+    "type": "auto",
+    "couleur": "jaune",
+    "v": 1.78,
+    "y": 85
+   }
+  ]
+ },
+ "enonce": "Vous longez des voitures garées près d'une école. À quoi vous attendez-vous ?",
+ "propositions": [
+  "À un enfant qui sort entre deux voitures.",
+  "À rien : le trottoir est vide.",
+  "À une voiture qui me dépasse."
+ ],
+ "bonne": 0,
+ "explication": "Regardez sous les voitures et entre elles : vous pouvez voir des pieds. Roulez moins vite que la limite si nécessaire.",
+ "pourquoi_faux": [
+  null,
+  "Un enfant peut être caché par une voiture.",
+  "Le danger principal ici vient des enfants cachés."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit régler sa vitesse dans la mesure requise par la présence d'autres usagers et en particulier les plus vulnérables"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-019",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "En ville, votre voiture dépasse un cycliste. Une mesure est indiquée entre les deux.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.65,
+    "y": 130
+   },
+   {
+    "id": "v125",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 1.3,
+    "y": 125,
+    "nom": "Vélo"
+   }
+  ],
+  "mesures": [
+   {
+    "y": 200,
+    "v1": 0.88,
+    "v2": 1.2,
+    "t": "? m",
+    "dy": 22
+   }
+  ]
+ },
+ "enonce": "Vous dépassez un cycliste en agglomération. Quelle distance minimale laissez-vous sur le côté ?",
+ "propositions": [
+  "1 mètre",
+  "50 centimètres",
+  "3 mètres"
+ ],
+ "bonne": 0,
+ "explication": "Un mètre au minimum en agglomération. Moins, c'est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Le Code demande au moins un mètre.",
+  "Ce serait très prudent, mais le minimum est d'un mètre."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 30°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40ter",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il doit laisser une distance latérale d'au moins un mètre entre son véhicule et le cycliste"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-020",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Sur une route de campagne, votre voiture dépasse un cycliste.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.5,
+    "y": 130
+   },
+   {
+    "id": "v125",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 1.3,
+    "y": 125,
+    "nom": "Vélo"
+   }
+  ],
+  "mesures": [
+   {
+    "y": 200,
+    "v1": 0.75,
+    "v2": 1.2,
+    "t": "? m",
+    "dy": 22
+   }
+  ]
+ },
+ "enonce": "Et hors agglomération, quelle distance minimale laissez-vous au cycliste ?",
+ "propositions": [
+  "1 mètre",
+  "2 mètres",
+  "1,50 mètre"
+ ],
+ "bonne": 2,
+ "explication": "Vous roulez plus vite : l'air déplacé peut faire tomber le cycliste. Il faut plus de place.",
+ "pourquoi_faux": [
+  "1 mètre vaut en agglomération.",
+  "Le minimum légal est d'un mètre et demi.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 30°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40ter",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "En dehors des agglomérations, la distance latérale est d’au moins un mètre et demi"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-021",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Deux cyclistes roulent côte à côte devant vous, en ville.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "v120",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 0.88,
+    "y": 120,
+    "nom": ""
+   },
+   {
+    "id": "v121",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 1.28,
+    "y": 121,
+    "nom": "Vélo"
+   }
+  ]
+ },
+ "enonce": "En agglomération, ces cyclistes roulent à deux de front. En ont-ils le droit ?",
+ "propositions": [
+  "Non, jamais.",
+  "Oui, même s'ils bloquent ceux d'en face.",
+  "Oui, si le croisement reste possible."
+ ],
+ "bonne": 2,
+ "explication": "Hors agglomération, ils doivent se mettre en file quand un véhicule arrive derrière eux.",
+ "pourquoi_faux": [
+  "Le Code le permet sur la chaussée.",
+  "Si le croisement n'est pas possible, ils doivent se suivre.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 43.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "peuvent rouler à deux de front sauf lorsque le croisement n'est pas possible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-022",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous tournez à droite, un cycliste arrive derrière vous sur la piste cyclable et va tout droit.",
+  "ville": true,
+  "pisteCyclable": true,
+  "passages": [
+   "E"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "E"
+   },
+   {
+    "id": "v",
+    "type": "velo",
+    "couleur": "verte",
+    "nom": "Cycliste",
+    "de": "S",
+    "vers": "N",
+    "surPiste": true
+   },
+   {
+    "id": "p",
+    "type": "pieton",
+    "nom": "Piéton",
+    "sur": "E"
+   }
+  ],
+  "cede": [
+   "v",
+   "p"
+  ]
+ },
+ "enonce": "Vous tournez à droite. À qui cédez-vous le passage ?",
+ "propositions": [
+  "Seulement au piéton.",
+  "Au cycliste et au piéton.",
+  "Seulement au cycliste."
+ ],
+ "bonne": 1,
+ "explication": "Avant chaque virage à droite : miroir, coup d'œil à droite, puis la rue où vous entrez.",
+ "pourquoi_faux": [
+  "Le cycliste continue tout droit sur la même voie : il passe aussi.",
+  null,
+  "Le piéton traverse la rue où vous entrez : il passe aussi."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 13°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit céder le passage aux conducteurs et aux piétons qui circulent sur les autres parties de la même voie publique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-023",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Passage pour cyclistes : un cycliste traverse la rue.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "cyclistes": [
+   110
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "v110",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 0.9,
+    "y": 110,
+    "nom": "Vélo",
+    "rot": 90
+   }
+  ]
+ },
+ "enonce": "Un cycliste est engagé sur ce passage marqué par des carrés blancs. Que faites-vous ?",
+ "propositions": [
+  "Je passe : ce n'est pas un passage pour piétons.",
+  "Je le laisse finir de traverser.",
+  "Je passe derrière lui sans ralentir."
+ ],
+ "bonne": 1,
+ "explication": "Vous approchez doucement d'un passage pour cyclistes et vous vous arrêtez si nécessaire.",
+ "pourquoi_faux": [
+  "Vous ne pouvez pas gêner ni mettre en danger un cycliste engagé.",
+  null,
+  "Vous devez approcher à allure modérée."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 30°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40ter",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il ne peut s'approcher d'un passage pour cyclistes et conducteurs de cyclomoteurs à deux roues qu'à allure modérée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-024",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un cycliste veut traverser sur un passage pour cyclistes et vous approchez. Lui aussi a-t-il une obligation ?",
+ "propositions": [
+  "Oui, il doit tenir compte des véhicules qui approchent.",
+  "Non, il peut foncer.",
+  "Oui, il doit toujours descendre du vélo."
+ ],
+ "bonne": 0,
+ "explication": "Chacun a sa part : vous approchez doucement, lui s'engage prudemment. En cas de doute, laissez-le passer.",
+ "pourquoi_faux": [
+  null,
+  "Il ne peut s'engager qu'avec prudence.",
+  "Le passage est fait pour rouler."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 43.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ils ne peuvent s'y engager qu'avec prudence et en tenant compte des véhicules qui s'approchent"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-025",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Rue à sens unique, un cycliste arrive en face.",
+  "decor": "ville",
+  "panneaux": [
+   "F19",
+   "ADD:VÉLOS"
+  ]
+ },
+ "enonce": "Dans cette rue à sens unique, un panneau autorise les vélos dans les deux sens. À quoi vous attendez-vous ?",
+ "propositions": [
+  "À croiser des cyclistes.",
+  "À trouver une piste cyclable obligatoire.",
+  "À ne croiser personne."
+ ],
+ "bonne": 0,
+ "explication": "C'est le sens unique limité, très courant à Liège. Restez à droite et regardez des deux côtés aux carrefours.",
+ "pourquoi_faux": [
+  null,
+  "Le panneau autorise le double sens, il ne crée pas de piste.",
+  "Les vélos peuvent venir en face."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque les cyclistes sont autorisés à circuler dans les deux sens"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-026",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : un cycliste devant, une rangée de voitures garées.",
+  "decor": "ville",
+  "velo": true
+ },
+ "enonce": "Un cycliste s'écarte un peu à gauche en longeant des voitures garées. Pourquoi ?",
+ "propositions": [
+  "Pour vous empêcher de passer.",
+  "Parce qu'il ne sait pas rouler.",
+  "Pour éviter une portière qui s'ouvre."
+ ],
+ "bonne": 2,
+ "explication": "Laissez-lui cette place. Et quand vous êtes garé, regardez avant d'ouvrir votre portière.",
+ "pourquoi_faux": [
+  "Il se protège.",
+  "C'est au contraire un bon réflexe.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 28",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "en particulier les piétons et les conducteurs de véhicules à deux roues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-027",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Une piste cyclable existe, mais elle est couverte de verglas. Le cycliste peut-il rouler sur la chaussée ?",
+ "propositions": [
+  "Non, la piste est toujours obligatoire.",
+  "Oui, à condition de rouler à gauche.",
+  "Oui, car la piste n'est pas praticable."
+ ],
+ "bonne": 2,
+ "explication": "Avant de vous fâcher contre un cycliste sur la chaussée, regardez l'état de la piste.",
+ "pourquoi_faux": [
+  "Elle est obligatoire seulement si elle est praticable.",
+  "Sur la chaussée, il roule à droite.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.1.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Lorsque la voie publique comporte une piste cyclable praticable"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-028",
+ "chapitre": 10,
+ "lecon": "10-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un cycliste de 8 ans roule sur le trottoir. En a-t-il le droit ?",
+ "propositions": [
+  "Non, un vélo ne roule jamais sur un trottoir.",
+  "Oui, avant 10 ans.",
+  "Oui, jusqu'à 18 ans."
+ ],
+ "bonne": 1,
+ "explication": "Pensez-y en sortant d'un garage : un enfant à vélo peut arriver sur le trottoir.",
+ "pourquoi_faux": [
+  "Le Code fait une exception pour les jeunes enfants.",
+  null,
+  "La limite d'âge est de 10 ans."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.1.2, 5°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les cyclistes âgés de moins de 10 ans peuvent emprunter en toutes circonstances les trottoirs et les accotements en saillie"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-029",
+ "chapitre": 10,
+ "lecon": "10-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Trafic arrêté sur deux files. Une moto roule entre les files.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 150
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 170
+   },
+   {
+    "id": "j",
+    "type": "auto",
+    "couleur": "jaune",
+    "v": 0,
+    "y": 70
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "v": 1,
+    "y": 80
+   },
+   {
+    "id": "m",
+    "type": "moto",
+    "v": 0.5,
+    "y": 240,
+    "nom": "Moto"
+   }
+  ]
+ },
+ "enonce": "Le trafic est lent. Une moto remonte entre les files. Est-ce permis ?",
+ "propositions": [
+  "Non, c'est toujours interdit.",
+  "Oui, dans certaines limites de vitesse.",
+  "Oui, à n'importe quelle vitesse."
+ ],
+ "bonne": 1,
+ "explication": "Avant de changer de file dans un bouchon, regardez : une moto peut passer entre les voitures.",
+ "pourquoi_faux": [
+  "Le Code l'autorise entre des files lentes ou arrêtées.",
+  null,
+  "La moto est limitée à 50 km/h et à 20 km/h de plus que les voitures."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.2bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le motocycliste ne peut toutefois dépasser la vitesse de 50 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-030",
+ "chapitre": 10,
+ "lecon": "10-4",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous tournez à gauche. Une moto arrive en face et va tout droit.",
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "m",
+    "type": "moto",
+    "nom": "Moto",
+    "de": "N",
+    "vers": "S",
+    "couleur": "grise"
+   }
+  ],
+  "cede": [
+   "m"
+  ]
+ },
+ "enonce": "Vous tournez à gauche. Une moto arrive en face et vous semble encore loin. Que faites-vous ?",
+ "propositions": [
+  "J'attends qu'elle soit passée.",
+  "Je passe : une moto est petite, donc lente.",
+  "J'avance un peu pour la faire ralentir."
+ ],
+ "bonne": 0,
+ "explication": "C'est l'accident typique avec une moto : la voiture d'en face lui coupe la route.",
+ "pourquoi_faux": [
+  null,
+  "Une petite silhouette trompe : elle arrive souvent plus vite qu'on ne croit.",
+  "Elle pourrait tomber en freinant."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 12°)",
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Motards",
+  "lien": "https://www.awsr.be/securite-routiere/motards/",
+  "extrait": "il arrive fréquemment que l’automobiliste ne distingue pas le motard ou évalue mal sa vitesse d’approche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-031",
+ "chapitre": 10,
+ "lecon": "10-4",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Une trottinette électrique roule devant vous.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "t",
+    "type": "trottinette",
+    "v": 1.3,
+    "y": 115,
+    "nom": "Trottinette"
+   }
+  ]
+ },
+ "enonce": "Vous dépassez une personne en trottinette électrique en ville. Quelle distance laissez-vous ?",
+ "propositions": [
+  "Au moins 1 mètre, comme pour un vélo.",
+  "Aucune règle, ce n'est pas un vélo.",
+  "30 centimètres, car elle est étroite."
+ ],
+ "bonne": 0,
+ "explication": "Les règles à respecter envers les cyclistes valent aussi envers les trottinettes électriques.",
+ "pourquoi_faux": [
+  null,
+  "Elle est assimilée à un cycliste.",
+  "Un nid-de-poule peut la faire tomber devant vous."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les prescriptions que les autres usagers doivent respecter à l’égard des piétons et des cyclistes respectivement sont également applicables à l’égard des utilisateurs des engins de déplacement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-032",
+ "chapitre": 10,
+ "lecon": "10-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Un camion vu du dessus est arrêté au feu.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "arret": [
+   1,
+   60
+  ],
+  "usagers": [
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 0.9,
+    "y": 130,
+    "nom": "Camion"
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250
+   }
+  ]
+ },
+ "enonce": "Où se trouve le plus grand danger pour un cycliste arrêté à côté d'un camion ?",
+ "propositions": [
+  "Loin derrière le camion.",
+  "Sur le trottoir.",
+  "À droite de la cabine."
+ ],
+ "bonne": 2,
+ "explication": "Quand le camion tourne à droite, il peut écraser le cycliste sans l'avoir vu. En voiture aussi, vérifiez à droite avant de tourner.",
+ "pourquoi_faux": [
+  "À distance, il est visible et en sécurité.",
+  "Le trottoir n'est pas dans la trajectoire du camion.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Angle mort",
+  "lien": "https://www.awsr.be/securite-routiere/angle-mort/",
+  "extrait": "Une personne à vélo, roulant à droite d’un camion, est heurtée quand celui-ci tourne à droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-033",
+ "chapitre": 10,
+ "lecon": "10-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un cyclomoteur de classe A roule sur la piste cyclable. Est-ce normal ?",
+ "propositions": [
+  "Non, il a un moteur.",
+  "Oui, mais seulement la nuit.",
+  "Oui, il y est même obligé."
+ ],
+ "bonne": 2,
+ "explication": "En tournant, attendez-vous à voir arriver un cyclomoteur, plus rapide qu'un vélo classique.",
+ "pourquoi_faux": [
+  "Les petits cyclomoteurs à deux roues suivent la piste cyclable.",
+  "L'heure n'a pas d'importance.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.1.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les cyclistes et les conducteurs de cyclomoteurs à deux roues classe A sont tenus de suivre cette piste cyclable"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-034",
+ "chapitre": 10,
+ "lecon": "10-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Pourquoi une moto semble-t-elle plus lente et plus loin qu'une voiture ?",
+ "propositions": [
+  "Elle roule toujours moins vite.",
+  "Sa silhouette est petite.",
+  "Ses feux sont toujours éteints."
+ ],
+ "bonne": 1,
+ "explication": "Votre œil juge la vitesse à la taille qui grandit. Une petite silhouette trompe votre cerveau : attendez.",
+ "pourquoi_faux": [
+  "Beaucoup de motos roulent aussi vite que les voitures.",
+  null,
+  "Au contraire : elle roule feux allumés, même le jour."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Motards",
+  "lien": "https://www.awsr.be/securite-routiere/motards/",
+  "extrait": "l’une des causes principales est que le motard n’a pas été vu ou que sa vitesse a été sous-estimée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-035",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F12a"
+  ],
+  "alt": "Panneau bleu avec un piéton, un enfant et un ballon, une voiture et une maison."
+ },
+ "enonce": "Dans cette zone, où les piétons peuvent-ils marcher ?",
+ "propositions": [
+  "Seulement sur le trottoir.",
+  "Sur toute la largeur de la rue.",
+  "Seulement sur les passages."
+ ],
+ "bonne": 1,
+ "explication": "Zone résidentielle ou de rencontre : les piétons utilisent toute la rue et les enfants peuvent y jouer.",
+ "pourquoi_faux": [
+  "Dans cette zone, la rue entière est pour eux.",
+  null,
+  "Ils peuvent traverser et marcher partout."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22bis, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les piétons peuvent utiliser toute la largeur de la voie publique; les jeux y sont également autorisés"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-036",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Rue avec le panneau de zone de rencontre et un piéton sur la chaussée.",
+  "decor": "ville",
+  "panneaux": [
+   "F12a"
+  ],
+  "pieton": "chaussee"
+ },
+ "enonce": "Un enfant joue au milieu de la rue dans cette zone. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête s'il le faut.",
+  "Je klaxonne pour qu'il s'en aille.",
+  "Je passe à côté de lui à 30 km/h."
+ ],
+ "bonne": 0,
+ "explication": "Vous ne pouvez ni gêner ni mettre en danger les piétons. C'est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Il a le droit de jouer ici.",
+  "La limite est de 20 km/h et vous ne pouvez pas le mettre en danger."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 15°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22bis, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les conducteurs ne peuvent mettre les piétons en danger ni les gêner; au besoin, ils doivent s'arrêter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-037",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F12a"
+  ],
+  "alt": "Panneau bleu de zone de rencontre."
+ },
+ "enonce": "Où pouvez-vous stationner dans cette zone ?",
+ "propositions": [
+  "Sur les places marquées d'un P.",
+  "Partout, comme dans une rue normale.",
+  "Nulle part, jamais."
+ ],
+ "bonne": 0,
+ "explication": "Cherchez une place délimitée au sol avec la lettre P, ou un panneau qui l'autorise.",
+ "pourquoi_faux": [
+  null,
+  "Le stationnement y est interdit, sauf aux endroits prévus.",
+  "Des places marquées ou signalées peuvent exister."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22bis, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sur lesquels est reproduite la lettre \"P\""
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-038",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F103"
+  ],
+  "alt": "Panneau blanc ZONE avec un piéton dans un rond bleu."
+ },
+ "enonce": "Vous êtes en voiture, sans autorisation. Pouvez-vous entrer dans cette zone ?",
+ "propositions": [
+  "Oui, à 30 km/h.",
+  "Oui, si je cède aux piétons.",
+  "Non, elle est réservée aux piétons."
+ ],
+ "bonne": 2,
+ "explication": "Quelques véhicules peuvent y entrer : secours, riverains avec garage et autorisation, livraisons prévues par panneau.",
+ "pourquoi_faux": [
+  "Ce n'est pas une zone 30.",
+  "L'accès vous est interdit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22sexies.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "L'accès aux zones piétonnes est réservé aux piétons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-039",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F103"
+  ],
+  "alt": "Panneau de zone piétonne."
+ },
+ "enonce": "Votre garage est dans une zone piétonne et vous avez le laissez-passer. À quelle allure roulez-vous ?",
+ "propositions": [
+  "À 20 km/h.",
+  "À 30 km/h.",
+  "Au pas."
+ ],
+ "bonne": 2,
+ "explication": "Au pas, en cédant aux piétons, et en s'arrêtant si nécessaire.",
+ "pourquoi_faux": [
+  "20 km/h est la limite des zones de rencontre.",
+  "30 km/h est la limite des zones 30.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 17°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22sexies.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les conducteurs qui sont admis à y circuler doivent le faire à l'allure du pas"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-040",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F4a:30",
+   "F12a",
+   "F103"
+  ],
+  "alt": "Trois panneaux : A zone 30, B zone de rencontre, C zone piétonne.",
+  "lettres": true
+ },
+ "enonce": "Dans quelle zone la limite est-elle de 20 km/h ?",
+ "propositions": [
+  "A",
+  "B",
+  "C"
+ ],
+ "bonne": 1,
+ "explication": "Zone 30 : 30. Zone de rencontre : 20. Zone piétonne : au pas.",
+ "pourquoi_faux": [
+  "Zone 30 : 30 km/h.",
+  null,
+  "Zone piétonne : au pas, et seulement pour ceux qui y sont admis."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22bis, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "3° la vitesse est limitée à 20 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-041",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Rue avec le panneau de zone 30.",
+  "decor": "ville",
+  "panneaux": [
+   "F4a:30"
+  ],
+  "pieton": true
+ },
+ "enonce": "Dans une zone 30, les piétons ont-ils toute la largeur de la rue ?",
+ "propositions": [
+  "Oui, comme en zone de rencontre.",
+  "Non, c'est une limite de vitesse.",
+  "Oui, mais seulement les enfants."
+ ],
+ "bonne": 1,
+ "explication": "En zone 30, les piétons marchent sur le trottoir. Les règles de priorité habituelles restent valables.",
+ "pourquoi_faux": [
+  "La zone de rencontre a un autre panneau, bleu.",
+  null,
+  "Aucune règle ne dit cela."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22quater",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse est limitée à 30 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-042",
+ "chapitre": 10,
+ "lecon": "10-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F12b"
+  ],
+  "alt": "Panneau bleu de zone de rencontre barré."
+ },
+ "enonce": "Vous quittez cette zone, en agglomération wallonne, sans autre signal. Quelle est la vitesse maximale ?",
+ "propositions": [
+  "20 km/h",
+  "50 km/h",
+  "90 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Après la fin de la zone, la limite de l'agglomération revient.",
+ "pourquoi_faux": [
+  "La zone à 20 km/h se termine ici.",
+  null,
+  "Vous êtes toujours en agglomération."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse maximale de 50 km/h est de nouveau applicable à partir de la fin de la zone"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-043",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F111"
+  ],
+  "alt": "Panneau bleu Zone cyclable avec un cycliste devant une voiture."
+ },
+ "enonce": "Vous êtes dans une zone cyclable et un cycliste roule devant vous. Pouvez-vous le dépasser ?",
+ "propositions": [
+  "Non, jamais.",
+  "Oui, en laissant un mètre.",
+  "Oui, s'il roule à moins de 15 km/h."
+ ],
+ "bonne": 0,
+ "explication": "Vous restez derrière lui, à 30 km/h au maximum.",
+ "pourquoi_faux": [
+  null,
+  "Dans cette zone, un véhicule à moteur ne dépasse pas les cyclistes.",
+  "Sa vitesse ne change rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22novies",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ils ne peuvent toutefois pas dépasser les cyclistes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-044",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Zone cyclable à double sens. Un cycliste roule au milieu de sa moitié de chaussée.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "panneaux": [
+   {
+    "code": "F111",
+    "x": 264,
+    "y": 230,
+    "h": 44
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "v120",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 0.85,
+    "y": 120,
+    "nom": "Vélo"
+   }
+  ]
+ },
+ "enonce": "Dans cette zone cyclable à double sens, le cycliste roule au milieu de sa bande. En a-t-il le droit ?",
+ "propositions": [
+  "Oui, il peut utiliser toute sa moitié de chaussée.",
+  "Non, il doit serrer à droite.",
+  "Oui, et il peut aussi rouler à gauche."
+ ],
+ "bonne": 0,
+ "explication": "À sens unique, il peut utiliser toute la largeur. À double sens, sa moitié droite.",
+ "pourquoi_faux": [
+  null,
+  "La zone cyclable lui donne toute sa moitié.",
+  "À double sens, il garde sa moitié droite."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22novies",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la moitié de la largeur située du côté droit lorsqu’elle est ouverte aux deux sens de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-045",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F111"
+  ],
+  "alt": "Panneau bleu Zone cyclable."
+ },
+ "enonce": "Une voiture peut-elle entrer dans une zone cyclable ?",
+ "propositions": [
+  "Oui.",
+  "Non, c'est réservé aux vélos."
+ ],
+ "bonne": 0,
+ "explication": "Vous pouvez y rouler à 30 km/h au maximum, sans dépasser les cyclistes.",
+ "pourquoi_faux": [
+  null,
+  "Les véhicules à moteur y sont admis."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22novies",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Toute zone cyclable est accessible aux véhicules à moteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-046",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F113"
+  ],
+  "alt": "Panneau bleu Zone cyclable barré de rouge."
+ },
+ "enonce": "Après ce panneau, pouvez-vous de nouveau dépasser un cycliste ?",
+ "propositions": [
+  "Non, jamais en agglomération.",
+  "Oui, sans distance particulière.",
+  "Oui, en gardant la distance obligatoire."
+ ],
+ "bonne": 2,
+ "explication": "La zone est finie : les règles normales reviennent, avec le mètre de distance.",
+ "pourquoi_faux": [
+  "Le dépassement est permis en dehors des zones cyclables.",
+  "Un mètre en agglomération, un mètre et demi en dehors.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2 (F113)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F113. Fin d’une zone cyclable"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-047",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "C3",
+   "ADD:Rue scolaire"
+  ],
+  "alt": "Rond blanc à bord rouge avec un panneau : Rue scolaire."
+ },
+ "enonce": "Vous voulez déposer votre petit frère devant l'école à 8 h 15. La rue porte ce signal. Que faites-vous ?",
+ "propositions": [
+  "J'entre au pas.",
+  "Je me gare plus loin et on marche.",
+  "J'entre si je mets mes clignotants."
+ ],
+ "bonne": 1,
+ "explication": "Pendant certaines heures, la rue scolaire est fermée aux voitures sans autorisation.",
+ "pourquoi_faux": [
+  "L'accès est réservé aux piétons et aux cyclistes.",
+  null,
+  "Les clignotants ne donnent pas accès."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22undecies",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Dans les rues scolaires, la voie publique est réservée aux piétons et aux cycles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-048",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Vous habitez dans une rue réservée au jeu. Pouvez-vous y rouler pour rentrer chez vous ?",
+ "propositions": [
+  "Non, personne ne peut y entrer.",
+  "Oui, au pas, en cédant aux enfants.",
+  "Oui, à 30 km/h."
+ ],
+ "bonne": 1,
+ "explication": "Les enfants qui jouent ont la priorité. Au besoin, vous vous arrêtez.",
+ "pourquoi_faux": [
+  "Ceux qui y habitent ou y ont leur garage sont admis.",
+  null,
+  "Il faut rouler à l'allure du pas."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 18°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22septies.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doivent le faire à l'allure du pas; ils doivent céder le passage aux piétons qui jouent"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-049",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F99a"
+  ],
+  "alt": "Panneau bleu avec un piéton, un cavalier et un cycliste."
+ },
+ "enonce": "Pouvez-vous rouler en voiture sur ce chemin ?",
+ "propositions": [
+  "Non, seulement les usagers dessinés.",
+  "Oui, à 30 km/h.",
+  "Oui, s'il est large."
+ ],
+ "bonne": 0,
+ "explication": "C'est par exemple un RAVeL. Seuls les usagers dont le dessin figure sur le panneau peuvent y circuler.",
+ "pourquoi_faux": [
+  null,
+  "30 km/h est la limite pour les usagers admis.",
+  "La largeur ne donne aucun droit."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22quinquies.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ne peuvent circuler sur ces chemins que les catégories d'usagers dont le symbole est reproduit sur les signaux placés à leurs accès"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "10-050",
+ "chapitre": 10,
+ "lecon": "10-6",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un groupe de 20 cyclistes roule à deux de front sur la chaussée, à côté d'une piste cyclable. Est-ce permis ?",
+ "propositions": [
+  "Oui, un groupe d'au moins 15 cyclistes le peut.",
+  "Non, la piste est obligatoire pour tous.",
+  "Oui, mais ils doivent rouler un par un."
+ ],
+ "bonne": 0,
+ "explication": "Soyez patient : dépassez seulement si vous avez toute la place et une bonne vue.",
+ "pourquoi_faux": [
+  null,
+  "Un groupe de 15 à 150 cyclistes n'est pas obligé de la suivre.",
+  "Ils peuvent rester à deux de front."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 43bis.2.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne sont pas tenus d'emprunter les pistes cyclables et peuvent rouler en permanence à deux de front sur la chaussée"
+ },
+ "date": "2026-12-27"
+}
+]

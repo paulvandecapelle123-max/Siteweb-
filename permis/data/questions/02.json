@@ -1,0 +1,1686 @@
+[
+{
+ "id": "02-001",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Un policier vous fait face au milieu du carrefour, les deux bras tendus à l'horizontale.",
+  "decor": "ville",
+  "carrefour": true,
+  "agent": "bras"
+ },
+ "enonce": "L'agent vous fait face, les deux bras tendus. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête.",
+  "Je passe, car il ne me montre pas du doigt.",
+  "Je passe si la voie est libre."
+ ],
+ "bonne": 0,
+ "explication": "Les bras tendus arrêtent ceux qui arrivent face à l'agent ou dans son dos. Ceux qui roulent dans le sens des bras peuvent passer.",
+ "pourquoi_faux": [
+  null,
+  "Il n'a pas besoin de vous montrer : ses bras coupent votre direction.",
+  "L'ordre d'un agent s'exécute tout de suite, même si la voie semble libre."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 4.2, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "qui signifie arrêt pour les usagers qui viennent de directions coupant celles indiquées par le ou les bras tendus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-002",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : un signal B1 (triangle pointe en bas) devant un carrefour.",
+  "decor": "ville",
+  "carrefour": true,
+  "panneaux": [
+   "B1"
+  ]
+ },
+ "enonce": "Vous avez le signal B1. Un agent arrête la route prioritaire et vous fait signe d'avancer. Que faites-vous ?",
+ "propositions": [
+  "J'attends : le signal B1 reste valable.",
+  "J'attends que la route prioritaire soit vide.",
+  "Je passe : l'agent commande."
+ ],
+ "bonne": 2,
+ "explication": "L'ordre est toujours le même : agent, puis signalisation, puis règles générales.",
+ "pourquoi_faux": [
+  "Les ordres d'un agent passent avant les panneaux.",
+  "L'agent l'a arrêtée. Vous devez lui obéir.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 6.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les injonctions des agents qualifiés prévalent sur la signalisation routière ainsi que sur les règles de circulation."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-003",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "L'agent lève un bras à la verticale. Vous êtes déjà au milieu du carrefour. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête sur place.",
+  "Je recule jusqu'à la ligne d'arrêt.",
+  "Je continue pour libérer le carrefour."
+ ],
+ "bonne": 2,
+ "explication": "Bras levé : tout le monde s'arrête, sauf ceux qui sont déjà dans le carrefour. Eux doivent le quitter.",
+ "pourquoi_faux": [
+  "Vous bloqueriez le carrefour. Ceux qui sont déjà dedans doivent l'évacuer.",
+  "Reculer dans un carrefour est dangereux, et l'agent demande d'évacuer.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 4.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sauf pour ceux qui se trouvent à l'intérieur d'un carrefour, lesquels doivent évacuer celui-ci"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-004",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Un policier au milieu du carrefour lève un bras à la verticale.",
+  "decor": "ville",
+  "carrefour": true,
+  "agent": "leve",
+  "feu": "vert"
+ },
+ "enonce": "Le feu est vert et l'agent lève le bras. Lequel des deux suivez-vous ?",
+ "propositions": [
+  "Le feu.",
+  "L'agent.",
+  "Celui que je préfère."
+ ],
+ "bonne": 1,
+ "explication": "L'agent passe avant tout : avant les feux, les panneaux et les règles de priorité.",
+ "pourquoi_faux": [
+  "Les ordres d'un agent passent avant les feux.",
+  null,
+  "Il y a un ordre obligatoire : l'agent commande en premier."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 6.1 et 4.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les usagers doivent obtempérer immédiatement aux injonctions des agents qualifiés."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-005",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "La nuit, un policier balance un feu rouge de gauche à droite dans votre direction. Que veut-il dire ?",
+ "propositions": [
+  "Ralentissez et passez prudemment.",
+  "Arrêtez-vous.",
+  "Tournez à droite ou à gauche."
+ ],
+ "bonne": 1,
+ "explication": "Le balancement d'un feu rouge signifie arrêt pour les conducteurs vers lesquels il est dirigé.",
+ "pourquoi_faux": [
+  "Ce geste demande un arrêt, pas un simple ralentissement.",
+  null,
+  "Le balancement du feu n'indique pas une direction."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 4.2, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le balancement transversal d'un feu rouge, qui signifie arrêt pour les conducteurs vers lesquels le feu est dirigé"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-006",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Votre voiture est bien garée. Un policier vous demande de la déplacer. Que faites-vous ?",
+ "propositions": [
+  "Je la déplace.",
+  "Je refuse, car je suis en règle.",
+  "Je la déplace dans l'heure."
+ ],
+ "bonne": 0,
+ "explication": "Vous devez déplacer votre voiture dès qu'un agent qualifié vous le demande.",
+ "pourquoi_faux": [
+  null,
+  "Même en stationnement régulier, vous devez déplacer la voiture si un agent le demande.",
+  "Le Code dit « dès qu'il en est requis » : c'est tout de suite."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 2°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 4.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "est tenu de le déplacer dès qu'il en est requis par un agent qualifié"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-007",
+ "chapitre": 2,
+ "lecon": "2-1",
+ "difficulte": 3,
+ "image": {
+  "type": "carrefour",
+  "alt": "Carrefour avec feux. Un signal B9 et un signal B1 sont aussi visibles sur les poteaux.",
+  "ville": true,
+  "usagers": [],
+  "signaux": {
+   "S": "B1",
+   "N": "B1"
+  }
+ },
+ "enonce": "À ce carrefour, les feux fonctionnent normalement. Votre feu est vert et vous avez aussi un signal B1. Que vaut le signal B1 ?",
+ "propositions": [
+  "Il est sans effet tant que les feux fonctionnent.",
+  "Il passe avant le feu vert.",
+  "Il m'oblige à m'arrêter chaque fois."
+ ],
+ "bonne": 0,
+ "explication": "Les feux qui fonctionnent annulent les panneaux de priorité. S'ils tombent en panne ou clignotent à l'orange, les panneaux reprennent leur valeur.",
+ "pourquoi_faux": [
+  null,
+  "Quand les feux fonctionnent, les signaux de priorité de la même voie sont sans effet.",
+  "B1 n'oblige jamais à un arrêt systématique, et ici il est sans effet."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 6.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le fonctionnement des signaux lumineux de circulation à un endroit déterminé y rend sans effet les signaux routiers relatifs à la priorité"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-008",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu rouge au carrefour, aucune autre voiture en vue.",
+  "decor": "ville",
+  "carrefour": true,
+  "stop": true,
+  "feu": "rouge"
+ },
+ "enonce": "Le feu est rouge et il n'y a personne. Où vous arrêtez-vous ?",
+ "propositions": [
+  "Je ne m'arrête pas, car la voie est libre.",
+  "Juste après la ligne, pour mieux voir.",
+  "Avant la ligne d'arrêt."
+ ],
+ "bonne": 2,
+ "explication": "Au feu rouge, vous vous arrêtez avant la ligne. S'il n'y a pas de ligne, vous vous arrêtez avant le feu.",
+ "pourquoi_faux": [
+  "Le feu rouge interdit de passer, même s'il n'y a personne.",
+  "Le feu rouge interdit justement de franchir la ligne d'arrêt.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 36°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le feu rouge signifie interdiction de franchir la ligne d'arrêt ou, à défaut de ligne d'arrêt, le signal même"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-009",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu orange fixe à un carrefour en ville.",
+  "decor": "ville",
+  "carrefour": true,
+  "stop": true,
+  "feu": "orange"
+ },
+ "enonce": "Le feu passe à l'orange. Vous êtes encore loin et vous pouvez vous arrêter sans danger. Que faites-vous ?",
+ "propositions": [
+  "J'accélère pour passer avant le rouge.",
+  "Je continue à la même vitesse : seul le rouge oblige à s'arrêter.",
+  "Je m'arrête."
+ ],
+ "bonne": 2,
+ "explication": "L'orange fixe veut dire « arrêtez-vous ». La seule exception : vous êtes si près que freiner serait dangereux.",
+ "pourquoi_faux": [
+  "L'orange fixe interdit de passer si vous pouvez vous arrêter en sécurité.",
+  "L'orange fixe veut dire arrêt, avec une seule exception.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne s'en trouve si près qu'il ne puisse plus s'arrêter dans des conditions de sécurité suffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-010",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "rouge:droite"
+  ],
+  "alt": "Feu tricolore : le rouge est allumé, avec à côté une flèche verte vers la droite."
+ },
+ "enonce": "Le feu rouge et cette flèche verte sont allumés ensemble. Vous voulez tourner à droite. Que pouvez-vous faire ?",
+ "propositions": [
+  "Attendre que tout le feu passe au vert.",
+  "Tourner à droite en cédant le passage aux autres et aux piétons.",
+  "Tourner à droite avec la priorité sur tous."
+ ],
+ "bonne": 1,
+ "explication": "La flèche verte à côté du rouge vous laisse passer dans sa direction seulement. Vous cédez le passage aux autres conducteurs et aux piétons.",
+ "pourquoi_faux": [
+  "La flèche verte autorise déjà votre direction.",
+  null,
+  "La flèche avec le feu rouge ne donne pas la priorité."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 37°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 5°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à condition de céder le passage aux conducteurs débouchant régulièrement d'autres directions et aux piétons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-011",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "rouge:droite"
+  ],
+  "alt": "Feu tricolore : le rouge est allumé, avec à côté une flèche verte vers la droite."
+ },
+ "enonce": "Le feu montre le rouge et cette flèche verte. Vous voulez continuer tout droit. Que faites-vous ?",
+ "propositions": [
+  "Je passe tout droit, car il y a du vert.",
+  "Je m'arrête.",
+  "Je passe tout droit si je cède le passage."
+ ],
+ "bonne": 1,
+ "explication": "La flèche verte vaut uniquement pour sa direction. Pour aller tout droit, le feu est rouge.",
+ "pourquoi_faux": [
+  "Le vert vaut seulement pour la direction de la flèche.",
+  null,
+  "Tout droit, c'est le feu rouge qui vaut pour vous."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 36°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 5°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "uniquement dans les directions indiquées par les flèches"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-012",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "fleche:gauche:vert"
+  ],
+  "alt": "Feu où la lampe du bas est une flèche verte vers la gauche."
+ },
+ "enonce": "Le feu lui-même montre une flèche verte à gauche. Qu'est-ce qui est autorisé ?",
+ "propositions": [
+  "Tourner à gauche.",
+  "Aller dans toutes les directions.",
+  "Aller tout droit ou à gauche."
+ ],
+ "bonne": 0,
+ "explication": "Un feu en forme de flèche a le même sens qu'un feu rond, mais seulement pour la direction montrée.",
+ "pourquoi_faux": [
+  null,
+  "Un feu en forme de flèche vaut seulement pour la direction de la flèche.",
+  "Tout droit n'est pas indiqué par la flèche."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l'interdiction ou l'autorisation est limitée aux directions indiquées par les flèches"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-013",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 1,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "vert",
+   "orange",
+   "rouge"
+  ],
+  "alt": "Trois feux côte à côte : A est vert, B est orange, C est rouge.",
+  "lettres": true
+ },
+ "enonce": "Après le feu vert, quel feu s'allume ?",
+ "propositions": [
+  "A",
+  "B",
+  "C"
+ ],
+ "bonne": 1,
+ "explication": "L'ordre est toujours : vert, orange, rouge, puis de nouveau vert. En Belgique, il n'y a pas d'orange entre le rouge et le vert.",
+ "pourquoi_faux": [
+  "A est le vert lui-même.",
+  null,
+  "Le rouge vient après l'orange."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le feu jaune-orange apparaît après le feu vert"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-014",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu vert au carrefour, mais une file de voitures est arrêtée de l'autre côté.",
+  "decor": "ville",
+  "feu": "vert",
+  "devant": [
+   {
+    "x": 180,
+    "s": 0.42,
+    "couleur": "grise"
+   },
+   {
+    "x": 180,
+    "s": 0.6,
+    "couleur": "rouge"
+   }
+  ]
+ },
+ "enonce": "Votre feu est vert, mais les voitures sont bloquées dans le carrefour. Que faites-vous ?",
+ "propositions": [
+  "J'attends avant le carrefour.",
+  "J'avance : le feu vert m'y oblige.",
+  "J'avance et je klaxonne."
+ ],
+ "bonne": 0,
+ "explication": "Même au vert, vous n'entrez pas dans un carrefour si vous risquez d'y rester bloqué et de gêner la circulation transversale.",
+ "pourquoi_faux": [
+  null,
+  "Le vert autorise à passer, il n'y oblige pas.",
+  "Vous bloqueriez les autres directions."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 14.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "un conducteur ne peut s'engager dans un carrefour si l'encombrement de la circulation est tel qu'il serait vraisemblablement immobilisé dans le carrefour"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-015",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "pn:rouge"
+  ],
+  "alt": "Deux feux rouges placés côte à côte dans un triangle noir."
+ },
+ "enonce": "Ces deux feux rouges clignotent l'un après l'autre à un passage à niveau. Les barrières sont encore levées. Que faites-vous ?",
+ "propositions": [
+  "Je passe vite, car les barrières sont levées.",
+  "Je passe si je ne vois pas de train.",
+  "Je m'arrête."
+ ],
+ "bonne": 2,
+ "explication": "Deux feux rouges qui clignotent en alternance interdisent le passage à tous les usagers, sans attendre les barrières.",
+ "pourquoi_faux": [
+  "Les feux rouges interdisent déjà le passage. Le train approche.",
+  "L'interdiction vaut pour tous, même si vous ne voyez rien.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 4°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 64.2 (Région wallonne)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Deux feux rouges clignotant alternativement signifient pour tous les usagers interdiction de franchir la ligne d'arrêt"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-016",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "pn:blanc"
+  ],
+  "alt": "Un feu blanc allumé dans un triangle noir."
+ },
+ "enonce": "À un passage à niveau, un feu blanc clignote. Que signifie-t-il ?",
+ "propositions": [
+  "Le train approche.",
+  "Le système est en panne.",
+  "Vous pouvez passer."
+ ],
+ "bonne": 2,
+ "explication": "Le feu blanc lunaire clignotant autorise le passage. Restez attentif : vous ne vous engagez que si vous pouvez libérer les voies.",
+ "pourquoi_faux": [
+  "Le train est annoncé par les feux rouges.",
+  "Le blanc lunaire clignotant est le fonctionnement normal quand le passage est libre.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 64.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Un feu blanc lunaire clignotant placé aux passages à niveau signifie autorisation de franchir le signal."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-017",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Portique au-dessus de l'autoroute : croix rouge au-dessus de votre bande.",
+  "route": "autoroute",
+  "portique": [
+   "verte",
+   "croix"
+  ]
+ },
+ "enonce": "Une croix rouge est allumée au-dessus de votre bande. Que veut-elle dire ?",
+ "propositions": [
+  "La bande est réservée aux camions.",
+  "Il est interdit de rouler sur cette bande.",
+  "Il faut seulement y rouler plus lentement."
+ ],
+ "bonne": 1,
+ "explication": "Croix rouge : bande interdite. Vous changez de bande dès que possible, en cédant le passage. Des personnes travaillent ou sont en danger devant vous.",
+ "pourquoi_faux": [
+  "La croix rouge ferme la bande à tous.",
+  null,
+  "La croix rouge est une interdiction, pas un simple conseil."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 38°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 62bis, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le feu rouge qui a la forme d’une croix signifie sens interdit sur la bande de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-018",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 1,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "verte"
+  ],
+  "alt": "Flèche verte dont la pointe est dirigée vers le bas."
+ },
+ "enonce": "Cette flèche verte est allumée au-dessus de votre bande. Que veut-elle dire ?",
+ "propositions": [
+  "Vous devez vous arrêter ici.",
+  "Vous pouvez rouler sur cette bande.",
+  "Vous devez changer de bande."
+ ],
+ "bonne": 1,
+ "explication": "La flèche verte vers le bas veut dire : bande ouverte.",
+ "pourquoi_faux": [
+  "La flèche verte vers le bas autorise la circulation.",
+  null,
+  "C'est la flèche oblique orange qui demande de quitter la bande."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 62bis, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "signifie sens autorisé sur la bande de circulation ou la partie de la voie publique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-019",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "oblique"
+  ],
+  "alt": "Flèche orange oblique, pointe vers le bas à droite."
+ },
+ "enonce": "Cette flèche orange est allumée au-dessus de votre bande. Que faites-vous ?",
+ "propositions": [
+  "Je quitte cette bande par la droite.",
+  "Je reste sur ma bande et je ralentis.",
+  "Je passe sur la bande de gauche."
+ ],
+ "bonne": 0,
+ "explication": "La flèche oblique orange annonce que la bande se ferme. Vous la quittez dans le sens de la flèche.",
+ "pourquoi_faux": [
+  null,
+  "La bande est interdite, sauf pour la quitter.",
+  "La flèche montre la droite."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 62bis, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "signifie sens interdit, sauf pour quitter la bande de circulation ou la partie de la voie publique dans le sens qui est indiqué par la flèche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-020",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu orange clignotant à un carrefour sans panneau.",
+  "decor": "ville",
+  "carrefour": true,
+  "feu": "clignotant"
+ },
+ "enonce": "Le feu orange clignote et il n'y a aucun panneau de priorité. Quelle règle appliquez-vous ?",
+ "propositions": [
+  "La priorité de droite.",
+  "La priorité est à celui qui va tout droit.",
+  "J'ai la priorité, car ce n'est pas rouge."
+ ],
+ "bonne": 0,
+ "explication": "L'orange clignotant permet de passer avec une prudence redoublée. Sans panneau, c'est la règle générale : priorité à droite.",
+ "pourquoi_faux": [
+  null,
+  "Le Code ne donne pas de priorité à celui qui va tout droit.",
+  "L'orange clignotant ne change rien aux règles de priorité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 64.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "il ne modifie pas les règles de priorité"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-021",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "pieton:vert"
+  ],
+  "alt": "Feu pour piétons : la silhouette verte est allumée."
+ },
+ "enonce": "Le feu vert des piétons se met à clignoter. Que veut dire ce clignotement ?",
+ "propositions": [
+  "Les voitures ont maintenant le feu vert.",
+  "Le feu est en panne.",
+  "L'autorisation de traverser va bientôt finir."
+ ],
+ "bonne": 2,
+ "explication": "Le vert clignotant prévient les piétons que leur temps se termine. Laissez toujours finir de traverser ceux qui sont engagés.",
+ "pourquoi_faux": [
+  "Le clignotement annonce seulement la fin du vert pour les piétons.",
+  "Ce clignotement est prévu par le Code.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 63.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la fin de cette autorisation peut être annoncée par le clignotement du feu vert"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-022",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "velo:rouge"
+  ],
+  "alt": "Feu avec la silhouette d'un vélo, allumée en rouge."
+ },
+ "enonce": "Un feu avec une silhouette de vélo est rouge. Votre feu rond est vert. Vous êtes en voiture. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête, car un feu est rouge.",
+  "Je m'arrête puis je repars.",
+  "Je suis mon feu vert."
+ ],
+ "bonne": 2,
+ "explication": "Un feu avec la silhouette d'un vélo ne vaut que pour les vélos et les cyclomoteurs à deux roues.",
+ "pourquoi_faux": [
+  "Le feu avec un vélo ne concerne que les vélos et les cyclomoteurs à deux roues.",
+  "Votre feu rond est vert : rien ne vous demande de vous arrêter.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 6°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ils ne concernent que les conducteurs des bicyclettes et des cyclomoteurs à deux roues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-023",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B22"
+  ],
+  "alt": "Triangle pointe en bas à bord rouge avec un vélo jaune et une flèche vers la droite."
+ },
+ "enonce": "Vous attendez au feu rouge. Ce petit panneau est fixé près du feu. À qui s'adresse-t-il ?",
+ "propositions": [
+  "À tous : chacun peut tourner à droite au rouge.",
+  "Aux cyclistes : ils peuvent tourner à droite au rouge, en cédant le passage.",
+  "Aux cyclistes : ils ne peuvent pas tourner à droite."
+ ],
+ "bonne": 1,
+ "explication": "B22 autorise les cyclistes et les speed pedelecs à tourner à droite au rouge, s'ils cèdent le passage. En voiture, vous attendez le vert.",
+ "pourquoi_faux": [
+  "Le panneau vaut pour les cyclistes et les conducteurs de speed pedelecs, pas pour les voitures.",
+  null,
+  "C'est le contraire : le signal B22 les y autorise."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B22)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le panneau B22 autorise les cyclistes et les conducteurs de speed pedelecs à franchir les signaux lumineux"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-024",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux bandes séparées par une ligne blanche continue. Une voiture lente roule devant vous.",
+  "lignes": [
+   "C"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "La voiture rouge roule lentement. Pouvez-vous franchir la ligne pour la dépasser ?",
+ "propositions": [
+  "Oui, si personne n'arrive en face.",
+  "Non.",
+  "Oui, si je dépasse vite."
+ ],
+ "bonne": 1,
+ "explication": "Une ligne continue ne se franchit pas. C'est une faute grave, car on se retrouve face aux autres.",
+ "pourquoi_faux": [
+  "La ligne continue interdit le franchissement dans tous les cas.",
+  null,
+  "La vitesse ne change rien à l'interdiction."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 45°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Une ligne continue signifie qu'il est interdit à tout conducteur de la franchir."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-025",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux bandes séparées par une ligne blanche discontinue. Une voiture lente roule devant vous, la voie d'en face est vide.",
+  "lignes": [
+   "D"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250,
+    "trajet": [
+     [
+      0,
+      150
+     ],
+     [
+      1,
+      40
+     ]
+    ]
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 150
+   }
+  ]
+ },
+ "enonce": "Pouvez-vous franchir cette ligne pour dépasser ?",
+ "propositions": [
+  "Oui, si le dépassement est sûr.",
+  "Non, jamais.",
+  "Oui, même sans visibilité."
+ ],
+ "bonne": 0,
+ "explication": "La ligne discontinue peut être franchie pour dépasser, tourner à gauche, faire demi-tour ou changer de bande.",
+ "pourquoi_faux": [
+  null,
+  "La ligne discontinue peut être franchie, notamment pour dépasser.",
+  "La ligne ne suffit pas : il faut voir assez loin devant."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sauf pour dépasser, pour tourner à gauche, pour effectuer un demi-tour ou pour changer de bande"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-026",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route avec deux lignes : du côté gauche une ligne continue, de votre côté une ligne discontinue.",
+  "lignes": [
+   "CD"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "Il y a deux lignes. Celle de votre côté est discontinue. Pouvez-vous dépasser la voiture rouge ?",
+ "propositions": [
+  "Oui, si la voie est libre assez loin.",
+  "Non, car il y a une ligne continue.",
+  "Non, une double ligne ne se franchit jamais."
+ ],
+ "bonne": 0,
+ "explication": "Quand deux lignes sont côte à côte, vous regardez celle de votre côté. Ici, elle est discontinue.",
+ "pourquoi_faux": [
+  null,
+  "Seule la ligne de votre côté compte pour vous.",
+  "Une double ligne se franchit si la ligne de votre côté est discontinue."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne doit tenir compte que de la ligne qui se trouve de son côté"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-027",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route avec deux lignes : du côté gauche une ligne discontinue, de votre côté une ligne continue.",
+  "lignes": [
+   "DC"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "Cette fois, la ligne continue est de votre côté. Pouvez-vous dépasser la voiture rouge en franchissant les lignes ?",
+ "propositions": [
+  "Oui, car l'autre ligne est discontinue.",
+  "Oui, si je me rabats avant le virage.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "La ligne continue est de votre côté : elle vous interdit de passer à gauche.",
+ "pourquoi_faux": [
+  "L'autre ligne compte pour ceux d'en face, pas pour vous.",
+  "La ligne continue de votre côté interdit de la franchir.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 45°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.4 et 72.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Lorsqu'une ligne continue et une ligne discontinue sont juxtaposées"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-028",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Vous avez dépassé une voiture en franchissant une ligne discontinue. À côté se trouve une ligne continue, du côté gauche.",
+  "lignes": [
+   "CD"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 120,
+    "sens": "h",
+    "trajet": [
+     [
+      1,
+      40
+     ]
+    ]
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 210
+   }
+  ]
+ },
+ "enonce": "Vous dépassez légalement et vous êtes à gauche des deux lignes. Pouvez-vous les franchir pour revenir à droite ?",
+ "propositions": [
+  "Non, car la ligne continue est maintenant de mon côté.",
+  "Non, je dois attendre la fin de la ligne continue.",
+  "Oui."
+ ],
+ "bonne": 2,
+ "explication": "Après un dépassement permis, vous pouvez refranchir les deux lignes pour reprendre votre place à droite.",
+ "pourquoi_faux": [
+  "Le Code permet expressément de les franchir à nouveau pour reprendre sa place.",
+  "Rester à gauche serait très dangereux. Le retour est permis.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "peuvent cependant les franchir à nouveau pour reprendre leur place normale sur la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-029",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Ligne au milieu de la route, faite de traits courts et rapprochés.",
+  "ligne": "c"
+ },
+ "enonce": "Les traits de la ligne deviennent plus courts et plus rapprochés. Qu'est-ce que cela annonce ?",
+ "propositions": [
+  "Un passage pour piétons.",
+  "Une ligne continue.",
+  "La fin de l'interdiction de dépasser."
+ ],
+ "bonne": 1,
+ "explication": "Ces traits courts préviennent : la ligne continue arrive. Ne commencez plus un dépassement.",
+ "pourquoi_faux": [
+  "Un passage pour piétons est fait de larges bandes parallèles à la chaussée.",
+  null,
+  "C'est le contraire : l'interdiction de franchir approche."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ils annoncent l'approche d'une ligne continue"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-030",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Ligne continue orange au milieu de la route.",
+  "ligne": "O"
+ },
+ "enonce": "À l'approche d'un chantier, il y a des lignes blanches et des lignes orange. Lesquelles suivez-vous ?",
+ "propositions": [
+  "Les lignes blanches, car elles sont définitives.",
+  "Les lignes orange.",
+  "Les deux en même temps."
+ ],
+ "bonne": 1,
+ "explication": "Les lignes orange sont provisoires et remplacent les lignes blanches. Une ligne orange continue ne se franchit pas.",
+ "pourquoi_faux": [
+  "Les marques provisoires orange annulent les marques blanches au même endroit.",
+  null,
+  "Elles peuvent se contredire. L'orange l'emporte."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 73.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les marques provisoires rendent sans effet les autres marques longitudinales de couleur blanche tracées au même endroit."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-031",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Une ligne continue orange sépare les deux sens dans un chantier.",
+  "ligne": "O",
+  "devant": [
+   {
+    "x": 180,
+    "s": 0.4,
+    "couleur": "grise"
+   }
+  ]
+ },
+ "enonce": "Pouvez-vous franchir cette ligne orange continue pour dépasser ?",
+ "propositions": [
+  "Non, elle vaut une ligne blanche continue.",
+  "Oui, car elle est provisoire.",
+  "Oui, à moins de 30 km/h."
+ ],
+ "bonne": 0,
+ "explication": "La ligne orange continue a exactement la même force que la ligne blanche continue. La franchir est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Provisoire ne veut pas dire facultatif.",
+  "Aucune vitesse n'autorise à la franchir."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 46°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 73.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les lignes continues et discontinues de couleur orange ont la même signification que les lignes continues et discontinues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-032",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Au bord droit de la rue, une ligne jaune discontinue longe le trottoir.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "jaune",
+   "trottoir"
+  ]
+ },
+ "enonce": "Une ligne jaune discontinue est peinte au bord de la chaussée. Qu'est-ce qui est interdit le long de cette ligne ?",
+ "propositions": [
+  "Stationner.",
+  "S'arrêter, même un instant.",
+  "Rouler."
+ ],
+ "bonne": 0,
+ "explication": "Le long d'une ligne jaune discontinue, le stationnement est interdit. Un court arrêt pour déposer quelqu'un reste possible.",
+ "pourquoi_faux": [
+  null,
+  "La ligne jaune interdit le stationnement, pas le simple arrêt.",
+  "La ligne jaune ne concerne pas la circulation."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 75.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le stationnement est interdit sur la chaussée le long de cette ligne de couleur jaune."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-033",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Carrefour : sur votre bande, une flèche peinte montre la gauche. Sur la bande de droite, une flèche montre tout droit.",
+  "ville": true,
+  "voies": [
+   "b",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   "C",
+   "D"
+  ],
+  "fleches": [
+   {
+    "v": 1,
+    "y": 120,
+    "dir": "gauche"
+   },
+   {
+    "v": 2,
+    "y": 120,
+    "dir": "haut"
+   }
+  ],
+  "carrefour": 30,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220
+   }
+  ]
+ },
+ "enonce": "Vous êtes sur la bande avec la flèche à gauche. Vous vouliez aller tout droit. Que faites-vous au carrefour ?",
+ "propositions": [
+  "Je vais tout droit quand même.",
+  "Je m'arrête et je change de bande dans le carrefour.",
+  "Je tourne à gauche."
+ ],
+ "bonne": 2,
+ "explication": "Les flèches de sélection sont obligatoires. Si vous vous êtes trompé de bande, suivez la flèche et faites demi-tour plus loin.",
+ "pourquoi_faux": [
+  "Au carrefour, vous devez suivre la direction de votre bande.",
+  "Vous mettriez les autres en danger.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 77.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "au carrefour, les conducteurs doivent suivre la ou une des directions indiquées sur la bande de circulation dans laquelle ils se trouvent"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-034",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Flèche peinte sur la bande de gauche, qui se courbe vers la droite.",
+  "voies": [
+   "b",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   "C",
+   "c"
+  ],
+  "fleches": [
+   {
+    "v": 1,
+    "y": 70,
+    "dir": "rabatD"
+   },
+   {
+    "v": 1,
+    "y": 160,
+    "dir": "rabatD"
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 245
+   }
+  ]
+ },
+ "enonce": "Ces flèches courbées sont peintes sur votre bande. Que veulent-elles dire ?",
+ "propositions": [
+  "Je dois tourner à droite au prochain carrefour.",
+  "La bande de droite va finir.",
+  "Ma bande va finir : je me rabats à droite."
+ ],
+ "bonne": 2,
+ "explication": "Les flèches de rabattement annoncent qu'il y aura moins de bandes. Vous vous rabattez à temps, sans gêner.",
+ "pourquoi_faux": [
+  "Ce sont des flèches de rabattement, pas des flèches de direction.",
+  "Les flèches poussent vers la droite : c'est la bande de gauche qui s'arrête.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 77.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ces flèches annoncent la réduction du nombre de bandes de circulation qui peuvent être utilisées dans le sens suivi."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-035",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Zone couverte de lignes blanches obliques entre deux bandes.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   null,
+   null
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "hachures": [
+   1,
+   40,
+   190
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 250
+   }
+  ]
+ },
+ "enonce": "Pouvez-vous rouler ou vous arrêter sur cette zone hachurée ?",
+ "propositions": [
+  "Oui, pour m'arrêter un instant.",
+  "Non, ni l'un ni l'autre.",
+  "Oui, pour dépasser."
+ ],
+ "bonne": 1,
+ "explication": "Une zone avec des lignes blanches obliques se contourne. On n'y roule pas, on ne s'y arrête pas et on n'y stationne pas.",
+ "pourquoi_faux": [
+  "L'arrêt y est interdit aussi.",
+  null,
+  "Il est interdit de circuler sur ces marques."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 77.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les conducteurs ne peuvent pas circuler, ni s'arrêter ni stationner sur ces marques."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-036",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Bandes blanches parallèles à la rue, d'un trottoir à l'autre.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   130
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   }
+  ]
+ },
+ "enonce": "Que marquent ces bandes blanches ?",
+ "propositions": [
+  "Un passage pour cyclistes.",
+  "Un passage pour piétons.",
+  "Un ralentisseur."
+ ],
+ "bonne": 1,
+ "explication": "Les larges bandes blanches parallèles à la chaussée marquent un passage pour piétons. Vous approchez à allure modérée.",
+ "pourquoi_faux": [
+  "Le passage pour cyclistes est fait de deux lignes de carrés blancs.",
+  null,
+  "Un ralentisseur est surélevé et souvent annoncé par un panneau."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 76.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les passages pour piétons sont délimités par des bandes de couleur blanche, parallèles à l'axe de la chaussée."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-037",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Deux lignes de carrés blancs traversent la rue. Un cycliste arrive.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "piste",
+   "trottoir"
+  ],
+  "cyclistes": [
+   130
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "v": 1.75,
+    "y": 180,
+    "type": "velo",
+    "couleur": "verte"
+   }
+  ]
+ },
+ "enonce": "Que marquent ces deux lignes de carrés blancs ?",
+ "propositions": [
+  "Un passage pour cyclistes.",
+  "Un passage pour piétons.",
+  "Une ligne d'arrêt."
+ ],
+ "bonne": 0,
+ "explication": "Les carrés ou parallélogrammes blancs marquent l'endroit où cyclistes et cyclomoteurs à deux roues traversent.",
+ "pourquoi_faux": [
+  null,
+  "Les piétons traversent sur de larges bandes blanches.",
+  "La ligne d'arrêt est une seule ligne pleine."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 76.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sont délimités par deux lignes discontinues constituées par des carrés ou des parallélogrammes de couleur blanche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-038",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Au feu rouge, une zone avec un vélo peint se trouve entre deux lignes d'arrêt.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "piste",
+   "trottoir"
+  ],
+  "zoneVelo": [
+   1,
+   70
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 170
+   }
+  ]
+ },
+ "enonce": "Le feu est rouge. Où vous arrêtez-vous en voiture ?",
+ "propositions": [
+  "Avant la première ligne, sans entrer dans la zone au vélo.",
+  "Dans la zone au vélo, au plus près du feu.",
+  "Dans la zone au vélo, si aucun cycliste n'est là."
+ ],
+ "bonne": 0,
+ "explication": "C'est la zone avancée pour cyclistes. Au rouge, les voitures s'arrêtent à la première ligne.",
+ "pourquoi_faux": [
+  null,
+  "Cette zone est réservée aux cyclistes et aux cyclomoteurs à deux roues pendant le rouge.",
+  "Un cycliste peut arriver. L'interdiction vaut aussi quand la zone est vide."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 77.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Pendant la phase rouge des signaux lumineux de circulation, les autres conducteurs doivent s'arrêter devant la première ligne d'arrêt."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-039",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Au bord d'un croisement, des triangles blancs sont peints en travers de votre bande.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "triangles": [
+   1,
+   92
+  ],
+  "carrefour": 50,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 190
+   }
+  ]
+ },
+ "enonce": "Que marque cette ligne de triangles blancs ?",
+ "propositions": [
+  "L'endroit où je dois toujours m'arrêter.",
+  "Un dispositif surélevé.",
+  "L'endroit où je cède le passage."
+ ],
+ "bonne": 2,
+ "explication": "Les triangles accompagnent le signal B1. Vous vous y arrêtez seulement s'il le faut.",
+ "pourquoi_faux": [
+  "L'arrêt obligatoire est marqué par une ligne pleine, avec le signal B5.",
+  "Cette ligne en travers de la bande va avec le signal B1.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 76.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doivent, s'il y a lieu, s'arrêter pour céder le passage en vertu d'un signal B1"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-040",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Grand damier de carrés blancs peint sur la chaussée.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "damier": [
+   1,
+   60,
+   160
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 230
+   }
+  ]
+ },
+ "enonce": "Pouvez-vous vous arrêter ou stationner sur ce damier blanc ?",
+ "propositions": [
+  "Oui, pour un court arrêt.",
+  "Oui, la nuit.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Le damier marque un site de bus, l'espace entre deux sites ou un passage à niveau. On n'y immobilise pas sa voiture.",
+ "pourquoi_faux": [
+  "Le Code interdit l'arrêt et le stationnement sur ces marques.",
+  "L'interdiction n'a pas d'horaire.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 77.8",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "L'arrêt et le stationnement sont interdits sur ces marques."
+ },
+ "date": "2026-12-27"
+}
+]

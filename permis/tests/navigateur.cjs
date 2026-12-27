@@ -3,7 +3,7 @@ const { chromium, devices } = require('playwright'); const http = require('http'
 const R = path.resolve(__dirname, '..'), OUT = process.argv[2];
 const MIME = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2', webmanifest: 'application/manifest+json' };
 const serveur = http.createServer((q, r) => { let f = path.join(R, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith('/')) f += 'index.html'; fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': MIME[f.split('.').pop()] || 'text/plain' }); r.end(e ? '' : d); }); });
-const BANQUE = ['04', '05'].flatMap((n) => JSON.parse(fs.readFileSync(`${R}/data/questions/${n}.json`)));
+const BANQUE = Array.from({ length: 17 }, (_, i) => String(i + 1).padStart(2, '0')).flatMap((n) => JSON.parse(fs.readFileSync(`${R}/data/questions/${n}.json`)));
 (async () => {
   await new Promise((ok) => serveur.listen(0, ok)); const U = `http://localhost:${serveur.address().port}/`; const b = await chromium.launch(); const erreurs = [];
   const ouvrir = async (o = {}) => { const { defaultBrowserType, ...tel } = devices['iPhone 13']; const c = await b.newContext({ ...tel, ...o }); const p = await c.newPage(); p.on('pageerror', (e) => erreurs.push(e.message)); p.on('console', (m) => m.type() === 'error' && erreurs.push(m.text())); return [c, p]; };
@@ -20,7 +20,7 @@ const BANQUE = ['04', '05'].flatMap((n) => JSON.parse(fs.readFileSync(`${R}/data
     for (let i = 0; i < 5; i++) { await p.waitForSelector('.prop:not([disabled])'); const q = await courante(p); const k = i === 0 ? (q.bonne + 1) % q.propositions.length : q.bonne; await p.click(`.prop[data-id="${k}"]`); await p.click('.bas .btn'); await p.waitForSelector('.verdict'); assert.match(await p.textContent('.verdict'), i ? /Bonne/ : /Mauvaise/); if (!i) await photo(p, '04-correction'); await p.click('.bas .btn'); }
     await p.waitForSelector('.note'); assert.match(await p.textContent('.grand'), /4\/5/); await photo(p, '05-resultat-lecon');
     let e = await etat(p); assert.equal(Object.keys(e.srs).length, 1); assert.equal(Object.keys(e.q).length, 5); assert.ok(e.lecons['4-1']);
-    await p.reload(); await p.goto(U + '#suivi'); assert.match(await p.textContent('main'), /80 %/); // conservé après rechargement
+    await p.reload(); await p.goto(U + '#suivi'); await p.waitForSelector('text=Maîtrise par chapitre'); assert.match(await p.textContent('main'), /80 %/); // conservé après rechargement
     // export → effacer → import par collage
     const texte = JSON.stringify(e); await p.goto(U + '#reglages'); await p.click('[data-a=effacer]'); await p.click('dialog button[value=oui]'); await p.waitForSelector('.hero'); e = await etat(p); assert.equal(Object.keys(e.q).length, 0);
     await p.goto(U + '#reglages'); await p.fill('#colle', 'nimporte quoi'); await p.click('[data-a=importer]'); await p.waitForSelector('#annonce:has-text("pas une sauvegarde")');
@@ -53,6 +53,7 @@ const BANQUE = ['04', '05'].flatMap((n) => JSON.parse(fs.readFileSync(`${R}/data
   };
   const divers = async () => { // diagnostic, erreurs, cartes, sombre, petit et grand écran, stockage bloqué
     const [c, p] = await ouvrir({ colorScheme: 'dark', viewport: { width: 320, height: 640 }, serviceWorkers: 'block' }); await p.goto(U + '#entrainement'); await photo(p, '10-sombre-320'); await deborde(p, '320');
+    for (let ch = 1; ch <= 17; ch++) { for (const l of JSON.parse(fs.readFileSync(`${R}/data/lecons/${String(ch).padStart(2, '0')}.json`))) { await p.goto(U + '#lecon-' + l.id); await p.waitForFunction((t) => document.querySelector('h1')?.textContent.includes(t), l.titre); await deborde(p, 'leçon ' + l.id); } } await p.goto(U + '#entrainement');
     await p.click('[data-a=diagnostic]'); for (let i = 0; i < 30; i++) { await p.waitForFunction((n) => document.querySelector('.avance b')?.textContent.includes(` ${n}/30`), i + 1); await deborde(p, 'question 320'); await p.locator('.prop').first().click(); await p.click('.bas .btn'); }
     await p.waitForSelector("text=Votre plan d'étude"); await photo(p, '11-diagnostic'); await p.goto(U + '#accueil'); await p.waitForSelector('.taches'); await photo(p, '12-accueil-sombre');
     await p.evaluate(() => { const k = 'permis-b-wallonie', e = JSON.parse(localStorage[k]); for (const i in e.srs) e.srs[i].due = '2020-01-01'; localStorage[k] = JSON.stringify(e); }); await p.reload(); await p.goto(U + '#entrainement'); await p.click('[data-a=erreurs]'); await p.waitForSelector('.prop'); await p.click('[data-a=quitter]'); await p.click('dialog button[value=oui]');

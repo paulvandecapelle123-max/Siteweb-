@@ -1123,5 +1123,1492 @@
   "extrait": "Un feu jaune-orange clignotant signifie autorisation de franchir le signal en redoublant de prudence; il ne modifie pas les règles de priorité."
  },
  "date": "2026-12-27"
+},
+{
+ "id": "04-026",
+ "chapitre": 4,
+ "lecon": "4-1",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Carrefour sans panneau. Vous tournez à droite. Une voiture rouge arrive de votre gauche et va tout droit.",
+  "ville": true,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "E"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "W",
+    "vers": "E"
+   }
+  ],
+  "cede": []
+ },
+ "enonce": "Pas de panneau. Vous tournez à droite et la voiture rouge vient de votre gauche. Qui passe en premier ?",
+ "propositions": [
+  "La voiture rouge.",
+  "La voiture qui roule le plus vite.",
+  "Moi."
+ ],
+ "bonne": 2,
+ "explication": "Vous arrivez à la droite de la voiture rouge. C'est à elle de céder. Vérifiez quand même qu'elle ralentit.",
+ "pourquoi_faux": [
+  "Elle vient de votre gauche : pour elle, vous êtes à droite.",
+  "La vitesse ne donne jamais la priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-027",
+ "chapitre": 4,
+ "lecon": "4-1",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Carrefour sans panneau. Une voiture rouge arrive de droite, une verte arrive de gauche.",
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "N"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "E",
+    "vers": "W"
+   },
+   {
+    "id": "b",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "de": "W",
+    "vers": "E"
+   }
+  ],
+  "cede": [
+   "a"
+  ]
+ },
+ "enonce": "Pas de panneau. À quelle voiture devez-vous céder le passage ?",
+ "propositions": [
+  "À la verte.",
+  "Aux deux.",
+  "À la rouge."
+ ],
+ "bonne": 2,
+ "explication": "Vous cédez seulement à droite. La verte cède à vous, vous cédez à la rouge.",
+ "pourquoi_faux": [
+  "Elle vient de votre gauche : c'est elle qui doit vous céder le passage.",
+  "Seule la voiture de droite a la priorité sur vous.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-028",
+ "chapitre": 4,
+ "lecon": "4-1",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Carrefour en T. Vous arrivez par la rue du bas, qui s'arrête au carrefour. Une voiture rouge arrive de droite.",
+  "branches": [
+   "S",
+   "E",
+   "W"
+  ],
+  "ville": true,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "E",
+    "vers": "W"
+   }
+  ],
+  "cede": [
+   "a"
+  ]
+ },
+ "enonce": "Votre rue se termine ici, sans panneau. La voiture rouge vient de votre droite. Que faites-vous ?",
+ "propositions": [
+  "Je passe : je tourne à gauche.",
+  "Je lui cède le passage.",
+  "Je passe : elle doit me laisser entrer."
+ ],
+ "bonne": 1,
+ "explication": "La forme du carrefour ne change rien. Sans panneau, c'est la priorité de droite.",
+ "pourquoi_faux": [
+  "Tourner ne donne pas la priorité.",
+  null,
+  "Aucune règle ne donne la priorité à la rue qui se termine."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-029",
+ "chapitre": 4,
+ "lecon": "4-1",
+ "difficulte": 3,
+ "image": {
+  "type": "carrefour",
+  "alt": "Carrefour en T. Vous arrivez par la rue du bas, qui s'arrête au carrefour. Une voiture rouge arrive de gauche.",
+  "branches": [
+   "S",
+   "E",
+   "W"
+  ],
+  "ville": true,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "E"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "W",
+    "vers": "E"
+   }
+  ],
+  "cede": []
+ },
+ "enonce": "Votre rue se termine ici, sans panneau. La voiture rouge vient de votre gauche. Devez-vous lui céder le passage ?",
+ "propositions": [
+  "Oui, car sa rue continue tout droit.",
+  "Non, je viens de sa droite.",
+  "Oui, car sa rue est plus large."
+ ],
+ "bonne": 1,
+ "explication": "Beaucoup de conducteurs se trompent ici. Pour la voiture rouge, vous venez de droite : elle doit céder. Restez prudent, elle peut l'oublier.",
+ "pourquoi_faux": [
+  "Sans panneau, une rue qui continue n'est pas prioritaire.",
+  null,
+  "La largeur de la rue ne compte pas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-030",
+ "chapitre": 4,
+ "lecon": "4-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous approchez d'un carrefour. Même si vous avez la priorité, que devez-vous faire ?",
+ "propositions": [
+  "Redoubler de prudence.",
+  "Klaxonner.",
+  "Accélérer pour libérer vite le carrefour."
+ ],
+ "bonne": 0,
+ "explication": "Le Code demande une prudence renforcée à chaque carrefour, prioritaire ou non.",
+ "pourquoi_faux": [
+  null,
+  "Le klaxon sert à éviter un accident, pas à annoncer son passage.",
+  "Accélérer augmente le danger."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur abordant un carrefour doit redoubler de prudence pour éviter tout accident"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-031",
+ "chapitre": 4,
+ "lecon": "4-1",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Vous devez céder le passage. Quand pouvez-vous repartir ?",
+ "propositions": [
+  "Quand je peux passer sans risque d'accident.",
+  "Après trois secondes d'arrêt.",
+  "Dès que l'autre voiture ralentit."
+ ],
+ "bonne": 0,
+ "explication": "Vous tenez compte de la position des autres, de leur vitesse et de leur distance.",
+ "pourquoi_faux": [
+  null,
+  "Le Code ne fixe aucune durée.",
+  "Elle peut ralentir sans vous laisser passer."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne peut poursuivre sa marche que s'il peut le faire sans risque d'accident"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-032",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 1,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous avez le signal B1. Une voiture rouge arrive de gauche.",
+  "signaux": {
+   "S": "B1",
+   "N": "B1",
+   "E": "B15",
+   "W": "B15"
+  },
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "N"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "W",
+    "vers": "E"
+   }
+  ],
+  "cede": [
+   "a"
+  ]
+ },
+ "enonce": "Vous avez le signal B1. La voiture rouge vient de votre gauche. Que faites-vous ?",
+ "propositions": [
+  "Je passe : elle vient de gauche.",
+  "Je passe si je roule plus vite.",
+  "Je la laisse passer."
+ ],
+ "bonne": 2,
+ "explication": "Le signal B1 vous fait céder le passage à tous ceux qui roulent sur la route que vous abordez.",
+ "pourquoi_faux": [
+  "Avec B1, vous cédez des deux côtés, à gauche aussi.",
+  "La vitesse ne donne pas la priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1, a)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur doit céder le passage à tout autre conducteur circulant sur la voie publique ou la chaussée qu'il aborde"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-033",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous avez le signal STOP. Une voiture rouge arrive de gauche.",
+  "signaux": {
+   "S": "B5",
+   "N": "B5",
+   "E": "B9",
+   "W": "B9"
+  },
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "E"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "W",
+    "vers": "E"
+   }
+  ],
+  "cede": [
+   "a"
+  ]
+ },
+ "enonce": "Vous avez un STOP et vous tournez à droite. Une voiture rouge arrive de gauche. Que faites-vous ?",
+ "propositions": [
+  "Je tourne sans m'arrêter, car je vais à droite.",
+  "Je m'arrête, puis je passe avant elle.",
+  "Je m'arrête, puis je la laisse passer."
+ ],
+ "bonne": 2,
+ "explication": "STOP veut dire deux choses : marquer l'arrêt, puis céder le passage.",
+ "pourquoi_faux": [
+  "Le STOP oblige à marquer l'arrêt, quelle que soit la direction.",
+  "Après l'arrêt, vous devez encore céder le passage.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B5)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Marquer l'arrêt et céder le passage."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-034",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B9",
+   "B15"
+  ],
+  "alt": "Deux signaux : A est un losange jaune, B un triangle avec une flèche large.",
+  "lettres": true
+ },
+ "enonce": "Quel signal vous donne la priorité seulement au prochain carrefour ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "B9 : priorité sur toute la voie, jusqu'au losange barré. B15 : priorité au carrefour qui suit.",
+ "pourquoi_faux": [
+  "Le losange B9 marque une voie prioritaire, aussi après le prochain carrefour.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B9)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "B9. Voie prioritaire."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-035",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous avez le losange jaune B9. Une voiture rouge arrive de droite avec un STOP.",
+  "signaux": {
+   "S": "B9",
+   "N": "B9",
+   "E": "B5",
+   "W": "B5"
+  },
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "N"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "E",
+    "vers": "W"
+   }
+  ],
+  "cede": []
+ },
+ "enonce": "Vous avez le losange jaune. La voiture rouge vient de votre droite. Devez-vous lui céder le passage ?",
+ "propositions": [
+  "Oui, car elle vient de droite.",
+  "Non, ma route est prioritaire.",
+  "Oui, car elle a un STOP."
+ ],
+ "bonne": 1,
+ "explication": "Avec B9, vous êtes prioritaire. Vous levez quand même le pied si l'autre semble ne pas s'arrêter.",
+ "pourquoi_faux": [
+  "Les signaux passent avant la règle de droite.",
+  null,
+  "Le STOP l'oblige, elle, à s'arrêter et à céder."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1, a)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsqu'il débouche d'une voie publique ou d'une chaussée pourvue d'un signal B1 (triangle sur pointe) ou d'un signal B5 (stop)"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-036",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 3,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous avez B1. En face, une voiture rouge a aussi B1. Elle va tout droit et vous tournez à gauche.",
+  "signaux": {
+   "S": "B1",
+   "N": "B1",
+   "E": "B15",
+   "W": "B15"
+  },
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "N",
+    "vers": "S"
+   }
+  ],
+  "cede": [
+   "a"
+  ]
+ },
+ "enonce": "Vous et la voiture d'en face avez tous les deux B1. Vous tournez à gauche. Que faites-vous ?",
+ "propositions": [
+  "Je passe : nous avons le même signal.",
+  "Je la laisse passer.",
+  "Je passe le premier car je suis arrivé avant."
+ ],
+ "bonne": 1,
+ "explication": "Vous cédez d'abord à la route prioritaire. Puis, en tournant à gauche, vous cédez à ceux qui viennent d'en face.",
+ "pourquoi_faux": [
+  "Avec le même signal, la règle du tourne-à-gauche s'applique.",
+  null,
+  "L'ordre d'arrivée ne donne pas la priorité."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 12°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.3, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "céder le passage aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête à quitter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-037",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B5"
+  ],
+  "alt": "Octogone rouge avec le mot STOP."
+ },
+ "enonce": "Pourquoi le STOP a-t-il une forme à huit côtés ?",
+ "propositions": [
+  "Pour qu'on le reconnaisse même caché par la neige.",
+  "Pour indiquer qu'il vaut dans huit directions.",
+  "Pour montrer qu'il est moins important que B1."
+ ],
+ "bonne": 0,
+ "explication": "Aucun autre signal n'a cette forme. Vous le reconnaissez aussi de dos : vous savez alors que l'autre conducteur a un STOP.",
+ "pourquoi_faux": [
+  null,
+  "Il vaut pour ceux qui le voient en face d'eux.",
+  "Il est au contraire plus sévère : l'arrêt est obligatoire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B5)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Marquer l'arrêt et céder le passage."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-038",
+ "chapitre": 4,
+ "lecon": "4-3",
+ "difficulte": 1,
+ "image": {
+  "type": "rondpoint",
+  "alt": "Rond-point vu du dessus.",
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "entree": "S"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "entree": "W"
+   }
+  ]
+ },
+ "enonce": "Le rond-point est vide. Vous et la voiture rouge voulez y entrer. Dans quel sens allez-vous tourner ?",
+ "propositions": [
+  "Dans le sens contraire des aiguilles d'une montre.",
+  "Dans le sens des aiguilles d'une montre.",
+  "Dans le sens le plus court."
+ ],
+ "bonne": 0,
+ "explication": "Les flèches du rond bleu D5 montrent le sens. L'îlot central reste à votre gauche.",
+ "pourquoi_faux": [
+  null,
+  "En Belgique, on roule à droite : on laisse l'îlot central à sa gauche.",
+  "Le sens giratoire est obligatoire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 69.3 (D5)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "D5. Sens giratoire obligatoire."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-039",
+ "chapitre": 4,
+ "lecon": "4-3",
+ "difficulte": 2,
+ "image": {
+  "type": "rondpoint",
+  "alt": "Rond-point. Vous êtes dans l'anneau et vous allez sortir à droite.",
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "anneau": 42,
+    "sort": "E"
+   }
+  ]
+ },
+ "enonce": "Vous voulez sortir à la prochaine sortie. Que faites-vous avec le clignotant ?",
+ "propositions": [
+  "Je mets le clignotant à gauche.",
+  "Je ne mets rien.",
+  "Je mets le clignotant à droite."
+ ],
+ "bonne": 2,
+ "explication": "Sortir d'un rond-point impose le clignotant à droite. Ceux qui attendent savent alors qu'ils peuvent avancer.",
+ "pourquoi_faux": [
+  "La gauche annonce un mouvement vers l'intérieur.",
+  "Sortir est un changement de direction qui doit être annoncé.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le fait de sortir d'un rond-point est un changement de direction impliquant l'usage des indicateurs de direction."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-040",
+ "chapitre": 4,
+ "lecon": "4-3",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Dans un rond-point sans marques au sol, devez-vous rouler le plus près possible du bord droit ?",
+ "propositions": [
+  "Oui, toujours.",
+  "Oui, sauf la nuit.",
+  "Non, ce n'est pas obligatoire."
+ ],
+ "bonne": 2,
+ "explication": "Dans l'anneau, vous pouvez rouler plus à gauche. Pour revenir vers la droite et sortir, vous devez regarder et céder le passage.",
+ "pourquoi_faux": [
+  "Le Code fait une exception pour l'anneau du rond-point.",
+  "L'heure ne change rien à la règle.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur n'est pas tenu de se tenir le plus près possible du bord droit de la chaussée dans l'anneau d'un rond-point"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-041",
+ "chapitre": 4,
+ "lecon": "4-3",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Dans un rond-point à deux bandes, vous passez de la bande intérieure à la bande extérieure. Qui a la priorité ?",
+ "propositions": [
+  "Moi, car je veux sortir.",
+  "Ceux qui roulent déjà sur la bande extérieure.",
+  "Moi, car je viens de l'intérieur."
+ ],
+ "bonne": 1,
+ "explication": "Changer de bande est une manœuvre, aussi dans un rond-point. Vous cédez à ceux qui sont sur l'autre bande.",
+ "pourquoi_faux": [
+  "Vouloir sortir ne donne pas la priorité.",
+  null,
+  "Changer de bande est une manœuvre : vous cédez."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "changer de bande de circulation ou de file"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-042",
+ "chapitre": 4,
+ "lecon": "4-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Où la priorité de droite ne s'applique-t-elle pas entre conducteurs ?",
+ "propositions": [
+  "Dans une rue sans trottoir.",
+  "Pour celui qui circule dans un rond-point.",
+  "Sur une route de campagne."
+ ],
+ "bonne": 1,
+ "explication": "Celui qui roule dans l'anneau n'a pas à céder à droite. C'est celui qui entre qui cède.",
+ "pourquoi_faux": [
+  "L'absence de trottoir ne change pas la règle.",
+  null,
+  "La règle vaut partout, sauf signaux ou exceptions."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sauf s'il circule dans un rond-point"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-043",
+ "chapitre": 4,
+ "lecon": "4-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Le rond-point est bouché et votre sortie est bloquée. Vous êtes encore avant l'entrée. Que faites-vous ?",
+ "propositions": [
+  "J'attends avant le rond-point.",
+  "J'entre et j'attends dans l'anneau.",
+  "J'entre en klaxonnant."
+ ],
+ "bonne": 0,
+ "explication": "Un conducteur ne peut pas gêner la circulation sans nécessité. Vous entrez quand vous avez la place de sortir.",
+ "pourquoi_faux": [
+  null,
+  "Vous bloqueriez tout le monde.",
+  "Le klaxon ne débloque pas la circulation et n'est pas permis pour cela."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 7.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ils ne causent aucune gêne ou danger pour les autres usagers"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-044",
+ "chapitre": 4,
+ "lecon": "4-4",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous avez le signal de priorité B15. Un tram arrive de droite.",
+  "ville": true,
+  "rails": "EW",
+  "signaux": {
+   "S": "B15"
+  },
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "N"
+   },
+   {
+    "id": "t",
+    "type": "tram",
+    "nom": "Tram",
+    "de": "E",
+    "vers": "W"
+   }
+  ],
+  "cede": [
+   "t"
+  ]
+ },
+ "enonce": "Vous avez le signal B15 et un tram arrive. Il n'y a pas de feu. Que faites-vous ?",
+ "propositions": [
+  "Je laisse passer le tram.",
+  "Je passe : j'ai la priorité.",
+  "Je klaxonne pour qu'il s'arrête."
+ ],
+ "bonne": 0,
+ "explication": "Tout usager cède le passage au tram. À Liège, le tram circule : regardez toujours les rails.",
+ "pourquoi_faux": [
+  null,
+  "Vous devez céder le passage aux véhicules sur rails, même avec B15.",
+  "Un tram freine très mal et il a la priorité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout usager doit céder le passage aux véhicules sur rails"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-045",
+ "chapitre": 4,
+ "lecon": "4-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec des rails. Un tram arrive derrière votre voiture, qui roule sur les rails.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "railsV": [
+   0,
+   1
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 110
+   },
+   {
+    "id": "t",
+    "v": 1,
+    "y": 235,
+    "type": "tram",
+    "nom": "Tram"
+   }
+  ]
+ },
+ "enonce": "Vous roulez sur les rails et un tram arrive derrière vous. Que faites-vous ?",
+ "propositions": [
+  "Je reste devant : il doit garder ses distances.",
+  "Je freine pour le laisser me dépasser.",
+  "Je quitte les rails dès que possible."
+ ],
+ "bonne": 2,
+ "explication": "Le tram ne peut pas changer de route. C'est à vous de libérer les rails, sans vous mettre en danger.",
+ "pourquoi_faux": [
+  "Vous devez vous écarter de la voie ferrée.",
+  "Un tram ne peut pas vous contourner.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "il doit s'écarter de la voie ferrée dès que possible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-046",
+ "chapitre": 4,
+ "lecon": "4-4",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "En agglomération, un bus quitte son arrêt de l'autre côté de la rue. Il roule dans l'autre sens. Devez-vous le laisser partir ?",
+ "propositions": [
+  "Oui, tous les conducteurs doivent s'arrêter.",
+  "Oui, mais seulement s'il est plein.",
+  "Non, cette règle vise ceux qui suivent la même direction."
+ ],
+ "bonne": 2,
+ "explication": "Vous laissez partir le bus qui est devant vous, dans votre sens. Regardez aussi si un piéton court vers l'arrêt.",
+ "pourquoi_faux": [
+  "Le Code parle des conducteurs qui vont dans la même direction que le bus.",
+  "Le nombre de voyageurs ne compte pas.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 39",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "tout conducteur qui suit la même direction qu'un autobus ou un trolleybus, doit permettre au conducteur de cet autobus ou de ce trolleybus de quitter son point d'arrêt"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-047",
+ "chapitre": 4,
+ "lecon": "4-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous entendez une sirène, mais vous ne voyez pas encore le véhicule. Que faites-vous ?",
+ "propositions": [
+  "J'attends de voir les feux bleus pour réagir.",
+  "Je me prépare à dégager et je cherche d'où il vient.",
+  "Je freine à fond là où je suis."
+ ],
+ "bonne": 1,
+ "explication": "Dès que vous entendez la sirène, vous devez dégager. Baissez la musique et regardez vos rétroviseurs.",
+ "pourquoi_faux": [
+  "La sirène seule vous oblige déjà.",
+  null,
+  "Un arrêt brusque peut provoquer un accident et bloquer le passage."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 21°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 38",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Dès que l'approche d'un véhicule prioritaire est signalée par l'avertisseur sonore spécial, tout usager doit immédiatement dégager et céder le passage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-048",
+ "chapitre": 4,
+ "lecon": "4-4",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : feu rouge dans une rue en ville.",
+  "decor": "ville",
+  "carrefour": true,
+  "feu": "rouge",
+  "stop": true
+ },
+ "enonce": "Vous êtes arrêté au rouge. Une ambulance avec sirène arrive derrière vous. Que faites-vous ?",
+ "propositions": [
+  "Je traverse le carrefour à toute vitesse.",
+  "Je me range si possible, sans me mettre en danger.",
+  "Je ne bouge pas : le feu est rouge."
+ ],
+ "bonne": 1,
+ "explication": "Vous dégagez en serrant sur le côté. L'ambulance, elle, peut franchir le rouge à vitesse modérée si c'est sans danger.",
+ "pourquoi_faux": [
+  "Vous mettriez en danger ceux qui ont le feu vert.",
+  null,
+  "Vous devez dégager autant que la sécurité le permet."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 21°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 38",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "au besoin, il doit s'arrêter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-049",
+ "chapitre": 4,
+ "lecon": "4-4",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Une ambulance roule avec sirène. Peut-elle franchir un feu rouge ?",
+ "propositions": [
+  "Oui, à vitesse modérée et sans créer de danger.",
+  "Non, jamais.",
+  "Oui, à n'importe quelle vitesse."
+ ],
+ "bonne": 0,
+ "explication": "Votre feu est vert et vous entendez une sirène : attendez-vous à voir passer l'ambulance.",
+ "pourquoi_faux": [
+  null,
+  "Le Code l'autorise quand elle utilise sa sirène.",
+  "La vitesse doit rester modérée au feu rouge."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 37.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "peut franchir le feu rouge à vitesse modérée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-050",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous tournez à gauche. Une voiture rouge arrive en face et tourne à sa droite, vers la même rue.",
+  "ville": true,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "N",
+    "vers": "W"
+   }
+  ],
+  "cede": [
+   "a"
+  ]
+ },
+ "enonce": "Vous tournez à gauche. La voiture d'en face tourne à sa droite, vers la même rue. Que faites-vous ?",
+ "propositions": [
+  "Je la laisse passer.",
+  "Je passe : nous allons au même endroit.",
+  "Je passe : elle doit ralentir pour tourner."
+ ],
+ "bonne": 0,
+ "explication": "Celui qui tourne à gauche cède à tous ceux qui viennent d'en face, même s'ils tournent à droite.",
+ "pourquoi_faux": [
+  null,
+  "Vous coupez sa route : vous cédez.",
+  "Ralentir ne veut pas dire céder."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 12°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.3, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "céder le passage aux conducteurs venant en sens inverse sur la chaussée qu'il s'apprête à quitter"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-051",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous tournez à gauche. Un cycliste arrive en face et va tout droit.",
+  "ville": true,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "v",
+    "type": "velo",
+    "couleur": "verte",
+    "nom": "Cycliste",
+    "de": "N",
+    "vers": "S"
+   }
+  ],
+  "cede": [
+   "v"
+  ]
+ },
+ "enonce": "Vous tournez à gauche. Un cycliste arrive en face et continue tout droit. Que faites-vous ?",
+ "propositions": [
+  "Je tourne : un vélo est plus lent.",
+  "Je tourne en serrant à droite.",
+  "J'attends qu'il soit passé."
+ ],
+ "bonne": 2,
+ "explication": "Le cycliste est un conducteur. Vous lui cédez comme à une voiture. Un vélo électrique arrive plus vite que vous ne le pensez.",
+ "pourquoi_faux": [
+  "Un vélo est un conducteur comme un autre : vous cédez.",
+  "Vous couperiez quand même sa route.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 12°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.3, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "céder le passage aux conducteurs venant en sens inverse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-052",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 2,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous tournez à gauche. Une voiture verte est en face, une rouge arrive de votre droite.",
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "a",
+    "type": "auto",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "de": "E",
+    "vers": "W"
+   },
+   {
+    "id": "b",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "de": "N",
+    "vers": "S"
+   }
+  ],
+  "cede": [
+   "a",
+   "b"
+  ]
+ },
+ "enonce": "Pas de panneau. Vous tournez à gauche. À qui cédez-vous le passage ?",
+ "propositions": [
+  "Seulement à la rouge.",
+  "Seulement à la verte.",
+  "À la rouge et à la verte."
+ ],
+ "bonne": 2,
+ "explication": "Deux règles s'ajoutent : priorité de droite pour la rouge, tourne-à-gauche pour la verte.",
+ "pourquoi_faux": [
+  "La verte vient d'en face et vous coupez sa route.",
+  "La rouge vient de votre droite.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 12°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.3.1 et 19.3, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit céder le passage à celui qui vient à sa droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-053",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 1,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous tournez à gauche. Un piéton traverse la rue où vous allez entrer.",
+  "ville": true,
+  "passages": [
+   "W"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   },
+   {
+    "id": "p",
+    "type": "pieton",
+    "nom": "Piéton",
+    "sur": "W"
+   }
+  ],
+  "cede": [
+   "p"
+  ]
+ },
+ "enonce": "Vous tournez à gauche et un piéton traverse la rue où vous allez entrer. Qui passe en premier ?",
+ "propositions": [
+  "Vous, car vous avez commencé à tourner.",
+  "Le piéton.",
+  "Vous, s'il est encore loin de votre côté."
+ ],
+ "bonne": 1,
+ "explication": "Quand vous changez de direction, vous cédez aux piétons qui traversent la rue où vous entrez. C'est vrai même sans passage pour piétons.",
+ "pourquoi_faux": [
+  "Commencer à tourner ne donne pas la priorité.",
+  null,
+  "Vous le laissez finir sa traversée."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 14°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit céder le passage aux piétons qui traversent la chaussée sur laquelle il va s'engager"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-054",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : un agent, les deux bras tendus, vous fait face. Le feu est vert.",
+  "decor": "ville",
+  "carrefour": true,
+  "feu": "vert",
+  "agent": "bras"
+ },
+ "enonce": "Qui commande en premier à un carrefour ?",
+ "propositions": [
+  "Le feu.",
+  "L'agent qualifié.",
+  "Les panneaux."
+ ],
+ "bonne": 1,
+ "explication": "L'ordre est : agent, feux, panneaux, puis règles générales.",
+ "pourquoi_faux": [
+  "Les ordres de l'agent passent avant les feux.",
+  null,
+  "Les panneaux passent après l'agent et après les feux."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 1°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 6.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les injonctions des agents qualifiés prévalent sur la signalisation routière ainsi que sur les règles de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-055",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "rouge"
+  ],
+  "alt": "Un feu tricolore rouge."
+ },
+ "enonce": "Le carrefour a des feux en service et des panneaux de priorité. Le feu est rouge et vous avez le signal B15. Que faites-vous ?",
+ "propositions": [
+  "Je m'arrête.",
+  "Je passe : B15 me donne la priorité.",
+  "Je passe après avoir ralenti."
+ ],
+ "bonne": 0,
+ "explication": "Les feux commandent avant les panneaux de priorité. Rouge : arrêt.",
+ "pourquoi_faux": [
+  null,
+  "Quand les feux fonctionnent, les signaux de priorité ne comptent plus.",
+  "Le feu rouge interdit de franchir la ligne d'arrêt."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 36°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 6.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "y rend sans effet les signaux routiers relatifs à la priorité qui sont placés sur la même voie"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-056",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Dans quel ordre obéissez-vous à un carrefour ?",
+ "propositions": [
+  "Agent, feux, panneaux, règles générales.",
+  "Feux, agent, panneaux, règles générales.",
+  "Panneaux, feux, règles générales, agent."
+ ],
+ "bonne": 0,
+ "explication": "Retenez l'ordre : une personne, une lampe, un panneau, puis la règle de droite.",
+ "pourquoi_faux": [
+  null,
+  "L'agent passe avant le feu.",
+  "L'agent vient en premier, les feux avant les panneaux."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 6.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Les injonctions des agents qualifiés prévalent sur la signalisation routière ainsi que sur les règles de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-057",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Vue du dessus : vous sortez d'un garage, une voiture rouge arrive dans la rue.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "garages": [
+   {
+    "x": 276,
+    "y": 150,
+    "w": 60
+   }
+  ],
+  "usagers": [
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.95,
+    "y": 150,
+    "rot": -90
+   }
+  ]
+ },
+ "enonce": "Vous sortez de votre garage. La voiture rouge vient de votre gauche. Qui passe en premier ?",
+ "propositions": [
+  "Vous, car elle vient de gauche.",
+  "Vous, si vous avancez lentement.",
+  "La voiture rouge et les piétons du trottoir."
+ ],
+ "bonne": 2,
+ "explication": "En sortant d'une propriété, vous cédez à tout le monde : piétons, cyclistes et voitures, des deux côtés.",
+ "pourquoi_faux": [
+  "Sortir d'une propriété est une manœuvre : vous cédez à tous.",
+  "L'allure ne donne pas la priorité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "déboucher d'une propriété riveraine"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-058",
+ "chapitre": 4,
+ "lecon": "4-5",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Une rue traverse un trottoir qui continue sans interruption. Vous voulez sortir de cette rue en passant sur le trottoir. Que faites-vous ?",
+ "propositions": [
+  "Je passe : les piétons doivent s'arrêter.",
+  "Je passe s'il n'y a pas de bande blanche.",
+  "Je cède à ceux qui sont sur le trottoir."
+ ],
+ "bonne": 2,
+ "explication": "C'est le « trottoir traversant ». Vous traversez l'espace des piétons, donc vous cédez.",
+ "pourquoi_faux": [
+  "Celui qui traverse un trottoir cède aux usagers du trottoir.",
+  "Aucune marque n'est nécessaire.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur qui traverse un trottoir ou une piste cyclable, doit céder le passage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "04-059",
+ "chapitre": 4,
+ "lecon": "4-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Vue du conducteur : signal B1 au bord de la route et triangles blancs au sol.",
+  "decor": "campagne",
+  "carrefour": true,
+  "panneaux": [
+   "B1"
+  ]
+ },
+ "enonce": "Vous avez ce signal et personne n'arrive. Devez-vous vous arrêter ?",
+ "propositions": [
+  "Oui, toujours.",
+  "Non, je ralentis et je passe si la voie est libre.",
+  "Oui, pendant trois secondes."
+ ],
+ "bonne": 1,
+ "explication": "B1 vous fait céder le passage. Vous vous arrêtez seulement s'il y a quelqu'un ou si vous ne voyez pas assez.",
+ "pourquoi_faux": [
+  "L'arrêt obligatoire, c'est le STOP.",
+  null,
+  "Le Code ne fixe aucune durée."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B1)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "B1. Céder le passage."
+ },
+ "date": "2026-12-27"
 }
 ]

@@ -1,0 +1,223 @@
+[
+{
+ "id": "2-1",
+ "titre": "Agent, signalisation, règles : qui commande ?",
+ "minutes": 4,
+ "regle": [
+  "Il y a un ordre. D'abord l'agent. Ensuite les feux, les panneaux et les marques au sol. Enfin les règles générales, comme la priorité de droite.",
+  "Bras levé : tout le monde s'arrête, sauf ceux qui sont déjà dans le carrefour. Bras tendus : ceux qui viennent de face ou de dos s'arrêtent.",
+  "Quand les feux fonctionnent, les panneaux de priorité au même endroit sont sans effet."
+ ],
+ "schema": {
+  "legende": "Vous voyez l'agent de face, bras tendus : vous vous arrêtez.",
+  "image": {
+   "type": "conducteur",
+   "alt": "Un policier au milieu du carrefour, de face, tient les deux bras tendus à l'horizontale.",
+   "decor": "ville",
+   "carrefour": true,
+   "agent": "bras"
+  }
+ },
+ "exemple": "À Liège, un policier règle la circulation après un match. Votre feu est vert, mais il lève le bras. Vous vous arrêtez.",
+ "piege": "Si vous voyez l'agent de profil, ses bras montrent votre direction : vous pouvez passer.",
+ "retenir": [
+  "Agent, puis signalisation, puis règles.",
+  "Bras levé : arrêt pour tous.",
+  "Face ou dos : arrêt. Profil : je passe."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 4.1, 4.2 et 6",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "2-2",
+ "titre": "Les feux tricolores",
+ "minutes": 4,
+ "regle": [
+  "Rouge : vous vous arrêtez avant la ligne. Orange fixe : vous vous arrêtez aussi, sauf si vous êtes trop près pour freiner en sécurité.",
+  "Vert : vous pouvez passer, si le carrefour est dégagé.",
+  "Une flèche verte avec le feu rouge vous laisse passer dans sa direction. Vous cédez alors le passage aux autres et aux piétons."
+ ],
+ "schema": {
+  "legende": "Rouge avec flèche verte : seulement à droite, et sans priorité.",
+  "image": {
+   "type": "feux",
+   "feux": [
+    "rouge:droite"
+   ],
+   "alt": "Feu rouge allumé avec une flèche verte vers la droite."
+  }
+ },
+ "exemple": "Vous tournez à droite avec la flèche verte. Un piéton traverse : vous le laissez passer.",
+ "piege": "L'orange fixe n'est pas une invitation à accélérer.",
+ "retenir": [
+  "Rouge : stop avant la ligne.",
+  "Orange fixe : stop si possible.",
+  "Flèche verte avec le rouge : je cède le passage.",
+  "Griller un rouge : faute grave."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 61.1 et 14.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  {
+   "texte": "AR du 30 septembre 2005 (infractions par degré)",
+   "article": "art. 3, 36° et 37°",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/2005014182~5yjza0ajqn"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "2-3",
+ "titre": "Les autres feux",
+ "minutes": 4,
+ "regle": [
+  "Orange clignotant : vous passez avec une prudence redoublée. Les règles de priorité ne changent pas.",
+  "Deux feux rouges qui clignotent en alternance : personne ne passe. On les trouve aux passages à niveau.",
+  "Au-dessus des bandes : croix rouge, bande interdite. Flèche verte vers le bas, bande ouverte. Flèche orange oblique, quittez la bande."
+ ],
+ "schema": {
+  "legende": "A : bande interdite. B : bande ouverte. C : quittez la bande vers la droite.",
+  "image": {
+   "type": "feux",
+   "feux": [
+    "croix",
+    "verte",
+    "oblique"
+   ],
+   "alt": "Croix rouge, flèche verte vers le bas et flèche orange oblique.",
+   "lettres": true
+  }
+ },
+ "exemple": "Sur l'autoroute, une croix rouge s'allume au-dessus de votre bande. Vous mettez votre clignotant et vous changez de bande dès que c'est sûr.",
+ "piege": "Le blanc qui clignote au passage à niveau n'est pas une panne : il autorise le passage.",
+ "retenir": [
+  "Orange clignotant : priorités inchangées.",
+  "Rouges alternés : arrêt pour tous.",
+  "Croix rouge : bande fermée, faute grave."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 62bis et 64",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "2-4",
+ "titre": "Les lignes le long de la route",
+ "minutes": 5,
+ "regle": [
+  "Ligne continue : interdit de la franchir. Ligne discontinue : vous pouvez la franchir pour dépasser, tourner à gauche, faire demi-tour ou changer de bande.",
+  "Deux lignes côte à côte : vous regardez celle de votre côté.",
+  "Lignes orange : elles remplacent les lignes blanches pendant des travaux. Ligne jaune discontinue au bord : stationnement interdit."
+ ],
+ "schema": {
+  "legende": "La ligne de votre côté est discontinue : vous pouvez dépasser si c'est sûr.",
+  "image": {
+   "type": "route",
+   "alt": "Double ligne, continue à gauche et discontinue de votre côté.",
+   "lignes": [
+    "CD"
+   ],
+   "usagers": [
+    {
+     "id": "moi",
+     "moi": true,
+     "couleur": "bleue",
+     "v": 1,
+     "y": 250,
+     "trajet": [
+      [
+       0,
+       150
+      ],
+      [
+       1,
+       40
+      ]
+     ]
+    },
+    {
+     "id": "a",
+     "couleur": "rouge",
+     "nom": "Rouge",
+     "v": 1,
+     "y": 150
+    }
+   ]
+  }
+ },
+ "exemple": "Vous suivez un tracteur. Les traits deviennent courts et serrés : la ligne continue arrive. Vous restez derrière.",
+ "piege": "Une double ligne n'est pas toujours interdite. Seule celle de votre côté compte.",
+ "retenir": [
+  "Continue : jamais.",
+  "Discontinue : oui, si c'est sûr.",
+  "Traits courts : la continue approche.",
+  "Orange gagne contre blanc."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 72, 73 et 75.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+},
+{
+ "id": "2-5",
+ "titre": "Les autres marques au sol",
+ "minutes": 4,
+ "regle": [
+  "Les flèches de votre bande sont obligatoires au carrefour. Choisissez votre bande à temps.",
+  "Ligne pleine en travers : arrêt au STOP ou au feu. Triangles en travers : vous cédez le passage.",
+  "Larges bandes blanches : piétons. Deux lignes de carrés : cyclistes. Hachures : personne ne roule ni ne s'arrête."
+ ],
+ "schema": {
+  "legende": "En haut, le passage pour piétons. En bas, le passage pour cyclistes.",
+  "image": {
+   "type": "route",
+   "alt": "Rue avec un passage pour piétons et un passage pour cyclistes.",
+   "ville": true,
+   "gauche": [
+    "trottoir"
+   ],
+   "droite": [
+    "trottoir"
+   ],
+   "zebras": [
+    80
+   ],
+   "cyclistes": [
+    190
+   ]
+  }
+ },
+ "exemple": "Vous êtes dans la bande « à gauche » par erreur. Vous tournez à gauche et vous corrigez votre route plus loin.",
+ "piege": "Au feu rouge, la zone avec le vélo peint n'est pas pour vous, même si elle est vide.",
+ "retenir": [
+  "Je suis la flèche de ma bande.",
+  "Triangles : je cède.",
+  "Hachures et damier : je ne m'arrête pas."
+ ],
+ "sources": [
+  {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 76 et 77",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  }
+ ],
+ "date": "2026-12-27"
+}
+]

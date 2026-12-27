@@ -1,0 +1,704 @@
+[
+{
+ "id": "11-001",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "ethylometre:0,22"
+  ],
+  "alt": "Appareil de contrôle de l'haleine affichant 0,22."
+ },
+ "enonce": "Vous soufflez et l'appareil mesure 0,22 mg par litre d'air. Êtes-vous en infraction ?",
+ "propositions": [
+  "Oui.",
+  "Non, la limite est à 0,35 mg."
+ ],
+ "bonne": 0,
+ "explication": "0,22 mg par litre d'air correspond à 0,5 gramme par litre de sang. À partir de ce taux, c'est interdit.",
+ "pourquoi_faux": [
+  null,
+  "À partir de 0,35 mg, la sanction est plus lourde, mais l'infraction commence à 0,22 mg."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 34, § 1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "d'au moins 0,22 milligramme et inférieure à 0,35 milligramme"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-002",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "verre"
+  ],
+  "alt": "Un verre d'alcool."
+ },
+ "enonce": "À partir de quel taux d'alcool dans le sang est-il interdit de conduire une voiture ?",
+ "propositions": [
+  "0,8 gramme par litre",
+  "1 gramme par litre",
+  "0,5 gramme par litre"
+ ],
+ "bonne": 2,
+ "explication": "0,5 g par litre de sang = 0,22 mg par litre d'air. Le plus sûr reste zéro verre.",
+ "pourquoi_faux": [
+  "À 0,8 gramme, l'infraction est déjà bien plus grave.",
+  "L'interdiction commence à la moitié de ce taux.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 34, § 1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "concentration d'alcool par litre de sang d'au moins 0,5 gramme et inférieure à 0,8 gramme"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-003",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "verre"
+  ],
+  "alt": "Un verre d'alcool."
+ },
+ "enonce": "À partir de quel taux l'alcool commence-t-il à diminuer votre attention au volant ?",
+ "propositions": [
+  "Seulement à partir de 0,5 gramme.",
+  "Seulement quand je me sens ivre.",
+  "Dès 0,2 gramme par litre de sang."
+ ],
+ "bonne": 2,
+ "explication": "Votre corps réagit moins bien avant même la limite légale.",
+ "pourquoi_faux": [
+  "0,5 gramme est la limite légale, pas le début du danger.",
+  "Vous perdez de l'attention avant de le sentir.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Alcool",
+  "lien": "https://www.awsr.be/securite-routiere/alcool/",
+  "extrait": "les processus qui nécessitent une attention consciente du conducteur sont déjà affectés à partir de 0,2 g/l"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-004",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "ethylometre:0,30"
+  ],
+  "alt": "Appareil de contrôle affichant 0,30."
+ },
+ "enonce": "L'appareil affiche 0,30. Vous vous sentez bien. Quand pouvez-vous reconduire, au plus tôt ?",
+ "propositions": [
+  "Après un café et une heure de pause.",
+  "Après 12 heures et un nouveau test.",
+  "Tout de suite, si j'habite près d'ici."
+ ],
+ "bonne": 1,
+ "explication": "Vous ne pouvez pas conduire pendant au moins douze heures. Un nouveau test est fait avant de vous laisser repartir.",
+ "pourquoi_faux": [
+  "Le café n'élimine pas l'alcool.",
+  null,
+  "La distance ne change rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 60, § 5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "une nouvelle analyse de l'haleine ou un nouveau test de l'haleine lui est imposé"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-005",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "La police vous demande de souffler. Pouvez-vous refuser ?",
+ "propositions": [
+  "Oui, si je n'ai rien bu.",
+  "Non, le refus est puni.",
+  "Oui, une fois par an."
+ ],
+ "bonne": 1,
+ "explication": "Refuser le test est puni comme un taux élevé. Si vous n'avez rien bu, vous repartez tout de suite.",
+ "pourquoi_faux": [
+  "Le refus est puni même sans alcool.",
+  null,
+  "Une telle exception n'existe pas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 34, § 2, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "quiconque s'est délibérément refusé au test de l'haleine ou à l'analyse de l'haleine"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-006",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Un ami a visiblement trop bu. Il vous demande de lui rendre ses clés, et c'est votre voiture. Que faites-vous ?",
+ "propositions": [
+  "Je garde les clés et j'organise son retour.",
+  "Je lui prête la voiture s'il roule doucement.",
+  "Je l'encourage : il habite à 2 km."
+ ],
+ "bonne": 0,
+ "explication": "Taxi, bus, canapé ou conducteur sobre : tout sauf le volant.",
+ "pourquoi_faux": [
+  null,
+  "Confier une voiture à quelqu'un qui a visiblement trop bu est puni.",
+  "Inciter à conduire une personne qui a trop bu est puni aussi."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 37, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "confie un véhicule en vue de la conduite ou en vue de l'accompagnement pour l'apprentissage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-007",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 3,
+ "image": null,
+ "enonce": "Votre maman vous accompagne pendant votre apprentissage. Peut-elle avoir bu trois bières ?",
+ "propositions": [
+  "Non, la limite vaut aussi pour elle.",
+  "Oui, car c'est moi qui conduis.",
+  "Oui, si elle reste à l'arrière."
+ ],
+ "bonne": 0,
+ "explication": "La loi vise aussi celui qui accompagne un conducteur en apprentissage.",
+ "pourquoi_faux": [
+  null,
+  "L'accompagnateur est contrôlé comme un conducteur.",
+  "Le guide est assis à l'avant et doit pouvoir intervenir."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 34, § 1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "conduit un véhicule ou une monture ou accompagne un conducteur en vue de l'apprentissage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-008",
+ "chapitre": 11,
+ "lecon": "11-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous rentrez à vélo après une fête arrosée. La limite d'alcool vous concerne-t-elle ?",
+ "propositions": [
+  "Non, seulement les voitures.",
+  "Non, si je roule sur le trottoir.",
+  "Oui, un vélo est un véhicule."
+ ],
+ "bonne": 2,
+ "explication": "La loi interdit de conduire « un véhicule » avec 0,22 mg ou plus : le vélo en est un.",
+ "pourquoi_faux": [
+  "La loi parle de tous les véhicules.",
+  "Vous conduisez un véhicule dans un lieu public.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 34, § 1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "quiconque, dans un lieu public, conduit un véhicule ou une monture"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-009",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "medicament"
+  ],
+  "alt": "Une boîte de médicaments."
+ },
+ "enonce": "Votre médecin vous donne un nouveau médicament. Que faites-vous avant de conduire ?",
+ "propositions": [
+  "Rien : un médicament prescrit est sans danger.",
+  "Je prends la moitié de la dose.",
+  "Je lis la notice et je demande l'avis du médecin."
+ ],
+ "bonne": 2,
+ "explication": "Certains médicaments, même sans ordonnance, diminuent vos réflexes.",
+ "pourquoi_faux": [
+  "Beaucoup de médicaments endorment ou ralentissent.",
+  "On ne change jamais une dose sans avis médical.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Médicaments",
+  "lien": "https://www.awsr.be/securite-routiere/medicaments/",
+  "extrait": "même les médicaments disponibles sans ordonnance peuvent avoir des effets sur votre conduite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-010",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "medicament",
+   "verre"
+  ],
+  "alt": "A : boîte de médicaments. B : verre d'alcool.",
+  "lettres": true
+ },
+ "enonce": "Vous prenez un calmant et on vous offre un seul verre de vin. Pouvez-vous conduire ensuite ?",
+ "propositions": [
+  "Oui, un verre reste sous la limite.",
+  "Non, le mélange est très dangereux.",
+  "Oui, si je mange en même temps."
+ ],
+ "bonne": 1,
+ "explication": "Le risque d'accident grave explose quand on mélange médicament et alcool.",
+ "pourquoi_faux": [
+  "Le mélange multiplie le danger dès le premier verre.",
+  null,
+  "Manger ne supprime pas l'effet du mélange."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Médicaments",
+  "lien": "https://www.awsr.be/securite-routiere/medicaments/",
+  "extrait": "Le risque d’accident grave est multiplié par 50 si vous combinez des médicaments avec de l'alcool"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-011",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous avez fumé un joint. Pouvez-vous conduire si vous vous sentez bien ?",
+ "propositions": [
+  "Oui, le cannabis est toléré.",
+  "Non.",
+  "Oui, mais seulement en ville."
+ ],
+ "bonne": 1,
+ "explication": "Le THC du cannabis est dans la liste des substances interdites au volant.",
+ "pourquoi_faux": [
+  "La tolérance pour la possession ne vaut pas au volant.",
+  null,
+  "L'interdiction vaut partout."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Drogues",
+  "lien": "https://www.awsr.be/securite-routiere/drogues/",
+  "extrait": "la tolérance relative à la possession de cannabis (moins de 3 grammes à des fins d’usage personnel) ne s’applique pas à la conduite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-012",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Comment la police contrôle-t-elle les drogues au bord de la route ?",
+ "propositions": [
+  "Avec un test de salive.",
+  "Avec l'appareil pour l'alcool.",
+  "Elle ne peut pas les contrôler."
+ ],
+ "bonne": 0,
+ "explication": "La police remplit d'abord une liste de signes, puis fait un test salivaire. Le refus est puni.",
+ "pourquoi_faux": [
+  null,
+  "Cet appareil mesure seulement l'alcool.",
+  "Un test existe."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+  "article": "art. 61bis, § 2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj",
+  "extrait": "il est procédé à un test salivaire"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-013",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Que se passe-t-il quand on mélange drogue et alcool ?",
+ "propositions": [
+  "Le risque augmente très fortement.",
+  "L'un annule l'autre.",
+  "Le risque reste le même."
+ ],
+ "bonne": 0,
+ "explication": "Même un seul verre avec de la drogue multiplie le danger.",
+ "pourquoi_faux": [
+  null,
+  "Les effets se renforcent.",
+  "Il peut être multiplié par 20 à 200."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Drogues",
+  "lien": "https://www.awsr.be/securite-routiere/drogues/",
+  "extrait": "Le risque d’accident grave est décuplé jusqu’à 200 fois si vous combinez de la drogue avec de l’alcool"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-014",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "sommeil"
+  ],
+  "alt": "Un conducteur fatigué."
+ },
+ "enonce": "Vos yeux se ferment sur l'autoroute. Quelle est la seule vraie solution ?",
+ "propositions": [
+  "Ouvrir la fenêtre et monter la radio.",
+  "Boire une boisson énergisante et continuer.",
+  "M'arrêter à une aire et me reposer."
+ ],
+ "bonne": 2,
+ "explication": "Le bon repos : 30 minutes d'arrêt avec 15 minutes de sieste.",
+ "pourquoi_faux": [
+  "L'effet est très court.",
+  "Elle ne remplace pas le sommeil.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Somnolence",
+  "lien": "https://www.awsr.be/securite-routiere/somnolence/",
+  "extrait": "s’arrêter et faire un break est la seule solution efficace"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-015",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "sommeil"
+  ],
+  "alt": "Un conducteur fatigué."
+ },
+ "enonce": "À quels moments le risque de s'endormir est-il le plus fort ?",
+ "propositions": [
+  "Le matin vers 10 heures.",
+  "En fin de journée, vers 19 heures.",
+  "La nuit et en début d'après-midi."
+ ],
+ "bonne": 2,
+ "explication": "Votre corps a envie de dormir à ces heures-là, même si vous vous sentez en forme.",
+ "pourquoi_faux": [
+  "À cette heure, le corps est plutôt éveillé.",
+  "Les périodes critiques sont 2 h à 5 h et 13 h à 16 h.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Somnolence",
+  "lien": "https://www.awsr.be/securite-routiere/somnolence/",
+  "extrait": "Les périodes critiques sont la nuit, entre 2h et 5h, et l’après-midi, entre 13 et 16 heures"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-016",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Vous partez en vacances en voiture. Tous les combien faites-vous une pause ?",
+ "propositions": [
+  "Toutes les 5 heures.",
+  "Toutes les 2 heures.",
+  "Seulement quand j'ai mal au dos."
+ ],
+ "bonne": 1,
+ "explication": "Repérez les aires de repos avant le départ et dormez bien la veille.",
+ "pourquoi_faux": [
+  "C'est beaucoup trop long.",
+  null,
+  "La fatigue arrive avant la douleur."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Somnolence",
+  "lien": "https://www.awsr.be/securite-routiere/somnolence/",
+  "extrait": "faites une pause toutes les 2 heures"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-017",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "gsm"
+  ],
+  "alt": "Un téléphone."
+ },
+ "enonce": "Vous êtes au feu rouge. Pouvez-vous prendre votre téléphone en main ?",
+ "propositions": [
+  "Oui, la voiture ne bouge pas.",
+  "Non.",
+  "Oui, pour lire mais pas pour écrire."
+ ],
+ "bonne": 1,
+ "explication": "Rangez-le avant de démarrer. L'utiliser en conduisant est une faute grave.",
+ "pourquoi_faux": [
+  "Attendre au feu, c'est être dans la circulation, ce n'est pas un arrêt choisi ni un stationnement.",
+  null,
+  "Tenir l'appareil suffit pour être en infraction."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 2°/2)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur ne peut utiliser, tenir en main ni manipuler aucun appareil électronique mobile doté d’un écran"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-018",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "gsm"
+  ],
+  "alt": "Un téléphone."
+ },
+ "enonce": "Vous utilisez votre téléphone comme GPS. Où doit-il être ?",
+ "propositions": [
+  "Dans un support fixé à la voiture.",
+  "Sur mes genoux.",
+  "Sur le siège du passager."
+ ],
+ "bonne": 0,
+ "explication": "Réglez l'adresse avant de partir et ne touchez plus l'écran en roulant.",
+ "pourquoi_faux": [
+  null,
+  "Le téléphone doit être fixé.",
+  "Vous quitteriez la route des yeux et il n'est pas fixé."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 2°/2)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins qu’il ne soit fixé au véhicule dans un support destiné à cette fin"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-019",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture roule sur une route en ville. Une mesure indique la distance parcourue.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 225
+   }
+  ],
+  "mesures": [
+   {
+    "v": 1.5,
+    "y1": 225,
+    "y2": 75,
+    "t": "1 s"
+   }
+  ]
+ },
+ "enonce": "À 50 km/h, vous regardez votre écran pendant une seconde. Quelle distance parcourez-vous sans voir ?",
+ "propositions": [
+  "Environ 14 mètres",
+  "Environ 5 mètres",
+  "Environ 50 mètres"
+ ],
+ "bonne": 0,
+ "explication": "Lire un message prend plusieurs secondes. En trois secondes, vous roulez environ 42 mètres sans voir.",
+ "pourquoi_faux": [
+  null,
+  "À 50 km/h, on parcourt presque trois fois plus.",
+  "Ce serait en 3 à 4 secondes environ."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distraction et GSM",
+  "lien": "https://www.awsr.be/securite-routiere/distraction/",
+  "extrait": "14 mètres sont parcourus en une seconde lorsque l’on roule à 50 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-020",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "gsm"
+  ],
+  "alt": "Un téléphone."
+ },
+ "enonce": "Vous téléphonez avec un kit mains libres. Est-ce sans danger ?",
+ "propositions": [
+  "Oui, puisque les mains sont libres.",
+  "Oui, si l'appel est court.",
+  "Non, l'esprit est occupé ailleurs."
+ ],
+ "bonne": 2,
+ "explication": "C'est autorisé, mais votre temps de réaction augmente. Demandez à rappeler plus tard.",
+ "pourquoi_faux": [
+  "Votre attention, elle, n'est pas libre.",
+  "Même un appel court vous distrait.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distraction et GSM",
+  "lien": "https://www.awsr.be/securite-routiere/distraction/",
+  "extrait": "téléphoner au volant allonge votre temps de réaction de 20 à 40%"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-021",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous mangez un sandwich d'une main en roulant et vous déviez de votre bande. Est-ce une infraction ?",
+ "propositions": [
+  "Non, seul le téléphone est interdit.",
+  "Non, sauf sur autoroute.",
+  "Oui, je dois toujours pouvoir maîtriser ma voiture."
+ ],
+ "bonne": 2,
+ "explication": "Vous devez toujours être capable de faire toutes les manœuvres nécessaires.",
+ "pourquoi_faux": [
+  "Toute activité qui vous fait perdre la maîtrise est visée.",
+  "La règle vaut partout.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 2°/1)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "posséder les connaissances et l'habileté nécessaires"
+ },
+ "date": "2026-12-27"
+}
+]

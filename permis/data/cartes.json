@@ -466,5 +466,1383 @@
    "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
   },
   "date": "2026-12-27"
+ },
+ {
+  "id": "p-a1a",
+  "type": "panneau",
+  "code": "A1a",
+  "titre": "Virage dangereux à gauche (A1a)",
+  "verso": "Ralentissez avant le virage.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a1c",
+  "type": "panneau",
+  "code": "A1c",
+  "titre": "Plusieurs virages, le premier à gauche (A1c)",
+  "verso": "Ralentissez et gardez votre droite.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a3",
+  "type": "panneau",
+  "code": "A3",
+  "titre": "Descente dangereuse (A3)",
+  "verso": "Rétrogradez : le moteur aide à freiner.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a5",
+  "type": "panneau",
+  "code": "A5",
+  "titre": "Montée à forte inclinaison (A5)",
+  "verso": "Changez de vitesse à temps.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a7a",
+  "type": "panneau",
+  "code": "A7a",
+  "titre": "Rétrécissement de la chaussée (A7a)",
+  "verso": "La route devient plus étroite des deux côtés.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a9",
+  "type": "panneau",
+  "code": "A9",
+  "titre": "Pont mobile (A9)",
+  "verso": "Le pont peut s'ouvrir : soyez prêt à vous arrêter.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a11",
+  "type": "panneau",
+  "code": "A11",
+  "titre": "Débouché sur un quai ou une berge (A11)",
+  "verso": "Danger de tomber à l'eau. Ralentissez.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a13",
+  "type": "panneau",
+  "code": "A13",
+  "titre": "Cassis ou dos d'âne (A13)",
+  "verso": "La route a un creux ou une bosse. Ralentissez.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a15",
+  "type": "panneau",
+  "code": "A15",
+  "titre": "Chaussée glissante (A15)",
+  "verso": "Pas de geste brusque, plus de distance.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a17",
+  "type": "panneau",
+  "code": "A17",
+  "titre": "Projection de gravillons (A17)",
+  "verso": "Ralentissez et gardez vos distances.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a19",
+  "type": "panneau",
+  "code": "A19",
+  "titre": "Chutes de pierres (A19)",
+  "verso": "Des pierres peuvent être sur la route.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a21",
+  "type": "panneau",
+  "code": "A21",
+  "titre": "Passage pour piétons (A21)",
+  "verso": "Le passage est plus loin. Allure modérée.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a23",
+  "type": "panneau",
+  "code": "A23",
+  "titre": "Endroit fréquenté par des enfants (A23)",
+  "verso": "Avec une zone 30, il annonce une école.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a25",
+  "type": "panneau",
+  "code": "A25",
+  "titre": "Débouché de cyclistes (A25)",
+  "verso": "Des cyclistes et des cyclomotoristes peuvent traverser ou arriver sur la route.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a27",
+  "type": "panneau",
+  "code": "A27",
+  "titre": "Traversée de gros gibier (A27)",
+  "verso": "Un animal peut surgir, surtout à l'aube et le soir.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a29",
+  "type": "panneau",
+  "code": "A29",
+  "titre": "Traversée de bétail (A29)",
+  "verso": "Soyez prêt à vous arrêter pour un troupeau.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a31",
+  "type": "panneau",
+  "code": "A31",
+  "titre": "Travaux (A31)",
+  "verso": "Ralentissez et suivez les signaux de chantier.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a33",
+  "type": "panneau",
+  "code": "A33",
+  "titre": "Feux de circulation (A33)",
+  "verso": "Des feux sont plus loin.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a35",
+  "type": "panneau",
+  "code": "A35",
+  "titre": "Avions à basse altitude (A35)",
+  "verso": "Un bruit soudain peut vous surprendre.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a37",
+  "type": "panneau",
+  "code": "A37",
+  "titre": "Vent latéral (A37)",
+  "verso": "Tenez bien le volant.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a39",
+  "type": "panneau",
+  "code": "A39",
+  "titre": "Circulation dans les deux sens (A39)",
+  "verso": "La rue à sens unique se termine : des voitures arrivent en face.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a41",
+  "type": "panneau",
+  "code": "A41",
+  "titre": "Passage à niveau avec barrières (A41)",
+  "verso": "Ralentissez. Feu rouge ou barrière qui bouge : arrêt.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a43",
+  "type": "panneau",
+  "code": "A43",
+  "titre": "Passage à niveau sans barrières (A43)",
+  "verso": "Regardez des deux côtés avant de traverser.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a45",
+  "type": "panneau",
+  "code": "A45",
+  "titre": "Passage à niveau à une seule voie (A45)",
+  "verso": "La croix est placée tout près des rails.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a47",
+  "type": "panneau",
+  "code": "A47",
+  "titre": "Passage à niveau à plusieurs voies (A47)",
+  "verso": "Un deuxième train peut arriver.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a49",
+  "type": "panneau",
+  "code": "A49",
+  "titre": "Rails de tram ou de train dans la chaussée (A49)",
+  "verso": "Le véhicule sur rails a priorité.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a50",
+  "type": "panneau",
+  "code": "A50",
+  "titre": "File (A50)",
+  "verso": "Un bouchon est possible plus loin.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-a51",
+  "type": "panneau",
+  "code": "A51",
+  "titre": "Autre danger (A51)",
+  "verso": "Lisez le panneau placé en dessous.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 66",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c3",
+  "type": "panneau",
+  "code": "C3",
+  "titre": "Accès interdit dans les deux sens (C3)",
+  "verso": "Aucun conducteur n'entre, sauf exception écrite.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c5",
+  "type": "panneau",
+  "code": "C5",
+  "titre": "Interdit aux véhicules à moteur à plus de deux roues (C5)",
+  "verso": "Votre voiture ne passe pas. Une moto sans side-car passe.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c7",
+  "type": "panneau",
+  "code": "C7",
+  "titre": "Interdit aux motocyclettes (C7)",
+  "verso": "Les voitures peuvent passer.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c9",
+  "type": "panneau",
+  "code": "C9",
+  "titre": "Interdit aux cyclomoteurs (C9)",
+  "verso": "Les voitures peuvent passer.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c11",
+  "type": "panneau",
+  "code": "C11",
+  "titre": "Interdit aux cycles (C11)",
+  "verso": "Les vélos ne passent pas.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c19",
+  "type": "panneau",
+  "code": "C19",
+  "titre": "Interdit aux piétons (C19)",
+  "verso": "Aucun piéton ici.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c21",
+  "type": "panneau",
+  "code": "C21",
+  "titre": "Masse maximale en charge (C21)",
+  "verso": "On compte le véhicule et son chargement.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c23",
+  "type": "panneau",
+  "code": "C23",
+  "titre": "Interdit aux véhicules de transport de marchandises (C23)",
+  "verso": "Avec un poids écrit : seulement au-dessus de ce poids.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c24a",
+  "type": "panneau",
+  "code": "C24a",
+  "titre": "Interdit aux marchandises dangereuses (C24a)",
+  "verso": "Concerne certains camions.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c25",
+  "type": "panneau",
+  "code": "C25",
+  "titre": "Longueur maximale (C25)",
+  "verso": "Chargement compris.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c27",
+  "type": "panneau",
+  "code": "C27",
+  "titre": "Largeur maximale (C27)",
+  "verso": "Chargement compris.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c29",
+  "type": "panneau",
+  "code": "C29",
+  "titre": "Hauteur maximale (C29)",
+  "verso": "Chargement compris. Attention au coffre de toit.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c31a",
+  "type": "panneau",
+  "code": "C31a",
+  "titre": "Interdit de tourner dans le sens de la flèche (C31a)",
+  "verso": "Valable au prochain carrefour.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c33",
+  "type": "panneau",
+  "code": "C33",
+  "titre": "Demi-tour interdit (C33)",
+  "verso": "Jusqu'au prochain carrefour inclus.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c35",
+  "type": "panneau",
+  "code": "C35",
+  "titre": "Dépassement par la gauche interdit (C35)",
+  "verso": "Concerne les véhicules attelés et ceux à plus de deux roues.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c37",
+  "type": "panneau",
+  "code": "C37",
+  "titre": "Fin de l'interdiction de dépasser (C37)",
+  "verso": "Vous pouvez de nouveau dépasser si c'est sûr.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c39",
+  "type": "panneau",
+  "code": "C39",
+  "titre": "Dépassement interdit aux camions (C39)",
+  "verso": "Véhicules de marchandises de plus de 3,5 tonnes.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c41",
+  "type": "panneau",
+  "code": "C41",
+  "titre": "Fin de l'interdiction pour les camions (C41)",
+  "verso": "Fin du C39.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-c47",
+  "type": "panneau",
+  "code": "C47",
+  "titre": "Poste de péage (C47)",
+  "verso": "Il faut s'arrêter.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 68.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d1",
+  "type": "panneau",
+  "code": "D1",
+  "titre": "Direction obligatoire (D1)",
+  "verso": "Suivez la flèche.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d3",
+  "type": "panneau",
+  "code": "D3",
+  "titre": "Une des directions des flèches (D3)",
+  "verso": "Choisissez une des flèches, rien d'autre.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d7",
+  "type": "panneau",
+  "code": "D7",
+  "titre": "Piste cyclable obligatoire (D7)",
+  "verso": "Interdite aux voitures.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d9",
+  "type": "panneau",
+  "code": "D9",
+  "titre": "Partie réservée aux piétons, vélos et cyclomoteurs A (D9)",
+  "verso": "Chacun a sa partie.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d10",
+  "type": "panneau",
+  "code": "D10",
+  "titre": "Partie réservée aux piétons et aux cyclistes (D10)",
+  "verso": "Ils la partagent.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d11",
+  "type": "panneau",
+  "code": "D11",
+  "titre": "Chemin obligatoire pour les piétons (D11)",
+  "verso": "Interdit aux voitures.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-d13",
+  "type": "panneau",
+  "code": "D13",
+  "titre": "Chemin obligatoire pour les cavaliers (D13)",
+  "verso": "Interdit aux voitures.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 69.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e1",
+  "type": "panneau",
+  "code": "E1",
+  "titre": "Stationnement interdit (E1)",
+  "verso": "L'arrêt pour déposer quelqu'un reste permis.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e3",
+  "type": "panneau",
+  "code": "E3",
+  "titre": "Arrêt et stationnement interdits (E3)",
+  "verso": "Même pas une minute.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e5",
+  "type": "panneau",
+  "code": "E5",
+  "titre": "Stationnement interdit du 1er au 15 du mois (E5)",
+  "verso": "De ce côté de la rue.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e7",
+  "type": "panneau",
+  "code": "E7",
+  "titre": "Stationnement interdit du 16 à la fin du mois (E7)",
+  "verso": "De ce côté de la rue.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e9a",
+  "type": "panneau",
+  "code": "E9a",
+  "titre": "Stationnement autorisé (E9a)",
+  "verso": "Lisez le panneau en dessous.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e9b",
+  "type": "panneau",
+  "code": "E9b",
+  "titre": "Stationnement réservé aux motos, voitures et minibus (E9b)",
+  "verso": "Pas pour les camions.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e9e",
+  "type": "panneau",
+  "code": "E9e",
+  "titre": "Stationnement obligatoire sur l'accotement ou le trottoir (E9e)",
+  "verso": "Toute la voiture hors de la chaussée.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e9f",
+  "type": "panneau",
+  "code": "E9f",
+  "titre": "Stationnement en partie sur le trottoir (E9f)",
+  "verso": "Deux roues sur le trottoir, deux sur la chaussée.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-e11",
+  "type": "panneau",
+  "code": "E11",
+  "titre": "Stationnement alterné dans toute l'agglomération (E11)",
+  "verso": "1 à 15 : côté impair. 16 à fin : côté pair.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 70.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f12b",
+  "type": "panneau",
+  "code": "F12b",
+  "titre": "Fin de zone résidentielle ou de rencontre (F12b)",
+  "verso": "La limite de l'endroit revient.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f13",
+  "type": "panneau",
+  "code": "F13",
+  "titre": "Flèches au sol : choix d'une bande (F13)",
+  "verso": "Choisissez votre bande à temps.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f14",
+  "type": "panneau",
+  "code": "F14",
+  "titre": "Zone avancée pour cyclistes (F14)",
+  "verso": "Arrêtez-vous à la première ligne.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f17",
+  "type": "panneau",
+  "code": "F17",
+  "titre": "Bande réservée aux autobus (F17)",
+  "verso": "N'y roulez pas en voiture.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f18",
+  "type": "panneau",
+  "code": "F18",
+  "titre": "Site spécial franchissable (F18)",
+  "verso": "Réservé aux transports en commun.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f21",
+  "type": "panneau",
+  "code": "F21",
+  "titre": "Passage à droite ou à gauche (F21)",
+  "verso": "Les deux côtés sont permis.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f45",
+  "type": "panneau",
+  "code": "F45",
+  "titre": "Voie sans issue (F45)",
+  "verso": "On ne peut pas en sortir plus loin.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f47",
+  "type": "panneau",
+  "code": "F47",
+  "titre": "Fin des travaux (F47)",
+  "verso": "Les règles du chantier se terminent.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f49",
+  "type": "panneau",
+  "code": "F49",
+  "titre": "Passage pour piétons (F49)",
+  "verso": "Il est ici. Cédez à celui qui traverse ou va traverser.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f50",
+  "type": "panneau",
+  "code": "F50",
+  "titre": "Passage pour cyclistes (F50)",
+  "verso": "Allure modérée.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f52",
+  "type": "panneau",
+  "code": "F52",
+  "titre": "Issue de secours dans un tunnel (F52)",
+  "verso": "Repérez-la en roulant.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f53",
+  "type": "panneau",
+  "code": "F53",
+  "titre": "Établissement sanitaire (F53)",
+  "verso": "Hôpital ou clinique proche.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f55",
+  "type": "panneau",
+  "code": "F55",
+  "titre": "Poste de secours (F55)",
+  "verso": "Pour les premiers soins.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f56",
+  "type": "panneau",
+  "code": "F56",
+  "titre": "Extincteur (F56)",
+  "verso": "Utile en cas de feu dans un tunnel.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f59",
+  "type": "panneau",
+  "code": "F59",
+  "titre": "Annonce d'un parking (F59)",
+  "verso": "Le parking est proche.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f79",
+  "type": "panneau",
+  "code": "F79",
+  "titre": "Moins de bandes plus loin (F79)",
+  "verso": "Préparez-vous à la tirette si ça ralentit.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f97",
+  "type": "panneau",
+  "code": "F97",
+  "titre": "Rétrécissement d'une bande (F97)",
+  "verso": "Une bande de circulation disparaît.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f98",
+  "type": "panneau",
+  "code": "F98",
+  "titre": "Garage ou bande de secours (F98)",
+  "verso": "Pour s'arrêter en cas de panne ou d'urgence.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f99a",
+  "type": "panneau",
+  "code": "F99a",
+  "titre": "Chemin réservé (F99a)",
+  "verso": "Seuls les usagers dessinés peuvent y circuler.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f103",
+  "type": "panneau",
+  "code": "F103",
+  "titre": "Zone piétonne (F103)",
+  "verso": "Interdite aux voitures sans autorisation.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f105",
+  "type": "panneau",
+  "code": "F105",
+  "titre": "Fin de zone piétonne (F105)",
+  "verso": "Les règles normales reviennent.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f113",
+  "type": "panneau",
+  "code": "F113",
+  "titre": "Fin de zone cyclable (F113)",
+  "verso": "Vous pouvez de nouveau dépasser les cyclistes, avec la distance.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f117",
+  "type": "panneau",
+  "code": "F117",
+  "titre": "Zone de basses émissions (F117)",
+  "verso": "Certaines voitures polluantes ne peuvent pas entrer.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "p-f118",
+  "type": "panneau",
+  "code": "F118",
+  "titre": "Fin de zone de basses émissions (F118)",
+  "verso": "La restriction se termine.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 71.3",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-velo-hors",
+  "type": "chiffre",
+  "question": "Distance latérale minimale à côté d'un cycliste, hors agglomération ?",
+  "titre": "1,50 mètre",
+  "verso": "En agglomération : 1 mètre.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 40ter",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-rencontre",
+  "type": "chiffre",
+  "question": "Vitesse maximale dans une zone de rencontre ?",
+  "titre": "20 km/h",
+  "verso": "Les piétons ont toute la rue.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 22bis",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-cyclable",
+  "type": "chiffre",
+  "question": "Vitesse maximale dans une zone cyclable ?",
+  "titre": "30 km/h",
+  "verso": "Et on ne dépasse jamais les cyclistes.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 22novies",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-alcool-air",
+  "type": "chiffre",
+  "question": "Limite d'alcool dans l'air expiré ?",
+  "titre": "0,22 mg par litre",
+  "verso": "C'est égal à 0,5 g par litre de sang.",
+  "source": {
+   "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+   "article": "art. 34",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-alcool-12h",
+  "type": "chiffre",
+  "question": "Durée minimale sans conduire après un test positif ?",
+  "titre": "12 heures",
+  "verso": "Puis un nouveau test avant de repartir.",
+  "source": {
+   "texte": "Loi du 16 mars 1968 (police de la circulation routière)",
+   "article": "art. 60",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1968031601~invynqx4tj"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-triangle-route",
+  "type": "chiffre",
+  "question": "Distance minimale du triangle sur une route ordinaire ?",
+  "titre": "30 mètres",
+  "verso": "Sur autoroute : 100 mètres.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 51.2",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-enfant",
+  "type": "chiffre",
+  "question": "Jusqu’à quelle taille faut-il un siège enfant ?",
+  "titre": "135 cm",
+  "verso": "Pour les moins de 18 ans.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 35.1.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-pneu",
+  "type": "chiffre",
+  "question": "Profondeur minimale des rainures des pneus ?",
+  "titre": "1,6 mm",
+  "verso": "En dessous, la voiture glisse sur la pluie.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 81.4.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-carrefour",
+  "type": "chiffre",
+  "question": "Distance minimale entre une voiture garée et un carrefour ?",
+  "titre": "5 mètres",
+  "verso": "Sauf règle locale différente.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 24, 7°",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-bus",
+  "type": "chiffre",
+  "question": "Distance minimale de stationnement autour d’un panneau d’arrêt de bus ?",
+  "titre": "15 mètres",
+  "verso": "De chaque côté du panneau.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 25.1, 2°",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-zebra",
+  "type": "chiffre",
+  "question": "Distance minimale d’arrêt avant un passage pour piétons ?",
+  "titre": "5 mètres",
+  "verso": "Votre voiture cacherait les piétons.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 24, 4°",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-disque",
+  "type": "chiffre",
+  "question": "Durée de stationnement en zone bleue sans autre indication ?",
+  "titre": "2 heures",
+  "verso": "La flèche va sur la demi-heure qui suit votre arrivée.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 27.1",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-charge",
+  "type": "chiffre",
+  "question": "De combien un chargement ordinaire peut-il dépasser à l’arrière ?",
+  "titre": "1 mètre",
+  "verso": "3 mètres pour une longue pièce indivisible.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 46.2.3 (Région wallonne)",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-remorquage",
+  "type": "chiffre",
+  "question": "Vitesse maximale quand on remorque avec une corde ?",
+  "titre": "25 km/h",
+  "verso": "Seulement jusqu’au lieu de réparation.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 49.5",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-brouillard",
+  "type": "chiffre",
+  "question": "Sous quelle visibilité le feu de brouillard arrière est-il obligatoire ?",
+  "titre": "100 mètres",
+  "verso": "Par brouillard ou neige. Aussi par forte pluie.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 30.1, 2°",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-feux",
+  "type": "chiffre",
+  "question": "Sous quelle visibilité allumer les feux, même le jour ?",
+  "titre": "200 mètres",
+  "verso": "Au minimum les feux de croisement.",
+  "source": {
+   "texte": "AR du 1er décembre 1975 (Code de la route)",
+   "article": "art. 30",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-controle",
+  "type": "chiffre",
+  "question": "Quand a lieu le premier contrôle technique ?",
+  "titre": "Avant les 4 ans de la voiture",
+  "verso": "Ensuite, en principe chaque année.",
+  "source": {
+   "texte": "Autosécurité",
+   "article": "Contrôle périodique",
+   "lien": "https://www.autosecurite.be/fr/controle-technique/vehicules/voitures/"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-km",
+  "type": "chiffre",
+  "question": "Kilomètres minimum avant l’examen pratique ?",
+  "titre": "1.500 km",
+  "verso": "Et au moins 3 mois d’apprentissage.",
+  "source": {
+   "texte": "AR du 10 juillet 2006 (permis B)",
+   "article": "art. 8 (Région wallonne)",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip"
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "id": "c-guide",
+  "type": "chiffre",
+  "question": "Durée du permis provisoire avec guide ?",
+  "titre": "36 mois",
+  "verso": "Sans guide : 18 mois.",
+  "source": {
+   "texte": "AR du 10 juillet 2006 (permis B)",
+   "article": "art. 3 et 4",
+   "lien": "https://www.codedelaroute.be/fr/reglementation/2006014162~khugwmgcip"
+  },
+  "date": "2026-12-27"
  }
 ]

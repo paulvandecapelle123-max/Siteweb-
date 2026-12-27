@@ -1,0 +1,1473 @@
+[
+{
+ "id": "06-001",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux sens vue du dessus. Votre voiture roule au milieu, sur la ligne.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.55,
+    "y": 170
+   }
+  ]
+ },
+ "enonce": "Votre voiture roule comme sur ce dessin et il n'y a rien devant. Où devez-vous vous placer ?",
+ "propositions": [
+  "Le plus près possible du bord droit.",
+  "Au milieu de la chaussée.",
+  "Du côté gauche, pour mieux voir."
+ ],
+ "bonne": 0,
+ "explication": "Vous restez à droite, sans mordre le bord. C'est la place normale de tout conducteur.",
+ "pourquoi_faux": [
+  null,
+  "Vous gênez ceux qui arrivent en face.",
+  "En Belgique, on roule à droite."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit se tenir le plus près possible du bord droit de celle-ci"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-002",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à trois bandes. Vous êtes sur la bande du milieu, la bande de droite est vide.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 190
+   }
+  ]
+ },
+ "enonce": "Vous ne dépassez personne et la bande de droite est libre. Que faites-vous ?",
+ "propositions": [
+  "Je reste au milieu, c'est plus sûr.",
+  "Je vais sur la bande de gauche.",
+  "Je retourne à droite."
+ ],
+ "bonne": 2,
+ "explication": "Sur autoroute aussi, la place normale est à droite. Selon l'AWSR, monopoliser la bande du milieu est une infraction du deuxième degré.",
+ "pourquoi_faux": [
+  "Rester au milieu sans dépasser est interdit et oblige les autres à changer deux fois de bande.",
+  "Elle sert seulement à dépasser.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit se tenir le plus près possible du bord droit de celle-ci"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-003",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue en agglomération à deux bandes par sens. Votre voiture est sur la bande de gauche de votre sens.",
+  "ville": true,
+  "voies": [
+   "b",
+   "b",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "lignes": [
+   "D",
+   "C",
+   "D"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 2,
+    "y": 190
+   }
+  ]
+ },
+ "enonce": "En agglomération, il y a deux bandes dans votre sens. Vous tournerez bientôt à gauche. Quelle bande pouvez-vous choisir ?",
+ "propositions": [
+  "Toujours celle de droite.",
+  "Toujours celle de gauche.",
+  "Celle qui convient le mieux à ma direction."
+ ],
+ "bonne": 2,
+ "explication": "C'est une exception en agglomération : à sens unique avec plusieurs bandes, ou avec au moins deux bandes par sens.",
+ "pourquoi_faux": [
+  "En agglomération, avec deux bandes par sens, vous avez le choix.",
+  "Vous choisissez selon votre destination.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Dans les agglomérations les conducteurs peuvent emprunter la bande qui convient le mieux à leur destination"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-004",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Deux chaussées sont séparées par un terre-plein. Laquelle prenez-vous ?",
+ "propositions": [
+  "Celle qui a le moins de voitures.",
+  "Celle de droite.",
+  "Celle de gauche, si je suis en agglomération."
+ ],
+ "bonne": 1,
+ "explication": "Prendre la chaussée de gauche est une faute grave. Des voitures arrivent en face.",
+ "pourquoi_faux": [
+  "La chaussée de gauche est pour l'autre sens : vous rouleriez à contresens.",
+  null,
+  "L'agglomération ne change rien."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 3°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les conducteurs ne peuvent emprunter la chaussée de gauche par rapport au sens de leur marche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-005",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 1,
+ "image": null,
+ "enonce": "Un îlot se trouve au milieu de la rue, sans signal. De quel côté le laissez-vous ?",
+ "propositions": [
+  "À ma droite.",
+  "À ma gauche.",
+  "Du côté le plus large."
+ ],
+ "bonne": 1,
+ "explication": "Vous passez à droite de l'îlot, donc il reste à votre gauche. Un signal D1 peut imposer un côté.",
+ "pourquoi_faux": [
+  "Vous passeriez du côté des voitures qui arrivent en face.",
+  null,
+  "La règle ne dépend pas de la largeur."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit laisser à sa gauche les dispositifs destinés à canaliser la circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-006",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Qui peut rouler sur la bande d'arrêt d'urgence pour éviter un bouchon ?",
+ "propositions": [
+  "Pas vous : c'est interdit.",
+  "Tout le monde, à 50 km/h maximum.",
+  "Vous, si votre sortie est proche."
+ ],
+ "bonne": 0,
+ "explication": "Seuls les véhicules prioritaires en mission urgente et quelques services désignés peuvent y rouler. Pour vous, c'est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Elle doit rester libre pour les secours et les pannes.",
+  "La proximité de la sortie ne change rien."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 3°/1)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il est interdit de circuler sur la bande d’arrêt d’urgence"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-007",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route vue du dessus : une moto roule au milieu de sa bande, devant vous.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "m",
+    "type": "moto",
+    "v": 0.75,
+    "y": 120,
+    "nom": "Moto"
+   }
+  ]
+ },
+ "enonce": "La moto roule vers la gauche de sa bande. A-t-elle le droit ?",
+ "propositions": [
+  "Oui, elle peut utiliser toute la largeur de sa bande.",
+  "Non, elle doit rouler au bord droit.",
+  "Oui, mais seulement en ville."
+ ],
+ "bonne": 0,
+ "explication": "Une moto choisit sa place pour voir et être vue. Ne prenez pas l'espace libre à sa droite pour la doubler.",
+ "pourquoi_faux": [
+  null,
+  "Le Code fait une exception pour les motos.",
+  "La règle vaut partout."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.3.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le motocycliste circulant sur une chaussée divisée en bandes de circulation peut se tenir sur toute la largeur de la bande de circulation qu'il occupe"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-008",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Le trafic est dense sur une chaussée à sens unique. Peut-on rouler en plusieurs files ?",
+ "propositions": [
+  "Non, jamais.",
+  "Oui, mais seulement la nuit.",
+  "Oui, la densité du trafic le permet."
+ ],
+ "bonne": 2,
+ "explication": "Dans ces files, aller plus vite que la file voisine n'est pas un dépassement.",
+ "pourquoi_faux": [
+  "Le Code le prévoit dans certains cas, dont le sens unique.",
+  "L'heure n'a pas d'importance.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.5",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Lorsque la densité de la circulation le justifie, celle-ci peut s'effectuer en plusieurs files"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-009",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route étroite : une voiture rouge arrive en face.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 80,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Vous croisez la voiture rouge. De quel côté passez-vous ?",
+ "propositions": [
+  "À gauche.",
+  "Du côté où il y a le plus de place.",
+  "À droite."
+ ],
+ "bonne": 2,
+ "explication": "Chacun reste à sa droite. Ne pas le faire est une faute grave.",
+ "pourquoi_faux": [
+  "Vous iriez vers elle : elle tient aussi sa droite.",
+  "Le croisement se fait toujours à droite.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 4°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 15.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le croisement s'effectue à droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-010",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus : une camionnette est garée de votre côté, une voiture rouge arrive en face.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250
+   },
+   {
+    "id": "g",
+    "type": "auto",
+    "couleur": "grise",
+    "v": 1,
+    "y": 150,
+    "nom": "Garée"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 70,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Une voiture garée bloque votre bande et la voiture rouge arrive. Que faites-vous ?",
+ "propositions": [
+  "Je passe : l'obstacle me donne la priorité.",
+  "Je ralentis et je la laisse passer.",
+  "J'accélère pour passer avant elle."
+ ],
+ "bonne": 1,
+ "explication": "L'obstacle est de votre côté : c'est à vous d'attendre.",
+ "pourquoi_faux": [
+  "C'est l'inverse : celui qui a l'obstacle laisse passer.",
+  null,
+  "Vous risquez un choc frontal."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 5°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 15.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit ralentir et au besoin s'arrêter pour laisser passer les usagers qui viennent en sens inverse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-011",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus : une voiture est garée du côté de la voiture rouge qui arrive en face.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250
+   },
+   {
+    "id": "g",
+    "type": "auto",
+    "couleur": "grise",
+    "v": 0,
+    "y": 130,
+    "sens": "b",
+    "nom": "Garée"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 60,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Cette fois, la voiture garée est du côté de la voiture rouge. Qui doit laisser passer l'autre ?",
+ "propositions": [
+  "Vous.",
+  "La voiture rouge.",
+  "Celle qui est la plus petite."
+ ],
+ "bonne": 1,
+ "explication": "L'obstacle est de son côté. Vous passez, mais prudemment : elle peut quand même s'avancer.",
+ "pourquoi_faux": [
+  "Votre bande est libre : c'est l'autre qui a l'obstacle.",
+  null,
+  "La taille n'a pas d'importance."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 15.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur dont la progression est entravée par un obstacle ou la présence d'autres usagers doit ralentir"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-012",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route de campagne étroite. Un camion arrive en face.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 230
+   },
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 0,
+    "y": 80,
+    "sens": "b",
+    "nom": "Camion"
+   }
+  ]
+ },
+ "enonce": "La route est trop étroite pour croiser le camion facilement. Pouvez-vous rouler un peu sur l'accotement de plain-pied ?",
+ "propositions": [
+  "Oui, si je ne mets personne en danger.",
+  "Non, c'est toujours interdit.",
+  "Oui, même si des piétons y marchent."
+ ],
+ "bonne": 0,
+ "explication": "Vous ralentissez, vous regardez qu'il n'y a ni piéton ni cycliste, puis vous vous écartez.",
+ "pourquoi_faux": [
+  null,
+  "Le Code le permet pour croiser.",
+  "Vous ne pouvez pas les mettre en danger."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 15.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur peut emprunter l'accotement de plain-pied ou la bande latérale, à condition de ne pas mettre en danger les usagers qui s'y trouvent"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-013",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous croisez un autre véhicule. Que devez-vous toujours laisser entre lui et vous ?",
+ "propositions": [
+  "Une distance suffisante sur le côté.",
+  "Exactement un mètre.",
+  "Rien, si chacun est sur sa bande."
+ ],
+ "bonne": 0,
+ "explication": "Pensez aux rétroviseurs et aux remous d'air des camions.",
+ "pourquoi_faux": [
+  null,
+  "Un mètre est la règle pour les cyclistes et piétons en agglomération, pas pour les voitures.",
+  "Vous devez garder un espace, et serrer à droite si nécessaire."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 5°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 15.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur doit laisser libre une distance latérale suffisante et au besoin serrer à droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-014",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B19",
+   "B21"
+  ],
+  "alt": "Deux signaux : A est un rond à bord rouge avec deux flèches, B un carré bleu avec deux flèches.",
+  "lettres": true
+ },
+ "enonce": "Vous arrivez à un pont étroit et une voiture vient en face. Avec quel signal attendez-vous ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 0,
+ "explication": "Rond à bord rouge : vous cédez. Carré bleu : vous passez.",
+ "pourquoi_faux": [
+  null,
+  "Le carré bleu vous donne la priorité."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3 (B19)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Obligation de céder le passage aux conducteurs venant en sens opposé"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-015",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux sens : une voiture rouge lente roule devant vous.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "De quel côté dépasse-t-on normalement ?",
+ "propositions": [
+  "Par la droite.",
+  "Du côté le plus large.",
+  "Par la gauche."
+ ],
+ "bonne": 2,
+ "explication": "Vous dépassez par la gauche, puis vous revenez à droite dès que possible.",
+ "pourquoi_faux": [
+  "La droite est réservée à des cas précis.",
+  "La règle est la gauche.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le dépassement s'effectue à gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-016",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route : la voiture rouge est au milieu, clignotant gauche allumé.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0.72,
+    "y": 130,
+    "clignotant": "gauche"
+   }
+  ]
+ },
+ "enonce": "La voiture rouge a mis son clignotant à gauche et s'est placée à gauche. Comment la dépassez-vous ?",
+ "propositions": [
+  "Par la gauche.",
+  "Je ne peux jamais la dépasser.",
+  "Par la droite."
+ ],
+ "bonne": 2,
+ "explication": "C'est l'exception : quand l'autre tourne à gauche et s'est déjà porté à gauche, on le dépasse à droite. Attention aux vélos et aux piétons.",
+ "pourquoi_faux": [
+  "Elle va tourner : vous la percuteriez.",
+  "Le Code prévoit ce cas : par la droite.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le dépassement se fait à droite lorsque le conducteur à dépasser a indiqué son intention de tourner à gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-017",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous passez à côté d'une voiture garée. Est-ce un dépassement, selon le Code ?",
+ "propositions": [
+  "Oui, car je passe à sa gauche.",
+  "Non, car elle n'est pas en mouvement.",
+  "Oui, si je mets mon clignotant."
+ ],
+ "bonne": 1,
+ "explication": "Vous contournez un obstacle. Vous regardez quand même en face et derrière.",
+ "pourquoi_faux": [
+  "On dépasse seulement des conducteurs en mouvement.",
+  null,
+  "Le clignotant ne change pas la définition."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le dépassement n'est à considérer qu'à l'égard des conducteurs en mouvement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-018",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route : une voiture rouge est devant vous. Derrière, une voiture verte a commencé à vous dépasser.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 170
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 90
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 0,
+    "y": 235,
+    "sens": "h"
+   }
+  ]
+ },
+ "enonce": "Vous voulez dépasser la rouge, mais la verte a déjà commencé à vous dépasser. Que faites-vous ?",
+ "propositions": [
+  "Je mets mon clignotant et je sors.",
+  "Je reste à droite et j'attends.",
+  "J'accélère pour sortir avant elle."
+ ],
+ "bonne": 1,
+ "explication": "Avant de dépasser, vous vérifiez que personne ne vous dépasse déjà : rétroviseurs, puis coup d'œil sur le côté.",
+ "pourquoi_faux": [
+  "Le clignotant ne donne pas la priorité : la verte est déjà là.",
+  null,
+  "Vous lui coupez la route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.4, 1°, b)",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "qu'aucun conducteur qui le suit n'a commencé un dépassement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-019",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route : une voiture vous dépasse par la gauche.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 130
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 200,
+    "sens": "h"
+   }
+  ]
+ },
+ "enonce": "La voiture rouge vous dépasse. Que ne pouvez-vous pas faire ?",
+ "propositions": [
+  "Accélérer.",
+  "Serrer à droite.",
+  "Ralentir un peu."
+ ],
+ "bonne": 0,
+ "explication": "Vous serrez à droite et vous n'accélérez pas. Accélérer quand on vous dépasse est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "Vous devez au contraire serrer à droite.",
+  "C'est permis et cela aide l'autre à finir."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 8°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit serrer à droite le plus possible et ne peut accélérer"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-020",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Vous avez dépassé un véhicule. Quand revenez-vous à droite ?",
+ "propositions": [
+  "Dès que je peux le faire sans gêner.",
+  "Dès que mon pare-chocs l'a dépassé.",
+  "Après au moins un kilomètre."
+ ],
+ "bonne": 0,
+ "explication": "Attendez de voir l'autre dans votre rétroviseur intérieur. Mettez le clignotant à droite, puis revenez.",
+ "pourquoi_faux": [
+  null,
+  "Vous lui couperiez la route.",
+  "Rester à gauche sans raison est interdit."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur doit reprendre sa place à droite aussitôt qu'il peut le faire sans inconvénient"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-021",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute : vous avez dépassé une voiture et un camion est encore devant, à droite.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "lignes": [
+   "D"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 190
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 1,
+    "y": 70,
+    "nom": "Camion"
+   }
+  ]
+ },
+ "enonce": "Vous venez de dépasser la rouge et vous allez aussitôt dépasser le camion. Devez-vous revenir à droite entre les deux ?",
+ "propositions": [
+  "Oui, toujours.",
+  "Oui, et je dois m'arrêter.",
+  "Non, si je dépasse aussitôt."
+ ],
+ "bonne": 2,
+ "explication": "Sur une chaussée à sens unique ou à plusieurs bandes par sens, vous pouvez enchaîner. Une fois fini, vous revenez à droite.",
+ "pourquoi_faux": [
+  "Le Code vous en dispense si vous commencez tout de suite un autre dépassement.",
+  "On ne s'arrête jamais sur une autoroute.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur n'est pas tenu de reprendre sa place à droite s'il veut effectuer aussitôt un nouveau dépassement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-022",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec un tram arrêté sur ses rails, au milieu de la chaussée.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "large": 72,
+  "railsV": [
+   0,
+   1
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250
+   },
+   {
+    "id": "t",
+    "type": "tram",
+    "v": 1,
+    "y": 110,
+    "nom": "Tram"
+   }
+  ]
+ },
+ "enonce": "Un tram roule sur la chaussée. De quel côté le dépasse-t-on en principe ?",
+ "propositions": [
+  "Par la gauche.",
+  "On ne dépasse jamais un tram.",
+  "Par la droite."
+ ],
+ "bonne": 2,
+ "explication": "Le tram est l'exception à la règle. S'il est arrêté et que des voyageurs montent ou descendent sans refuge, vous vous arrêtez.",
+ "pourquoi_faux": [
+  "La gauche n'est permise que dans des cas particuliers.",
+  "C'est possible, par la droite en principe.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.9",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le dépassement des véhicules sur rails qui empruntent la chaussée, s'effectue à droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-023",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne avec un brouillard, une voiture devant.",
+  "decor": "campagne",
+  "meteo": "brouillard",
+  "devant": [
+   {
+    "x": 185,
+    "s": 0.35,
+    "couleur": "grise"
+   }
+  ]
+ },
+ "enonce": "Vous ne voyez pas assez loin devant pour dépasser. Que faites-vous ?",
+ "propositions": [
+  "Je dépasse très vite.",
+  "Je ne dépasse pas.",
+  "Je dépasse en allumant mes grands feux."
+ ],
+ "bonne": 1,
+ "explication": "Il faut voir ceux qui arrivent en face à une distance suffisante. Sinon, dépasser est une faute grave.",
+ "pourquoi_faux": [
+  "Vous ne savez pas qui arrive en face.",
+  null,
+  "Dans le brouillard, ils éblouissent et n'aident pas à voir loin."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 9°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque le conducteur ne peut apercevoir les usagers venant en sens inverse à une distance suffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-024",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus : une voiture rouge devant vous arrive à un carrefour sans panneau.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 90,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 260
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 190
+   }
+  ]
+ },
+ "enonce": "Au carrefour devant vous, la priorité de droite s'applique. Pouvez-vous dépasser la voiture rouge dans le carrefour ?",
+ "propositions": [
+  "Oui, si elle roule lentement.",
+  "Non.",
+  "Oui, si je klaxonne."
+ ],
+ "bonne": 1,
+ "explication": "La voiture rouge peut s'arrêter pour laisser passer quelqu'un que vous ne voyez pas.",
+ "pourquoi_faux": [
+  "Dans un carrefour à priorité de droite, ce dépassement est interdit.",
+  null,
+  "Le klaxon n'autorise rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.2, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "dans les carrefours où la priorité de droite est applicable"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-025",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une voiture rouge s'arrête devant un passage pour piétons. Vous arrivez derrière.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   70
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 240
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "La voiture rouge ralentit devant un passage pour piétons sans feu. Pouvez-vous la dépasser par la gauche ?",
+ "propositions": [
+  "Non, jamais.",
+  "Oui, si je ne vois pas de piéton.",
+  "Oui, si je roule à moins de 30 km/h."
+ ],
+ "bonne": 0,
+ "explication": "Si elle freine, c'est peut-être qu'un enfant traverse. Dépasser ici est une faute grave.",
+ "pourquoi_faux": [
+  null,
+  "La voiture peut vous cacher un piéton.",
+  "L'interdiction ne dépend pas de la vitesse."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 10°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.2, 5°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque le conducteur à dépasser s'approche de ou s'arrête devant un passage pour piétons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-026",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Sommet d'une côte avec une ligne continue.",
+  "decor": "campagne",
+  "ligne": "C",
+  "devant": [
+   {
+    "x": 190,
+    "s": 0.4,
+    "couleur": "verte"
+   }
+  ]
+ },
+ "enonce": "Vous arrivez au sommet d'une côte et vous ne voyez pas derrière. Pouvez-vous dépasser en passant sur la gauche ?",
+ "propositions": [
+  "Non.",
+  "Oui, si la voiture devant est lente.",
+  "Oui, si je reste moins de 5 secondes à gauche."
+ ],
+ "bonne": 0,
+ "explication": "Au sommet d'une côte ou dans un virage sans visibilité, c'est une faute du quatrième degré, la plus grave.",
+ "pourquoi_faux": [
+  null,
+  "Sa vitesse ne vous montre pas qui arrive en face.",
+  "Un véhicule peut surgir en une seconde."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 4e degré (AR du 30 septembre 2005, art. 4, 3°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.2, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à l'approche du sommet d'une côte et dans les virages, lorsque la visibilité est insuffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-027",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux bandes : la voiture verte dépasse déjà un camion. Vous êtes derrière la verte.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 255
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 0,
+    "y": 120,
+    "sens": "h"
+   },
+   {
+    "id": "c",
+    "type": "camion",
+    "v": 1,
+    "y": 110,
+    "nom": "Camion"
+   }
+  ]
+ },
+ "enonce": "La voiture verte est en train de dépasser le camion. Pouvez-vous dépasser la verte ?",
+ "propositions": [
+  "Oui, si je vais plus vite qu'elle.",
+  "Oui, en passant par l'accotement.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Le double dépassement est interdit, sauf s'il y a trois bandes ou plus dans votre sens. C'est une faute grave.",
+ "pourquoi_faux": [
+  "Dépasser celui qui dépasse est interdit ici.",
+  "Vous mettriez tout le monde en danger.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 10°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.2, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "lorsque le conducteur à dépasser dépasse lui-même un véhicule autre qu'une bicyclette"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-028",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "alt": "Passage à niveau sans barrières, avec une croix de Saint-André.",
+  "decor": "campagne",
+  "pn": "sans",
+  "devant": [
+   {
+    "x": 190,
+    "s": 0.4,
+    "couleur": "grise"
+   }
+  ]
+ },
+ "enonce": "Ce passage à niveau n'a ni barrières ni feux. Pouvez-vous y dépasser une voiture par la gauche ?",
+ "propositions": [
+  "Oui, si aucun train n'arrive.",
+  "Oui, si je klaxonne d'abord.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Sans barrières ni feux, dépasser sur le passage à niveau est interdit et c'est une faute grave.",
+ "pourquoi_faux": [
+  "L'interdiction vaut même sans train.",
+  "Le klaxon n'autorise rien.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 10°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sur un passage à niveau signalé par le signal A45 ou A47"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-029",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec un ralentisseur annoncé. Une voiture rouge roule devant vous.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "panneaux": [
+   {
+    "code": "A14",
+    "x": 238,
+    "y": 210,
+    "h": 34
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 260
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 150
+   }
+  ]
+ },
+ "enonce": "Pouvez-vous dépasser une voiture par la gauche sur un ralentisseur ?",
+ "propositions": [
+  "Oui, à 30 km/h.",
+  "Non.",
+  "Oui, si la rue est large."
+ ],
+ "bonne": 1,
+ "explication": "Le dépassement par la gauche est interdit sur un dispositif surélevé.",
+ "pourquoi_faux": [
+  "30 km/h est la vitesse pour franchir le ralentisseur, pas une autorisation de dépasser.",
+  null,
+  "La largeur ne compte pas."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.2, 7°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "7° sur les dispositifs surélevés"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-030",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue en ville : un cycliste roule devant vous.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "v",
+    "type": "velo",
+    "couleur": "verte",
+    "v": 1.25,
+    "y": 120,
+    "nom": "Vélo"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 60,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Une voiture arrive en face et vous n'avez pas un mètre pour dépasser le cycliste. Que faites-vous ?",
+ "propositions": [
+  "Je passe en le serrant un peu.",
+  "Je reste derrière lui.",
+  "Je klaxonne pour qu'il se pousse."
+ ],
+ "bonne": 1,
+ "explication": "Un mètre en agglomération, un mètre et demi en dehors. Pas la place ? Vous attendez. C'est une faute grave de le serrer.",
+ "pourquoi_faux": [
+  "En agglomération, il faut au moins un mètre.",
+  null,
+  "Il a le droit d'être là."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 30°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 40ter",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il doit laisser une distance latérale d'au moins un mètre entre son véhicule et le cycliste"
+ },
+ "date": "2026-12-27"
+}
+]
