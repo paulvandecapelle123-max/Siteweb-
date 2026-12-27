@@ -1744,5 +1744,1396 @@
   "extrait": "Il doit s'arrêter lorsque ces animaux montrent des signes de frayeur"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "05-051",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A1a"
+  ],
+  "alt": "Triangle avec une flèche qui tourne à gauche."
+ },
+ "enonce": "Vous approchez de ce virage. Quand freinez-vous ?",
+ "propositions": [
+  "Avant d'entrer dans le virage.",
+  "Au milieu du virage.",
+  "À la sortie du virage."
+ ],
+ "bonne": 0,
+ "explication": "On freine en ligne droite, avant le virage. Dans le virage, les pneus travaillent déjà.",
+ "pourquoi_faux": [
+  null,
+  "Le poids passe d'un côté de la voiture : elle peut glisser.",
+  "C'est trop tard : le virage est déjà passé."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "vous devez donc freiner avant un virage et jamais dans un virage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-052",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne, la nuit.",
+  "decor": "campagne",
+  "meteo": "nuit"
+ },
+ "enonce": "La nuit, vos phares éclairent la route sur 40 mètres. À quelle vitesse roulez-vous ?",
+ "propositions": [
+  "À la vitesse maximale autorisée.",
+  "À une vitesse qui me permet de m'arrêter en 40 mètres.",
+  "Comme les autres voitures."
+ ],
+ "bonne": 1,
+ "explication": "Vous devez pouvoir vous arrêter dans la partie de route que vous voyez.",
+ "pourquoi_faux": [
+  "Vous ne pourriez pas éviter un obstacle caché dans le noir.",
+  null,
+  "Leur vitesse n'est pas forcément sûre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-053",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A3"
+  ],
+  "alt": "Triangle avec une pente descendante et 10 %."
+ },
+ "enonce": "La descente est longue. Comment ralentissez-vous ?",
+ "propositions": [
+  "Je passe une vitesse plus basse et j'utilise le frein moteur.",
+  "Je garde le pied sur le frein tout le temps.",
+  "Je me mets au point mort."
+ ],
+ "bonne": 0,
+ "explication": "En petite vitesse, le moteur retient la voiture. Vous gardez vos freins pour les vrais besoins.",
+ "pourquoi_faux": [
+  null,
+  "Des freins utilisés sans arrêt chauffent et freinent moins bien.",
+  "Le moteur ne retient plus la voiture."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Écoconduite",
+  "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/",
+  "extrait": "utilisant le frein moteur plutôt que la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-054",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A11"
+  ],
+  "alt": "Triangle avec une voiture qui tombe dans l'eau."
+ },
+ "enonce": "Il fait nuit et vous voyez ce signal. Que faites-vous ?",
+ "propositions": [
+  "J'allume les feux de brouillard arrière.",
+  "Je ralentis assez pour m'arrêter avant l'eau.",
+  "Je garde ma vitesse."
+ ],
+ "bonne": 1,
+ "explication": "La route débouche sur un quai. Vous devez pouvoir vous arrêter avant le bord.",
+ "pourquoi_faux": [
+  "Ils éblouissent et n'éclairent pas devant vous.",
+  null,
+  "La route finit au bord de l'eau, et la nuit on la voit tard."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-055",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A13"
+  ],
+  "alt": "Triangle avec deux bosses."
+ },
+ "enonce": "Où devez-vous ralentir ?",
+ "propositions": [
+  "Avant la bosse ou le creux.",
+  "Juste sur la bosse.",
+  "Après la bosse."
+ ],
+ "bonne": 0,
+ "explication": "Le signal est placé avant le danger : servez-vous de cette avance.",
+ "pourquoi_faux": [
+  null,
+  "Freiner dessus déséquilibre la voiture.",
+  "Le choc a déjà eu lieu."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l'état de la route"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-056",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A17"
+  ],
+  "alt": "Triangle avec des gravillons projetés."
+ },
+ "enonce": "Vous suivez un camion après ce signal. Que faites-vous ?",
+ "propositions": [
+  "Je laisse plus de distance et je ralentis.",
+  "Je me colle au camion pour être protégé.",
+  "Je dépasse vite un cycliste pour m'éloigner."
+ ],
+ "bonne": 0,
+ "explication": "Sur les gravillons, les roues lancent des pierres et les pneus tiennent moins bien.",
+ "pourquoi_faux": [
+  null,
+  "Vous recevriez les pierres dans le pare-brise.",
+  "Vos roues lui enverraient des gravillons."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "maintenir entre son véhicule et celui qui le précède une distance de sécurité suffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-057",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A23"
+  ],
+  "alt": "Triangle avec deux enfants."
+ },
+ "enonce": "Ce signal est seul. Impose-t-il à lui seul 30 km/h ?",
+ "propositions": [
+  "Oui, toujours.",
+  "Non, il ne change rien.",
+  "Non, mais je ralentis."
+ ],
+ "bonne": 2,
+ "explication": "Le triangle annonce un danger. La limite de vitesse vient d'un autre signal.",
+ "pourquoi_faux": [
+  "La limite de 30 vient du signal ZONE 30 ou d'un rond avec 30.",
+  "Il annonce des enfants : la prudence est obligatoire.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4, A23",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A23. Endroit spécialement fréquenté par des enfants"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-058",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A27"
+  ],
+  "alt": "Triangle avec un cerf qui saute."
+ },
+ "enonce": "Un chevreuil vient de traverser devant vous. Que faites-vous ?",
+ "propositions": [
+  "Je reprends ma vitesse.",
+  "Je reste lent : un autre peut suivre.",
+  "Je roule du côté gauche."
+ ],
+ "bonne": 1,
+ "explication": "Freinez en restant sur votre bande. Un coup de volant vers la gauche est plus dangereux.",
+ "pourquoi_faux": [
+  "Les animaux traversent souvent à plusieurs.",
+  null,
+  "Vous risquez un choc avec une voiture d'en face."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-059",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A31"
+  ],
+  "alt": "Triangle avec un ouvrier."
+ },
+ "enonce": "Des ouvriers travaillent au bord de la route. Que faites-vous ?",
+ "propositions": [
+  "Je passe vite pour les gêner moins longtemps.",
+  "Je roule tout près des cônes.",
+  "Je ralentis et je leur laisse de la place."
+ ],
+ "bonne": 2,
+ "explication": "Un ouvrier est une personne à pied, sans protection. Adaptez votre vitesse.",
+ "pourquoi_faux": [
+  "Un ouvrier peut reculer d'un pas sur la route.",
+  "Vous n'avez plus de marge si quelqu'un bouge.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit régler sa vitesse dans la mesure requise"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-060",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A33"
+  ],
+  "alt": "Triangle avec trois ronds de couleur."
+ },
+ "enonce": "La couleur rouge en haut du dessin vous oblige-t-elle à vous arrêter ici ?",
+ "propositions": [
+  "Oui, tout de suite.",
+  "Non, mais je regarde s'il y a une file devant.",
+  "Non, et je peux accélérer."
+ ],
+ "bonne": 1,
+ "explication": "Seul le vrai feu commande. Le triangle vous demande d'anticiper une file.",
+ "pourquoi_faux": [
+  "S'arrêter sans raison est dangereux pour ceux qui suivent.",
+  null,
+  "Des voitures peuvent être arrêtées avant le vrai feu."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4, A33",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A33. Signaux lumineux de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-061",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A50"
+  ],
+  "alt": "Triangle avec trois voitures en file."
+ },
+ "enonce": "Vous voyez ce signal sur l'autoroute. Pourquoi regarder très loin devant ?",
+ "propositions": [
+  "Pour changer de bande plus vite.",
+  "Pour freiner tôt et en douceur.",
+  "Pour lire les plaques."
+ ],
+ "bonne": 1,
+ "explication": "La fin d'une file arrive très vite. Voir tôt permet de freiner sans brusquerie.",
+ "pourquoi_faux": [
+  "Changer de bande n'évite pas la fin du bouchon.",
+  null,
+  "Cela ne sert à rien ici."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-062",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C43:70"
+  ],
+  "alt": "Rond à bord rouge avec 70."
+ },
+ "enonce": "À partir d'où devez-vous rouler à 70 km/h maximum ?",
+ "propositions": [
+  "À partir du signal.",
+  "100 mètres après le signal.",
+  "Dès que je le vois au loin."
+ ],
+ "bonne": 0,
+ "explication": "En passant le signal, vous devez déjà être à la bonne vitesse.",
+ "pourquoi_faux": [
+  null,
+  "Il faut déjà avoir ralenti en y arrivant.",
+  "L'obligation commence à sa hauteur, mais ralentissez avant."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3, C43",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A partir du signal jusqu'au prochain carrefour inclus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-063",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C43:70"
+  ],
+  "alt": "Rond à bord rouge avec 70."
+ },
+ "enonce": "Vous dépassez une voiture. Pouvez-vous monter à 80 km/h le temps de la dépasser ?",
+ "propositions": [
+  "Oui, pour rester moins longtemps à gauche.",
+  "Oui, pendant 10 secondes.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "La limite vaut aussi pendant un dépassement. Si cela ne suffit pas, restez derrière.",
+ "pourquoi_faux": [
+  "Aucune règle ne permet d'aller plus vite pour dépasser.",
+  "Cette durée n'existe pas dans le Code.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3, C43",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A partir du signal jusqu'au prochain carrefour inclus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-064",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C45:60"
+  ],
+  "alt": "Rond blanc avec 60 barré de noir."
+ },
+ "enonce": "Vous voyez ce signal 100 mètres devant vous. Pouvez-vous déjà accélérer ?",
+ "propositions": [
+  "Oui, puisque je le vois.",
+  "Non, j'attends d'arriver au signal."
+ ],
+ "bonne": 1,
+ "explication": "La limite finit au signal, pas avant.",
+ "pourquoi_faux": [
+  "La limite de 60 dure jusqu'au signal.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3, C45",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "C45. Fin de la limitation de vitesse imposée par le signal C 43"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-065",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C46"
+  ],
+  "alt": "Rond blanc avec une seule barre noire."
+ },
+ "enonce": "Après ce signal, pouvez-vous rouler aussi vite que vous voulez ?",
+ "propositions": [
+  "Non, les limites générales restent.",
+  "Oui, toutes les limites sont levées."
+ ],
+ "bonne": 0,
+ "explication": "Hors agglomération en Wallonie, c'est par exemple 90 km/h sur une route ordinaire.",
+ "pourquoi_faux": [
+  null,
+  "Seules les interdictions locales sont levées."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3, C46",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Fin de toutes les interdictions locales"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-066",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D13"
+  ],
+  "alt": "Rond bleu avec un cheval et son cavalier."
+ },
+ "enonce": "Vous arrivez près d'un cheval. Comment passez-vous ?",
+ "propositions": [
+  "En faisant rugir le moteur pour l'écarter.",
+  "Lentement, sans bruit fort.",
+  "Vite, pour rester peu de temps à côté."
+ ],
+ "bonne": 1,
+ "explication": "Vous devez ralentir près des animaux, et vous arrêter s'ils ont peur.",
+ "pourquoi_faux": [
+  "Le cheval peut prendre peur et sauter sur la route.",
+  null,
+  "La vitesse et le bruit effraient l'animal."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Tout conducteur doit ralentir lorsqu'il approche d'animaux de trait, de charge et de monture"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-067",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F4a:30"
+  ],
+  "alt": "Panneau ZONE avec un rond 30."
+ },
+ "enonce": "Vous arrivez à 50 km/h près de ce panneau. Où devez-vous être à 30 km/h ?",
+ "propositions": [
+  "Au premier carrefour.",
+  "Devant l'école.",
+  "Au panneau."
+ ],
+ "bonne": 2,
+ "explication": "Freinez avant le panneau pour être déjà à 30 en entrant.",
+ "pourquoi_faux": [
+  "La zone commence au panneau.",
+  "La limite vaut dès l'entrée de la zone.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22quater",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la vitesse est limitée à 30 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-068",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F4a:30"
+  ],
+  "alt": "Panneau ZONE avec un rond 30."
+ },
+ "enonce": "C'est dimanche et l'école est fermée. Ce panneau fixe vaut-il encore ?",
+ "propositions": [
+  "Non, seulement les jours d'école.",
+  "Non, seulement s'il y a des enfants.",
+  "Oui."
+ ],
+ "bonne": 2,
+ "explication": "Un panneau fixe vaut tous les jours, à toute heure.",
+ "pourquoi_faux": [
+  "Aucun jour n'est indiqué sur ce panneau.",
+  "La limite ne dépend pas de leur présence.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22quater",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Dans les zones délimitées par les signaux routiers F4a et F4b"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-069",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F4b:30"
+  ],
+  "alt": "Panneau ZONE 30 barré de noir."
+ },
+ "enonce": "Ce panneau veut-il dire que vous quittez l'agglomération ?",
+ "propositions": [
+  "Non.",
+  "Oui, je peux rouler à 90 km/h."
+ ],
+ "bonne": 0,
+ "explication": "La fin de l'agglomération a son propre panneau, avec le nom barré de rouge.",
+ "pourquoi_faux": [
+  null,
+  "Seule la zone 30 se termine."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F4b",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F4b. Fin d'une zone dans laquelle la vitesse est limitée à 30 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-070",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F111"
+  ],
+  "alt": "Panneau « Zone cyclable » avec un vélo et une voiture."
+ },
+ "enonce": "Quelle est la vitesse maximale dans cette zone ?",
+ "propositions": [
+  "50 km/h",
+  "20 km/h",
+  "30 km/h"
+ ],
+ "bonne": 2,
+ "explication": "Zone cyclable : 30 km/h maximum, et on ne dépasse pas les cyclistes.",
+ "pourquoi_faux": [
+  "50 km/h est la limite générale en agglomération wallonne.",
+  "20 km/h vaut dans une zone de rencontre.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22novies",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La vitesse ne peut jamais y être supérieure à 30 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-071",
+ "chapitre": 5,
+ "lecon": "5-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F99a"
+  ],
+  "alt": "Carré bleu avec piétons, cycliste, cavalier et speed pedelec."
+ },
+ "enonce": "Quelle est la vitesse maximale sur ce chemin réservé ?",
+ "propositions": [
+  "45 km/h",
+  "30 km/h",
+  "50 km/h"
+ ],
+ "bonne": 1,
+ "explication": "Sur un chemin réservé, la vitesse est limitée à 30 km/h pour tous.",
+ "pourquoi_faux": [
+  "C'est la vitesse d'assistance d'un speed pedelec, pas la limite ici.",
+  null,
+  "50 km/h vaut en agglomération, sur la chaussée."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22quinquies.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La vitesse est limitée à 30 km par heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-072",
+ "chapitre": 5,
+ "lecon": "5-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F23c:E40"
+  ],
+  "alt": "Rectangle vert avec E40 en blanc."
+ },
+ "enonce": "Ce numéro vous dit-il à quelle vitesse rouler ?",
+ "propositions": [
+  "Oui, toujours 120 km/h.",
+  "Non."
+ ],
+ "bonne": 1,
+ "explication": "La vitesse dépend du type de route et des panneaux, pas du numéro.",
+ "pourquoi_faux": [
+  "Le numéro ne fixe pas de vitesse.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F23c",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F23c. Numéro d'une route internationale"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-073",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F91"
+  ],
+  "alt": "Panneau bleu : trois flèches, 90 au milieu et 70 à droite."
+ },
+ "enonce": "Vous roulez à 90 sur la bande du milieu et vous allez à droite. Que devez-vous faire ?",
+ "propositions": [
+  "Rester à 90 km/h.",
+  "Descendre à 70 km/h."
+ ],
+ "bonne": 1,
+ "explication": "La limite change avec la bande.",
+ "pourquoi_faux": [
+  "Le 90 vaut seulement au milieu.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F91",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "qui ne s'applique qu'à une ou plusieurs bandes de circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-074",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F91"
+  ],
+  "alt": "Panneau bleu : trois flèches, 90 au milieu et 70 à droite."
+ },
+ "enonce": "La flèche de gauche n'a pas de rond. Pouvez-vous y rouler sans limite ?",
+ "propositions": [
+  "Oui, aucune limite n'est écrite.",
+  "Non, la limite générale vaut toujours."
+ ],
+ "bonne": 1,
+ "explication": "Sur une autoroute, par exemple, c'est 120 km/h.",
+ "pourquoi_faux": [
+  "Sans signal, la limite de la route s'applique.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 11.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à 120 km à l'heure"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-075",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:30"
+  ],
+  "alt": "Compteur de voiture : 30 km/h."
+ },
+ "enonce": "Environ combien de mètres faites-vous en une seconde ?",
+ "propositions": [
+  "3 mètres",
+  "8 mètres",
+  "30 mètres"
+ ],
+ "bonne": 1,
+ "explication": "30 divisé par 3,6 = 8,3. Près d'une école, chaque mètre compte.",
+ "pourquoi_faux": [
+  "30 km/h, c'est environ 8,3 mètres par seconde.",
+  null,
+  "30 est la vitesse en km/h, pas des mètres par seconde."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-076",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:50"
+  ],
+  "alt": "Compteur de voiture : 50 km/h."
+ },
+ "enonce": "Vous êtes distrait et vous réagissez en 2 secondes. Combien de mètres faites-vous avant de freiner ?",
+ "propositions": [
+  "28 mètres",
+  "14 mètres",
+  "50 mètres"
+ ],
+ "bonne": 0,
+ "explication": "14 mètres par seconde × 2 secondes = 28 mètres. Une réaction deux fois plus longue double la distance.",
+ "pourquoi_faux": [
+  null,
+  "C'est la distance pour une seconde.",
+  "50 est la vitesse, pas la distance."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distraction",
+  "lien": "https://www.awsr.be/securite-routiere/distraction/",
+  "extrait": "14 mètres sont parcourus en une seconde lorsque l’on roule à 50 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-077",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:70"
+  ],
+  "alt": "Compteur de voiture : 70 km/h."
+ },
+ "enonce": "Un obstacle est à 20 mètres. Vous mettez 1,5 seconde à réagir. Freinez-vous avant de l'atteindre ?",
+ "propositions": [
+  "Non, je fais déjà 29 mètres avant de freiner.",
+  "Oui, tout juste.",
+  "Oui, je fais 10 mètres avant de freiner."
+ ],
+ "bonne": 0,
+ "explication": "19,4 mètres par seconde × 1,5 = 29 mètres. L'obstacle est à 20 mètres.",
+ "pourquoi_faux": [
+  null,
+  "70 km/h, c'est 19,4 mètres par seconde.",
+  "19,4 × 1,5 = 29 mètres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-078",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:70"
+  ],
+  "alt": "Compteur de voiture : 70 km/h."
+ },
+ "enonce": "Vous roulez à 35 km/h au lieu de cette vitesse. Que devient la distance de réaction ?",
+ "propositions": [
+  "Elle est quatre fois plus courte.",
+  "Elle ne change pas.",
+  "Elle est deux fois plus courte."
+ ],
+ "bonne": 2,
+ "explication": "Avec le même temps de réaction : vitesse divisée par deux, distance divisée par deux.",
+ "pourquoi_faux": [
+  "C'est la distance de freinage qui change beaucoup plus vite.",
+  "Moins vite, on fait moins de mètres pendant la réaction.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-079",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:90"
+  ],
+  "alt": "Compteur de voiture : 90 km/h."
+ },
+ "enonce": "Vous mettez 2 secondes à réagir. Combien de mètres faites-vous avant de freiner ?",
+ "propositions": [
+  "25 mètres",
+  "50 mètres",
+  "90 mètres"
+ ],
+ "bonne": 1,
+ "explication": "90 divisé par 3,6 = 25 mètres par seconde. En 2 secondes : 50 mètres.",
+ "pourquoi_faux": [
+  "25 mètres, c'est pour une seconde.",
+  null,
+  "90 est la vitesse en km/h."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Poids lourds",
+  "lien": "https://www.awsr.be/securite-routiere/poids-lourds/",
+  "extrait": "Un camion roulant à 90km/h parcourt 50 mètres en 2 secondes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-080",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:90"
+  ],
+  "alt": "Compteur de voiture : 90 km/h."
+ },
+ "enonce": "La voiture devant vous est à 25 mètres. Combien de secondes vous séparent ?",
+ "propositions": [
+  "2 secondes",
+  "1 seconde",
+  "3 secondes"
+ ],
+ "bonne": 1,
+ "explication": "À 90 km/h, on fait 25 mètres par seconde. Une seconde, c'est trop peu : gardez-en deux.",
+ "pourquoi_faux": [
+  "2 secondes, ce serait 50 mètres.",
+  null,
+  "3 secondes, ce serait 75 mètres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Poids lourds",
+  "lien": "https://www.awsr.be/securite-routiere/poids-lourds/",
+  "extrait": "Un camion roulant à 90km/h parcourt 50 mètres en 2 secondes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-081",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:120"
+  ],
+  "alt": "Compteur de voiture : 120 km/h."
+ },
+ "enonce": "Il pleut et vous gardez 3 secondes. Combien de mètres cela fait-il ?",
+ "propositions": [
+  "100 mètres",
+  "33 mètres",
+  "67 mètres"
+ ],
+ "bonne": 0,
+ "explication": "À 120 km/h, on fait 33 mètres par seconde. 33 × 3 = 100 mètres.",
+ "pourquoi_faux": [
+  null,
+  "33 mètres, c'est pour une seconde.",
+  "67 mètres, c'est pour deux secondes."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Distraction",
+  "lien": "https://www.awsr.be/securite-routiere/distraction/",
+  "extrait": "33 mètres à 120 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-082",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:90"
+  ],
+  "alt": "Compteur de voiture : 90 km/h."
+ },
+ "enonce": "La voiture devant vous est à 35 mètres et la route est sèche. Est-ce assez ?",
+ "propositions": [
+  "Oui, c'est plus de 2 secondes.",
+  "Oui, 30 mètres suffisent.",
+  "Non, il faut environ 50 mètres."
+ ],
+ "bonne": 2,
+ "explication": "2 secondes à 90 km/h = 50 mètres. Lâchez l'accélérateur pour agrandir l'espace.",
+ "pourquoi_faux": [
+  "35 mètres font 1,4 seconde.",
+  "30 mètres font un peu plus d'une seconde.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Poids lourds",
+  "lien": "https://www.awsr.be/securite-routiere/poids-lourds/",
+  "extrait": "Un camion roulant à 90km/h parcourt 50 mètres en 2 secondes"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-083",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "distance",
+  "val": [
+   "14 m",
+   "18 m"
+  ],
+  "alt": "Schéma d'arrêt : réaction 14 m, puis freinage 18 m."
+ },
+ "enonce": "Un obstacle est à 30 mètres. Vous arrêtez-vous avant ?",
+ "propositions": [
+  "Oui, il me faut 18 mètres.",
+  "Oui, il me faut 14 mètres.",
+  "Non, il me faut 32 mètres."
+ ],
+ "bonne": 2,
+ "explication": "14 + 18 = 32 mètres. L'arrêt compte toujours les deux parties.",
+ "pourquoi_faux": [
+  "Vous oubliez la distance de réaction.",
+  "Vous oubliez la distance de freinage.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Distance d’arrêt = distance de réaction + distance de freinage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-084",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "distance",
+  "val": [
+   "14 m",
+   "36 m"
+  ],
+  "alt": "Schéma d'arrêt : réaction 14 m, puis freinage 36 m. Route mouillée."
+ },
+ "enonce": "La route est mouillée et un obstacle est à 60 mètres. Combien de mètres reste-t-il après l'arrêt ?",
+ "propositions": [
+  "24 mètres",
+  "10 mètres",
+  "46 mètres"
+ ],
+ "bonne": 1,
+ "explication": "14 + 36 = 50 mètres pour s'arrêter. 60 − 50 = 10 mètres.",
+ "pourquoi_faux": [
+  "60 − 36 = 24, mais vous oubliez la réaction.",
+  null,
+  "60 − 14 = 46, mais vous oubliez le freinage."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Distance d’arrêt = distance de réaction + distance de freinage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-085",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "distance",
+  "val": [
+   "28 m",
+   "18 m"
+  ],
+  "alt": "Schéma d'arrêt : réaction 28 m, puis freinage 18 m. Conducteur fatigué."
+ },
+ "enonce": "De très bons pneus peuvent-ils supprimer la partie « réaction » ?",
+ "propositions": [
+  "Oui, s'ils sont neufs.",
+  "Non."
+ ],
+ "bonne": 1,
+ "explication": "Pendant la réaction, le pied n'est pas encore sur le frein. La voiture avance à pleine vitesse.",
+ "pourquoi_faux": [
+  "Les pneus agissent seulement quand on freine.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-086",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:40",
+   "compteur:80"
+  ],
+  "alt": "Deux compteurs : A à 40 km/h, B à 80 km/h.",
+  "lettres": true
+ },
+ "enonce": "Le conducteur réagit aussi vite dans les deux cas. Combien de fois la distance de réaction de B est-elle plus longue ?",
+ "propositions": [
+  "Quatre fois.",
+  "Deux fois.",
+  "Elle est la même."
+ ],
+ "bonne": 1,
+ "explication": "Vitesse doublée, distance de réaction doublée. Le freinage s'allonge lui aussi.",
+ "pourquoi_faux": [
+  "La réaction suit la vitesse : 80, c'est deux fois 40.",
+  null,
+  "À 80 km/h, la voiture avance plus pendant la réaction."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-087",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 3,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:90",
+   "compteur:60"
+  ],
+  "alt": "Deux compteurs : A à 90 km/h, B à 60 km/h.",
+  "lettres": true
+ },
+ "enonce": "Vous passez de 90 à 60 km/h. Combien de mètres faites-vous en moins chaque seconde ?",
+ "propositions": [
+  "Environ 8 mètres",
+  "30 mètres",
+  "2 mètres"
+ ],
+ "bonne": 0,
+ "explication": "À 90 : 25 mètres par seconde. À 60 : 17 mètres. La différence est d'environ 8 mètres.",
+ "pourquoi_faux": [
+  null,
+  "30 est la différence en km/h.",
+  "25 − 17 = 8 mètres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-088",
+ "chapitre": 5,
+ "lecon": "5-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "compteur:64"
+  ],
+  "alt": "Compteur de voiture : 64 km/h, à l'approche d'un signal 50."
+ },
+ "enonce": "Vous arrivez à un signal 50. De combien devez-vous ralentir au moins ?",
+ "propositions": [
+  "De 14 km/h, après le signal.",
+  "De 4 km/h.",
+  "De 14 km/h, avant d'arriver au signal."
+ ],
+ "bonne": 2,
+ "explication": "À hauteur du signal, le compteur doit montrer 50 km/h au maximum.",
+ "pourquoi_faux": [
+  "La limite commence au signal.",
+  "64 − 50 = 14.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 68.3, C43",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A partir du signal jusqu'au prochain carrefour inclus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-089",
+ "chapitre": 5,
+ "lecon": "5-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A3"
+  ],
+  "alt": "Triangle avec une pente descendante et 10 %."
+ },
+ "enonce": "En descente, votre voiture prend de la vitesse toute seule. Que faites-vous ?",
+ "propositions": [
+  "Je passe au point mort.",
+  "Je serre le frein à main.",
+  "Je descends d'une vitesse pour la retenir."
+ ],
+ "bonne": 2,
+ "explication": "Le frein moteur retient la voiture. Regardez souvent le compteur.",
+ "pourquoi_faux": [
+  "La voiture irait encore plus vite.",
+  "Les roues peuvent se bloquer.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Écoconduite",
+  "lien": "https://www.awsr.be/quest-ce-que-lecoconduite-et-comment-lappliquer/",
+  "extrait": "utilisant le frein moteur plutôt que la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "05-090",
+ "chapitre": 5,
+ "lecon": "5-5",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne dans le brouillard.",
+  "decor": "campagne",
+  "meteo": "brouillard"
+ },
+ "enonce": "Vous voyez à 60 mètres dans le brouillard. Quelle distance d'arrêt pouvez-vous avoir ?",
+ "propositions": [
+  "Moins de 60 mètres.",
+  "100 mètres.",
+  "Peu importe, si j'ai mes phares."
+ ],
+ "bonne": 0,
+ "explication": "Il faut pouvoir s'arrêter dans la partie de route que l'on voit.",
+ "pourquoi_faux": [
+  null,
+  "Vous heurteriez un obstacle avant de vous arrêter.",
+  "Les phares ne raccourcissent pas le freinage."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur doit en toute circonstance pouvoir s'arrêter devant un obstacle prévisible"
+ },
+ "date": "2026-12-27"
 }
 ]

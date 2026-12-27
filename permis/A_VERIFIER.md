@@ -32,13 +32,17 @@ Les textes légaux ont été lus sur **codedelaroute.be** (Vias), qui publie les
 
 - **Gestes de premiers secours détaillés** (réanimation, position latérale) : pages officielles inaccessibles. Le cours se limite à l'article 52 du Code et aux consignes du 112. Un chapitre plus complet demanderait une source médicale belge.
 
+- **12 questions du recueil de 675** : 340 à 342, 396, 404, 405, 413, 414, 459, 613, 615 et 675. Les raisons sont dans `COMPARAISON_675.md`.
+
 ## Sources moins solides ou conseils pratiques
 
 - **Témoins du tableau de bord (16-004, 16-005, 16-006)** : la source est un site technique, IDGarages, pas un site officiel. Le carnet d'entretien de votre voiture fait foi.
 - **Conseils de l'AWSR et de l'Autosécurité** (secondes de distance, somnolence, éco-conduite, pneus hiver, angle mort) : ce sont des conseils d'organismes reconnus, pas des articles de loi.
 - **Explications et exemples** : la source citée prouve la règle principale de la question. Certains conseils ajoutés autour, comme « regardez aussi derrière » ou « enlevez vos lunettes de soleil dans un tunnel », sont du bon sens. Ils n'ont pas de source propre.
 - **Règles qui changent souvent** (contrôle technique, permis provisoire, zones de basses émissions) : à revoir avant l'examen si vous le passez dans plusieurs mois.
-- **Dessins des panneaux** : redessinés pour l'application. Quelques signaux n'ont pas de dessin (B3, B7, B13, F8, F62 et F119 par exemple). Le texte les décrit quand ils servent.
+- **Dessins des panneaux** : redessinés pour l'application. Quelques signaux n'ont pas de dessin (F8 et F119 par exemple). Le texte les décrit quand ils servent.
+
+- **Calculs de mètres** (05-075 à 05-087 environ) : la source prouve la règle. Le calcul est le mien : vitesse divisée par 3,6. Les distances de freinage des schémas sont des exemples, pas des chiffres officiels.
 
 ## Classement des fautes graves
 

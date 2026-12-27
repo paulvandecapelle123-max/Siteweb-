@@ -260,13 +260,13 @@ function grandPanneau(d) {
   return svg(W, H, d.alt, o);
 }
 function distance(d) {
-  const L = d.lettres; const noms = L ? ['A', 'B'] : ['Réaction', 'Freinage'];
+  const L = d.lettres; const noms = L ? ['A', 'B'] : ['Réaction', 'Freinage'].map((n, i) => d.val ? `${n} ${d.val[i]}` : n);
   let o = `<rect width="360" height="190" fill="#bfe3f7"/><rect y="86" width="360" height="104" fill="${HERBE}"/><rect y="92" width="360" height="40" fill="${ROUTE}"/><path d="M0 112H360" stroke="#fff" stroke-width="2.500" stroke-dasharray="14 10"/>`;
   const auto = (x, c, frein) => `<g transform="translate(${x} 104)"><path d="M-24-6q0-7 8-8l8-10h18l9 10q8 1 8 8v7h-51Z" fill="${c}" stroke="#222"/><path d="M-6-22h7v8h-13Zm10 0h5l7 8H4Z" fill="#dff1fb"/><circle cx="-13" cy="2" r="6" fill="#111"/><circle cx="14" cy="2" r="6" fill="#111"/>${frein ? '<rect x="-27" y="-9" width="5" height="6" fill="#ff2a2a"/>' : ''}</g>`;
   o += auto(36, COUL.bleue) + `<g opacity=".55">${auto(140, COUL.bleue, true)}</g>` + `<g opacity=".8">${auto(306, COUL.bleue, true)}</g>`;
   o += `<path d="M36 70V150M140 70V150M306 70V150" stroke="#111" stroke-width="1.500" stroke-dasharray="4 3"/>`;
   o += T('Danger vu', 40, 62, 12) + T('Pied sur le frein', 142, 62, 12) + T('Arrêt', 306, 62, 12);
-  o += `<rect x="37" y="146" width="102" height="28" fill="#ffd400" stroke="#111"/><rect x="141" y="146" width="164" height="28" fill="#d3122a" stroke="#111"/>` + T(noms[0], 88, 165, 15) + T(noms[1], 223, 165, 15, '#fff');
+  o += `<rect x="37" y="146" width="102" height="28" fill="#ffd400" stroke="#111"/><rect x="141" y="146" width="164" height="28" fill="#d3122a" stroke="#111"/>` + T(noms[0], 88, 165, d.val ? 12 : 15) + T(noms[1], 223, 165, 15, '#fff');
   return svg(360, 190, d.alt, o);
 }
 
@@ -393,6 +393,8 @@ function objet(t, v) {
       const h = +v; const chiffres = []; for (let i = -4; i <= 4; i++) { const hh = Math.floor(h * 2) / 2 + i / 2, r = i * 17 * Math.PI / 180, px = 46 * Math.sin(r), py = 34 - 66 * Math.cos(r); const ent = Number.isInteger(hh); chiffres.push(ent ? T(String(hh), px, py + 4, 13) : `<path d="M${px} ${py - 4}v8" stroke="#111" stroke-width="2"/>`); }
       return `<rect x="-62" y="-84" width="124" height="168" rx="8" fill="#0a5ea8" stroke="#fff" stroke-width="3"/>${T('P', 0, -48, 34, '#fff')}<path d="M-54 18V-10Q-40-42 0-42T54-10V18Z" fill="#fff"/><clipPath id="d${uid}"><path d="M-54 18V-10Q-40-42 0-42T54-10V18Z"/></clipPath><g clip-path="url(#d${uid})" transform="translate(0 6)">${chiffres.join('')}</g><path d="M0 16V-16M-7-8 0-19 7-8" stroke="#d3122a" stroke-width="4" fill="none"/>${T("HEURE D'ARRIVÉE", 0, 42, 12, '#fff')}`;
     }
+    case 'compteur': return `<circle r="66" fill="#17222d" stroke="#8d99a5" stroke-width="4"/>${Array.from({ length: 13 }, (_, i) => `<path d="M0-60V-50" stroke="#fff" stroke-width="3" transform="rotate(${-120 + i * 20})"/>`).join('')}<path d="M0-26V-48" stroke="#ff9d00" stroke-width="5" transform="rotate(${-120 + Math.min(+v, 140) * 240 / 140})"/>${T(v, 0, 14, 40, '#fff')}${T('km/h', 0, 34, 13, '#fff')}`;
+    case 'valise': return `<path d="M-16-34v-12h32v12" fill="none" stroke="#5a4632" stroke-width="7"/><rect x="-50" y="-34" width="100" height="76" rx="9" fill="#b9803f" stroke="#5a4632" stroke-width="3"/><path d="M-30-34V42M30-34V42" stroke="#5a4632" stroke-width="5"/>${T(v, 0, 14, 24)}`;
     case 'triangle': return '<path d="M0-52 56 46H-56Z" fill="none" stroke="#d3122a" stroke-width="17" stroke-linejoin="round"/><path d="M0-52 56 46H-56Z" fill="none" stroke="#ff8b6b" stroke-width="4" stroke-dasharray="6 5"/><path d="M-60 60H60" stroke="#444" stroke-width="7"/>';
     case 'extincteur': return '<rect x="-22" y="-30" width="44" height="92" rx="14" fill="#d3122a" stroke="#7a0d18" stroke-width="2"/><path d="M-10-30v-14H10v14M-10-46H28M10-42q34 4 30 50" fill="none" stroke="#222" stroke-width="7"/><rect x="-14" y="-6" width="28" height="34" fill="#fff"/><path d="M0 0q12 12 0 22-12-10 0-22" fill="#ff8a00"/>';
     case 'trousse': return '<rect x="-54" y="-34" width="108" height="76" rx="10" fill="#17884a"/><path d="M-20-34v-12h40v12" fill="none" stroke="#17884a" stroke-width="8"/><path d="M-9-18H9V-5H22V13H9V27H-9V13H-22V-5H-9Z" fill="#fff"/>';

@@ -19,6 +19,11 @@ const fleche = (x, haut, c) => haut
   ? `<path d="M${x - 3.5} 78V44H${x - 10}L${x} 22 ${x + 10} 44H${x + 3.5}V78Z" fill="${c}"/>`
   : `<path d="M${x - 3.5} 22V56H${x - 10}L${x} 78 ${x + 10} 56H${x + 3.5}V22Z" fill="${c}"/>`;
 
+// Petit vélo et flèches des panneaux additionnels.
+const velo = (x,y,k,c)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="none" stroke="${c}" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><circle cx="-13" cy="6" r="9"/><circle cx="13" cy="6" r="9"/><path d="M-13 6-6-8H7L0 6H-13M7-8 13 6M-9-12h6M5-13h6"/></g>`;
+const fl = (d, c, e = 6) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${e}" marker-end="none"/>`;
+const pointe = (x, y, r, c, k = 1) => `<path d="M-11 8 0-12 11 8Z" transform="translate(${x} ${y}) rotate(${r}) scale(${k})" fill="${c}"/>`;
+const orange = (w, h, d) => `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="6" fill="#f58220" stroke="#111" stroke-width="2"/>${d}`;
 const autoroute = `<g fill="#fff"><path d="M40 16h7l-3 29h-9Z M53 16h7l5 29h-9Z"/><path d="M10 48h80v9H78v7h-6v-7H28v7h-6v-7H10Z"/><path d="M34 62h12l-5 70H20Z M54 62h12l14 70H59Z"/></g>`;
 const voiture = `<g fill="#fff"><path fill-rule="evenodd" d="M31 34h38q4 0 6 4l7 15q6 2 6 8v16H12V61q0-6 6-8l7-15q2-4 6-4Zm2 6-6 13h46l-6-13Z"/><circle cx="25" cy="64" r="5" fill="${B}"/><circle cx="75" cy="64" r="5" fill="${B}"/><path d="M17 77h12v7H17Zm54 0h12v7H71Z"/></g><path d="M36 64h28v4H36Z" fill="${B}"/>`;
 const bosse = (y, c) => `<path d="M26 ${y}h48v-3q-10 0-15-6-9-8-18 0-5 6-15 6Z" fill="${c}"/>`;
@@ -72,6 +77,24 @@ const MODELES = {
   ZE9a: () => [100, 140, blanc(100, 140, `${texte('ZONE', 50, 29, 23)}<g transform="translate(23 40) scale(.54)">${trace('E9a')}</g>`)],
   ZC21: () => [100, 140, blanc(100, 140, `${texte('ZONE', 50, 29, 23)}<g transform="translate(11 47) scale(.78)">${trace('C21')}</g>`)],
   // Panneau additionnel bleu avec la personne en fauteuil roulant
+// Signaux et panneaux additionnels redessinés (lampe rouge comprise pour A33)
+  A33: () => [100, 96, triHaut(`<circle cx="50" cy="42" r="6.500" fill="${R}"/><circle cx="50" cy="56.500" r="6.500" fill="${J}"/><circle cx="50" cy="71" r="6.500" fill="#0a8a3c"/>`)],
+  MV: () => [150, 74, blanc(150, 74, texte('EXCEPTÉ', 75, 26, 20) + velo(75, 50, 1.1, N))],
+  MD: () => [110, 100, blanc(110, 100, velo(55, 30, 1.2, N) + fl('M84 62H34', N, 5) + pointe(28, 62, -90, N, .8) + fl('M26 82H76', N, 5) + pointe(82, 82, 90, N, .8))],
+  FH: () => [50, 120, blanc(50, 120, fl('M25 106V34', N, 7) + pointe(25, 24, 0, N, 1.3))],
+  FB: () => [50, 120, blanc(50, 120, fl('M25 14V86', N, 7) + pointe(25, 96, 180, N, 1.3))],
+  FD: (v = '20 m') => [64, 130, blanc(64, 130, texte(v, 32, 30, 20) + fl('M32 118V62', N, 7) + pointe(32, 52, 0, N, 1.3))],
+  ADDE: () => [150, 62, bleu(150, 62, `<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 24h10M22 36h10M32 18h8q12 0 12 12t-12 12h-8ZM52 30h18"/><path d="M76 40v-8l9-3 8-11h24l10 11 9 3v8Z"/><circle cx="90" cy="42" r="5" fill="${B}"/><circle cx="122" cy="42" r="5" fill="${B}"/></g>`)],
+  F23a: (v = 'N 3') => [140, 80, bleu(140, 80, texte(v, 70, 55, 44, '#fff'))],
+  F23b: (v = 'A54') => [140, 80, blanc(140, 80, texte(v, 70, 55, 44))],
+  F23c: (v = 'E40') => [140, 80, `<rect x="1" y="1" width="138" height="78" rx="8" fill="#00843d"/><rect x="4" y="4" width="132" height="72" rx="6" fill="none" stroke="#fff" stroke-width="2.500"/>${texte(v, 70, 55, 44, '#fff')}`],
+  F50bis: () => [150, 100, bleu(150, 100, fl('M26 84V56Q26 30 52 30H64', '#fff', 9) + pointe(72, 30, 90, '#fff', 1.4) + `<g transform="translate(90 32) scale(.5)">${trace('A25')}</g>`)],
+  F52bis: (v = '100 m') => [170, 60, `<rect x="1" y="1" width="168" height="58" rx="5" fill="#00843d"/><rect x="10" y="10" width="18" height="40" fill="#fff"/>${fl('M100 22H58', '#fff', 7)}${pointe(48, 22, -90, '#fff', 1.2)}${texte(v, 76, 52, 20, '#fff')}<g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M140 22 132 36 142 42 138 52M132 36 124 50M140 24 126 26M141 24 152 32"/></g><circle cx="146" cy="13" r="5" fill="#fff"/>`],
+  F62: () => [100, 140, bleu(100, 140, `<rect x="16" y="28" width="68" height="84" rx="3" fill="#fff"/>${texte('SOS', 50, 60, 26)}<path d="M30 92q20-24 40 0" fill="none" stroke="${N}" stroke-width="7"/><rect x="24" y="88" width="16" height="11" rx="3"/><rect x="60" y="88" width="16" height="11" rx="3"/>`)],
+  F63: () => [100, 130, bleu(100, 130, `<rect x="14" y="18" width="72" height="94" rx="3" fill="#fff"/><rect x="50" y="34" width="26" height="62" rx="3" fill="${N}"/><rect x="54" y="39" width="18" height="14" fill="#fff"/><path d="M50 74q-10 0-10-12V54" fill="none" stroke="${N}" stroke-width="4"/><path d="M30 38h20v10q0 8-10 8t-10-8Z" fill="${N}"/><path d="M35 38v-9M45 38v-9" stroke="${N}" stroke-width="4"/>`)],
+  F81: () => [120, 140, orange(120, 140, fl('M44 104V88L82 58V36', N, 8) + pointe(82, 28, 0, N, 1.2) + fl('M18 104V80L56 50V36', N, 8) + pointe(56, 28, 0, N, 1.2) + '<path d="M10 14H38V48L10 70Z" fill="#fff" stroke="#111" stroke-width="2"/><path d="M10 40 38 18M10 60 38 36" stroke="#111" stroke-width="4"/>' + texte('1500 m', 60, 130, 20))],
+  F83: () => [120, 140, orange(120, 140, fl('M88 104V88L36 48V34', N, 9) + pointe(36, 26, 0, N, 1.3) + `<path d="M56 14h14v28q-7 10-14 0ZM56 104h14V84q-7-10-14 0Z" fill="${N}"/>` + texte('1500 m', 60, 130, 20))],
+  F85: () => [150, 130, orange(150, 130, [24, 52].map((x) => fl(`M${x} 32V100`, N, 9) + pointe(x, 108, 180, N, 1.3)).join('') + [98, 126].map((x) => fl(`M${x} 114V32`, N, 9) + pointe(x, 22, 0, N, 1.3)).join(''))],
   ADDH: () => [150, 62, `<rect x="1" y="1" width="148" height="60" rx="5" fill="${B}"/><rect x="3.500" y="3.500" width="143" height="55" rx="4" fill="none" stroke="#fff" stroke-width="1.500"/><circle cx="70" cy="13" r="4.500" fill="#fff"/><path d="M70 20V36H84L91 50M70 27H82" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round"/><path d="M66 28a13 13 0 1 0 17 16" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>`],
   // Panneau additionnel bleu : ADD:texte (une barre verticale | sépare les lignes)
   ADD: (v = '') => { const l = String(v).split('|'); const h = 14 + l.length * 24; return [150, h, `<rect x="1" y="1" width="148" height="${h - 2}" rx="5" fill="${B}"/><rect x="3.500" y="3.500" width="143" height="${h - 7}" rx="4" fill="none" stroke="#fff" stroke-width="1.500"/>${l.map((t, i) => texte(t, 75, 27 + i * 24, t.length > 13 ? 16 : 19, '#fff', t.length > 15 ? 134 : 0)).join('')}`]; },

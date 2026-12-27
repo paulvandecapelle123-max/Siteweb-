@@ -783,5 +783,476 @@
   "extrait": "Regardez toujours dans la direction vers laquelle vous voulez aller"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "12-024",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A15"
+  ],
+  "alt": "Triangle avec une voiture qui dérape."
+ },
+ "enonce": "Comment conduisez-vous sur cette route ?",
+ "propositions": [
+  "Je donne des coups de volant.",
+  "Je tourne le volant et j'accélère en douceur.",
+  "J'accélère fort pour sortir plus vite."
+ ],
+ "bonne": 1,
+ "explication": "Sur une route glissante, chaque geste doit être doux : volant, frein, accélérateur.",
+ "pourquoi_faux": [
+  "Un geste brusque fait perdre l'adhérence.",
+  null,
+  "Les roues patinent et la voiture glisse."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "une manœuvre un peu trop brusque peut rapidement provoquer une perte de contrôle"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-025",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A29"
+  ],
+  "alt": "Triangle avec une vache."
+ },
+ "enonce": "Des vaches marchent lentement devant vous. Klaxonnez-vous pour passer ?",
+ "propositions": [
+  "Non.",
+  "Oui, un long coup.",
+  "Oui, plusieurs petits coups."
+ ],
+ "bonne": 0,
+ "explication": "Le klaxon sert à éviter un accident. Le bruit peut aussi faire paniquer les animaux.",
+ "pourquoi_faux": [
+  null,
+  "Le bruit effraie les animaux et le Code ne le permet pas pour cela.",
+  "Le klaxon sert à éviter un accident, pas à faire avancer."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 33.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Ils ne sont autorisés que pour donner un avertissement nécessaire en vue d'éviter un accident"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-026",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A37"
+  ],
+  "alt": "Triangle avec une manche à air."
+ },
+ "enonce": "Vous tirez une caravane et vous voyez ce signal. Que faites-vous ?",
+ "propositions": [
+  "Je ralentis et je tiens bien le volant.",
+  "J'accélère pour stabiliser la caravane.",
+  "Rien, la caravane est lourde."
+ ],
+ "bonne": 0,
+ "explication": "Une caravane offre une grande surface au vent. Adaptez votre vitesse à votre chargement et au temps.",
+ "pourquoi_faux": [
+  null,
+  "Plus vite, une rafale la fait balancer davantage.",
+  "Ses grands côtés prennent beaucoup de vent."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l'état et le chargement de son véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-027",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne dans le brouillard épais.",
+  "decor": "campagne",
+  "meteo": "brouillard"
+ },
+ "enonce": "Dans le brouillard, pourquoi éviter les feux de route ?",
+ "propositions": [
+  "Ils consomment trop d'essence.",
+  "La lumière revient vers moi et je vois moins bien.",
+  "Ils font fondre le brouillard."
+ ],
+ "bonne": 1,
+ "explication": "Le brouillard renvoie la lumière forte. Utilisez les feux de croisement ou les antibrouillards avant.",
+ "pourquoi_faux": [
+  "Le problème est la vue.",
+  null,
+  "Les phares ne changent pas la météo."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Visibilité",
+  "lien": "https://www.awsr.be/securite-routiere/visibilite/",
+  "extrait": "ils formeraient un mur blanc devant vous"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-028",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "temoin:brouillard-ar"
+  ],
+  "alt": "Témoin de tableau de bord orange : feu de brouillard arrière."
+ },
+ "enonce": "Pourquoi éteindre ce feu dès que la vue est bonne ?",
+ "propositions": [
+  "Il éblouit les conducteurs derrière moi.",
+  "Il use les pneus.",
+  "Il éteint les feux stop."
+ ],
+ "bonne": 0,
+ "explication": "Ce feu est très fort. Il est interdit quand il n'y a ni brouillard, ni neige, ni forte pluie.",
+ "pourquoi_faux": [
+  null,
+  "Un feu n'a pas d'effet sur les pneus.",
+  "Les feux stop marchent toujours, mais on les voit moins bien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Visibilité",
+  "lien": "https://www.awsr.be/securite-routiere/visibilite/",
+  "extrait": "peut avoir un effet aveuglant sur les autres usagers de la route"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-029",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne avec des bancs de brouillard.",
+  "decor": "campagne",
+  "meteo": "brouillard"
+ },
+ "enonce": "Le brouillard va et vient. Que faites-vous avec vos feux ?",
+ "propositions": [
+  "Je les règle une fois, au départ.",
+  "Je laisse tout allumé jusqu'à la maison.",
+  "Je les change dès que la vue change."
+ ],
+ "bonne": 2,
+ "explication": "Les feux de brouillard s'allument et s'éteignent à la main. Pensez-y à chaque changement.",
+ "pourquoi_faux": [
+  "La vue peut changer après quelques kilomètres.",
+  "Le feu de brouillard arrière éblouit quand la vue est bonne.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Visibilité",
+  "lien": "https://www.awsr.be/securite-routiere/visibilite/",
+  "extrait": "Vous devez donc les actionner manuellement pour les allumer et pour les éteindre"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-030",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "alt": "Forte pluie sur la route.",
+  "decor": "campagne",
+  "meteo": "pluie"
+ },
+ "enonce": "Il pleut très fort. Le feu de brouillard arrière est-il obligatoire ?",
+ "propositions": [
+  "Non, seulement dans le brouillard.",
+  "Oui.",
+  "Non, il est interdit sous la pluie."
+ ],
+ "bonne": 1,
+ "explication": "Forte pluie : feu de brouillard arrière allumé, si la voiture en a un.",
+ "pourquoi_faux": [
+  "La forte pluie est citée aussi dans le Code.",
+  null,
+  "Il est interdit sous une petite pluie, pas sous une forte pluie."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ainsi qu'en cas de forte pluie"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-031",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route couverte d'eau.",
+  "decor": "campagne",
+  "meteo": "pluie"
+ },
+ "enonce": "Votre voiture glisse sur l'eau. Quels gestes évitez-vous ?",
+ "propositions": [
+  "Lâcher doucement l'accélérateur.",
+  "Freiner fort et tourner le volant d'un coup.",
+  "Garder le volant droit."
+ ],
+ "bonne": 1,
+ "explication": "Attendez que les pneus touchent de nouveau la route.",
+ "pourquoi_faux": [
+  "C'est justement le bon geste.",
+  null,
+  "C'est ce qu'il faut faire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "ne freinez pas brusquement et ne braquez pas"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-032",
+ "chapitre": 12,
+ "lecon": "12-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "La neige tombe sur la route.",
+  "decor": "campagne",
+  "meteo": "neige"
+ },
+ "enonce": "La neige tombe et vous voyez à 70 mètres. Quel feu arrière ajoutez-vous ?",
+ "propositions": [
+  "Le feu de brouillard arrière.",
+  "Aucun, il n'y a pas de brouillard.",
+  "Les feux de détresse."
+ ],
+ "bonne": 0,
+ "explication": "Neige ou brouillard à moins de 100 mètres de vue : le feu de brouillard arrière est obligatoire.",
+ "pourquoi_faux": [
+  null,
+  "La neige qui réduit la vue compte aussi.",
+  "Ils signalent un danger ou une panne."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 30.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "en cas de brouillard ou de chute de neige réduisant la visibilité à moins de 100 m environ"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-033",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route enneigée, une descente arrive.",
+  "decor": "campagne",
+  "meteo": "neige",
+  "panneaux": [
+   "A3"
+  ]
+ },
+ "enonce": "Une descente enneigée arrive. Quand ralentissez-vous ?",
+ "propositions": [
+  "Au milieu de la descente.",
+  "En bas seulement.",
+  "Avant le début de la descente."
+ ],
+ "bonne": 2,
+ "explication": "Entrez déjà lentement dans la descente, en petite vitesse.",
+ "pourquoi_faux": [
+  "Freiner sur la pente fait glisser.",
+  "Vous arriveriez trop vite.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l'état de la route"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-034",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route en hiver, un pont est annoncé.",
+  "decor": "campagne",
+  "meteo": "neige"
+ },
+ "enonce": "Il fait 1 °C et un pont arrive. Que faites-vous ?",
+ "propositions": [
+  "Je freine sur le pont.",
+  "Rien, la route était sèche jusqu'ici.",
+  "Je ralentis avant le pont."
+ ],
+ "bonne": 2,
+ "explication": "L'AWSR cite les ponts parmi les endroits où il peut rester du verglas. Ralentissez avant.",
+ "pourquoi_faux": [
+  "S'il y a du verglas, la voiture glisse.",
+  "Un pont peut être gelé quand le reste est sec.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "aux entrées et sorties d’autoroutes, sur les ponts et dans les virages"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-035",
+ "chapitre": 12,
+ "lecon": "12-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "La nuit, une voiture rouge arrive en face, phares allumés.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 90,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Les phares d'en face vous gênent. Où regardez-vous ?",
+ "propositions": [
+  "Droit dans les phares.",
+  "Vers le bord droit de la route.",
+  "Vers la gauche."
+ ],
+ "bonne": 1,
+ "explication": "Ralentissez et suivez le bord droit.",
+ "pourquoi_faux": [
+  "Vous serez ébloui pendant plusieurs secondes.",
+  null,
+  "C'est de là que vient la lumière."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Visibilité",
+  "lien": "https://www.awsr.be/securite-routiere/visibilite/",
+  "extrait": "regardez plutôt le bas-côté de la route ou à droite de la source lumineuse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "12-036",
+ "chapitre": 12,
+ "lecon": "12-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A37"
+  ],
+  "alt": "Triangle avec une manche à air."
+ },
+ "enonce": "Vous dépassez un camion par grand vent. Quand la voiture risque-t-elle d'être poussée ?",
+ "propositions": [
+  "Pendant que je suis derrière lui.",
+  "Jamais, le camion arrête le vent.",
+  "Juste après l'avoir dépassé."
+ ],
+ "bonne": 2,
+ "explication": "Le vent revient d'un coup quand vous quittez l'abri du camion. Tenez bien le volant.",
+ "pourquoi_faux": [
+  "Le camion vous cache encore du vent.",
+  "Il l'arrête seulement tant que vous êtes à côté.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Conditions météo",
+  "lien": "https://www.awsr.be/securite-routiere/conditions-meteo/",
+  "extrait": "ou après dépassement d’un poids lourd ou d’un car"
+ },
+ "date": "2026-12-27"
 }
 ]

@@ -700,5 +700,147 @@
   "extrait": "posséder les connaissances et l'habileté nécessaires"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "11-022",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": {
+  "type": "distance",
+  "val": [
+   "28 m",
+   "18 m"
+  ],
+  "alt": "Schéma d'arrêt : réaction 28 m, puis freinage 18 m. Conducteur fatigué."
+ },
+ "enonce": "Ce conducteur est fatigué. Après combien de mètres s'arrête-t-il ?",
+ "propositions": [
+  "46 mètres",
+  "18 mètres",
+  "28 mètres"
+ ],
+ "bonne": 0,
+ "explication": "28 + 18 = 46 mètres. Ici, la réaction est plus longue que le freinage.",
+ "pourquoi_faux": [
+  null,
+  "C'est seulement le freinage.",
+  "C'est seulement la réaction."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "Distance d’arrêt = distance de réaction + distance de freinage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-023",
+ "chapitre": 11,
+ "lecon": "11-2",
+ "difficulte": 2,
+ "image": {
+  "type": "distance",
+  "val": [
+   "28 m",
+   "18 m"
+  ],
+  "alt": "Schéma d'arrêt : réaction 28 m, puis freinage 18 m. Conducteur fatigué."
+ },
+ "enonce": "Bien reposé, il réagit deux fois plus vite. Combien de mètres gagne-t-il ?",
+ "propositions": [
+  "9 mètres",
+  "28 mètres",
+  "14 mètres"
+ ],
+ "bonne": 2,
+ "explication": "La moitié de 28 mètres, c'est 14 mètres.",
+ "pourquoi_faux": [
+  "C'est la moitié du freinage.",
+  "La réaction ne disparaît jamais.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "La distance de réaction correspond au nombre de mètres parcourus entre le moment où vous voyez le danger et celui où vous appuyez sur la pédale de frein"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-024",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "gsm"
+  ],
+  "alt": "Téléphone avec un écran allumé."
+ },
+ "enonce": "Le téléphone est posé sur vos genoux et vous roulez. Pouvez-vous taper une adresse ?",
+ "propositions": [
+  "Oui, je ne le tiens pas en main.",
+  "Non.",
+  "Oui, sur une route droite."
+ ],
+ "bonne": 1,
+ "explication": "Sans support fixé à la voiture, on ne touche pas l'appareil en roulant.",
+ "pourquoi_faux": [
+  "Il est interdit de le manipuler s'il n'est pas fixé dans un support.",
+  null,
+  "La route ne change pas l'interdiction."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 2°/2)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins qu’il ne soit fixé au véhicule dans un support destiné à cette fin"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "11-025",
+ "chapitre": 11,
+ "lecon": "11-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "gsm"
+  ],
+  "alt": "Téléphone avec un écran allumé."
+ },
+ "enonce": "Vous devez changer l'adresse du GPS. Quand le faites-vous ?",
+ "propositions": [
+  "Une fois garé à un endroit permis.",
+  "En roulant, d'une seule main.",
+  "Au feu rouge."
+ ],
+ "bonne": 0,
+ "explication": "Mettez l'adresse avant de partir, ou garez-vous.",
+ "pourquoi_faux": [
+  null,
+  "Vos yeux quittent la route.",
+  "Vous êtes encore dans la circulation."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 8.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Sauf lorsque son véhicule est à l’arrêt ou en stationnement"
+ },
+ "date": "2026-12-27"
 }
 ]

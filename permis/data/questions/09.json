@@ -1217,5 +1217,715 @@
   "extrait": "F7 Fin d'autoroute. Ce signal est placé à droite"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "09-031",
+ "chapitre": 9,
+ "lecon": "9-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A47"
+  ],
+  "alt": "Croix rouge et blanche double."
+ },
+ "enonce": "Un train vient de passer. Pourquoi attendez-vous encore avant d'avancer ?",
+ "propositions": [
+  "Pour laisser refroidir les rails.",
+  "Par politesse pour le conducteur du train.",
+  "Un deuxième train peut venir de l'autre côté."
+ ],
+ "bonne": 2,
+ "explication": "Cette croix annonce plusieurs voies. Le premier train peut cacher le second.",
+ "pourquoi_faux": [
+  "Les rails n'ont pas besoin de cela.",
+  "C'est une question de sécurité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4, A47",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A47. Passage à niveau à deux ou plusieurs voies"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-032",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F9"
+  ],
+  "alt": "Carré bleu avec une voiture vue de face."
+ },
+ "enonce": "Ce signal vous permet-il à lui seul de rouler à 120 km/h ?",
+ "propositions": [
+  "Non, cela dépend de la route.",
+  "Oui, comme sur une autoroute.",
+  "Oui, si je suis seul."
+ ],
+ "bonne": 0,
+ "explication": "Ce signal réserve la route aux véhicules à moteur. La limite dépend des bandes, de la séparation et des panneaux.",
+ "pourquoi_faux": [
+  null,
+  "Le 120 dépend du nombre de bandes et de la séparation.",
+  "Le trafic ne change pas la limite."
+ ],
+ "grave": true,
+ "grave_base": "Dépassement de la vitesse maximale (AR du 23 mars 1998, annexe 4, B)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F9",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F9. Route pour automobiles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-033",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F9"
+  ],
+  "alt": "Carré bleu avec une voiture vue de face."
+ },
+ "enonce": "Un cycliste peut-il prendre cette route ?",
+ "propositions": [
+  "Non.",
+  "Oui, tout à droite.",
+  "Oui, en semaine."
+ ],
+ "bonne": 0,
+ "explication": "Vélos, piétons et cyclomoteurs n'ont pas accès à une route pour automobiles.",
+ "pourquoi_faux": [
+  null,
+  "La route est réservée aux véhicules à moteur.",
+  "Aucun jour n'est prévu."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 22.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La circulation sur les routes pour automobiles est réservée aux véhicules à moteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-034",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F11"
+  ],
+  "alt": "Carré bleu avec une voiture, barré de rouge."
+ },
+ "enonce": "Après ce signal, qui pouvez-vous rencontrer sur la route ?",
+ "propositions": [
+  "Personne, car j'entre en ville.",
+  "Seulement des voitures.",
+  "Des cyclistes et des tracteurs."
+ ],
+ "bonne": 2,
+ "explication": "La route pour automobiles se termine. Des usagers plus lents peuvent être devant vous.",
+ "pourquoi_faux": [
+  "Ce signal n'annonce pas une agglomération.",
+  "Cette réserve vient justement de finir.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F11",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F11. Fin de route pour automobiles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-035",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Entrée d'un tunnel sur une route.",
+  "decor": "campagne",
+  "tunnel": true
+ },
+ "enonce": "Où est écrite la longueur d'un long tunnel ?",
+ "propositions": [
+  "Sur le sol, à l'entrée.",
+  "Sur un petit panneau, près du signal « tunnel ».",
+  "Nulle part."
+ ],
+ "bonne": 1,
+ "explication": "Le signal « tunnel » porte la longueur, et parfois le nom du tunnel.",
+ "pourquoi_faux": [
+  "La longueur n'est pas peinte sur la route.",
+  null,
+  "Elle est toujours indiquée pour les tunnels de plus de 500 m."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F8",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La longueur du tunnel est indiquée sur un panneau additionnel"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-036",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F52bis:100 m"
+  ],
+  "alt": "Panneau vert de tunnel : une personne qui court, une flèche et 100 m."
+ },
+ "enonce": "De quel côté et à quelle distance est la sortie de secours ?",
+ "propositions": [
+  "À droite, à 100 mètres.",
+  "À gauche, à 100 mètres.",
+  "À gauche, à 100 kilomètres."
+ ],
+ "bonne": 1,
+ "explication": "Ces panneaux montrent la sortie la plus proche. Dans un vrai danger, on y va à pied.",
+ "pourquoi_faux": [
+  "La flèche montre la gauche.",
+  null,
+  "La distance est écrite en mètres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F52bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Indication de l'issue de secours la plus proche dans la direction indiquée, dans les tunnels"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-037",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F62"
+  ],
+  "alt": "Panneau bleu avec un téléphone et les lettres SOS."
+ },
+ "enonce": "Pourquoi une borne d'appel aide-t-elle les secours à vous trouver ?",
+ "propositions": [
+  "Elle fait beaucoup de lumière.",
+  "Sa place est fixe et connue.",
+  "Elle vous filme jusqu'à la maison."
+ ],
+ "bonne": 1,
+ "explication": "Le 112 demande un lieu précis, et une borne d'appel en est un.",
+ "pourquoi_faux": [
+  "Ce n'est pas son but.",
+  null,
+  "Elle sert à appeler, pas à vous suivre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "112.be (SPF Intérieur)",
+  "article": "Comment appeler le 112",
+  "lien": "https://112.be/fr/how-call/comment-appeler-le-112",
+  "extrait": "carrefour, accès spécial, borne d’appel, etc."
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-038",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F95"
+  ],
+  "alt": "Panneau bleu : une route et une sortie vers une zone en damier."
+ },
+ "enonce": "À quoi sert la piste montrée par ce panneau ?",
+ "propositions": [
+  "À s'arrêter si les freins ne marchent plus.",
+  "À faire une pause.",
+  "À dépasser les camions."
+ ],
+ "bonne": 0,
+ "explication": "C'est une piste de détresse, souvent dans une descente. Son sol freine le véhicule.",
+ "pourquoi_faux": [
+  null,
+  "Une pause se fait sur une aire.",
+  "La piste ne mène nulle part."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F95",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F95. Piste de détresse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-039",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F95"
+  ],
+  "alt": "Panneau bleu : une route et une sortie vers une zone en damier."
+ },
+ "enonce": "Pouvez-vous vous y arrêter pour regarder votre GPS ?",
+ "propositions": [
+  "Oui, si personne n'arrive.",
+  "Oui, deux minutes.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Cette piste doit rester libre pour un vrai danger.",
+ "pourquoi_faux": [
+  "Un camion sans freins peut arriver d'un coup.",
+  "Elle doit rester libre tout le temps.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à tout endroit où il est manifestement susceptible de constituer un danger pour les autres usagers"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-040",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F98"
+  ],
+  "alt": "Panneau bleu : une route avec un emplacement marqué SOS sur le côté."
+ },
+ "enonce": "Que montre ce signal ?",
+ "propositions": [
+  "Un parking gratuit.",
+  "Un emplacement pour s'arrêter en cas de problème.",
+  "Un magasin."
+ ],
+ "bonne": 1,
+ "explication": "Le Code l'appelle « garage ». On en trouve dans les tunnels, parfois avec un téléphone et un extincteur.",
+ "pourquoi_faux": [
+  "Un parking est annoncé par un P.",
+  null,
+  "SOS veut dire « urgence »."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F98",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le garage est doté d'un téléphone d'appel d'urgence et d'un extincteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-041",
+ "chapitre": 9,
+ "lecon": "9-3",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F98"
+  ],
+  "alt": "Panneau bleu : une route avec un emplacement marqué SOS sur le côté."
+ },
+ "enonce": "Dans un tunnel, quand vous arrêtez-vous à cet endroit ?",
+ "propositions": [
+  "Quand ma voiture est en panne.",
+  "Pour prendre une photo.",
+  "Pour laisser refroidir mon café."
+ ],
+ "bonne": 0,
+ "explication": "Gardez cet endroit libre : une voiture en panne peut en avoir besoin.",
+ "pourquoi_faux": [
+  null,
+  "L'endroit doit rester libre pour une urgence.",
+  "Ce n'est pas une aire de repos."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F98",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le garage est doté d'un téléphone d'appel d'urgence et d'un extincteur"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-042",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à deux bandes, trafic arrêté. Vous êtes sur la bande de droite.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 170
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 150
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "v": 0,
+    "y": 70
+   },
+   {
+    "id": "j",
+    "type": "auto",
+    "couleur": "jaune",
+    "v": 1,
+    "y": 70
+   }
+  ]
+ },
+ "enonce": "Un bouchon se forme et vous êtes sur la bande de droite. De quel côté serrez-vous ?",
+ "propositions": [
+  "À gauche.",
+  "À droite.",
+  "Je reste au milieu de ma bande."
+ ],
+ "bonne": 1,
+ "explication": "Bande de gauche : à gauche. Bande de droite : à droite. Le couloir s'ouvre au milieu.",
+ "pourquoi_faux": [
+  "Vous fermeriez le couloir de secours.",
+  null,
+  "Il n'y aurait pas assez de place pour l'ambulance."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.8, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "les conducteurs qui circulent sur la bande de droite serrent à droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-043",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à deux bandes, trafic arrêté. Un couloir est ouvert entre les files.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.1,
+    "y": 190
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1.1,
+    "y": 170
+   },
+   {
+    "id": "v",
+    "type": "ambulance",
+    "nom": "Ambulance",
+    "v": 0.5,
+    "y": 70
+   }
+  ]
+ },
+ "enonce": "Une ambulance est passée dans le couloir de secours. Pouvez-vous la suivre ?",
+ "propositions": [
+  "Non.",
+  "Oui, pour sortir du bouchon.",
+  "Oui, à 50 mètres derrière."
+ ],
+ "bonne": 0,
+ "explication": "D'autres secours peuvent encore arriver. Restez à votre place.",
+ "pourquoi_faux": [
+  null,
+  "Le couloir est pour les secours seulement.",
+  "Aucune distance ne le permet."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.70",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l’espace libre entre deux bandes de circulation qui peut être utilisé par les véhicules prioritaires"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-044",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Bande d'insertion à droite d'une autoroute, votre voiture y roule.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   "D",
+   "c"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 2,
+    "y": 220
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 60
+   }
+  ]
+ },
+ "enonce": "À quoi sert cette longue bande avant d'entrer sur l'autoroute ?",
+ "propositions": [
+  "À prendre de la vitesse pour bien m'insérer.",
+  "À attendre à l'arrêt.",
+  "À dépasser par la droite."
+ ],
+ "bonne": 0,
+ "explication": "Roulez presque aussi vite que les autres, puis glissez-vous dans un espace libre.",
+ "pourquoi_faux": [
+  null,
+  "Partir de l'arrêt vers des voitures rapides est dangereux.",
+  "Elle sert à entrer, pas à dépasser."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 10.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "en circulant sans raison valable à une vitesse anormalement réduite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-045",
+ "chapitre": 9,
+ "lecon": "9-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Fin de la bande d'insertion, votre voiture y roule encore.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   "D",
+   "c"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 2,
+    "y": 120
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "Vous n'avez pas trouvé d'espace. Pouvez-vous continuer sur la bande d'arrêt d'urgence ?",
+ "propositions": [
+  "Oui, jusqu'à ce qu'on me laisse entrer.",
+  "Oui, sur 200 mètres.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Cherchez votre espace tôt et réglez votre vitesse. La bande d'urgence n'est pas une voie de secours pour s'insérer.",
+ "pourquoi_faux": [
+  "Rouler sur cette bande est interdit.",
+  "Cette distance n'existe pas dans le Code.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 3°/1)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Il est interdit de circuler sur la bande d’arrêt d’urgence"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "09-046",
+ "chapitre": 9,
+ "lecon": "9-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Voiture en panne sur la bande d'arrêt d'urgence. Le triangle est à 60 mètres derrière.",
+  "voies": [
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.86,
+    "y": 90
+   }
+  ],
+  "triangle": [
+   1.86,
+   225
+  ],
+  "mesures": [
+   {
+    "v": 1.1,
+    "y1": 115,
+    "y2": 222,
+    "t": "60 m"
+   }
+  ]
+ },
+ "enonce": "Autoroute : ce triangle est-il assez loin ?",
+ "propositions": [
+  "Oui, 30 mètres suffisent.",
+  "Oui, 50 mètres suffisent.",
+  "Non, il manque au moins 40 mètres."
+ ],
+ "bonne": 2,
+ "explication": "100 − 60 = 40 mètres. Marchez derrière la glissière et mettez le gilet.",
+ "pourquoi_faux": [
+  "30 mètres, c'est pour une route ordinaire.",
+  "Sur autoroute, il faut 100 mètres.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "de 100 mètres sur les autoroutes"
+ },
+ "date": "2026-12-27"
 }
 ]

@@ -706,5 +706,183 @@
   "extrait": "Si le véhicule est pourvu d'un dispositif antivol, celui-ci doit être utilisé."
  },
  "date": "2026-12-27"
+},
+{
+ "id": "01-021",
+ "chapitre": 1,
+ "lecon": "1-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C19"
+  ],
+  "alt": "Rond à bord rouge avec un piéton."
+ },
+ "enonce": "Un papa pousse une poussette. Ce signal le concerne-t-il ?",
+ "propositions": [
+  "Oui, il est un piéton.",
+  "Non, une poussette est un véhicule.",
+  "Non, les enfants sont acceptés."
+ ],
+ "bonne": 0,
+ "explication": "Pousser une poussette ou marcher, c'est pareil pour le Code.",
+ "pourquoi_faux": [
+  null,
+  "Le Code assimile la personne qui la pousse à un piéton.",
+  "Aucune exception n'est indiquée."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.46",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Sont assimilées aux piétons les personnes qui conduisent à la main une brouette, une voiture d'enfant"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-022",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "E3"
+  ],
+  "alt": "Rond bleu à bord rouge avec deux barres rouges en croix."
+ },
+ "enonce": "Un bouchon vous bloque devant ce signal. Êtes-vous en infraction ?",
+ "propositions": [
+  "Oui, je suis arrêté.",
+  "Non."
+ ],
+ "bonne": 1,
+ "explication": "Vous attendez dans la file. Ce n'est pas un arrêt pour prendre une personne ou un objet.",
+ "pourquoi_faux": [
+  "Au sens du Code, l'arrêt sert à faire monter ou décharger.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.22",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "immobilisé pendant le temps requis pour l'embarquement ou le débarquement de personnes ou de choses"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-023",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture attend le long d'une ligne jaune discontinue.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "jaune",
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 150
+   }
+  ]
+ },
+ "enonce": "Vous attendez dans la voiture pendant qu'un ami fait ses courses. Pour le Code, que faites-vous ?",
+ "propositions": [
+  "Je suis à l'arrêt.",
+  "Je stationne.",
+  "Je circule encore."
+ ],
+ "bonne": 1,
+ "explication": "Rester au volant ne change rien. Le long d'une ligne jaune discontinue, c'est interdit.",
+ "pourquoi_faux": [
+  "L'arrêt dure juste le temps de monter, descendre ou charger.",
+  null,
+  "La voiture est immobile."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.23",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "véhicule en stationnement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "01-024",
+ "chapitre": 1,
+ "lecon": "1-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture est immobile devant l'entrée d'un garage.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "garages": [
+   {
+    "x": 276,
+    "y": 150,
+    "w": 60
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.05,
+    "y": 150
+   }
+  ]
+ },
+ "enonce": "Vous restez dix minutes au volant devant ce garage, sans charger ni déposer personne. Est-ce permis ?",
+ "propositions": [
+  "Oui, je suis au volant.",
+  "Oui, moins de 15 minutes, c'est un arrêt.",
+  "Non, c'est du stationnement."
+ ],
+ "bonne": 2,
+ "explication": "L'arrêt sert à faire monter, descendre, charger ou décharger. Le reste est du stationnement.",
+ "pourquoi_faux": [
+  "Être au volant ne suffit pas pour parler d'arrêt.",
+  "Le Code ne donne pas de durée.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.22",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "immobilisé pendant le temps requis pour l'embarquement ou le débarquement"
+ },
+ "date": "2026-12-27"
 }
 ]

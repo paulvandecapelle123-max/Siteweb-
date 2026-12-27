@@ -1374,5 +1374,991 @@
   "extrait": "plus de vingt-quatre heures consécutives sur la voie publique des véhicules à moteur hors d'état de circuler et des remorques"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "08-032",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "E3",
+   "FB"
+  ],
+  "alt": "Rond bleu à bord rouge avec deux barres, et une flèche noire vers le bas."
+ },
+ "enonce": "Après ce signal, pouvez-vous vous arrêter sur un passage pour piétons ?",
+ "propositions": [
+  "Oui, l'interdiction est terminée.",
+  "Non."
+ ],
+ "bonne": 1,
+ "explication": "Le signal met fin à une interdiction locale. Les règles générales restent.",
+ "pourquoi_faux": [
+  "S'arrêter sur un passage est toujours interdit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sur les passages pour piétons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-033",
+ "chapitre": 8,
+ "lecon": "8-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "E9a",
+   "ADD:Payant"
+  ],
+  "alt": "Rectangle bleu avec un P, et le texte « payant »."
+ },
+ "enonce": "Que devez-vous chercher en vous garant ici ?",
+ "propositions": [
+  "Un disque bleu à coller.",
+  "Un agent à payer en main propre.",
+  "Le parcomètre ou les indications de paiement."
+ ],
+ "bonne": 2,
+ "explication": "Le mot « payant » veut dire que le stationnement se paie.",
+ "pourquoi_faux": [
+  "Le disque sert en zone bleue.",
+  "On paie à un appareil ou selon les indications sur place.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 27.3.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le stationnement est régi suivant les modalités et conditions mentionnées sur ces appareils"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-034",
+ "chapitre": 8,
+ "lecon": "8-4",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "disque:10.5"
+  ],
+  "alt": "Disque de stationnement bleu."
+ },
+ "enonce": "Une place « P » montre aussi ce disque. Que devez-vous faire ?",
+ "propositions": [
+  "Payer au parcomètre.",
+  "Mettre mon disque derrière le pare-brise.",
+  "Rien, c'est une décoration."
+ ],
+ "bonne": 1,
+ "explication": "Le disque montre votre heure d'arrivée. Il doit être bien visible.",
+ "pourquoi_faux": [
+  "Le paiement est indiqué par le mot « payant ».",
+  null,
+  "Le dessin du disque rend son usage obligatoire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 70.2.1, 3°, b",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "indique que la durée du stationnement est limitée et que l'usage du disque est obligatoire"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-035",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "vertical": true,
+  "codes": [
+   "E9a",
+   "ADDH"
+  ],
+  "alt": "Rectangle bleu avec un P, et un fauteuil roulant."
+ },
+ "enonce": "Votre grand-mère a la carte de stationnement. Elle reste chez elle. Pouvez-vous utiliser sa carte ?",
+ "propositions": [
+  "Non.",
+  "Oui, si je la pose bien en vue.",
+  "Oui, pour une course rapide."
+ ],
+ "bonne": 0,
+ "explication": "La place est pour les véhicules utilisés par la personne handicapée. Avec votre grand-mère à bord, oui.",
+ "pourquoi_faux": [
+  null,
+  "La carte sert quand la voiture transporte la personne.",
+  "Le temps ne change rien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 27bis",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sont réservés aux véhicules utilisés par les personnes handicapées qui sont titulaires de la carte spéciale"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-036",
+ "chapitre": 8,
+ "lecon": "8-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "ZE9a"
+  ],
+  "alt": "Panneau blanc ZONE avec un P bleu et un disque."
+ },
+ "enonce": "Vous êtes entré dans la zone bleue et vous passez un carrefour. La règle du disque vaut-elle encore ?",
+ "propositions": [
+  "Oui.",
+  "Non, elle s'arrête au premier carrefour."
+ ],
+ "bonne": 0,
+ "explication": "Une zone dure jusqu'à son panneau de fin, même après plusieurs carrefours.",
+ "pourquoi_faux": [
+  null,
+  "C'est vrai pour un signal seul, pas pour une zone."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 65.5, 6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "La réglementation a effet dans toute la zone ainsi délimitée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-037",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F87"
+  ],
+  "alt": "Carré bleu avec une bosse blanche."
+ },
+ "enonce": "Pouvez-vous vous arrêter sur ce dispositif pour sortir une valise ?",
+ "propositions": [
+  "Oui, si c'est rapide.",
+  "Non.",
+  "Oui, avec les quatre clignotants."
+ ],
+ "bonne": 1,
+ "explication": "L'arrêt et le stationnement sont interdits sur un dispositif surélevé, sauf règle locale.",
+ "pourquoi_faux": [
+  "L'arrêt est interdit, même court.",
+  null,
+  "Ils ne donnent aucun droit."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 11°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sur les dispositifs surélevés, sauf réglementation locale"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-038",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture est arrêtée avant un passage pour piétons. Une mesure indique 3 m.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   80
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 165
+   }
+  ],
+  "mesures": [
+   {
+    "v": 0.3,
+    "y1": 98,
+    "y2": 139,
+    "t": "3 m"
+   }
+  ]
+ },
+ "enonce": "Vous êtes à 3 mètres avant le passage. Pouvez-vous faire monter quelqu'un rapidement ?",
+ "propositions": [
+  "Non.",
+  "Oui, un arrêt court est permis."
+ ],
+ "bonne": 0,
+ "explication": "Avant un passage pour piétons, la règle vaut pour l'arrêt et pour le stationnement.",
+ "pourquoi_faux": [
+  null,
+  "L'arrêt aussi est interdit à moins de 5 mètres avant le passage."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sur la chaussée à moins de 5 mètres en deçà de ces passages"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-039",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une camionnette est garée tout près d'un passage pour piétons.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   80
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.6,
+    "y": 250
+   },
+   {
+    "id": "c",
+    "type": "camion",
+    "couleur": "grise",
+    "v": 1.2,
+    "y": 155
+   }
+  ]
+ },
+ "enonce": "Pourquoi est-il interdit de se garer juste avant un passage pour piétons ?",
+ "propositions": [
+  "Pour garder de la place aux magasins.",
+  "La voiture cache les piétons, surtout les enfants.",
+  "Pour que la route reste propre."
+ ],
+ "bonne": 1,
+ "explication": "Un enfant derrière une voiture est invisible, et il ne vous voit pas non plus.",
+ "pourquoi_faux": [
+  "La règle protège les piétons.",
+  null,
+  "Cela n'a rien à voir."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Angle mort",
+  "lien": "https://www.awsr.be/securite-routiere/angle-mort/",
+  "extrait": "Un véhicule en stationnement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-040",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture est garée avant un passage pour piétons. Une mesure indique 6 m.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   80
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 190
+   }
+  ],
+  "mesures": [
+   {
+    "v": 0.3,
+    "y1": 98,
+    "y2": 164,
+    "t": "6 m"
+   }
+  ]
+ },
+ "enonce": "Vous êtes à 6 mètres avant le passage. La distance est-elle suffisante ?",
+ "propositions": [
+  "Non, il faut 15 mètres.",
+  "Oui, mais je vérifie aussi les autres règles.",
+  "Oui, donc je peux toujours stationner ici."
+ ],
+ "bonne": 1,
+ "explication": "5 mètres suffisent pour le passage. Regardez encore les panneaux et les lignes.",
+ "pourquoi_faux": [
+  "15 mètres, c'est pour un arrêt de bus.",
+  null,
+  "Un panneau ou une ligne jaune peut encore l'interdire."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins de 5 mètres en deçà de ces passages"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-041",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Votre voiture est garée juste après un passage pour piétons, sans le toucher.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   200
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 130
+   }
+  ]
+ },
+ "enonce": "Vous êtes juste après le passage, sans toucher les bandes. La règle des 5 mètres s'applique-t-elle ?",
+ "propositions": [
+  "Non, elle vaut avant le passage.",
+  "Oui, des deux côtés."
+ ],
+ "bonne": 0,
+ "explication": "Après le passage, vérifiez les panneaux. Aucune roue ne peut toucher les bandes blanches.",
+ "pourquoi_faux": [
+  null,
+  "Le Code dit « en deçà », c'est-à-dire avant."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins de 5 mètres en deçà de ces passages"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-042",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une camionnette est garée au coin d'un carrefour.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "carrefour": 75,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0.7,
+    "y": 255
+   },
+   {
+    "id": "c",
+    "type": "camion",
+    "couleur": "grise",
+    "v": 1.2,
+    "y": 160
+   }
+  ]
+ },
+ "enonce": "Pourquoi ne se gare-t-on pas au coin d'un carrefour ?",
+ "propositions": [
+  "Pour laisser la place aux motos.",
+  "Parce que le coin est toujours privé.",
+  "Les autres ne voient plus qui arrive."
+ ],
+ "bonne": 2,
+ "explication": "Une voiture au coin cache les piétons et les véhicules. Gardez 5 mètres.",
+ "pourquoi_faux": [
+  "Les motos ne peuvent pas s'y garer non plus.",
+  "C'est une question de sécurité.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 7°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "aux abords des carrefours, à moins de 5 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-043",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec un panneau d'arrêt de bus. Votre voiture est à 10 m avant le panneau.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "panneaux": [
+   {
+    "code": "ADD:BUS",
+    "x": 300,
+    "y": 65,
+    "h": 20
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 215
+   }
+  ],
+  "mesures": [
+   {
+    "v": 0.3,
+    "y1": 78,
+    "y2": 190,
+    "t": "10 m"
+   }
+  ]
+ },
+ "enonce": "Pouvez-vous vous arrêter ici un instant pour déposer un ami ?",
+ "propositions": [
+  "Non, l'arrêt court est toujours interdit ici.",
+  "Oui, si je ne gêne pas le bus."
+ ],
+ "bonne": 1,
+ "explication": "Ici, le Code interdit de stationner. Un arrêt court reste possible s'il ne gêne personne.",
+ "pourquoi_faux": [
+  "À moins de 15 mètres, le Code interdit le stationnement.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 25.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins de 15 mètres de part et d'autre d'un panneau indiquant un arrêt d'autobus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-044",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec un panneau d'arrêt de bus. Votre voiture est à 12 m après le panneau.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "panneaux": [
+   {
+    "code": "ADD:BUS",
+    "x": 300,
+    "y": 205,
+    "h": 20
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 85
+   }
+  ],
+  "mesures": [
+   {
+    "v": 0.3,
+    "y1": 112,
+    "y2": 215,
+    "t": "12 m"
+   }
+  ]
+ },
+ "enonce": "Vous êtes garé 12 mètres après le panneau du bus. Est-ce permis ?",
+ "propositions": [
+  "Oui, le bus s'arrête avant moi.",
+  "Non.",
+  "Oui, 10 mètres suffisent."
+ ],
+ "bonne": 1,
+ "explication": "15 mètres de chaque côté du panneau.",
+ "pourquoi_faux": [
+  "La règle vaut avant et après le panneau.",
+  null,
+  "Il faut 15 mètres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 25.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins de 15 mètres de part et d'autre d'un panneau indiquant un arrêt d'autobus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-045",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec un panneau d'arrêt de bus. Votre voiture est à 12 m après le panneau.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "panneaux": [
+   {
+    "code": "ADD:BUS",
+    "x": 300,
+    "y": 205,
+    "h": 20
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 85
+   }
+  ],
+  "mesures": [
+   {
+    "v": 0.3,
+    "y1": 112,
+    "y2": 215,
+    "t": "12 m"
+   }
+  ]
+ },
+ "enonce": "Vous avancez encore de 4 mètres. Êtes-vous assez loin du panneau du bus ?",
+ "propositions": [
+  "Oui, je suis à 16 mètres.",
+  "Non, je suis à 8 mètres.",
+  "Non, il faut 20 mètres."
+ ],
+ "bonne": 0,
+ "explication": "12 + 4 = 16 mètres. C'est plus que 15.",
+ "pourquoi_faux": [
+  null,
+  "Vous vous éloignez : on ajoute.",
+  "20 mètres, c'est avant un feu."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 25.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins de 15 mètres de part et d'autre d'un panneau indiquant un arrêt d'autobus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-046",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus. À côté de votre voiture garée, il reste 2,70 m de passage.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.05,
+    "y": 150
+   }
+  ],
+  "mesures": [
+   {
+    "y": 215,
+    "v1": -0.45,
+    "v2": 0.78,
+    "t": "2,70 m"
+   }
+  ]
+ },
+ "enonce": "Il reste 2,70 mètres de passage. Combien manque-t-il ?",
+ "propositions": [
+  "30 centimètres",
+  "Rien, c'est assez.",
+  "1 mètre"
+ ],
+ "bonne": 0,
+ "explication": "Le passage libre doit être d'au moins 3 mètres.",
+ "pourquoi_faux": [
+  null,
+  "Il faut au moins 3 mètres.",
+  "3,00 − 2,70 = 0,30 mètre."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 25.1, 7°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "serait réduite à moins de 3 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-047",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 3,
+ "image": {
+  "type": "route",
+  "alt": "Rue vue du dessus. À côté de votre voiture garée, il reste 3,20 m de passage.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.05,
+    "y": 150
+   }
+  ],
+  "mesures": [
+   {
+    "y": 215,
+    "v1": -0.45,
+    "v2": 0.78,
+    "t": "3,20 m"
+   }
+  ]
+ },
+ "enonce": "Il reste 3,20 mètres de passage. Êtes-vous certain de pouvoir stationner ?",
+ "propositions": [
+  "Oui, la largeur suffit toujours.",
+  "Non, il faut 5 mètres de passage.",
+  "Non, je vérifie encore les autres règles."
+ ],
+ "bonne": 2,
+ "explication": "La largeur est bonne. Regardez aussi les panneaux, les garages et les distances.",
+ "pourquoi_faux": [
+  "Un garage, un panneau ou un carrefour peut l'interdire.",
+  "Il faut 3 mètres.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 25.1, 7°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "la largeur du passage libre sur la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-048",
+ "chapitre": 8,
+ "lecon": "8-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Rue avec l'entrée d'un garage. Votre voiture est garée tout près.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "garages": [
+   {
+    "x": 276,
+    "y": 80,
+    "w": 60
+   }
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 190
+   }
+  ]
+ },
+ "enonce": "Vous vous garez près de l'entrée d'un garage. Que devez-vous laisser libre ?",
+ "propositions": [
+  "Seulement la porte de la maison.",
+  "L'entrée et la sortie de voitures.",
+  "Rien, si je reviens vite."
+ ],
+ "bonne": 1,
+ "explication": "On ne stationne pas devant un garage et on n'empêche pas une voiture de sortir.",
+ "pourquoi_faux": [
+  "Une voiture doit pouvoir entrer et sortir.",
+  null,
+  "Le temps ne change pas la règle."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 25.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à tout endroit où le véhicule empêcherait l'accès à un autre véhicule ou son dégagement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-049",
+ "chapitre": 8,
+ "lecon": "8-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "L'avant de votre voiture est posé sur un passage pour piétons.",
+  "lignes": [
+   null
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "zebras": [
+   110
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 150
+   }
+  ]
+ },
+ "enonce": "L'avant de votre voiture est sur le passage. Pouvez-vous décharger un paquet ?",
+ "propositions": [
+  "Non, je déplace toute la voiture.",
+  "Oui, le reste est en dehors.",
+  "Oui, si je fais vite."
+ ],
+ "bonne": 0,
+ "explication": "Une personne en fauteuil roulant serait obligée de contourner la voiture sur la chaussée.",
+ "pourquoi_faux": [
+  null,
+  "Aucune partie ne peut être sur le passage.",
+  "L'arrêt y est interdit, même court."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 24, 4°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sur les passages pour piétons"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "08-050",
+ "chapitre": 8,
+ "lecon": "8-1",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Rue à deux sens vue du dessus, avec votre voiture dans la bande de droite.",
+  "lignes": [
+   "D"
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 230
+   }
+  ]
+ },
+ "enonce": "Dans une rue à deux sens, de quel côté vous rangez-vous ?",
+ "propositions": [
+  "Du côté où il y a de la place.",
+  "À gauche seulement.",
+  "À droite, dans mon sens de marche."
+ ],
+ "bonne": 2,
+ "explication": "Rue à deux sens : à droite. Rue à sens unique : à droite ou à gauche.",
+ "pourquoi_faux": [
+  "À gauche, votre voiture serait à contresens.",
+  "La gauche est permise dans une rue à sens unique.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 23.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "A droite par rapport au sens de sa marche"
+ },
+ "date": "2026-12-27"
 }
 ]

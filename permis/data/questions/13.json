@@ -667,5 +667,316 @@
   "extrait": "6° masquer les feux, les catadioptres et le numéro d'immatriculation"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "13-021",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "valise:75 kg",
+   "valise:75 kg"
+  ],
+  "alt": "Deux valises de 75 kg.",
+  "lettres": true
+ },
+ "enonce": "La voiture pèse 1.690 kg en ce moment. Son maximum est de 1.800 kg. Pouvez-vous ajouter ces 150 kg ?",
+ "propositions": [
+  "Non, il reste seulement 110 kg.",
+  "Oui, il reste 200 kg.",
+  "Oui, les bagages ne comptent pas."
+ ],
+ "bonne": 0,
+ "explication": "1.690 + 150 = 1.840 kg : c'est 40 kg de trop.",
+ "pourquoi_faux": [
+  null,
+  "1.800 − 1.690 = 110 kg.",
+  "Tout ce qui est dans la voiture compte."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 45.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le chargement d'un véhicule doit être disposé"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-022",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": null,
+ "enonce": "Trois amis montent dans la voiture. Leur poids compte-t-il pour la masse maximale ?",
+ "propositions": [
+  "Non, seuls les bagages comptent.",
+  "Non, si le trajet est court.",
+  "Oui, avec les bagages."
+ ],
+ "bonne": 2,
+ "explication": "La masse en charge, c'est la voiture, le conducteur, les passagers et le chargement.",
+ "pourquoi_faux": [
+  "Le poids réel comprend aussi les personnes.",
+  "La distance ne change pas le poids.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 2.31",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "l'ensemble de la tare du véhicule et de la masse de son chargement, du conducteur et de toute autre personne transportée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-023",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "valise:5 kg",
+   "valise:25 kg"
+  ],
+  "alt": "Deux valises : A de 5 kg, B de 25 kg.",
+  "lettres": true
+ },
+ "enonce": "Quelle valise mettez-vous en bas, contre les sièges ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "Le plus lourd en bas et contre le dossier : au freinage, il bouge moins.",
+ "pourquoi_faux": [
+  "La légère peut aller au-dessus ou à côté.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 45.1, 5°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "compromettre la stabilité du véhicule"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-024",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "valise:25 kg"
+  ],
+  "alt": "Une valise de 25 kg."
+ },
+ "enonce": "Comment évitez-vous que les bagages bougent quand vous freinez ?",
+ "propositions": [
+  "Je freine toujours très doucement.",
+  "Je les pose sur la plage arrière.",
+  "Je les cale et je les attache."
+ ],
+ "bonne": 2,
+ "explication": "Un objet libre devient dangereux au premier coup de frein.",
+ "pourquoi_faux": [
+  "Un freinage d'urgence peut arriver à tout moment.",
+  "Ils partiraient vers l'avant au freinage.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "État du véhicule",
+  "lien": "https://www.awsr.be/securite-routiere/etat-du-vehicule/",
+  "extrait": "peuvent devenir de véritables projectiles"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-025",
+ "chapitre": 13,
+ "lecon": "13-3",
+ "difficulte": 1,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "valise:5 kg"
+  ],
+  "alt": "Une valise de 5 kg."
+ },
+ "enonce": "Cette valise est légère. Pouvez-vous la poser libre sur la plage arrière ?",
+ "propositions": [
+  "Oui, elle ne pèse que 5 kg.",
+  "Non, elle serait projetée au freinage.",
+  "Oui, si je roule en ville."
+ ],
+ "bonne": 1,
+ "explication": "À 120 km/h, une simple canette frappe comme près de 10 kilos.",
+ "pourquoi_faux": [
+  "En cas de choc, son poids est multiplié.",
+  null,
+  "Un choc en ville suffit."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "État du véhicule",
+  "lien": "https://www.awsr.be/securite-routiere/etat-du-vehicule/",
+  "extrait": "Une simple canette pèse par exemple près de 10 kilos à une vitesse de 120 km/h"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-026",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "siege:face"
+  ],
+  "alt": "Siège enfant face à la route."
+ },
+ "enonce": "Vous achetez un siège pour votre enfant. Que regardez-vous dans la notice ?",
+ "propositions": [
+  "La taille et le poids prévus.",
+  "Seulement la couleur.",
+  "Seulement l'âge écrit sur la boîte."
+ ],
+ "bonne": 0,
+ "explication": "Le siège doit convenir à votre enfant et pouvoir être fixé dans votre voiture.",
+ "pourquoi_faux": [
+  null,
+  "La couleur ne protège pas.",
+  "Deux enfants du même âge peuvent être très différents."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.1.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doivent être transportés dans un dispositif de retenue pour enfants qui leur est adapté"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-027",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "siege:dos"
+  ],
+  "alt": "Siège bébé dos à la route."
+ },
+ "enonce": "Vous avez désactivé l'airbag. Comment savez-vous que cela a marché ?",
+ "propositions": [
+  "Je regarde le témoin et le manuel de la voiture.",
+  "J'attends un choc.",
+  "Je secoue le siège."
+ ],
+ "bonne": 0,
+ "explication": "Le manuel de votre voiture montre où est le témoin. Vérifiez-le avant chaque départ.",
+ "pourquoi_faux": [
+  null,
+  "Ce serait beaucoup trop tard.",
+  "Cela n'agit pas sur l'airbag."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 35.1.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à moins que ce coussin ait été désactivé"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-028",
+ "chapitre": 13,
+ "lecon": "13-2",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "siege:dos"
+  ],
+  "alt": "Siège bébé dos à la route."
+ },
+ "enonce": "Impossible de désactiver l'airbag avant. Où mettez-vous ce siège ?",
+ "propositions": [
+  "À l'avant, en reculant le siège.",
+  "À l'avant, si le trajet est court.",
+  "À l'arrière."
+ ],
+ "bonne": 2,
+ "explication": "Avec un airbag actif, un siège dos à la route est interdit à l'avant.",
+ "pourquoi_faux": [
+  "L'airbag reste mortel pour le bébé.",
+  "Un accident peut arriver partout.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Sièges auto",
+  "lien": "https://www.awsr.be/securite-routiere/sieges-auto/",
+  "extrait": "Si pour diverses raisons, il vous est impossible de désactiver l’airbag"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "13-029",
+ "chapitre": 13,
+ "lecon": "13-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "ceinture"
+  ],
+  "alt": "Passager avec la ceinture attachée."
+ },
+ "enonce": "Lors d'un choc de face, dans quel sens part un passager sans ceinture ?",
+ "propositions": [
+  "Vers l'arrière.",
+  "Vers l'avant.",
+  "Il reste à sa place."
+ ],
+ "bonne": 1,
+ "explication": "Le corps continue à la vitesse de la voiture. La ceinture le retient.",
+ "pourquoi_faux": [
+  "La voiture s'arrête, mais le corps continue.",
+  null,
+  "Rien ne le retient."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Vitesse",
+  "lien": "https://www.awsr.be/securite-routiere/vitesse/",
+  "extrait": "les objets et les personnes dans l’habitacle d’une voiture deviennent de vrais projectiles lors d’une collision s’ils ne sont pas attachés"
+ },
+ "date": "2026-12-27"
 }
 ]

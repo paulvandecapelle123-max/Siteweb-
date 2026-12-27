@@ -1391,5 +1391,150 @@
   "extrait": "changer de bande de circulation ou de file en application du principe de la tirette"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "07-031",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D1"
+  ],
+  "alt": "Rond bleu avec une flèche."
+ },
+ "enonce": "Un signal comme celui-ci vous oblige à tourner. Devez-vous mettre le clignotant ?",
+ "propositions": [
+  "Non, tout le monde sait que je tourne.",
+  "Oui."
+ ],
+ "bonne": 1,
+ "explication": "Dès que vous changez de direction, vous l'annoncez à temps.",
+ "pourquoi_faux": [
+  "Un piéton ou un cycliste ne voit pas forcément le signal.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 13",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le conducteur doit indiquer son intention suffisamment à temps"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-032",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 1,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "D3"
+  ],
+  "alt": "Rond bleu avec une flèche tout droit et une flèche à droite."
+ },
+ "enonce": "Vous choisissez la flèche de droite. Quel clignotant mettez-vous ?",
+ "propositions": [
+  "Le gauche.",
+  "Aucun.",
+  "Le droit."
+ ],
+ "bonne": 2,
+ "explication": "Tourner à droite : clignotant droit, avant de tourner.",
+ "pourquoi_faux": [
+  "Il annoncerait le contraire.",
+  "Tourner doit toujours être annoncé.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.2, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "indiquer son intention suffisamment à temps au moyen des feux indicateurs de direction de droite"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-033",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F21"
+  ],
+  "alt": "Panneau bleu avec une flèche blanche à deux pointes."
+ },
+ "enonce": "Vous choisissez de passer à gauche de l'obstacle. Que faites-vous d'abord ?",
+ "propositions": [
+  "Je me déporte aussitôt.",
+  "Je freine fort.",
+  "Je regarde derrière et à côté, puis j'annonce."
+ ],
+ "bonne": 2,
+ "explication": "Le panneau permet les deux côtés, mais vous devez vous déplacer sans danger.",
+ "pourquoi_faux": [
+  "Une voiture ou un vélo peut être à côté de vous.",
+  "Ceux qui suivent seraient surpris.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 13",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "nécessitant un déplacement latéral"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "07-034",
+ "chapitre": 7,
+ "lecon": "7-2",
+ "difficulte": 1,
+ "image": {
+  "type": "carrefour",
+  "alt": "Vous arrivez à un carrefour et vous allez tourner à gauche.",
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "type": "auto",
+    "couleur": "bleue",
+    "de": "S",
+    "vers": "W"
+   }
+  ]
+ },
+ "enonce": "Quel clignotant mettez-vous ?",
+ "propositions": [
+  "Le droit.",
+  "Le gauche, une fois que j'ai tourné.",
+  "Le gauche, avant de tourner."
+ ],
+ "bonne": 2,
+ "explication": "Le clignotant prévient les autres avant le mouvement.",
+ "pourquoi_faux": [
+  "Il annonce le contraire.",
+  "Il faut l'annoncer à temps.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 19.3, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "indiquer son intention suffisamment à temps au moyen des feux indicateurs de direction de gauche"
+ },
+ "date": "2026-12-27"
 }
 ]

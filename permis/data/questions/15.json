@@ -411,5 +411,268 @@
   "extrait": "prend la fuite pour échapper aux constatations utiles, même si l'accident n'est pas imputable à sa faute"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "15-012",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F23b:A54"
+  ],
+  "alt": "Rectangle blanc avec A54 en noir."
+ },
+ "enonce": "Vous appelez les secours depuis cette route. Que dites-vous de plus que le numéro ?",
+ "propositions": [
+  "La direction et la borne la plus proche.",
+  "Rien, le numéro suffit.",
+  "Le nom de ma rue à la maison."
+ ],
+ "bonne": 0,
+ "explication": "Exemple : « A54, en direction de Charleroi, borne 12 ». Les secours arrivent alors du bon côté.",
+ "pourquoi_faux": [
+  null,
+  "La route est longue et elle a deux sens.",
+  "Les secours doivent savoir où vous êtes maintenant."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "112.be (SPF Intérieur)",
+  "article": "Comment appeler le 112",
+  "lien": "https://112.be/fr/how-call/comment-appeler-le-112",
+  "extrait": "Donnez l’adresse exacte où les services de secours doivent se rendre (ville, rue, numéro, carrefour, accès spécial, borne d’appel, etc.)"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-013",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F55"
+  ],
+  "alt": "Panneau bleu avec une croix rouge sur fond blanc."
+ },
+ "enonce": "Une personne est gravement blessée. Que faites-vous en premier pour avoir de l'aide ?",
+ "propositions": [
+  "Je cherche d'abord ce poste.",
+  "J'appelle le 112.",
+  "J'attends que quelqu'un d'autre appelle."
+ ],
+ "bonne": 1,
+ "explication": "Le 112 est gratuit et fonctionne dans toute l'Europe.",
+ "pourquoi_faux": [
+  "Vous perdez du temps.",
+  null,
+  "Personne ne le fera peut-être."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "112.be (SPF Intérieur)",
+  "article": "Comment appeler le 112",
+  "lien": "https://112.be/fr/how-call/comment-appeler-le-112",
+  "extrait": "Formez le numéro 112 pour les pompiers, une ambulance ou la police"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-014",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Voiture en panne au bord d'une route. Le triangle est à 20 mètres derrière.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 90
+   }
+  ],
+  "triangle": [
+   1,
+   225
+  ],
+  "mesures": [
+   {
+    "v": 0.4,
+    "y1": 115,
+    "y2": 222,
+    "t": "20 m"
+   }
+  ]
+ },
+ "enonce": "Route ordinaire, hors agglomération : de combien de mètres éloignez-vous le triangle ?",
+ "propositions": [
+  "Rien, c'est assez.",
+  "80 mètres de plus.",
+  "Au moins 10 mètres de plus."
+ ],
+ "bonne": 2,
+ "explication": "30 − 20 = 10 mètres.",
+ "pourquoi_faux": [
+  "Il faut au moins 30 mètres.",
+  "100 mètres, c'est pour l'autoroute.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à une distance minimale de 30 mètres sur les voies ordinaires"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-015",
+ "chapitre": 15,
+ "lecon": "15-1",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne avec un virage.",
+  "decor": "campagne",
+  "panneaux": [
+   "A1b"
+  ]
+ },
+ "enonce": "Vous êtes en panne juste après un virage. Où mettez-vous le triangle ?",
+ "propositions": [
+  "Dans le virage, caché par les arbres.",
+  "Avant le virage, pour qu'on le voie à temps.",
+  "Contre la voiture."
+ ],
+ "bonne": 1,
+ "explication": "Le triangle doit être visible à environ 50 mètres. Éloignez-le autant qu'il le faut.",
+ "pourquoi_faux": [
+  "Personne ne le verrait assez tôt.",
+  null,
+  "Les autres le verraient trop tard."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 51.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "de sorte qu'il soit visible à une distance d'environ 50 mètres"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-016",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Deux voitures accidentées sur une route.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "v": 1,
+    "y": 70,
+    "rot": 25
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0.8,
+    "y": 115,
+    "rot": -30
+   },
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1.1,
+    "y": 245
+   }
+  ]
+ },
+ "enonce": "Vous arrivez en premier sur un accident avec blessés. Que faites-vous d'abord ?",
+ "propositions": [
+  "Je protège les lieux, puis j'appelle le 112.",
+  "Je m'arrête au milieu, sans signaler.",
+  "Je prends des photos."
+ ],
+ "bonne": 0,
+ "explication": "Garez-vous en sécurité, signalez le danger, appelez le 112, puis aidez les blessés.",
+ "pourquoi_faux": [
+  null,
+  "Vous créez un deuxième accident.",
+  "Les blessés passent avant tout."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 52.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit prendre les mesures nécessaires pour garantir la sécurité et la fluidité de la circulation"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "15-017",
+ "chapitre": 15,
+ "lecon": "15-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F23a:N 4"
+  ],
+  "alt": "Rectangle bleu avec N 4 en blanc."
+ },
+ "enonce": "Accident sur cette route, à la borne 62, en allant vers Namur. Que dites-vous au 112 ?",
+ "propositions": [
+  "N4, borne 62, direction Namur.",
+  "Seulement « sur la N4 ».",
+  "Seulement « près de Namur »."
+ ],
+ "bonne": 0,
+ "explication": "Route, borne et direction : avec ces trois informations, on vous trouve vite.",
+ "pourquoi_faux": [
+  null,
+  "La route est très longue.",
+  "Les secours perdraient du temps à chercher."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "112.be (SPF Intérieur)",
+  "article": "Comment appeler le 112",
+  "lien": "https://112.be/fr/how-call/comment-appeler-le-112",
+  "extrait": "Donnez l’adresse exacte où les services de secours doivent se rendre"
+ },
+ "date": "2026-12-27"
 }
 ]

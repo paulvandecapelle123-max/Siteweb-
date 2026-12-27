@@ -1469,5 +1469,572 @@
   "extrait": "Il doit laisser une distance latérale d'au moins un mètre entre son véhicule et le cycliste"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "06-031",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "A39"
+  ],
+  "alt": "Triangle avec deux flèches en sens contraires."
+ },
+ "enonce": "Après ce signal, vous roulez encore sur la moitié gauche. Quel est le danger ?",
+ "propositions": [
+  "Aucun, la rue est à sens unique.",
+  "Je peux être dépassé par la droite.",
+  "Une voiture peut arriver en face."
+ ],
+ "bonne": 2,
+ "explication": "La circulation passe à deux sens. Restez à droite, et regardez en face avant de dépasser.",
+ "pourquoi_faux": [
+  "Le sens unique se termine justement ici.",
+  "Le vrai danger vient d'en face.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 66.4, A39",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Circulation admise dans les deux sens après une section de chaussée à sens unique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-032",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B21"
+  ],
+  "alt": "Carré bleu avec une flèche blanche et une flèche rouge."
+ },
+ "enonce": "Un autocar est déjà engagé en face et ne peut pas reculer. Que faites-vous ?",
+ "propositions": [
+  "J'avance, car j'ai la priorité.",
+  "J'attends qu'il soit sorti.",
+  "Je klaxonne pour qu'il recule."
+ ],
+ "bonne": 1,
+ "explication": "La priorité ne permet pas de foncer. Il faut toujours éviter l'accident.",
+ "pourquoi_faux": [
+  "Vous seriez bloqués tous les deux.",
+  null,
+  "Il ne peut pas reculer, et vous créez un danger."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 15.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit ralentir et au besoin s'arrêter pour laisser passer les usagers qui viennent en sens inverse"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-033",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "C37"
+  ],
+  "alt": "Rond blanc avec deux voitures grises et une barre noire."
+ },
+ "enonce": "Après ce signal, une ligne blanche continue reste tracée au milieu. Pouvez-vous la franchir pour dépasser ?",
+ "propositions": [
+  "Oui, l'interdiction de dépasser est finie.",
+  "Non."
+ ],
+ "bonne": 1,
+ "explication": "Chaque règle compte. Une ligne continue ne se franchit pas.",
+ "pourquoi_faux": [
+  "Le signal est levé, mais la ligne interdit toujours.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 45°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Une ligne continue signifie qu'il est interdit à tout conducteur de la franchir"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-034",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F85"
+  ],
+  "alt": "Panneau orange : deux flèches vers le bas à gauche, deux flèches vers le haut à droite."
+ },
+ "enonce": "Que montrent les flèches vers le bas ?",
+ "propositions": [
+  "Les bandes pour ralentir.",
+  "Les voitures qui arrivent en face.",
+  "Les bandes pour les camions."
+ ],
+ "bonne": 1,
+ "explication": "Pendant le chantier, les deux sens roulent sur la même chaussée.",
+ "pourquoi_faux": [
+  "La flèche montre un sens, pas une vitesse.",
+  null,
+  "Aucun camion n'est dessiné."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F85",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F85. Circulation admise dans les deux sens sur une section de chaussée à sens unique"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-035",
+ "chapitre": 6,
+ "lecon": "6-1",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F85"
+  ],
+  "alt": "Panneau orange : deux flèches vers le bas à gauche, deux flèches vers le haut à droite."
+ },
+ "enonce": "Êtes-vous sûr qu'une barrière vous sépare des voitures d'en face ?",
+ "propositions": [
+  "Non, je reste bien dans ma bande.",
+  "Oui, il y en a toujours une.",
+  "Oui, donc je peux rouler à gauche."
+ ],
+ "bonne": 0,
+ "explication": "Ce signal annonce les deux sens, pas une protection. Regardez bien la ligne du milieu.",
+ "pourquoi_faux": [
+  null,
+  "Le signal n'annonce pas de barrière.",
+  "Un écart peut causer un choc frontal."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F85",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F85. Circulation admise dans les deux sens"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-036",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une voiture rouge est devant vous, une voiture verte est derrière vous.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 170
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 65
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 1,
+    "y": 255
+   }
+  ]
+ },
+ "enonce": "Vous voulez dépasser la rouge. Que vérifiez-vous derrière vous ?",
+ "propositions": [
+  "Que la verte roule moins vite que moi.",
+  "Rien, je regarde seulement devant.",
+  "Que la verte n'a pas commencé à me dépasser."
+ ],
+ "bonne": 2,
+ "explication": "Rétroviseurs, angle mort, clignotant, puis dépassement.",
+ "pourquoi_faux": [
+  "La question est de savoir si elle dépasse déjà.",
+  "Une voiture peut déjà être à côté de vous.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.4, 1°, b",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "qu'aucun conducteur qui le suit n'a commencé un dépassement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-037",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Route de campagne avec un virage plus loin.",
+  "decor": "campagne",
+  "panneaux": [
+   "A1a"
+  ]
+ },
+ "enonce": "La ligne au milieu est discontinue. Que peut cacher le virage ?",
+ "propositions": [
+  "Rien, la ligne serait continue sinon.",
+  "Une voiture qui arrive en face.",
+  "Seulement des arbres."
+ ],
+ "bonne": 1,
+ "explication": "Une ligne discontinue permet de dépasser, mais seulement si vous voyez assez loin.",
+ "pourquoi_faux": [
+  "La ligne ne vous dit pas s'il y a quelqu'un.",
+  null,
+  "Un véhicule peut arriver à tout moment."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 17.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne peut apercevoir les usagers venant en sens inverse à une distance suffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-038",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Autoroute à trois bandes, peu de voitures. La rouge roule au milieu, vous êtes à droite.",
+  "voies": [
+   "h",
+   "h",
+   "h"
+  ],
+  "gauche": [
+   "terreplein"
+  ],
+  "droite": [
+   "urgence"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 2,
+    "y": 220
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 95
+   }
+  ]
+ },
+ "enonce": "La rouge reste au milieu sans raison. La circulation est fluide. Pouvez-vous la dépasser par la droite ?",
+ "propositions": [
+  "Oui, car elle a tort.",
+  "Oui, si je roule à 120 km/h.",
+  "Non, je passe par la gauche."
+ ],
+ "bonne": 2,
+ "explication": "On dépasse par la gauche, puis on revient à droite.",
+ "pourquoi_faux": [
+  "Son erreur ne vous donne pas ce droit.",
+  "La vitesse ne change pas le côté du dépassement.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le dépassement s'effectue à gauche"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-039",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux sens. Vous dépassez la voiture rouge, une voiture verte roule devant elle.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 0,
+    "y": 180,
+    "sens": "h"
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 170
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 1,
+    "y": 60
+   }
+  ]
+ },
+ "enonce": "Vous dépassez la rouge. Que faut-il devant elle pour finir sans danger ?",
+ "propositions": [
+  "Une place juste assez longue pour ma voiture.",
+  "Assez de place pour revenir sans la gêner.",
+  "Rien, la rouge doit freiner."
+ ],
+ "bonne": 1,
+ "explication": "Vérifiez l'espace avant de commencer. Laissez aussi cette place quand on vous dépasse.",
+ "pourquoi_faux": [
+  "La rouge devrait freiner et n'aurait plus de distance.",
+  null,
+  "C'est à celui qui dépasse de prévoir."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.4, 1°, c",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "qu'il a la possibilité de reprendre sa place à droite sans gêner les autres conducteurs"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-040",
+ "chapitre": 6,
+ "lecon": "6-4",
+ "difficulte": 1,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux sens. Vous suivez une voiture rouge, une autre arrive au loin.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 1,
+    "y": 130
+   },
+   {
+    "id": "v",
+    "type": "auto",
+    "couleur": "verte",
+    "nom": "Verte",
+    "v": 0,
+    "y": 30,
+    "sens": "b"
+   }
+  ]
+ },
+ "enonce": "Vous ne savez pas si vous aurez le temps de dépasser. Que faites-vous ?",
+ "propositions": [
+  "J'essaie en accélérant.",
+  "Je reste derrière.",
+  "J'allume les feux de route pour prévenir."
+ ],
+ "bonne": 1,
+ "explication": "Si vous doutez, ne dépassez pas.",
+ "pourquoi_faux": [
+  "Un doute suffit pour renoncer.",
+  null,
+  "L'autre voiture n'a pas à s'écarter."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.4, 1°, a",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "que la voie est libre sur une distance suffisante pour éviter tout risque d'accident"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-041",
+ "chapitre": 6,
+ "lecon": "6-2",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une camionnette garée bloque votre bande. Personne n'arrive en face.",
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 250
+   },
+   {
+    "id": "g",
+    "type": "camion",
+    "couleur": "grise",
+    "v": 1,
+    "y": 130,
+    "nom": "Garée"
+   }
+  ]
+ },
+ "enonce": "La voie est libre en face. Comment passez-vous la camionnette ?",
+ "propositions": [
+  "Par la gauche, puis je reviens à droite.",
+  "Par le trottoir.",
+  "Je reste à gauche jusqu'au bout de la rue."
+ ],
+ "bonne": 0,
+ "explication": "Regardez derrière, mettez le clignotant, contournez, puis reprenez votre place.",
+ "pourquoi_faux": [
+  null,
+  "Le trottoir est pour les piétons.",
+  "Il faut rouler à droite dès que possible."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 9.3.1",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le plus près possible du bord droit"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "06-042",
+ "chapitre": 6,
+ "lecon": "6-3",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Une voiture rouge vous dépasse par la gauche.",
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 120
+   },
+   {
+    "id": "a",
+    "couleur": "rouge",
+    "nom": "Rouge",
+    "v": 0,
+    "y": 170,
+    "sens": "h"
+   }
+  ]
+ },
+ "enonce": "La rouge vous dépasse. Où placez-vous votre voiture ?",
+ "propositions": [
+  "Près de la ligne du milieu.",
+  "À moitié sur sa bande.",
+  "Le plus à droite possible."
+ ],
+ "bonne": 2,
+ "explication": "Serrez à droite et n'accélérez pas.",
+ "pourquoi_faux": [
+  "Vous réduisez la place de celui qui dépasse.",
+  "Vous risquez un choc.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 8°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 16.7",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "doit serrer à droite le plus possible et ne peut accélérer"
+ },
+ "date": "2026-12-27"
 }
 ]

@@ -1682,5 +1682,580 @@
   "extrait": "L'arrêt et le stationnement sont interdits sur ces marques."
  },
  "date": "2026-12-27"
+},
+{
+ "id": "02-041",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "pn:rouge"
+  ],
+  "alt": "Deux feux rouges placés côte à côte dans un cadre noir."
+ },
+ "enonce": "Devant un pont mobile, ces deux feux rouges clignotent. Le pont est encore fermé. Pouvez-vous passer ?",
+ "propositions": [
+  "Oui, tant que le pont ne bouge pas.",
+  "Oui, si je roule vite.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "Deux feux rouges qui clignotent l'un après l'autre : on s'arrête, au pont comme au passage à niveau.",
+ "pourquoi_faux": [
+  "Il peut s'ouvrir à tout moment : les feux l'annoncent.",
+  "Les deux feux rouges interdisent le passage à tous.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 64.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Deux feux rouges clignotant alternativement signifient pour tous les usagers interdiction de franchir la ligne d'arrêt"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-042",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B22"
+  ],
+  "alt": "Triangle avec un vélo jaune et une flèche à droite."
+ },
+ "enonce": "Le feu est rouge et ce panneau est à côté. En voiture, pouvez-vous tourner à droite ?",
+ "propositions": [
+  "Oui, en cédant le passage.",
+  "Non.",
+  "Oui, s'il n'y a pas de cycliste."
+ ],
+ "bonne": 1,
+ "explication": "Ce panneau s'adresse aux cyclistes. En voiture, vous attendez le vert.",
+ "pourquoi_faux": [
+  "Ce droit est seulement pour les vélos et speed pedelecs.",
+  null,
+  "Pour vous, le feu rouge reste rouge."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 36°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3, B22",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le panneau B22 autorise les cyclistes et les conducteurs de speed pedelecs à franchir les signaux lumineux"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-043",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B22"
+  ],
+  "alt": "Triangle avec un vélo jaune et une flèche à droite."
+ },
+ "enonce": "Un cycliste tourne au feu rouge grâce à ce panneau. Que doit-il faire ?",
+ "propositions": [
+  "Céder le passage à ceux qui passent, piétons compris.",
+  "Passer en premier.",
+  "Descendre de son vélo."
+ ],
+ "bonne": 0,
+ "explication": "Le panneau permet de passer au rouge, mais jamais de couper la route aux autres.",
+ "pourquoi_faux": [
+  null,
+  "Le feu reste rouge : il n'a pas la priorité.",
+  "Le panneau lui permet de rouler."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3, B22",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à condition qu’ils cèdent le passage aux autres usagers de la route"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-044",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "B23"
+  ],
+  "alt": "Triangle avec un vélo jaune et une flèche vers le haut."
+ },
+ "enonce": "Au feu rouge, qui peut continuer tout droit avec ce panneau ?",
+ "propositions": [
+  "Toutes les voitures.",
+  "Seulement les motos.",
+  "Les cyclistes et les speed pedelecs."
+ ],
+ "bonne": 2,
+ "explication": "La flèche vers le haut veut dire « tout droit ». Le vélo doit céder le passage aux autres.",
+ "pourquoi_faux": [
+  "Le dessin montre un vélo.",
+  "Les motos doivent attendre le vert.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 67.3, B23",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le panneau B23 autorise les cyclistes et les conducteurs de speed pedelecs"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-045",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Vous êtes sur la bande de gauche. Elle porte une flèche vers la gauche, l'autre une flèche tout droit.",
+  "voies": [
+   "b",
+   "h",
+   "h"
+  ],
+  "lignes": [
+   "C",
+   "D"
+  ],
+  "ville": true,
+  "gauche": [
+   "trottoir"
+  ],
+  "droite": [
+   "trottoir"
+  ],
+  "fleches": [
+   {
+    "v": 1,
+    "y": 120,
+    "dir": "gauche"
+   },
+   {
+    "v": 2,
+    "y": 120,
+    "dir": "haut"
+   }
+  ],
+  "carrefour": 60,
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 235
+   }
+  ]
+ },
+ "enonce": "Vous voulez aller tout droit. Pouvez-vous passer sur la bande de droite avant les flèches ?",
+ "propositions": [
+  "Non, je dois faire demi-tour.",
+  "Oui, si la voie est libre et la ligne discontinue.",
+  "Oui, sans clignotant."
+ ],
+ "bonne": 1,
+ "explication": "Choisissez votre bande tôt. Quand la ligne devient continue, il est trop tard pour changer.",
+ "pourquoi_faux": [
+  "Tant que la ligne est discontinue, on peut encore changer de bande.",
+  null,
+  "Changer de bande doit toujours être annoncé."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.3",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "sauf pour dépasser, pour tourner à gauche, pour effectuer un demi-tour ou pour changer de bande"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-046",
+ "chapitre": 2,
+ "lecon": "2-5",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F14"
+  ],
+  "alt": "Panneau montrant une zone avec un vélo devant les voitures."
+ },
+ "enonce": "Pour qui est la zone placée devant les voitures, au feu ?",
+ "propositions": [
+  "Les cyclistes et les cyclomoteurs à deux roues.",
+  "Les motos.",
+  "Les bus."
+ ],
+ "bonne": 0,
+ "explication": "Ils attendent devant vous. Quand le feu passe au vert, vérifiez l'avant de votre voiture avant de partir.",
+ "pourquoi_faux": [
+  null,
+  "Le Code ne cite pas les motos ici.",
+  "Le dessin montre un vélo."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F14",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "F14. Zone avancée pour cyclistes et conducteurs de cyclomoteurs à deux roues"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-047",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F17"
+  ],
+  "alt": "Panneau bleu avec trois bandes ; celle de droite porte le mot BUS."
+ },
+ "enonce": "Il y a un bouchon. Pouvez-vous remonter la file par la bande de droite ?",
+ "propositions": [
+  "Oui, s'il n'y a pas de bus.",
+  "Oui, jusqu'au prochain arrêt.",
+  "Non."
+ ],
+ "bonne": 2,
+ "explication": "La bande bus est réservée. Un bouchon n'est pas une raison pour la prendre.",
+ "pourquoi_faux": [
+  "La bande reste réservée, même vide.",
+  "Aucun texte ne permet cela.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 71.2, F17",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "une est réservée aux autobus"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-048",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F17"
+  ],
+  "alt": "Panneau bleu avec trois bandes ; celle de droite porte le mot BUS."
+ },
+ "enonce": "Quand pouvez-vous prendre la bande bus en voiture ?",
+ "propositions": [
+  "Un kilomètre avant de tourner.",
+  "Dès que je suis en retard.",
+  "Tout près du carrefour, pour changer de direction."
+ ],
+ "bonne": 2,
+ "explication": "Vous pouvez aussi y passer pour contourner un obstacle ou entrer dans une propriété.",
+ "pourquoi_faux": [
+  "Il faut être à l'approche immédiate du carrefour.",
+  "Le retard ne donne aucun droit.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.5, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "circuler sur la bande bus pour changer de direction à l'approche immédiate d'un carrefour"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-049",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F18"
+  ],
+  "alt": "Panneau bleu avec les mots BUS et TRAM entre deux flèches."
+ },
+ "enonce": "Pouvez-vous rouler sur la partie du milieu pour dépasser une file ?",
+ "propositions": [
+  "Oui, si aucun tram n'arrive.",
+  "Non, elle est réservée aux transports en commun.",
+  "Oui, pour dépasser seulement."
+ ],
+ "bonne": 1,
+ "explication": "C'est un « site spécial franchissable » : on peut le traverser, mais pas y rouler pour avancer plus vite.",
+ "pourquoi_faux": [
+  "La partie reste réservée, même vide.",
+  null,
+  "On peut y passer pour un obstacle, pas pour gagner du temps."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.6",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le site spécial franchissable ne fait pas partie de la chaussée"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-050",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 3,
+ "image": {
+  "type": "panneau",
+  "codes": [
+   "F18"
+  ],
+  "alt": "Panneau bleu avec les mots BUS et TRAM entre deux flèches."
+ },
+ "enonce": "Votre garage est de l'autre côté. Pouvez-vous traverser la partie du milieu ?",
+ "propositions": [
+  "Oui, en laissant passer trams et bus.",
+  "Non, je dois faire le tour du quartier.",
+  "Oui, et les trams doivent s'arrêter."
+ ],
+ "bonne": 0,
+ "explication": "Regardez des deux côtés : un tram peut arriver dans chaque sens.",
+ "pourquoi_faux": [
+  null,
+  "Le Code permet de le traverser pour entrer dans une propriété.",
+  "C'est vous qui laissez passer le tram."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.6, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "traverser le site spécial franchissable pour accéder à ou quitter une propriété riveraine"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-051",
+ "chapitre": 2,
+ "lecon": "2-4",
+ "difficulte": 2,
+ "image": {
+  "type": "route",
+  "alt": "Route à deux sens, ligne blanche continue au milieu, personne en face.",
+  "lignes": [
+   "C"
+  ],
+  "gauche": [
+   "accotement"
+  ],
+  "droite": [
+   "accotement"
+  ],
+  "usagers": [
+   {
+    "id": "moi",
+    "moi": true,
+    "couleur": "bleue",
+    "v": 1,
+    "y": 220
+   }
+  ]
+ },
+ "enonce": "Personne n'arrive en face. Pouvez-vous franchir la ligne du milieu ?",
+ "propositions": [
+  "Non.",
+  "Oui, puisque la route est vide.",
+  "Oui, pour quelques secondes."
+ ],
+ "bonne": 0,
+ "explication": "Une ligne continue sépare les deux sens. On ne la franchit pas.",
+ "pourquoi_faux": [
+  null,
+  "La ligne continue interdit toujours le passage.",
+  "Aucune durée n'est prévue."
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 45°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 72.2",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Une ligne continue signifie qu'il est interdit à tout conducteur de la franchir"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-052",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 2,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu rouge au bord de la route, sans ligne au sol.",
+  "decor": "ville",
+  "feu": "rouge"
+ },
+ "enonce": "Il n'y a pas de ligne au sol. Où vous arrêtez-vous ?",
+ "propositions": [
+  "Juste après le feu.",
+  "Au milieu du carrefour.",
+  "Avant le feu."
+ ],
+ "bonne": 2,
+ "explication": "Avec une ligne : avant la ligne. Sans ligne : avant le feu lui-même.",
+ "pourquoi_faux": [
+  "Vous auriez franchi le signal.",
+  "Vous seriez en danger et vous gêneriez.",
+  null
+ ],
+ "grave": true,
+ "grave_base": "Infraction du 3e degré (AR du 30 septembre 2005, art. 3, 36°)",
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 1°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "à défaut de ligne d'arrêt, le signal même"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-053",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 3,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu orange fixe allumé tout près, à un carrefour.",
+  "decor": "ville",
+  "feu": "orange",
+  "carrefour": true,
+  "ligne": "arret"
+ },
+ "enonce": "Le feu devient orange juste devant vous. Vous ne pouvez plus vous arrêter sans danger. Que faites-vous ?",
+ "propositions": [
+  "Je freine de toutes mes forces.",
+  "Je passe, sans mettre les autres en danger.",
+  "Je m'arrête au milieu du carrefour."
+ ],
+ "bonne": 1,
+ "explication": "C'est la seule exception au feu orange. Dans les autres cas, on s'arrête.",
+ "pourquoi_faux": [
+  "La voiture derrière pourrait vous heurter.",
+  null,
+  "Vous bloqueriez les autres."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 2°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "ne s'en trouve si près qu'il ne puisse plus s'arrêter dans des conditions de sécurité suffisante"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-054",
+ "chapitre": 2,
+ "lecon": "2-2",
+ "difficulte": 1,
+ "image": {
+  "type": "conducteur",
+  "alt": "Feu vert à un carrefour vide.",
+  "decor": "ville",
+  "feu": "vert",
+  "carrefour": true
+ },
+ "enonce": "Le feu est vert et le carrefour est vide. Que pouvez-vous faire ?",
+ "propositions": [
+  "M'arrêter pour être sûr.",
+  "Passer.",
+  "Attendre un signe d'un piéton."
+ ],
+ "bonne": 1,
+ "explication": "Le feu vert permet de passer. Regardez quand même si le carrefour est libre.",
+ "pourquoi_faux": [
+  "S'arrêter sans raison surprend ceux qui suivent.",
+  null,
+  "Le feu vert suffit."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 61.1, 3°",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "le feu vert signifie autorisation de franchir le signal"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "02-055",
+ "chapitre": 2,
+ "lecon": "2-3",
+ "difficulte": 2,
+ "image": {
+  "type": "feux",
+  "feux": [
+   "verte"
+  ],
+  "alt": "Flèche verte dont la pointe est dirigée vers le bas."
+ },
+ "enonce": "Une flèche verte est allumée au-dessus de la bande voisine. Que faites-vous avant d'y aller ?",
+ "propositions": [
+  "Rien, la flèche me donne la priorité.",
+  "Je m'arrête complètement.",
+  "Je regarde si la bande est libre à côté de moi."
+ ],
+ "bonne": 2,
+ "explication": "Changer de bande est une manœuvre : vous laissez passer ceux qui y roulent.",
+ "pourquoi_faux": [
+  "Elle ouvre la bande, elle ne donne pas la priorité.",
+  "Ce serait dangereux sur une route rapide.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AR du 1er décembre 1975 (Code de la route)",
+  "article": "art. 12.4",
+  "lien": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+  "extrait": "Le conducteur qui veut exécuter une manœuvre doit céder le passage aux autres usagers"
+ },
+ "date": "2026-12-27"
 }
 ]

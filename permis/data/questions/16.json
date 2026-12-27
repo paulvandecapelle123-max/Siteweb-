@@ -359,5 +359,251 @@
   "extrait": "Vérifiez le niveau du réservoir de liquide lave-glace, le niveau d’huile et de liquide de refroidissement"
  },
  "date": "2026-12-27"
+},
+{
+ "id": "16-012",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "distance",
+  "val": [
+   "14 m",
+   "36 m"
+  ],
+  "alt": "Schéma d'arrêt : réaction 14 m, puis freinage 36 m. Route mouillée."
+ },
+ "enonce": "Vos pneus sont usés. Quelle partie de ce schéma s'allonge ?",
+ "propositions": [
+  "Le freinage.",
+  "La réaction.",
+  "Aucune."
+ ],
+ "bonne": 0,
+ "explication": "Pneus usés : freinage plus long. Fatigue ou téléphone : réaction plus longue.",
+ "pourquoi_faux": [
+  null,
+  "Elle dépend de vous, pas des pneus.",
+  "Des pneus usés tiennent moins bien la route."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "des pneus usés ont une moins bonne adhérence sur la route et augmentent la distance de freinage"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-013",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:1,3 mm"
+  ],
+  "alt": "Pneu avec l'indication 1,3 mm."
+ },
+ "enonce": "Les rainures de ce pneu font 1,3 mm. Quel danger augmente sous la pluie ?",
+ "propositions": [
+  "La voiture peut glisser sur l'eau.",
+  "Le moteur peut chauffer.",
+  "Aucun, 1,3 mm suffit."
+ ],
+ "bonne": 0,
+ "explication": "Les rainures évacuent l'eau. Trop usées, elles laissent la voiture flotter.",
+ "pourquoi_faux": [
+  null,
+  "Les rainures n'agissent pas sur le moteur.",
+  "Le minimum est de 1,6 mm."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "Celle-ci doit être d’au moins 1,6 mm sur l’ensemble de la bande de roulement"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-014",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:1,9 bar"
+  ],
+  "alt": "Pneu avec l'indication 1,9 bar."
+ },
+ "enonce": "À froid, ce pneu est à 1,9 bar. La voiture demande 2,2 bars. Que faites-vous ?",
+ "propositions": [
+  "J'ajoute 0,3 bar.",
+  "J'enlève 0,3 bar.",
+  "Rien, la différence est petite."
+ ],
+ "bonne": 0,
+ "explication": "2,2 − 1,9 = 0,3 bar à ajouter. Mesurez toujours à froid.",
+ "pourquoi_faux": [
+  null,
+  "Le pneu serait encore plus mou.",
+  "Un pneu trop mou freine moins bien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "Vérifiez toujours la pression de vos pneus à froid"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-015",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:? bar"
+  ],
+  "alt": "Pneu de voiture."
+ },
+ "enonce": "Où trouvez-vous la bonne pression pour votre voiture ?",
+ "propositions": [
+  "Sur le permis de conduire.",
+  "Sur la plaque d'immatriculation.",
+  "Sur une étiquette dans la portière ou la trappe à carburant."
+ ],
+ "bonne": 2,
+ "explication": "L'information est aussi dans le manuel de la voiture.",
+ "pourquoi_faux": [
+  "Le permis parle du conducteur.",
+  "La plaque sert à reconnaître la voiture.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "soit dans l’ouverture de la portière du côté conducteur, soit à l’intérieur de la trappe carburant"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-016",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:bas"
+  ],
+  "alt": "Pneu avec l'indication « trop bas »."
+ },
+ "enonce": "La pression est trop basse. Qu'est-ce qui peut arriver ?",
+ "propositions": [
+  "Le moteur peut caler.",
+  "Le pneu peut éclater.",
+  "La voiture freine mieux."
+ ],
+ "bonne": 1,
+ "explication": "Pneu trop mou : moins d'adhérence, freinage moins bon et risque d'éclatement.",
+ "pourquoi_faux": [
+  "Le moteur ne dépend pas des pneus.",
+  null,
+  "Elle freine moins bien."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "l’éclatement du pneu"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-017",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:2,4",
+   "pneu:1,8"
+  ],
+  "alt": "Deux pneus : A à 2,4 bars, B à 1,8 bar.",
+  "lettres": true
+ },
+ "enonce": "La voiture demande 2,4 bars. Quel pneu devez-vous regonfler ?",
+ "propositions": [
+  "A",
+  "B"
+ ],
+ "bonne": 1,
+ "explication": "Il manque 0,6 bar au pneu B. Les deux pneus d'un essieu doivent avoir la bonne pression.",
+ "pourquoi_faux": [
+  "Il a déjà la bonne pression.",
+  null
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "Si la pression de vos pneus est trop basse, vous risquez"
+ },
+ "date": "2026-12-27"
+},
+{
+ "id": "16-018",
+ "chapitre": 16,
+ "lecon": "16-1",
+ "difficulte": 2,
+ "image": {
+  "type": "objets",
+  "noms": [
+   "pneu:1,8 bar"
+  ],
+  "alt": "Pneu de voiture à plat."
+ },
+ "enonce": "Vous avez regonflé ce pneu et il se dégonfle encore. Que faites-vous ?",
+ "propositions": [
+  "Je le regonfle chaque semaine.",
+  "Je le fais contrôler dans un garage.",
+  "Je gonfle l'autre pneu moins fort."
+ ],
+ "bonne": 1,
+ "explication": "Un pneu qui perd de l'air a peut-être un trou ou une valve abîmée.",
+ "pourquoi_faux": [
+  "La cause reste : le pneu peut lâcher en route.",
+  null,
+  "Vous auriez deux pneus trop mous."
+ ],
+ "grave": false,
+ "grave_base": null,
+ "source": {
+  "texte": "AWSR (Agence wallonne pour la Sécurité routière)",
+  "article": "Pneus",
+  "lien": "https://www.awsr.be/securite-routiere/pneus/",
+  "extrait": "Si la pression de vos pneus est trop basse, vous risquez"
+ },
+ "date": "2026-12-27"
 }
 ]
