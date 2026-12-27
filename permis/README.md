@@ -4,28 +4,30 @@ Application web gratuite pour préparer l'examen théorique du permis B en Wallo
 
 ## État réel (27 décembre 2026)
 
-17 chapitres sur 17, 65 leçons, 784 questions (658 avec image, soit 83 %, et 137 fautes graves), 142 flashcards.
+17 chapitres sur 17, 65 leçons, 784 questions (729 avec image, soit 93 %, et 137 fautes graves), 142 flashcards.
+
+Images des questions : 233 avec une vraie photo, 291 avec une scène en 3D, 169 avec un panneau ou un feu dessiné devant un décor, 36 avec un schéma simple, 55 sans image.
 
 | Chapitre | Leçons | Questions | Avec image | Fautes graves |
 |---|---|---|---|---|
-| 1. Voie publique et usagers | 3 | 24 | 14 | 0 |
-| 2. Agents, feux et marquages | 5 | 55 | 52 | 17 |
+| 1. Voie publique et usagers | 3 | 24 | 21 | 0 |
+| 2. Agents, feux et marquages | 5 | 55 | 54 | 17 |
 | 3. Tous les panneaux | 8 | 156 | 156 | 9 |
-| 4. Les priorités | 5 | 74 | 61 | 17 |
-| 5. Vitesses et distances | 5 | 90 | 78 | 36 |
-| 6. Place, croisement, dépassement | 4 | 42 | 35 | 14 |
-| 7. Tourner, manœuvrer, tirette | 4 | 34 | 22 | 3 |
-| 8. Arrêt et stationnement | 4 | 50 | 43 | 1 |
-| 9. Autoroute, tunnels, passages à niveau | 4 | 46 | 39 | 9 |
-| 10. Piétons, cyclistes, enfants, zones | 6 | 66 | 56 | 19 |
-| 11. Alcool, drogues, fatigue, GSM | 3 | 25 | 16 | 4 |
-| 12. Feux de la voiture et météo | 3 | 36 | 26 | 3 |
-| 13. Ceinture, enfants, chargement | 3 | 29 | 20 | 4 |
+| 4. Les priorités | 5 | 74 | 68 | 17 |
+| 5. Vitesses et distances | 5 | 90 | 83 | 36 |
+| 6. Place, croisement, dépassement | 4 | 42 | 39 | 14 |
+| 7. Tourner, manœuvrer, tirette | 4 | 34 | 26 | 3 |
+| 8. Arrêt et stationnement | 4 | 50 | 47 | 1 |
+| 9. Autoroute, tunnels, passages à niveau | 4 | 46 | 46 | 9 |
+| 10. Piétons, cyclistes, enfants, zones | 6 | 66 | 59 | 19 |
+| 11. Alcool, drogues, fatigue, GSM | 3 | 25 | 21 | 4 |
+| 12. Feux de la voiture et météo | 3 | 36 | 34 | 3 |
+| 13. Ceinture, enfants, chargement | 3 | 29 | 26 | 4 |
 | 14. Documents et contrôle technique | 2 | 10 | 9 | 0 |
-| 15. Accident, secours, panne | 2 | 17 | 13 | 1 |
-| 16. Mécanique et éco-conduite | 2 | 18 | 14 | 0 |
-| 17. Permis provisoire et la suite | 2 | 12 | 4 | 0 |
-| **Total** | **65** | **784** | **658** | **137** |
+| 15. Accident, secours, panne | 2 | 17 | 16 | 1 |
+| 16. Mécanique et éco-conduite | 2 | 18 | 18 | 0 |
+| 17. Permis provisoire et la suite | 2 | 12 | 6 | 0 |
+| **Total** | **65** | **784** | **729** | **137** |
 
 La comparaison avec le recueil de 675 questions est dans `COMPARAISON_675.md`.
 
