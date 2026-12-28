@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-28T08:17:12+00:00",
- "credits_odds_api": 58,
+ "maj": "2026-12-28T19:14:42+00:00",
+ "credits_odds_api": 51,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -281,7 +281,7 @@ window.JOURNAL = {
    "matchs": 32
   },
   "americanfootball_ncaaf_fcs": {
-   "le": "2026-12-25T13:55:15+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Football américain",
    "competition": "NCAAF FCS",
    "matchs": 1
@@ -413,10 +413,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_australia_aleague": {
-   "le": "2026-12-25T13:55:15+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Football",
    "competition": "A-League",
-   "matchs": 11
+   "matchs": 8
   },
   "soccer_austria_bundesliga": {
    "le": "2026-12-28T01:13:48+00:00",
@@ -425,10 +425,10 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_belgium_first_div": {
-   "le": "2026-12-25T13:55:15+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Football",
    "competition": "Belgium First Div",
-   "matchs": 9
+   "matchs": 5
   },
   "soccer_brazil_campeonato": {
    "le": "2026-11-28T13:05:07+00:00",
@@ -479,13 +479,13 @@ window.JOURNAL = {
    "matchs": 36
   },
   "soccer_england_efl_cup": {
-   "le": "2026-12-25T13:55:15+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Football",
    "competition": "EFL Cup",
-   "matchs": 3
+   "matchs": 2
   },
   "soccer_england_league1": {
-   "le": "2026-12-25T13:55:15+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Football",
    "competition": "League 1",
    "matchs": 24
@@ -671,7 +671,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_league": {
-   "le": "2026-12-25T06:10:49+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Football",
    "competition": "UEFA Europa League",
    "matchs": 18
@@ -827,7 +827,7 @@ window.JOURNAL = {
    "matchs": 2
   },
   "rugbyleague_nrl": {
-   "le": "2026-12-25T06:10:49+00:00",
+   "le": "2026-12-28T19:14:42+00:00",
    "sport": "Rugby à XIII",
    "competition": "NRL",
    "matchs": 18
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-28T19:14:42+00:00",
+   "competitions_ouvertes": 51,
+   "competitions_scannees": 7,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 7,
+   "credits_restants": 51,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-28T08:17:12+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 228,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-17T17:41:23+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 229,
    "capital": 10000
   }
  ],
