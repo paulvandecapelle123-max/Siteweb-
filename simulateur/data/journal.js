@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-28T19:14:42+00:00",
- "credits_odds_api": 51,
+ "maj": "2026-12-29T02:30:18+00:00",
+ "credits_odds_api": 46,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -329,10 +329,10 @@ window.JOURNAL = {
    "matchs": 12
   },
   "basketball_nbl": {
-   "le": "2026-12-25T19:53:15+00:00",
+   "le": "2026-12-29T02:30:18+00:00",
    "sport": "Basket",
    "competition": "NBL",
-   "matchs": 2
+   "matchs": 5
   },
   "basketball_wnba": {
    "le": "2026-10-30T23:50:54+00:00",
@@ -473,10 +473,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_efl_champ": {
-   "le": "2026-12-25T19:53:15+00:00",
+   "le": "2026-12-29T02:30:18+00:00",
    "sport": "Football",
    "competition": "Championship",
-   "matchs": 36
+   "matchs": 24
   },
   "soccer_england_efl_cup": {
    "le": "2026-12-28T19:14:42+00:00",
@@ -659,7 +659,7 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_uefa_champs_league": {
-   "le": "2026-12-25T19:53:15+00:00",
+   "le": "2026-12-29T02:30:18+00:00",
    "sport": "Football",
    "competition": "UEFA Champions League",
    "matchs": 18
@@ -839,20 +839,34 @@ window.JOURNAL = {
    "matchs": 2
   },
   "rugbyunion_six_nations": {
-   "le": "2026-12-25T19:53:15+00:00",
+   "le": "2026-12-29T02:30:18+00:00",
    "sport": "Rugby à XV",
    "competition": "Six Nations",
    "matchs": 3
   },
   "icehockey_pwhl": {
-   "le": "2026-12-26T00:05:12+00:00",
+   "le": "2026-12-29T02:30:18+00:00",
    "sport": "Hockey sur glace",
    "competition": "PWHL",
-   "matchs": 5
+   "matchs": 3
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-29T02:30:18+00:00",
+   "competitions_ouvertes": 51,
+   "competitions_scannees": 5,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 1,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 5,
+   "credits_restants": 46,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-28T19:14:42+00:00",
    "competitions_ouvertes": 51,
@@ -5038,43 +5052,9 @@ window.JOURNAL = {
    "credits_utilises": 1,
    "credits_restants": 227,
    "capital": 10000
-  },
-  {
-   "date": "2026-10-17T18:44:47+00:00",
-   "competitions_ouvertes": 72,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 228,
-   "capital": 10000
   }
  ],
- "surveillance": [
-  {
-   "favori": "LSU Tigers",
-   "adversaire": "Washington St Cougars",
-   "proba_marche": 0.98,
-   "cote": 1.014,
-   "cote_ou": "moyenne des bookmakers",
-   "meilleure_cote": 1.02,
-   "meilleur_bookmaker": "William Hill",
-   "nb_bookmakers": 9,
-   "id": "5842eba937740ae02ed257b67881dc26",
-   "sport_key": "basketball_ncaab",
-   "sport": "Basket",
-   "competition": "NCAAB",
-   "debut": "2026-12-29T01:00:00Z",
-   "domicile": "LSU Tigers",
-   "exterieur": "Washington St Cougars",
-   "repere_le": "2026-12-28T08:17:12+00:00",
-   "cotes_le": "2026-12-28T08:17:12+00:00"
-  }
- ],
+ "surveillance": [],
  "scores_le": {
   "basketball_ncaab": "2026-12-19T06:18:05+00:00"
  },
