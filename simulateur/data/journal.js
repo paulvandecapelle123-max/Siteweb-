@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-30T16:12:10+00:00",
- "credits_odds_api": 21,
+ "maj": "2026-12-30T22:10:14+00:00",
+ "credits_odds_api": 18,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -311,10 +311,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "basketball_euroleague": {
-   "le": "2026-12-27T20:46:31+00:00",
+   "le": "2026-12-30T22:10:14+00:00",
    "sport": "Basket",
    "competition": "Basketball Euroleague",
-   "matchs": 10
+   "matchs": 0
   },
   "basketball_nba": {
    "le": "2026-12-30T00:44:10+00:00",
@@ -533,7 +533,7 @@ window.JOURNAL = {
    "matchs": 8
   },
   "soccer_germany_dfb_pokal": {
-   "le": "2026-12-27T16:15:56+00:00",
+   "le": "2026-12-30T22:10:14+00:00",
    "sport": "Football",
    "competition": "DFB-Pokal",
    "matchs": 4
@@ -605,10 +605,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "soccer_portugal_primeira_liga": {
-   "le": "2026-12-27T16:15:56+00:00",
+   "le": "2026-12-30T22:10:14+00:00",
    "sport": "Football",
    "competition": "Primeira Liga - Portugal",
-   "matchs": 10
+   "matchs": 5
   },
   "soccer_russia_premier_league": {
    "le": "2026-12-05T19:18:38+00:00",
@@ -677,7 +677,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_spain_la_liga": {
-   "le": "2026-12-27T16:15:56+00:00",
+   "le": "2026-12-30T22:10:14+00:00",
    "sport": "Football",
    "competition": "La Liga - Spain",
    "matchs": 20
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-30T22:10:14+00:00",
+   "competitions_ouvertes": 50,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 18,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-30T16:12:10+00:00",
    "competitions_ouvertes": 51,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 221,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T03:46:11+00:00",
-   "competitions_ouvertes": 70,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 222,
    "capital": 10000
   }
  ],
