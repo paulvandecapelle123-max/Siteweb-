@@ -1,7 +1,7 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-31T11:04:42+00:00",
+ "maj": "2026-12-31T18:49:56+00:00",
  "credits_odds_api": 10,
  "paris": [
   {
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2026-12-31T18:49:56+00:00",
+   "competitions_ouvertes": 51,
+   "competitions_scannees": 0,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 0,
+   "credits_restants": 10,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-31T11:04:42+00:00",
    "competitions_ouvertes": 49,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 218,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T08:45:23+00:00",
-   "competitions_ouvertes": 67,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 219,
    "capital": 10000
   }
  ],
