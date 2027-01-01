@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2027-01-01T08:27:00+00:00",
- "credits_odds_api": 493,
+ "maj": "2027-01-01T17:29:35+00:00",
+ "credits_odds_api": 487,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -329,10 +329,10 @@ window.JOURNAL = {
    "matchs": 12
   },
   "basketball_nbl": {
-   "le": "2026-12-29T02:30:18+00:00",
+   "le": "2027-01-01T17:29:35+00:00",
    "sport": "Basket",
    "competition": "NBL",
-   "matchs": 5
+   "matchs": 3
   },
   "basketball_wnba": {
    "le": "2026-10-30T23:50:54+00:00",
@@ -413,10 +413,10 @@ window.JOURNAL = {
    "matchs": 14
   },
   "soccer_australia_aleague": {
-   "le": "2026-12-28T19:14:42+00:00",
+   "le": "2027-01-01T17:29:35+00:00",
    "sport": "Football",
    "competition": "A-League",
-   "matchs": 8
+   "matchs": 5
   },
   "soccer_austria_bundesliga": {
    "le": "2026-12-31T02:47:29+00:00",
@@ -425,10 +425,10 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_belgium_first_div": {
-   "le": "2026-12-28T19:14:42+00:00",
+   "le": "2027-01-01T17:29:35+00:00",
    "sport": "Football",
    "competition": "Belgium First Div",
-   "matchs": 5
+   "matchs": 9
   },
   "soccer_brazil_campeonato": {
    "le": "2027-01-01T00:43:19+00:00",
@@ -479,16 +479,16 @@ window.JOURNAL = {
    "matchs": 24
   },
   "soccer_england_efl_cup": {
-   "le": "2026-12-28T19:14:42+00:00",
+   "le": "2027-01-01T17:29:35+00:00",
    "sport": "Football",
    "competition": "EFL Cup",
    "matchs": 2
   },
   "soccer_england_league1": {
-   "le": "2026-12-28T19:14:42+00:00",
+   "le": "2027-01-01T17:29:35+00:00",
    "sport": "Football",
    "competition": "League 1",
-   "matchs": 24
+   "matchs": 3
   },
   "soccer_england_league2": {
    "le": "2026-12-29T11:08:20+00:00",
@@ -671,7 +671,7 @@ window.JOURNAL = {
    "matchs": 18
   },
   "soccer_uefa_europa_league": {
-   "le": "2026-12-28T19:14:42+00:00",
+   "le": "2027-01-01T17:29:35+00:00",
    "sport": "Football",
    "competition": "UEFA Europa League",
    "matchs": 18
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2027-01-01T17:29:35+00:00",
+   "competitions_ouvertes": 53,
+   "competitions_scannees": 6,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 6,
+   "credits_restants": 487,
+   "capital": 10029.43
+  },
   {
    "date": "2027-01-01T08:27:00+00:00",
    "competitions_ouvertes": 51,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 215,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T12:51:15+00:00",
-   "competitions_ouvertes": 66,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 216,
    "capital": 10000
   }
  ],
