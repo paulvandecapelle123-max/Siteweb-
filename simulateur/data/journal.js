@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2026-12-31T18:49:56+00:00",
- "credits_odds_api": 10,
+ "maj": "2027-01-01T00:43:19+00:00",
+ "credits_odds_api": 499,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -431,10 +431,10 @@ window.JOURNAL = {
    "matchs": 5
   },
   "soccer_brazil_campeonato": {
-   "le": "2026-11-28T13:05:07+00:00",
+   "le": "2027-01-01T00:43:19+00:00",
    "sport": "Football",
    "competition": "Brazil Série A",
-   "matchs": 7
+   "matchs": 9
   },
   "soccer_brazil_serie_b": {
    "le": "2026-11-28T13:05:07+00:00",
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2027-01-01T00:43:19+00:00",
+   "competitions_ouvertes": 52,
+   "competitions_scannees": 1,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 1,
+   "credits_restants": 499,
+   "capital": 10029.43
+  },
   {
    "date": "2026-12-31T18:49:56+00:00",
    "competitions_ouvertes": 51,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 217,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T09:44:27+00:00",
-   "competitions_ouvertes": 67,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 218,
    "capital": 10000
   }
  ],
