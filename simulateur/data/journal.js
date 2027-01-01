@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2027-01-01T17:29:35+00:00",
- "credits_odds_api": 487,
+ "maj": "2027-01-01T23:44:54+00:00",
+ "credits_odds_api": 483,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -275,10 +275,10 @@ window.JOURNAL = {
    "matchs": 1
   },
   "americanfootball_ncaaf": {
-   "le": "2026-12-29T11:08:20+00:00",
+   "le": "2027-01-01T23:44:54+00:00",
    "sport": "Football américain",
    "competition": "NCAAF",
-   "matchs": 25
+   "matchs": 7
   },
   "americanfootball_ncaaf_fcs": {
    "le": "2027-01-01T08:27:00+00:00",
@@ -659,7 +659,7 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_uefa_champs_league": {
-   "le": "2026-12-29T02:30:18+00:00",
+   "le": "2027-01-01T23:44:54+00:00",
    "sport": "Football",
    "competition": "UEFA Champions League",
    "matchs": 18
@@ -839,20 +839,34 @@ window.JOURNAL = {
    "matchs": 2
   },
   "rugbyunion_six_nations": {
-   "le": "2026-12-29T02:30:18+00:00",
+   "le": "2027-01-01T23:44:54+00:00",
    "sport": "Rugby à XV",
    "competition": "Six Nations",
    "matchs": 3
   },
   "icehockey_pwhl": {
-   "le": "2026-12-29T02:30:18+00:00",
+   "le": "2027-01-01T23:44:54+00:00",
    "sport": "Hockey sur glace",
    "competition": "PWHL",
-   "matchs": 3
+   "matchs": 1
   }
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2027-01-01T23:44:54+00:00",
+   "competitions_ouvertes": 53,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 483,
+   "capital": 10029.43
+  },
   {
    "date": "2027-01-01T17:29:35+00:00",
    "competitions_ouvertes": 53,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 214,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T14:43:16+00:00",
-   "competitions_ouvertes": 65,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 215,
    "capital": 10000
   }
  ],
