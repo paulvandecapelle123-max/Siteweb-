@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2027-01-01T23:44:54+00:00",
- "credits_odds_api": 483,
+ "maj": "2027-01-02T06:31:18+00:00",
+ "credits_odds_api": 479,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -491,16 +491,16 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_england_league2": {
-   "le": "2026-12-29T11:08:20+00:00",
+   "le": "2027-01-02T06:31:18+00:00",
    "sport": "Football",
    "competition": "League 2",
-   "matchs": 24
+   "matchs": 6
   },
   "soccer_epl": {
-   "le": "2026-12-29T11:08:20+00:00",
+   "le": "2027-01-02T06:31:18+00:00",
    "sport": "Football",
    "competition": "EPL",
-   "matchs": 20
+   "matchs": 19
   },
   "soccer_finland_veikkausliiga": {
    "le": "2026-11-07T10:18:13+00:00",
@@ -509,7 +509,7 @@ window.JOURNAL = {
    "matchs": 3
   },
   "soccer_france_ligue_one": {
-   "le": "2026-12-29T11:08:20+00:00",
+   "le": "2027-01-02T06:31:18+00:00",
    "sport": "Football",
    "competition": "Ligue 1 - France",
    "matchs": 18
@@ -521,7 +521,7 @@ window.JOURNAL = {
    "matchs": 9
   },
   "soccer_germany_bundesliga": {
-   "le": "2026-12-29T11:08:20+00:00",
+   "le": "2027-01-02T06:31:18+00:00",
    "sport": "Football",
    "competition": "Bundesliga - Germany",
    "matchs": 18
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2027-01-02T06:31:18+00:00",
+   "competitions_ouvertes": 52,
+   "competitions_scannees": 4,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 4,
+   "credits_restants": 479,
+   "capital": 10029.43
+  },
   {
    "date": "2027-01-01T23:44:54+00:00",
    "competitions_ouvertes": 53,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 213,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T15:42:12+00:00",
-   "competitions_ouvertes": 66,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 214,
    "capital": 10000
   }
  ],
