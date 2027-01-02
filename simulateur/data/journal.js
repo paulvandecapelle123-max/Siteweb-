@@ -1,8 +1,8 @@
 // Généré par simulateur/tools/live.py — argent fictif.
 window.JOURNAL = {
  "capital_depart": 10000,
- "maj": "2027-01-02T14:35:00+00:00",
- "credits_odds_api": 473,
+ "maj": "2027-01-02T20:04:31+00:00",
+ "credits_odds_api": 470,
  "paris": [
   {
    "favori": "Miami (OH) RedHawks",
@@ -317,7 +317,7 @@ window.JOURNAL = {
    "matchs": 0
   },
   "basketball_nba": {
-   "le": "2026-12-30T00:44:10+00:00",
+   "le": "2027-01-02T20:04:31+00:00",
    "sport": "Basket",
    "competition": "NBA",
    "matchs": 10
@@ -557,7 +557,7 @@ window.JOURNAL = {
    "matchs": 19
   },
   "soccer_italy_serie_b": {
-   "le": "2026-12-29T18:53:10+00:00",
+   "le": "2027-01-02T20:04:31+00:00",
    "sport": "Football",
    "competition": "Serie B - Italy",
    "matchs": 10
@@ -653,7 +653,7 @@ window.JOURNAL = {
    "matchs": 6
   },
   "soccer_turkey_super_league": {
-   "le": "2026-12-29T18:53:10+00:00",
+   "le": "2027-01-02T20:04:31+00:00",
    "sport": "Football",
    "competition": "Turkey Super League",
    "matchs": 9
@@ -853,6 +853,20 @@ window.JOURNAL = {
  },
  "sans_scores": [],
  "executions": [
+  {
+   "date": "2027-01-02T20:04:31+00:00",
+   "competitions_ouvertes": 55,
+   "competitions_scannees": 3,
+   "nouveaux_surveilles": 0,
+   "candidats": 0,
+   "paris_places": 0,
+   "manques": 0,
+   "paris_regles": 0,
+   "ecartes_verifies": 0,
+   "credits_utilises": 3,
+   "credits_restants": 470,
+   "capital": 10029.43
+  },
   {
    "date": "2027-01-02T14:35:00+00:00",
    "competitions_ouvertes": 55,
@@ -5037,20 +5051,6 @@ window.JOURNAL = {
    "ecartes_verifies": 0,
    "credits_utilises": 1,
    "credits_restants": 211,
-   "capital": 10000
-  },
-  {
-   "date": "2026-10-18T18:46:18+00:00",
-   "competitions_ouvertes": 66,
-   "competitions_scannees": 1,
-   "nouveaux_surveilles": 0,
-   "candidats": 0,
-   "paris_places": 0,
-   "manques": 0,
-   "paris_regles": 0,
-   "ecartes_verifies": 0,
-   "credits_utilises": 1,
-   "credits_restants": 212,
    "capital": 10000
   }
  ],
